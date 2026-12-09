@@ -1,9 +1,9 @@
-# OpenKrillion
+# PTillion
 
-> An independent open-source Krillion-inspired daily trivia game. Not affiliated with the original Krillion service.
+> An independent open-source PTillion-inspired daily trivia game. Not affiliated with the original PTillion service.
 
-Canonical: https://openkrillion.com/
-Source code (MIT): https://github.com/VulcanEon/openkrillion.com-service
+Canonical: http://localhost:3051/
+Source code (MIT): https://github.com/domdabomb42/ptillion
 
 ## Play
 Seven open-answer prompts, a 3-second preview, and 25 seconds per answer. Prepared rarity tiers award 10, 15, 30, 60, 85 or 100 points. Seven answers can total 700 points and 7,000 metres.
@@ -13,14 +13,14 @@ Choose Begin Descent, read the category, type an answer, press Enter or Dive, co
 Daily resets at midnight America/New_York. Practice is separate. Guest settings and history have a device-local copy; random browser identifiers and completed game records are held by this service. Comparisons use this site's players only.
 
 ## Pages
-- [Play and expandable guide](https://openkrillion.com/)
-- [Chinese help and AI questions](https://openkrillion.com/?lang=zh)
-- [Privacy](https://openkrillion.com/privacy)
-- [About](https://openkrillion.com/about)
-- [Pricing](https://openkrillion.com/pricing.md)
-- [Capabilities](https://openkrillion.com/models.md)
-- [Full reference](https://openkrillion.com/llms-full.txt)
-- [Report a problem](https://github.com/VulcanEon/openkrillion.com-service/issues)
+- [Play and expandable guide](http://localhost:3051/)
+- [Chinese help and AI questions](http://localhost:3051/?lang=zh)
+- [Privacy](http://localhost:3051/privacy)
+- [About](http://localhost:3051/about)
+- [Pricing](http://localhost:3051/pricing.md)
+- [Capabilities](http://localhost:3051/models.md)
+- [Full reference](http://localhost:3051/llms-full.txt)
+- [Report a problem](https://github.com/domdabomb42/ptillion/issues)
 
 ## Limits
 No generative model, credits, payment flow, themed packs, user login or official affiliation. The public source ships a small independently assembled sample bank. Runtime reference snapshots are separate from the MIT application license.

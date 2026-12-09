@@ -9,13 +9,15 @@ function seed(n){const v=Math.sin(n*127.1+311.7)*43758.5453123;return v-Math.flo
 export class Ocean {
   constructor(canvas,mascot){
     this.canvas=canvas;this.ctx=canvas.getContext('2d',{alpha:false});this.mascot=mascot;
+    this.rulerCanvas=document.createElement('canvas');this.rulerCanvas.className='depth-ruler';canvas.after(this.rulerCanvas);this.rulerCtx=this.rulerCanvas.getContext('2d');
     this.scenery=new Seascape();this.phase='intro';this.depth=0;this.target=0;this.cameraDepth=-45;this.cameraTarget=-45;this.active=0;this.targetActive=0;this.time=0;this.particles=[];this.fx=null;
     this.lowPower=false;this.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;this.last=0;this.mx=.72;this.my=.66;
-    this.sprites={};for(const name of ['krill','krill-gold','schooler','rare','deepcut','tooclever']){const img=new Image();img.src='/assets/'+name+'.svg';this.sprites[name]=img;}
+    this.sprites={};for(const name of ['panther','schooler','rare','deepcut','tooclever']){const img=new Image();img.src='/assets/'+(name==='panther'?'panther.png?v=5':name+'.svg');this.sprites[name]=img;}
     this.resize();this.observer=new ResizeObserver(()=>this.resize());this.observer.observe(canvas);requestAnimationFrame(t=>this.tick(t));
   }
   layout(){const mobile=this.w<700,rail=this.w>=1200?180:0,bottom=mobile?50:90;return{mobile,rail,bottom,height:this.h-bottom,left:rail,width:this.w-rail*2,center:this.w/2-24};}
   resize(){const previousHeight=this.h,previousWidth=this.w;this.w=this.canvas.clientWidth;this.h=this.canvas.clientHeight;this.canvas.width=Math.ceil(this.w/2);this.canvas.height=Math.ceil(this.h/2);this.ctx.setTransform(.5,0,0,.5,0,0);this.ctx.imageSmoothingEnabled=false;
+    const dpr=window.devicePixelRatio||1;this.rulerCanvas.width=Math.round(this.w*dpr);this.rulerCanvas.height=Math.round(this.h*dpr);this.rulerCtx.setTransform(dpr,0,0,dpr,0,0);
     if(previousHeight&&(previousHeight!==this.h||previousWidth!==this.w)&&['preview','answering'].includes(this.phase)){const l=this.layout(),cardHeight=document.getElementById('prompt-card')?.offsetHeight||180,dockTop=l.height-80;this.roundAnchor=Math.max(8,Math.min(l.mobile?175:210,(dockTop-cardHeight)/2));this.cameraDepth=this.cameraTarget=(this.roundBase||0)+(l.height/2-this.roundAnchor)/2;this.cameraJob=null;}
     this.draw();}
   moveCamera(to,duration=2200,ease=easeInOut){this.cameraTarget=to;this.cameraJob={from:this.cameraDepth,to,start:performance.now(),duration:this.reduced?1:duration,ease};}
@@ -48,10 +50,7 @@ export class Ocean {
     for(let i=0;i<(l.mobile?14:26);i++){const d=i<(l.mobile?5:10)?75+seed(i+7)*45:this.cameraDepth+(seed(i+7)-.5)*400,yy=worldY(d);if(yy<sea+20||yy<-20||yy>h+20)continue;const direction=i%2?1:-1,x=((seed(i+32)*w+t*(4+seed(i+40)*13)*direction)%(w+60)+w+60)%(w+60)-30;this.fish(x,yy,.6+seed(i+9)*.8,direction,this.cameraDepth>600&&i%7===0);}
     this.seaLife(worldY,l);
     if(this.cameraDepth>3200){const floorY=worldY(7000);c.fillStyle='#09192b';c.beginPath();c.moveTo(0,floorY);for(let x=0;x<=w+20;x+=12)c.lineTo(x,floorY+Math.sin(x*.014)*30+Math.sin(x*.045)*9);c.lineTo(w,h);c.lineTo(0,h);c.fill();}
-    const rulerX=w-l.rail-14;c.lineWidth=1.5;c.strokeStyle='#7d93b88c';c.fillStyle='#7d93b8e6';c.font='13px VT323';c.textAlign='right';c.beginPath();c.moveTo(rulerX,Math.max(0,sea));c.lineTo(rulerX,l.height);c.stroke();
-    const minD=Math.max(0,Math.floor((this.cameraDepth-l.height/4)/10)*10),maxD=this.cameraDepth+l.height/4;
-    for(let d=minD;d<=maxD;d+=10){const yy=worldY(d);if(yy<0||yy>l.height)continue;const size=d%100===0?16:d%50===0?10:5;c.beginPath();c.moveTo(rulerX-size,yy);c.lineTo(rulerX,yy);c.stroke();if(d%100===0&&(!this.roundIndex||Math.abs(yy-worldY(this.target))>14))c.fillText(d===0?'0m':`-${d.toLocaleString()}m`,rulerX-size-5,yy+4);}
-    if(this.roundIndex){const yy=worldY(this.target);if(yy>0&&yy<l.height){c.fillStyle='#ff5d8f';c.beginPath();c.moveTo(rulerX+4,yy);c.lineTo(rulerX+12,yy-5);c.lineTo(rulerX+12,yy+5);c.fill();c.strokeStyle='#ff5d8f';c.beginPath();c.moveTo(rulerX-20,yy);c.lineTo(rulerX+4,yy);c.stroke();c.fillText('YOU',rulerX-24,yy+4);}}
+    this.drawRuler(l,sea,worldY);
     c.font=`${l.mobile?13:17}px VT323`;c.fillStyle=this.phase==='plunge'?'#7d93b8d9':'#7d93b81a';for(const[d,text,side]of landmarks){const yy=worldY(d);if(yy<90||yy>l.height-100)continue;if(['intro','done'].includes(this.phase))continue;c.textAlign=side==='L'?'left':'right';c.fillText(side==='L'?`── ${text}`:`${text} ──`,side==='L'?l.left+l.width*.05:w-l.rail-96,yy);}
     c.textAlign='left';
     if(this.fx&&(this.phase==='plunge'||this.phase==='landed'&&this.fx.tier==='krillion'))this.drawEffect(l);
@@ -65,6 +64,14 @@ export class Ocean {
     const target=this.phase==='intro'?{x:l.left+l.width*.72,y:sea+105}:this.phase==='done'?{x:l.left+l.width*.82,y:l.height*.16}:this.phase==='landed'&&this.fx?.tier==='krillion'?{x:l.center,y:worldY(this.target)-80}:this.phase==='landed'?{x:l.left+l.width*.16,y:l.height*.28}:this.phase==='plunge'?{x:Math.min(l.center+95,w-l.rail-44),y:l.height/2-74}:{x:l.left+48,y:l.height-168};
     const follow=1-Math.exp(-2.6*(this.dt||.016));this.mx=mix(this.mx*w,target.x,follow)/w;this.my=mix(this.my*h,target.y,follow)/h;const mascotSize=this.phase==='landed'&&this.fx?.tier==='krillion'?(l.mobile?66:88):64;this.mascot.style.width=mascotSize+'px';this.mascot.style.height=mascotSize+'px';this.mascot.style.left=(this.mx*w-mascotSize/2)+'px';this.mascot.style.top=(this.my*h-mascotSize/2)+'px';this.mascot.style.transform='none';
   }
+  drawRuler(l,sea,worldY){
+    const c=this.rulerCtx,x=Math.round(this.w-l.rail-14)+.5;
+    c.clearRect(0,0,this.w,this.h);c.lineWidth=1;c.strokeStyle='#93abc9';c.fillStyle='#c5d8ee';c.font='16px VT323';c.textAlign='right';
+    c.beginPath();c.moveTo(x,Math.round(Math.max(0,sea)));c.lineTo(x,Math.round(l.height));c.stroke();
+    const minD=Math.max(0,Math.floor((this.cameraDepth-l.height/4)/10)*10),maxD=this.cameraDepth+l.height/4;
+    for(let d=minD;d<=maxD;d+=10){const yy=Math.round(worldY(d))+.5;if(yy<0||yy>l.height)continue;const size=d%100===0?16:d%50===0?10:5;c.beginPath();c.moveTo(x-size,yy);c.lineTo(x,yy);c.stroke();if(d%100===0&&(!this.roundIndex||Math.abs(yy-worldY(this.target))>16))c.fillText(d===0?'0m':`-${d.toLocaleString()}m`,x-size-6,yy+5);}
+    if(this.roundIndex){const yy=Math.round(worldY(this.target))+.5;if(yy>0&&yy<l.height){c.fillStyle='#ff5d8f';c.strokeStyle='#ff5d8f';c.beginPath();c.moveTo(x+4,yy);c.lineTo(x+12,yy-5);c.lineTo(x+12,yy+5);c.fill();c.beginPath();c.moveTo(x-20,yy);c.lineTo(x+4,yy);c.stroke();c.fillText('YOU',x-24,yy+5);}}
+  }
   seaLife(worldY,l){const c=this.ctx,t=this.time,w=this.w;
     const y=worldY(800);if(y>-100&&y<this.h+100)for(let i=0;i<22;i++){c.fillStyle=`rgba(77,227,255,${.22+.18*Math.sin(t*3+i)})`;c.beginPath();c.arc(w*(.12+i*.034),y+Math.sin(t*.7+i*.55)*22,2.2,0,Math.PI*2);c.fill();}
     const eyeY=worldY(980);if(eyeY>-100&&eyeY<this.h+100)for(let i=0;i<6;i++){const x=((t*14+i*110)%(w+200))-100,yy=eyeY+Math.sin(t+i*2)*20+i*8;this.fish(x,yy,.6,-1);c.fillStyle=`rgba(232,241,255,${.25+.25*Math.sin(t*5+i)})`;c.fillRect(x-1,yy-1,2,2);}
@@ -76,7 +83,7 @@ export class Ocean {
     if(tier==='tooclever'&&this.sprites.tooclever.complete){for(let i=0;i<11;i++){const direction=i%2?1:-1,progress=clamp(p*2-i*.07,0,1),xx=mix(direction>0?-70:this.w+70,direction>0?this.w+70:-70,progress),yy=l.height*.42+(seed(i+8)-.5)*260;c.save();c.translate(xx,yy);c.scale(-direction,1);c.rotate(Math.sin(t+i)*.2);c.drawImage(this.sprites.tooclever,-27,-27,54,54);c.restore();}}
     if(!landed){const glow=c.createRadialGradient(x,y-32,6,x,y-32,80);glow.addColorStop(0,'#4de3ff24');glow.addColorStop(1,'#4de3ff00');c.fillStyle=glow;c.fillRect(x-80,y-112,160,160);}
     if(tier==='schooler'&&this.sprites.schooler.complete){for(const[dx,dy]of[[-64,-26],[-88,10],[64,-18],[88,18],[-40,34],[44,38]]){c.save();c.translate(x+dx,y+dy+Math.sin(t*4+dx)*6);c.scale(dx>0?-1:1,1);c.drawImage(this.sprites.schooler,-16,-16,32,32);c.restore();}}
-    const sprite=tier==='krillion'?this.sprites.krill:null;
+    const sprite=tier==='krillion'?this.sprites.panther:null;
     if(sprite?.complete){for(let i=0;i<(tier==='krillion'?18:7);i++){const angle=t*(i%2?1:-1)+i*2.4,r=(30+seed(i)*48)*(landed?.62:1)*(1+scatter*7),xx=x+Math.cos(angle)*r*1.12,yy=y+Math.sin(angle)*r*.62,size=tier==='krillion'?15+seed(i+3)*13:24;c.save();c.globalAlpha=Math.max(0,.92-scatter*1.15);c.translate(xx,yy);c.scale(-Math.sin(angle)*(i%2?1:-1)>0?-1:1,1);c.drawImage(sprite,-size/2,-size/2,size,size);c.restore();}}
     for(let i=0;i<(landed?24:18);i++){const yy=y-((seed(i+62)*180+t*(landed?38:24))%180),xx=x+Math.sin(i*3+t)*30;this.bubble(xx,yy,1.5+seed(i)*3,landed?.35:.5);}
   }

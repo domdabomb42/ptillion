@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "rewrites": [
+    { "source": "/", "destination": "/api/entry?__ptillion_route=home" },
+    { "source": "/about", "destination": "/api/entry?__ptillion_route=about" },
+    { "source": "/privacy", "destination": "/api/entry?__ptillion_route=privacy" },
+    { "source": "/llms.txt", "destination": "/api/entry?__ptillion_route=llms.txt" },
+    { "source": "/llms-full.txt", "destination": "/api/entry?__ptillion_route=llms-full.txt" },
+    { "source": "/pricing.md", "destination": "/api/entry?__ptillion_route=pricing.md" },
+    { "source": "/models.md", "destination": "/api/entry?__ptillion_route=models.md" },
+    { "source": "/robots.txt", "destination": "/api/entry?__ptillion_route=robots.txt" },
+    { "source": "/sitemap.xml", "destination": "/api/entry?__ptillion_route=sitemap.xml" },
+    { "source": "/BingSiteAuth.xml", "destination": "/api/entry?__ptillion_route=BingSiteAuth.xml" },
+    { "source": "/api/:path*", "destination": "/api/entry?__ptillion_route=api&__ptillion_path=:path*" }
+  ]
+}

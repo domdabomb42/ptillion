@@ -1,8 +1,8 @@
 export const SITE = {
-  name: 'OpenKrillion', origin: 'https://openkrillion.com',
-  repository: 'https://github.com/VulcanEon/openkrillion.com-service',
-  description: 'Play Krillion online with OpenKrillion, an independent open-source daily trivia game. Seven prompts, 25 seconds each. Think rare, dive deeper, and share your score.',
-  title: 'Krillion Game — Play Free Daily Trivia | OpenKrillion',
+  name: 'PTillion', origin: (globalThis.process?.env?.SITE_URL || (globalThis.process?.env?.VERCEL_URL ? `https://${globalThis.process.env.VERCEL_URL}` : 'http://localhost:3051')).replace(/\/$/, ''),
+  repository: 'https://github.com/domdabomb42/ptillion',
+  description: 'Play PTillion online with PTillion, an independent open-source daily trivia game. Seven prompts, 25 seconds each. Think rare, dive deeper, and share your score.',
+  title: 'PTillion Game — Play Free Daily Trivia | PTillion',
   languages: ['en', 'zh'], gameplayLanguage: 'en',
   price: { amount: 0, currency: 'USD', label: 'Free to play', checkout: false },
   rounds: 7, previewSeconds: 3, answerSeconds: 25, maxScore: 700, metresPerPoint: 10,

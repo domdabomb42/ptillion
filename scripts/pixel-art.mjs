@@ -12,23 +12,6 @@ class Pixels{
  curve(a,b,c,d,col,width=1){const ps=[];for(let i=0;i<=60;i++){const t=i/60,q=1-t;ps.push([q*q*q*a[0]+3*q*q*t*b[0]+3*q*t*t*c[0]+t*t*t*d[0],q*q*q*a[1]+3*q*q*t*b[1]+3*q*t*t*c[1]+t*t*t*d[1]])}this.line(ps,col,width)}
  svg(){let body='';for(let y=0;y<64;y++)for(let x=0;x<64;){const c=this.p[y][x];let end=x+1;while(end<64&&this.p[y][end]===c)end++;if(c)body+=`<path fill="${c}" d="M${x} ${y}h${end-x}v1H${x}z"/>`;x=end}return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">${body}</svg>`}
 }
-export function shrimp(kind='red'){
- const p=new Pixels(),gold=kind==='gold',white=kind==='evil';
- const hi=gold?[255,224,96]:white?[248,248,255]:[255,64,111],lo=gold?[208,92,3]:white?[114,130,162]:[192,0,55],edge=gold?'#ab4e09':white?'#6b7796':'#940b43',pink=gold?'#ffd151':white?'#f3f4ff':'#ff245f';
- p.curve([25,29],[5,21],[18,6],[35,6],pink);p.curve([25,27],[13,18],[20,11],[40,11],pink);p.curve([25,30],[15,25],[20,16],[32,18],pink);
- p.poly([[24,26],[33,24],[41,28],[45,35],[44,43],[40,49],[34,53],[26,54],[20,52],[17,48],[18,44],[23,44],[26,48],[31,48],[34,44],[33,39],[28,37],[23,34],[18,32]],edge);
- for(const[x,y,rx,ry]of[[35,31,8,7],[38,37,7,7],[37,43,7,6],[32,48,7,5],[25,49,6,4]])p.oval(x,y,rx,ry,hi,lo);
- p.curve([39,30],[32,30],[31,33],[34,35],edge);p.curve([43,37],[38,36],[35,36],[34,38],edge);p.curve([41,44],[37,42],[35,42],[33,44],edge);p.line([[29,48],[31,51],[34,51]],edge);
- p.oval(25,30,7,4,hi,lo);p.poly([[22,29],[15,26],[18,30],[14,31],[23,34]],pink);p.oval(24,28,2,2,gold?'#f8d35c':'#f86c78');p.rect(24,28,1,2,'#191326');
- for(const[x,y]of[[27,34],[30,35],[33,36]])p.curve([x,y],[x-2,y+3],[x-4,y+6],[x-4,y+8],pink);
- p.line([[22,33],[17,35],[14,34]],pink);p.line([[23,32],[18,32],[17,30]],pink);
- p.poly([[23,47],[18,43],[17,46],[20,50],[16,48],[16,51],[21,53],[26,51]],pink);p.line([[18,46],[21,49],[24,50]],rgb(hi));
- // Curved witch hat, separate from the shell palette.
- p.poly([[25,24],[29,16],[36,12],[40,13],[45,17],[45,20],[41,17],[37,18],[35,24],[44,28],[43,30],[32,28],[24,25]],'#1b0a25');
- p.poly([[27,24],[30,17],[37,14],[40,14],[43,17],[39,16],[36,18],[35,25]],(x,y)=>rgb(mix([85,21,76],[30,9,37],Math.min(1,(x-27)/18+(y-16)/30))));
- p.line([[26,23],[33,26],[42,28]],'#c67122',2);p.line([[33,25],[33,27],[35,28],[36,25],[34,24],[33,25]],'#ffce43');p.line([[24,24],[33,28],[44,30]],'#200b2e');
- return p.svg();
-}
 export function fish(orange=false){const p=new Pixels(),hi=orange?[255,172,67]:[74,229,255],lo=orange?[174,62,10]:[0,116,168],edge=orange?'#a54c17':'#076184';
  p.poly([[25,27],[30,19],[35,18],[38,20],[34,25],[36,28]],edge);p.poly([[26,26],[30,21],[35,20],[33,25]],rgb(hi));
  p.poly([[37,32],[48,23],[49,27],[48,44],[43,42],[37,38]],edge);p.poly([[38,33],[47,27],[46,41],[39,37]],rgb(lo));p.line([[43,30],[46,28],[46,39]],rgb(hi),2);

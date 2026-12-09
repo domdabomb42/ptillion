@@ -1,18 +1,18 @@
-# OpenKrillion 🦐
+# PTillion 🐈‍⬛
 
-An independent, open-source daily rare-answer trivia game. Play at **[openkrillion.com](https://openkrillion.com)**.
+An independent, open-source daily rare-answer trivia game. Run locally at **http://localhost:3051**.
 
 Seven prompts, 25 seconds each. Familiar answers float; rare answers descend. This release includes the home scene, all seven rounds, answer correction and rejection, six rarity tiers, animated descent, synthesized audio, surfacing, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
 
-**Source:** [openkrillion.com-service](https://github.com/VulcanEon/openkrillion.com-service). Application code and original procedural assets are MIT licensed. This project is independent of, and not affiliated with, [krillion.io](https://krillion.io). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the separate treatment of reference data, fonts, and provider icons.
+**Source:** [Original upstream project](https://github.com/VulcanEon/openkrillion.com-service). Application code and original procedural assets are MIT licensed; the supplied Park Tudor logo is separate. This project is independent of, and not affiliated with, [the original game](https://krillion.io). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party assets and reference data.
 
 ## Run locally
 
 Use Node.js 24 or newer and npm. No cloud account, API key, AI model, or production database is needed for the sample game.
 
 ```sh
-git clone https://github.com/VulcanEon/openkrillion.com-service.git
-cd openkrillion.com-service
+git clone https://github.com/domdabomb42/ptillion.git
+cd ptillion
 npm ci
 npm run build
 npm run db:local
@@ -44,11 +44,25 @@ The homepage includes a native, accessible expandable guide with over 1,500 Engl
 
 ## Deploy your own copy
 
+### Vercel
+
+This repository can run on Vercel with a persistent [Turso/libSQL](https://docs.turso.tech/) database. The `public/` files are served statically; `api/entry.js` runs the game API and server-rendered pages. Vercel cannot use the local Cloudflare D1 database, so create a Turso database before deploying.
+
+1. Create a Turso database and an auth token. Keep the token private.
+2. Set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in your local environment, then run `npm run db:vercel` once to apply the two migrations. The command is safe to rerun.
+3. Import `domdabomb42/ptillion` into Vercel. The checked-in `vercel.json` runs `npm run build` and routes dynamic pages and `/api/*` to the Node function.
+4. Add `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in Vercel project environment variables. Set `SITE_URL` to the final public origin (for example, `https://ptillion.example`) for canonical links and the sitemap. Without `SITE_URL`, preview deployments use their Vercel URL.
+5. Deploy. `/api/health` should report `ok: true` and `database: true`. The R2 storage flag is false on Vercel; the game and bundled assets do not require R2.
+
+`REFERENCE_SYNC` defaults to `false`, so the included sample bank works immediately. Set it to `true` only if you want the server to fetch and cache the reference day's public puzzle. The Cloudflare instructions below remain available for a separate Worker deployment.
+
+### Cloudflare
+
 1. Run `npx wrangler login` in your own Cloudflare account.
 2. Create resources: `npx wrangler d1 create YOUR_DATABASE` and `npx wrangler r2 bucket create YOUR_BUCKET`.
 3. Copy `wrangler.jsonc` to the ignored `wrangler.production.jsonc`. Set a unique Worker name, your database ID/name, bucket name, account ID, and `SITE_URL`. Set `LOCAL_DEVELOPMENT=false`.
 4. Add your custom domain, or a zone route such as `example.com/*` when that host already has proxied DNS records. Keep a `www` redirect if used. Set `workers_dev` as desired.
-5. Update `src/config.mjs`, canonical URLs in `src/worker.mjs`, and public brand/guide copy for your own domain. The supplied code describes the deployed OpenKrillion site.
+5. Update `src/config.mjs`, canonical URLs in `src/worker.mjs`, and public brand/guide copy for your own domain. The supplied code describes the deployed PTillion site.
 6. Optional runtime variables: `GA4_ID`, `CLARITY_ID`, `BING_VERIFY`, `GSC_VERIFY`. The supplied production Plausible public script URL is in `src/config.mjs`; replace it with your own site's script. Analytics only load on the configured production hostname, are disabled for automated browser runs, and never receive raw answers through custom events.
 7. Apply migrations and publish:
 
