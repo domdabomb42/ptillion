@@ -2,7 +2,7 @@ import { TIERS } from './rules.mjs';
 export const DROP_MS = { plankton: 3400, tooclever: 3000, schooler: 3000, rare: 3400, deepcut: 4300, krillion: 4600, miss: 900 };
 export const easeInOut = t => t < .5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2;
 export const easeOut = t => 1 - (1 - t) ** 3;
-export const iconFor = tier => tier === 'krillion' ? 'panther.png?v=5' : ({ plankton: 'plankton.svg', tooclever: 'tooclever.svg', schooler: 'schooler.svg', rare: 'rare.svg', deepcut: 'deepcut.svg' })[tier];
+export const iconFor = tier => tier === 'krillion' ? 'panther-sit.png' : ({ plankton: 'plankton.svg', tooclever: 'tooclever.svg', schooler: 'schooler.svg', rare: 'rare.svg', deepcut: 'deepcut.svg' })[tier];
 export const tierImage = (tier, cls = '') => tier ? `<img class="${cls}" src="/assets/${iconFor(tier)}" alt="" width="24" height="24">` : '<span class="miss-icon">⬛</span>';
 const logDepth={plankton:8,tooclever:18,schooler:36,rare:60,deepcut:82,krillion:97};
 export function diveChart(results, escape) {

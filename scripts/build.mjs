@@ -9,6 +9,17 @@ import { homePage } from '../src/html.mjs';
 await mkdir('public/assets',{recursive:true});
 const pantherImage='Pixel-Art Park Tudor Panther Logo.png';
 await copyFile(pantherImage,'public/assets/panther.png');
+// Preserve the supplied transparent sprite art exactly; align all three poses to one baseline.
+const pantherSheet='public/assets/KrillionPanthers.png';
+for(const [name,region,left,top] of [
+  ['panther-sit.png',{left:36,top:242,width:320,height:314},96,0],
+  ['panther-run-1.png',{left:360,top:296,width:484,height:220},14,94],
+  ['panther-run-2.png',{left:850,top:290,width:450,height:220},31,94],
+]){
+  const sprite=await sharp(pantherSheet).extract(region).png().toBuffer();
+  await sharp({create:{width:512,height:320,channels:4,background:'#00000000'}})
+    .composite([{input:sprite,left,top}]).png().toFile(`public/assets/${name}`);
+}
 for(const[name,svg]of Object.entries({'schooler':fish(),'tooclever':fish(true),'rare':squid(),'deepcut':angler()}))await writeFile('public/assets/'+name+'.svg',svg);
 await copyFile('node_modules/@fontsource/vt323/files/vt323-latin-400-normal.woff2','public/assets/vt323-latin-400-normal.woff2');
 await copyFile('node_modules/@fontsource/vt323/LICENSE','public/assets/VT323-LICENSE.txt');

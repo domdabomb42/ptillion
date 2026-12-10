@@ -10,6 +10,7 @@ import { etDate, resetAt, normalize, matchAnswer, TIERS } from '../public/rules.
 import { homePage } from '../src/html.mjs';
 import { parkTudorPuzzle, PARK_CATEGORIES } from '../src/park-tudor.mjs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+import { SCENE_NAMES, sceneForScore } from '../public/panorama.mjs';
 
 function database(){
   const db=new DatabaseSync(':memory:');
@@ -70,6 +71,18 @@ test('Park Tudor daily chooses one question per category and keeps normal practi
   assert.equal(practice.prompts[0].text,DEMO.prompts[0].text);
   assert.notEqual(daily.runId,practice.runId);
   s.env.DB.close();
+});
+test('campus route advances at each 70-point boundary and stops at the lounge',()=>{
+  assert.equal(SCENE_NAMES.length,6);
+  assert.equal(sceneForScore(0),0);
+  assert.equal(sceneForScore(69),0);
+  assert.equal(sceneForScore(70),1);
+  assert.equal(sceneForScore(85),1);
+  assert.equal(sceneForScore(140),2);
+  assert.equal(sceneForScore(210),3);
+  assert.equal(sceneForScore(280),4);
+  assert.equal(sceneForScore(350),5);
+  assert.equal(sceneForScore(700),5);
 });
 test('Park Tudor names require a surname and classes reject ambiguous subjects',()=>{
   const faculty=[{answer:'Sarah Bigler',tier:'plankton'},{answer:'Sarah Freehauf',tier:'rare'}];
