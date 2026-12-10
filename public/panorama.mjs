@@ -1,6 +1,6 @@
 // Original campus pixel art, drawn once at low resolution and scaled with nearest-neighbor sampling.
-import { drawActors } from './campus-actors.mjs?v=ptillion13';
-import { SCENE_STEP } from './rules.mjs?v=ptillion13';
+import { drawActors } from './campus-actors.mjs?v=ptillion14';
+import { SCENE_STEP } from './rules.mjs?v=ptillion14';
 export { SCENE_STEP };
 export const SCENE_NAMES=['FOOTBALL FIELD','FITNESS & STUDY','SCHOOL HALLWAY','CLASSROOM','SCHOOL HALLWAY','WOOD LOUNGE'];
 const W=384,H=216;

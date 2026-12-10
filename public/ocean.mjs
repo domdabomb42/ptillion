@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion13';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion13';
+import { easeInOut } from './presentation.mjs?v=ptillion14';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion14';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;
@@ -21,6 +21,22 @@ const RUN_POINTS_PER_FRAME_RATE = 22;
 const RUN_SPEED_SMOOTHING = .35;
 const RUN_MIN_SAMPLE_SECONDS = .008;
 
+// Scene shading. The art is painted at full strength; only two short bands are darkened, to back the chrome
+// drawn over them. Heights are CSS pixels; each stop is [position along the band, alpha of SHADE_RGB].
+const SHADE_RGB = '7, 17, 27';
+// Behind the scene and score pods and the round dots, from the top edge down.
+const HUD_SHADE_HEIGHT = 96;
+const HUD_SHADE_STOPS = [[0, .62], [.5, .34], [1, 0]];
+// Behind the bottom edge, where the answer dock's own backing and the guide link sit.
+const FOOT_SHADE_HEIGHT = 56;
+const FOOT_SHADE_STOPS = [[0, 0], [1, .5]];
+const HUD_PHASES = ['preview', 'answering', 'plunge', 'landed'];
+
+/** The top band exists for the HUD, so it is painted only while the HUD is on screen. */
+export function showsHudShade(phase) {
+  return HUD_PHASES.includes(phase);
+}
+
 const mix = (a, b, t) => a + (b - a) * t;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const tenth = value => Math.round(value * 10) / 10;
@@ -35,7 +51,7 @@ export function showsScenePlate(phase) {
   return phase !== 'done';
 }
 
-// The side rails beside the results sheet, as declared by --stage-rail in style.css.
+// The side rails that inset the stage controls on wide screens, as declared by --stage-rail in style.css.
 export const STAGE_RAIL_PX = 180;
 export const STAGE_RAIL_MIN_WIDTH = 1200;
 // Where the companion stands, as a fraction of the stage height, by phase.
@@ -44,14 +60,12 @@ const COMPANION_DEFAULT_HEIGHT = .69;
 
 /**
  * Where the companion's centre belongs. During play it crosses the stage over the five scene transitions.
- * On the results screen it stands in the right-hand rail, clear of the scrolling sheet; a stage too narrow
- * for rails has nowhere clear, so the companion is hidden there.
+ * The results sheet covers the whole stage, so the companion is hidden there at every size.
  */
 export function companionSpot({ phase, width, height, score, size }) {
   const y = height * (COMPANION_HEIGHT[phase] ?? COMPANION_DEFAULT_HEIGHT);
-  if (phase !== 'done') return { shown: true, x: width * (.15 + .7 * Math.min(1, Math.max(0, score) / (SCENE_STEP * 5))), y };
-  const railFits = width >= STAGE_RAIL_MIN_WIDTH && size <= STAGE_RAIL_PX;
-  return { shown: railFits, x: width - STAGE_RAIL_PX / 2, y };
+  const shown = phase !== 'done';
+  return { shown, x: width * (.15 + .7 * Math.min(1, Math.max(0, score) / (SCENE_STEP * 5))), y };
 }
 
 /** Minimum time between canvas repaints. Zero means every display frame. */
@@ -307,8 +321,7 @@ export class Ocean {
     c.fillStyle = '#111a24';
     c.fillRect(0, 0, w, h);
     this.panorama.draw(c, w, h, score, this.time);
-    c.fillStyle = this.shadeGradient();
-    c.fillRect(0, 0, w, h);
+    this.paintShade();
     if (showsScenePlate(this.phase)) this.paintScenePlate(score);
     for (const p of this.particles) {
       c.globalAlpha = p.life;
@@ -318,15 +331,29 @@ export class Ocean {
     c.globalAlpha = 1;
   }
 
-  shadeGradient() {
+  paintShade() {
+    const c = this.ctx, w = this.w, h = this.h, shade = this.shadeGradients();
+    if (showsHudShade(this.phase)) {
+      c.fillStyle = shade.hud;
+      c.fillRect(0, 0, w, HUD_SHADE_HEIGHT);
+    }
+    c.fillStyle = shade.foot;
+    c.fillRect(0, h - FOOT_SHADE_HEIGHT, w, FOOT_SHADE_HEIGHT);
+  }
+
+  // Built once per canvas size; resize() clears the cache.
+  shadeGradients() {
     if (this.shade) return this.shade;
-    const shade = this.ctx.createLinearGradient(0, 0, 0, this.h);
-    shade.addColorStop(0, '#07111bcc');
-    shade.addColorStop(.18, '#07111b22');
-    shade.addColorStop(.65, '#07111b00');
-    shade.addColorStop(1, '#07111be8');
-    this.shade = shade;
-    return shade;
+    const band = (from, to, stops) => {
+      const gradient = this.ctx.createLinearGradient(0, from, 0, to);
+      for (const [at, alpha] of stops) gradient.addColorStop(at, `rgba(${SHADE_RGB}, ${alpha})`);
+      return gradient;
+    };
+    this.shade = {
+      hud: band(0, HUD_SHADE_HEIGHT, HUD_SHADE_STOPS),
+      foot: band(this.h - FOOT_SHADE_HEIGHT, this.h, FOOT_SHADE_STOPS),
+    };
+    return this.shade;
   }
 
   syncDom() {
