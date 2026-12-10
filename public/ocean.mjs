@@ -18,6 +18,10 @@ export class Ocean {
     this.active=0;
     this.targetActive=0;
     this.time=0;
+    this.runFrame=0;
+    this.runSpeed=0;
+    this.lastRunAt=0;
+    this.lastRunDepth=0;
     this.particles=[];
     this.fx=null;
     this.lowPower=false;
@@ -51,12 +55,19 @@ export class Ocean {
   }
   setPhase(phase){this.phase=phase;this.targetActive=phase==='intro'||phase==='done'?0:1;if(phase==='intro')this.moveCamera(0,500)}
   setDepth(value){this.target=value;if(!['plunge','surface'].includes(this.phase)){this.depth=value;if(['landed','done'].includes(this.phase))this.moveCamera(value,this.phase==='done'?1:500)}}
-  round(depth){this.target=depth;this.depth=depth;this.fx=null;this.roundBase=depth;this.moveCamera(depth,500)}
+  round(depth){this.target=depth;this.depth=depth;this.fx=null;this.roundBase=depth;this.runFrame=0;this.runSpeed=0;this.lastRunAt=0;this.lastRunDepth=depth;this.moveCamera(depth,500)}
   drop(oldDepth,result,progress){
     this.cameraJob=null;
     this.fx={tier:result.tier,progress,startDepth:oldDepth,resultDepth:oldDepth+result.score*10};
     const eased=result.tier==='plankton'?(1-Math.cos(Math.PI*progress))/2:easeInOut(progress);
     this.cameraDepth=mix(oldDepth,oldDepth+result.score*10,eased);
+    const now=performance.now();
+    if(this.lastRunAt){
+      const elapsed=Math.max(.008,(now-this.lastRunAt)/1000);
+      const pointsPerSecond=Math.max(0,(this.cameraDepth-this.lastRunDepth)/10/elapsed);
+      this.runSpeed=mix(this.runSpeed,pointsPerSecond,.35);
+    }
+    this.lastRunAt=now;this.lastRunDepth=this.cameraDepth;
     this.cameraTarget=oldDepth+result.score*10;
     this.depth=this.cameraDepth;
     this.target=this.cameraTarget;
@@ -74,6 +85,8 @@ export class Ocean {
     const dt=Math.min(.05,(now-this.last)/1000||.016);
     if(!document.hidden&&(!this.lowPower||now-this.last>=50)){
       this.dt=dt;this.last=now;this.time+=this.reduced?0:dt;
+      if(this.phase==='plunge'&&this.target>this.cameraDepth+1)
+        this.runFrame+=dt*clamp(1.4+this.runSpeed/22,1.4,7);
       if(this.cameraJob){const job=this.cameraJob,t=clamp((now-job.start)/job.duration,0,1);this.cameraDepth=mix(job.from,job.to,job.ease(t));if(t===1)this.cameraJob=null}
       this.active=mix(this.active,this.targetActive,1-Math.exp(-3.6*dt));
       for(const p of this.particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=90*dt;p.life-=dt*.65}
@@ -110,7 +123,7 @@ export class Ocean {
     const running=isPanther&&!this.reduced&&this.phase==='plunge'&&this.target>this.cameraDepth+1;
     this.mascot.dataset.running=String(running);
     if(isPanther){
-      const frame=running?`panther-run-${1+Math.floor(this.time*7)%2}.png`:'panther-sit.png';
+      const frame=running?`panther-run-${1+Math.floor(this.runFrame)%2}.png`:'panther-sit.png';
       const img=this.mascot.querySelector('img');
       if(img.dataset.frame!==frame){img.dataset.frame=frame;img.src='/assets/'+frame}
     }
