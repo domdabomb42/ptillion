@@ -1,5 +1,6 @@
 import { easeInOut, easeOut } from './presentation.mjs';
 import { Seascape } from './seascape.mjs';
+import { Panorama } from './panorama.mjs';
 const mix=(a,b,t)=>a+(b-a)*t;
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const stops=[[0,[29,85,128]],[150,[18,58,94]],[350,[11,21,38]],[800,[8,16,32]],[1400,[5,10,20]],[2600,[3,7,15]],[5200,[2,5,11]]];
@@ -10,7 +11,7 @@ export class Ocean {
   constructor(canvas,mascot){
     this.canvas=canvas;this.ctx=canvas.getContext('2d',{alpha:false});this.mascot=mascot;
     this.rulerCanvas=document.createElement('canvas');this.rulerCanvas.className='depth-ruler';canvas.after(this.rulerCanvas);this.rulerCtx=this.rulerCanvas.getContext('2d');
-    this.scenery=new Seascape();this.phase='intro';this.depth=0;this.target=0;this.cameraDepth=-45;this.cameraTarget=-45;this.active=0;this.targetActive=0;this.time=0;this.particles=[];this.fx=null;
+    this.scenery=new Seascape();this.panorama=new Panorama();this.phase='intro';this.depth=0;this.target=0;this.cameraDepth=-45;this.cameraTarget=-45;this.active=0;this.targetActive=0;this.time=0;this.particles=[];this.fx=null;
     this.lowPower=false;this.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;this.last=0;this.mx=.72;this.my=.66;
     this.sprites={};for(const name of ['panther','schooler','rare','deepcut','tooclever']){const img=new Image();img.src='/assets/'+(name==='panther'?'panther.png?v=5':name+'.svg');this.sprites[name]=img;}
     this.resize();this.observer=new ResizeObserver(()=>this.resize());this.observer.observe(canvas);requestAnimationFrame(t=>this.tick(t));
@@ -38,6 +39,8 @@ export class Ocean {
   draw(){
     if(!this.ctx)return;const c=this.ctx,w=this.w,h=this.h,t=this.time,l=this.layout(),sea=l.height/2-this.cameraDepth*2,worldY=d=>l.height/2+(d-this.cameraDepth)*2;
     c.fillStyle='#050a14';c.fillRect(0,0,w,h);
+    const panelProgress=this.cameraDepth/5000;
+    if(!this.panorama.draw(c,w,h,panelProgress)){
     if(sea>0){const sky=c.createLinearGradient(0,sea-620,0,sea);sky.addColorStop(0,'#81cbe8');sky.addColorStop(.6,'#a8dcef');sky.addColorStop(1,'#f1f9ff');c.fillStyle=sky;c.fillRect(0,0,w,sea+8);
       if(l.mobile){const sunX=w*.79,sunY=sea-151;c.fillStyle='#ffdf85';c.fillRect(sunX,sunY,38,38);c.fillStyle='#ffeaa7';c.fillRect(sunX-4,sunY+8,46,22);this.cloud(40,sea-147,6.5);this.cloud(210,sea-140,3.5);this.cloud(142,sea-105,4);this.cloud(-25,sea-100,3);this.cloud(335,sea-110,5);}
       else{const sy=sea-600,sunX=w*.84,sunY=sy+80;c.fillStyle='#ffdf85';c.fillRect(sunX,sunY,128,128);c.fillStyle='#ffeaa7';c.fillRect(sunX-8,sunY+12,144,104);this.cloud(w*.1,sy+20,24);this.cloud(w*.54,sy+40,13);this.cloud(w*.36,sy+205,17);this.cloud(-120,sy+215,12);this.cloud(w*.85,sy+230,16);}
@@ -50,6 +53,7 @@ export class Ocean {
     for(let i=0;i<(l.mobile?14:26);i++){const d=i<(l.mobile?5:10)?75+seed(i+7)*45:this.cameraDepth+(seed(i+7)-.5)*400,yy=worldY(d);if(yy<sea+20||yy<-20||yy>h+20)continue;const direction=i%2?1:-1,x=((seed(i+32)*w+t*(4+seed(i+40)*13)*direction)%(w+60)+w+60)%(w+60)-30;this.fish(x,yy,.6+seed(i+9)*.8,direction,this.cameraDepth>600&&i%7===0);}
     this.seaLife(worldY,l);
     if(this.cameraDepth>3200){const floorY=worldY(7000);c.fillStyle='#09192b';c.beginPath();c.moveTo(0,floorY);for(let x=0;x<=w+20;x+=12)c.lineTo(x,floorY+Math.sin(x*.014)*30+Math.sin(x*.045)*9);c.lineTo(w,h);c.lineTo(0,h);c.fill();}
+    }
     this.drawRuler(l,sea,worldY);
     c.font=`${l.mobile?13:17}px VT323`;c.fillStyle=this.phase==='plunge'?'#7d93b8d9':'#7d93b81a';for(const[d,text,side]of landmarks){const yy=worldY(d);if(yy<90||yy>l.height-100)continue;if(['intro','done'].includes(this.phase))continue;c.textAlign=side==='L'?'left':'right';c.fillText(side==='L'?`── ${text}`:`${text} ──`,side==='L'?l.left+l.width*.05:w-l.rail-96,yy);}
     c.textAlign='left';
