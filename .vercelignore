@@ -1,0 +1,13 @@
+# Not needed to build or run the deployed app. The worker and api/ import
+# only src/*.mjs, src/grading, src/content and public/rules.mjs; the bank they
+# serve is the generated src/ParkTudorQuestions.mjs. scripts/build.mjs keeps the
+# served tier icons when assets-src/ is absent and recreates docs/generated.
+research/
+assets-src/
+tests/
+src/bank/packs/
+src/bank/overlays/
+src/bank/generated/
+src/bank/base/
+docs/
+output/

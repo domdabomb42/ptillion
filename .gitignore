@@ -9,3 +9,20 @@ wrangler.production.jsonc
 output/
 private/
 .DS_Store
+
+# student names: never commit
+src/bank/packs/pt-rosters.json
+# raw research and scrape data; keep only the rarity method, inputs and report
+research/*
+!research/rarity/
+research/rarity/*
+!research/rarity/scripts/
+!research/rarity/ratings/
+!research/rarity/batches/
+!research/rarity/batches-summary.json
+!research/rarity/report.md
+!research/rarity/report.json
+# build output identical to src/ParkTudorQuestions.mjs
+src/bank/generated/ParkTudorQuestions.next.mjs
+*.out
+.ruff_cache/
