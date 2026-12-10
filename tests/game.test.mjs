@@ -16,6 +16,7 @@ function database(){
   db.exec(readFileSync(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8'));
   db.exec(readFileSync(new URL('../migrations/0002_pause.sql',import.meta.url),'utf8'));
   db.exec(readFileSync(new URL('../migrations/0003_question_set.sql',import.meta.url),'utf8'));
+  db.exec(readFileSync(new URL('../migrations/0004_daily_question_sets.sql',import.meta.url),'utf8'));
   const prepare=sql=>({
     bind(...args){
       const s=db.prepare(sql);
@@ -79,6 +80,17 @@ test('Park Tudor names require a surname and classes reject ambiguous subjects',
   assert.equal(matchAnswer('English',classes,'Academics'),null);
   assert.equal(matchAnswer('Englsh I',classes,'Academics').answer,'English I');
   assert.equal(matchAnswer('English I',classes,'Academics').correction,false);
+});
+test('a normal daily run from earlier today does not block the Park Tudor daily',async()=>{
+  const s=service();
+  const old=(await s.call('/api/start',{})).body;
+  await s.env.DB.prepare("UPDATE runs SET question_set='normal' WHERE id=?").bind(old.runId).run();
+  const fresh=(await s.call('/api/start',{})).body;
+  assert.notEqual(fresh.runId,old.runId);
+  assert.equal(fresh.questionSet,'park_tudor');
+  assert.equal((await s.call('/api/state?run='+old.runId)).body.questionSet,'normal');
+  assert.equal((await s.call('/api/start',{})).body.runId,fresh.runId);
+  s.env.DB.close();
 });
 test('seven rounds are scored on server; retries cannot duplicate points; other browsers cannot read the run',async()=>{
   const s=service();let{body:game}=await s.call('/api/start',{practice:true});const id=game.runId;
