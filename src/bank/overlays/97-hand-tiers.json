@@ -1,40 +1,24 @@
 {
- "_note": "Hand corrections to tiers, applied last (after 95-rarity.json and 96-renames.json). Tiers only: this file never adds, removes, renames or aliases anything. Each entry is a case a sceptical read of the rated bank found, mostly a well-known name that the raters scored too rare for one prompt. Every patch carries a \"_reasons\" map with one line per answer. Answers are keyed by the name they have in the built bank. research/rarity/scripts/self-check.mjs reads this file and expects exactly these tiers; research/rarity/report.md lists them under \"Hand corrections\".",
+ "_note": "Hand corrections to tiers, applied last (after 95-rarity.json and 96-renames.json). Tiers only: this file never adds, removes, renames or aliases anything. Each entry is a case a sceptical read of the rated bank found: a name students know that the raters scored too rare for one prompt, or a krillion that was moved. Every patch carries a \"_reasons\" map with one line per answer. Answers are keyed by the name they have in the built bank. research/rarity/scripts/self-check.mjs reads this file and expects exactly these tiers; research/rarity/report.md lists them under \"Hand corrections\". Five entries were removed when the tier script gained its division step (research/rarity/report.md, step 2), because the script now gives the same or a better-founded tier by rule: Nisha Padhye in pt-5, T.J. Gee and Laura Gellin in the last-name-starts-with-G question, Courtney Whitehead and Mary McGonagle in the Director question (the Director of Lower School is meant to be a rare answer for Upper School players).",
  "pt-5": {
   "_reasons": {
-   "Les McSparrin": "Science Department Chair in the faculty directory; plankton or schooler in every other question he is in, deepcut only here.",
-   "Nisha Padhye": "Upper School chemistry teacher, schooler or rare in the three name-letter questions she is in; the sceptical read found deepcut too rare here."
+   "Les McSparrin": "Science Department Chair in the faculty directory and schooler or plankton in the other subject and Upper School lists; the division step lifts him from deepcut to rare here (final 2.51), still one step short."
   },
   "tiers": {
-   "Les McSparrin": "schooler",
-   "Nisha Padhye": "rare"
-  }
- },
- "pt-pt-faculty-last-name-starts-with-g": {
-  "_reasons": {
-   "T.J. Gee": "Middle School history teacher; the sceptical read ranks Laura Gellin above him for this prompt, so he moves one step down.",
-   "Laura Gellin": "Upper School English teacher, schooler in four other questions; the sceptical read makes her the common answer of this seven-name list."
-  },
-  "tiers": {
-   "T.J. Gee": "schooler",
-   "Laura Gellin": "plankton"
+   "Les McSparrin": "schooler"
   }
  },
  "pt-pt-faculty-director-in-job-title": {
   "_reasons": {
-   "Courtney Whitehead": "Director of Athletics in the faculty directory and plankton in eight other questions; rare here was too rare.",
-   "Nicole Tremblay": "Theatre Director in the faculty directory, schooler or rare in five other questions; deepcut here was too rare.",
-   "Mary McGonagle": "Director of Lower School in the faculty directory and rare or better in every other question; deepcut here was too rare."
+   "Nicole Tremblay": "Theatre Director and Upper School drama teacher in the faculty directory; all three raters scored her 1 for this prompt, so even after the division step she is a deepcut here (final 1.98)."
   },
   "tiers": {
-   "Courtney Whitehead": "schooler",
-   "Nicole Tremblay": "rare",
-   "Mary McGonagle": "rare"
+   "Nicole Tremblay": "rare"
   }
  },
  "pt-pt3-faculty-upper-school-teachers": {
   "_reasons": {
-   "Joseph Fumusa": "Plankton or schooler in every other question he is in, plankton in the history-teacher question; rare only here."
+   "Joseph Fumusa": "Plankton or schooler in every other question he is in, plankton in the history-teacher question; rare only here. The division step does not apply in this question because every answer is an Upper School teacher."
   },
   "tiers": {
    "Joseph Fumusa": "schooler"
@@ -42,7 +26,7 @@
  },
  "pt-24": {
   "_reasons": {
-   "Kirsten Edwards": "Volleyball coach in the faculty directory; her final score here (3.05) sat just under the 3.2 cut-off for schooler.",
+   "Kirsten Edwards": "Head volleyball coach on the school's athletics staff page; her final score here (3.05) sits just under the 3.2 cut-off for schooler. The division step leaves her alone because her title names a coaching role.",
    "Andrew Kiernan": "Schooler in his three other coaching questions; his final score here (3.10) sat just under the 3.2 cut-off."
   },
   "tiers": {
@@ -76,26 +60,6 @@
   "tiers": {
    "Hilbert Early Education Center": "rare",
    "Gymnasium": "krillion"
-  }
- },
- "pt-indy-places-indianapolis-area-malls": {
-  "_reasons": {
-   "Eastgate Consumer Mall": "Lowest-scored answer of the question (final 1.00); takes the krillion from Lafayette Square Mall.",
-   "Lafayette Square Mall": "Sceptical read: better known than Eastgate Consumer Mall (final 2.00 against 1.00), so it gives up the krillion."
-  },
-  "tiers": {
-   "Eastgate Consumer Mall": "krillion",
-   "Lafayette Square Mall": "deepcut"
-  }
- },
- "pt-colleges-and-academics-ivy-league-schools": {
-  "_reasons": {
-   "Dartmouth College": "Sceptical read: no school in a closed set of eight famous names earns 100 points; the question is served without a krillion.",
-   "University of Pennsylvania": "Sceptical read: an Ivy League school is not a deepcut for this prompt; one step more common than Dartmouth."
-  },
-  "tiers": {
-   "Dartmouth College": "deepcut",
-   "University of Pennsylvania": "rare"
   }
  },
  "pt-22": {
@@ -134,6 +98,29 @@
    "Church's Chicken": "rare",
    "Puccini's Pizza Pasta": "rare",
    "Poke Bros": "rare"
+  }
+ },
+ "_parked": {
+  "_why": "Corrections for two questions that are no longer served (not Park Tudor specific, see research/pt-specific/decisions.md). They are kept here unread; move a patch back to the top level only if its question is served again.",
+  "pt-indy-places-indianapolis-area-malls": {
+   "_reasons": {
+    "Eastgate Consumer Mall": "Lowest-scored answer of the question (final 1.00); takes the krillion from Lafayette Square Mall.",
+    "Lafayette Square Mall": "Sceptical read: better known than Eastgate Consumer Mall (final 2.00 against 1.00), so it gives up the krillion."
+   },
+   "tiers": {
+    "Eastgate Consumer Mall": "krillion",
+    "Lafayette Square Mall": "deepcut"
+   }
+  },
+  "pt-colleges-and-academics-ivy-league-schools": {
+   "_reasons": {
+    "Dartmouth College": "Sceptical read: no school in a closed set of eight famous names earns 100 points; the question is served without a krillion.",
+    "University of Pennsylvania": "Sceptical read: an Ivy League school is not a deepcut for this prompt; one step more common than Dartmouth."
+   },
+   "tiers": {
+    "Dartmouth College": "deepcut",
+    "University of Pennsylvania": "rare"
+   }
   }
  }
 }

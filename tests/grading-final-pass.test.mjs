@@ -7,8 +7,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { grade } from '../src/grading/index.mjs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+import { LIVE_AND_RETIRED } from './bank-retired-questions.mjs';
 
-const QUESTIONS = new Map(PARK_TUDOR_QUESTIONS.map(question => [question.id, question]));
+// Includes the questions that are built but no longer served (see tests/bank-retired-questions.mjs).
+const QUESTIONS = new Map(LIVE_AND_RETIRED.map(question => [question.id, question]));
 const question = (text, ...answers) => ({
   text,
   answers: answers.map(answer => (typeof answer === 'string' ? { answer, tier: 'rare' } : { tier: 'rare', ...answer })),

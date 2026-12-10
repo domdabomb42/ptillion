@@ -2,8 +2,11 @@
 // so the same ratings always give the same tiers. set-tiers.mjs is the only caller.
 //
 // A row is one answer of one question:
-//   { questionId, type, answer, display, aliases, scores: { rater: 1-5 }, workbookTier, nominations, shared }
-// and gains q, entity, appearances, g, final, tier as the steps run.
+//   { questionId, type, answer, display, aliases, scores: { rater: 1-5 }, workbookTier, nominations, shared,
+//     divisionGroup, divisionExempt }
+// and gains raw, adjustment, q, entity, appearances, g, final, tier as the steps run.
+// divisionGroup is the person's group in src/bank/data/faculty-roles.json, or null when the
+// answer is not a person in the faculty directory.
 
 import { normalizeKey, compareText } from '../../../src/bank/text.mjs';
 
@@ -14,24 +17,45 @@ export const TIER_ORDER = Object.freeze([...LADDER, KRILLION]);
 
 // Step 1: the owner's workbook tier counts as one more rater.
 export const WORKBOOK_SCORE = Object.freeze({ plankton: 5, schooler: 4, rare: 2.5, deepcut: 1.5, krillion: 1 });
-// Step 2: smoothing toward the entity's average over all its questions.
+// Step 2: who the person is at the school. The players are Upper School students and the raters
+// did not have the faculty directory open, so the own score of a directory person moves by division.
+export const DIVISION_ADJUSTMENT = Object.freeze({
+  'upper-school-teacher': 0.6,
+  'upper-school-leadership': 0.4, // Head of School, Upper School director and deans, athletic director, college counselors, Upper School counselors and librarians
+  'upper-school-coach': 0.3, // a varsity coach who is also faculty
+  'middle-school': -0.6,
+  'lower-school': -1.0, // Lower School and the Hilbert Early Education Center
+  staff: -0.5, // staff and administration with no student-facing Upper School role
+  none: 0, // no division stated, or an all-school role the list above does not name
+});
+export const SCORE_FLOOR = 1;
+export const SCORE_CEILING = 5;
+export const UPPER_SCHOOL_GROUPS = Object.freeze(['upper-school-teacher', 'upper-school-leadership', 'upper-school-coach']);
+export const UPPER_SCHOOL_TEACHER = 'upper-school-teacher';
+// A prompt about one division: that division's own people are not adjusted in it.
+const PROMPT_DIVISIONS = Object.freeze([
+  [/\bUpper School\b/i, UPPER_SCHOOL_GROUPS],
+  [/\bMiddle(?: School\b| or Upper| and Upper| & Upper)/i, ['middle-school']],
+  [/\bLower(?: School\b|, Middle| or Middle| and Middle)|kindergarten|grades 1 through 5|instructional assistant|\bHilbert\b/i, ['lower-school']],
+]);
+// Step 3: smoothing toward the entity's average over all its questions.
 export const SMOOTHING_MIN_QUESTIONS = 3;
 export const OWN_WEIGHT = 0.75;
 export const ENTITY_WEIGHT = 0.25;
-// Step 3: fixed cut-offs and the shape every question must have.
+// Step 4: fixed cut-offs and the shape every question must have.
 export const CUT_OFFS = Object.freeze([[4.2, 'plankton'], [3.2, 'schooler'], [2.2, 'rare']]);
 export const MIN_PLANKTON = 1;
 export const MIN_COMMON = 2;
 export const PLANKTON_FLOOR = 8;
 export const PLANKTON_SHARE = 0.15;
-// Step 4: who may be the krillion.
+// Step 5: who may be the krillion.
 export const CANDIDATE_SHARE = 0.25;
 export const MIN_CANDIDATES = 3;
 export const KRILLION_MAX_Q = 2.0;
 export const KRILLION_MAX_G = 2.5;
 export const KRILLION_MIN_LENGTH = 4;
 export const KRILLION_MAX_PER_ENTITY = 2;
-// Step 5: questions that cannot be served.
+// Step 6: questions that cannot be served.
 export const SERVABLE_BEST_FINAL = 3.2;
 export const CLOSED_SET_SIZE = 10;
 export const CLOSED_SET_MIN_Q = 3;
@@ -48,8 +72,8 @@ export const planktonCap = count => Math.max(PLANKTON_FLOOR, Math.floor(count * 
 
 // ---------------------------------------------------------------- step 1
 
-/** q: the mean of the raters' scores and, when there is one, the workbook tier's score. */
-export function ownScore(row) {
+/** The mean of the raters' scores and, when there is one, the workbook tier's score. */
+export function rawScore(row) {
   const rated = RATERS.map(rater => row.scores[rater]).filter(Number.isFinite);
   const workbook = row.workbookTier in WORKBOOK_SCORE ? [WORKBOOK_SCORE[row.workbookTier]] : [];
   const all = [...rated, ...workbook];
@@ -58,6 +82,26 @@ export function ownScore(row) {
 }
 
 // ---------------------------------------------------------------- step 2
+
+/** The division groups a prompt is about; their people are not adjusted in that question. */
+export function exemptGroups(text) {
+  return PROMPT_DIVISIONS.filter(([pattern]) => pattern.test(text)).flatMap(([, groups]) => groups);
+}
+
+/** What step 2 adds to the raw score of this row: 0 for anyone who is not a directory person. */
+export function divisionAdjustment(row) {
+  if (!row.divisionGroup || row.divisionExempt) return 0;
+  return DIVISION_ADJUSTMENT[row.divisionGroup] ?? 0;
+}
+
+export const clampScore = value => Math.min(SCORE_CEILING, Math.max(SCORE_FLOOR, value));
+
+/** q, the own score: the raw score plus the division adjustment, kept inside 1 to 5. */
+export function ownScore(row, { division = true } = {}) {
+  return tidy(clampScore(rawScore(row) + (division ? divisionAdjustment(row) : 0)));
+}
+
+// ---------------------------------------------------------------- step 3
 
 /**
  * Groups rows into entities. Two answers of the same answer type are one entity when they have
@@ -95,9 +139,9 @@ export function groupEntities(rows) {
   return ids;
 }
 
-/** Adds q, entity, appearances, g and final to every row. */
-export function scoreRows(rows) {
-  const scored = rows.map(row => ({ ...row, q: ownScore(row) }));
+/** Adds raw, adjustment, q, entity, appearances, g and final to every row. `division: false` leaves step 2 out. */
+export function scoreRows(rows, { division = true } = {}) {
+  const scored = rows.map(row => ({ ...row, raw: rawScore(row), adjustment: division ? divisionAdjustment(row) : 0, q: ownScore(row, { division }) }));
   const ids = groupEntities(scored);
   const groups = new Map();
   for (const row of scored) groups.set(ids.get(row), [...(groups.get(ids.get(row)) ?? []), row]);
@@ -110,7 +154,7 @@ export function scoreRows(rows) {
   });
 }
 
-// ---------------------------------------------------------------- step 3
+// ---------------------------------------------------------------- step 4
 
 const mostCommonFirst = (a, b) => b.final - a.final || compareText(a.answer, b.answer);
 
@@ -145,7 +189,7 @@ export function inversions(rows) {
   return found;
 }
 
-// ---------------------------------------------------------------- step 5
+// ---------------------------------------------------------------- step 6
 
 /** -> a reason when the question cannot be served, else null. */
 export function unservable(rows) {
@@ -160,7 +204,7 @@ export function unservable(rows) {
   return null;
 }
 
-// ---------------------------------------------------------------- step 4
+// ---------------------------------------------------------------- step 5
 
 /** The lowest quarter of the question by final, never fewer than three, ties with the last one included. */
 export function lowestQuartile(rows) {
@@ -175,36 +219,48 @@ export function lowestQuartile(rows) {
  * already the krillion), built from the questions processed before this one.
  * -> { row, how } or null when no answer qualifies.
  */
-export function pickKrillion(rows, held) {
+export function pickKrillion(rows, held, { division = true } = {}) {
   const count = row => held.get(row.entity) ?? 0;
+  // 0: anyone outside the Upper School groups; 1: Upper School leadership and coaches; 2: Upper School teachers.
+  // A later group is only reached when the groups before it have no candidate.
+  const standing = row => (!division ? 0 : row.divisionGroup === UPPER_SCHOOL_TEACHER ? 2 : UPPER_SCHOOL_GROUPS.includes(row.divisionGroup) ? 1 : 0);
   const candidates = lowestQuartile(rows).filter(row => row.q <= KRILLION_MAX_Q
     && row.g <= KRILLION_MAX_G
     && row.display.length >= KRILLION_MIN_LENGTH
     && !row.shared
     && count(row) < KRILLION_MAX_PER_ENTITY);
   if (!candidates.length) return null;
-  const order = (a, b) => b.nominations - a.nominations
+  const best = Math.min(...candidates.map(standing));
+  const pool = candidates.filter(row => standing(row) === best);
+  const teachersOnly = best === 2;
+  const order = (a, b) => (teachersOnly ? a.final - b.final : 0)
+    || b.nominations - a.nominations
     || a.final - b.final
     || Math.min(count(a), 1) - Math.min(count(b), 1)
     || compareText(a.display, b.display);
-  const row = [...candidates].sort(order)[0];
-  return { row, candidates: candidates.length, how: row.nominations > 0 ? `named as the gem by ${row.nominations} of 3 raters` : 'no rater\'s gem qualified: lowest score among the candidates' };
+  const row = [...pool].sort(order)[0];
+  const how = teachersOnly
+    ? 'every candidate is an Upper School teacher: the lowest-scoring one was taken'
+    : row.nominations > 0 ? `named as the gem by ${row.nominations} of 3 raters` : 'no rater\'s gem qualified: lowest score among the candidates';
+  return { row, candidates: candidates.length, passedOver: candidates.length - pool.length, how };
 }
 
 /**
- * Runs steps 3 to 5 over every question.
- *   questions [{ id, ..., rows }] with scored rows; processed in id order (plain string order).
+ * Runs steps 4 to 6 over every question.
+ *   questions [{ id, ..., rows, editorial }] with scored rows; processed in id order (plain string order).
+ *   editorial is null or the { rule, reason } of a question taken out by a decision recorded in
+ *   src/bank/data/disabled-questions.json; it wins over the two score rules of step 6.
  * -> [{ ...question, rows, repairs, disabled: null | { rule, reason }, krillion: null | { answer, how } }] in the order given.
  */
-export function tierQuestions(questions) {
+export function tierQuestions(questions, { division = true } = {}) {
   const held = new Map();
   const results = new Map();
   for (const question of [...questions].sort((a, b) => compareText(a.id, b.id))) {
     const { rows, repairs } = tierRows(question.rows);
     const broken = inversions(rows);
     if (broken.length) throw new Error(`${question.id}: tiers are not monotonic in the final score: ${JSON.stringify(broken[0])}`);
-    const disabled = unservable(rows);
-    const pick = disabled ? null : pickKrillion(rows, held);
+    const disabled = question.editorial ?? unservable(rows);
+    const pick = disabled ? null : pickKrillion(rows, held, { division });
     if (pick) held.set(pick.row.entity, (held.get(pick.row.entity) ?? 0) + 1);
     const crowned = rows.map(row => (pick && row === pick.row ? { ...row, tier: KRILLION } : row));
     results.set(question.id, { ...question, rows: crowned, repairs, disabled, krillion: pick ? { answer: pick.row.display, how: pick.how, candidates: pick.candidates } : null });

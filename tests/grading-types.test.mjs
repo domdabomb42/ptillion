@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { ANSWER_TYPES, inferType, policyFor } from '../src/grading/types.mjs';
-import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+// Every scan below covers the served questions and the ones that are built but no longer served
+// (tests/bank-retired-questions.mjs), the same 320 questions these lists were written against.
+import { LIVE_AND_RETIRED as PARK_TUDOR_QUESTIONS } from './bank-retired-questions.mjs';
 
 const byId = id => PARK_TUDOR_QUESTIONS.find(q => q.id === id);
 
