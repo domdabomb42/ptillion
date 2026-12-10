@@ -1,0 +1,14 @@
+{
+ "_note": "Restaurant status check, slice 1 of 3 (research/restaurants-status-1.json, retrieved 2026-12-10). No restaurant in this slice was positively found closed or out of range, so nothing is removed. Aliases are names seen on the restaurants' own sites.",
+ "pt-74": {
+  "remove": [],
+  "aliases": {
+   "The Cake Bake Shop": [
+    "The Cake Bake Shop by Gwendolyn Rogers"
+   ],
+   "Athens on 86th": [
+    "Athens on 86th St"
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+  "_about": "Mechanical clean-ups of the live bank, seeded from section2_defects of research/bank-audit.json. (1) abbreviation-as-canonical: each school abbreviation is renamed to the full spelling the bank already uses most often for that school; the pairing is the bankStrings list of the matching entity in research/school-aliases.json, and the abbreviation stays as an alias. Where a question listed both spellings they merge into one answer. (2) parenthetical suffixes on course names are removed. (3) parenthetical acronyms on club names move from the answer text to an alias. Left alone on purpose: \"North Central (Farmersburg)\" and \"Purdue Polytechnic - Broad Ripple\" (the qualifier tells two schools apart) and the pt-26 donor strings.",
+  "pt-6": {
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "GCA": "Greenwood Christian Academy",
+      "IBCHS": "Bishop Chatard",
+      "ISMHS": "Scecina Memorial"
+    }
+  },
+  "pt-8": {
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "IBCHS": "Bishop Chatard"
+    }
+  },
+  "pt-10": {
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "GCA": "Greenwood Christian Academy",
+      "IATHS": "Indianapolis Arsenal Technical"
+    }
+  },
+  "pt-14": {
+    "rename": {
+      "IBCHS": "Bishop Chatard"
+    }
+  },
+  "pt-15": {
+    "rename": {
+      "IATHS": "Indianapolis Arsenal Technical",
+      "IBCHS": "Bishop Chatard",
+      "ICRHS": "Indianapolis Cardinal Ritter",
+      "ISMHS": "Scecina Memorial"
+    }
+  },
+  "pt-16": {
+    "rename": {
+      "AP English Language and Composition (Grade 11)": {
+        "to": "AP English Language and Composition",
+        "alias": false
+      },
+      "AP English Literature and Composition (Grade 12)": {
+        "to": "AP English Literature and Composition",
+        "alias": false
+      },
+      "Creative Writing: Poetry (Fall Semester)": {
+        "to": "Creative Writing: Poetry",
+        "alias": false
+      },
+      "Creative Writing: Short Story (Spring Semester)": {
+        "to": "Creative Writing: Short Story",
+        "alias": false
+      }
+    }
+  },
+  "pt-22": {
+    "rename": {
+      "Genders & Sexualities Alliance (GSA)": {
+        "to": "Genders & Sexualities Alliance",
+        "alias": false
+      },
+      "Health Occupations Students of America (HOSA)": {
+        "to": "Health Occupations Students of America",
+        "alias": false
+      },
+      "Women's Empowerment Association (WEA)": {
+        "to": "Women's Empowerment Association",
+        "alias": false
+      }
+    },
+    "aliases": {
+      "Genders & Sexualities Alliance": [
+        "GSA"
+      ],
+      "Health Occupations Students of America": [
+        "HOSA"
+      ],
+      "Women's Empowerment Association": [
+        "WEA"
+      ]
+    }
+  },
+  "pt-69": {
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "IBCHS": "Bishop Chatard"
+    }
+  },
+  "pt-72": {
+    "rename": {
+      "ICRHS": "Indianapolis Cardinal Ritter",
+      "ISMHS": "Scecina Memorial"
+    }
+  }
+}

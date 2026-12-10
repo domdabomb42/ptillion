@@ -1,0 +1,851 @@
+{
+  "pack": "pt2-arts-publications",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.broadwayworld.com/indianapolis/regionalshows/PARK-TUDOR-SCHOOL",
+      "title": "BroadwayWorld Indianapolis: shows listed at Park Tudor School (fetched 2026-12-10; lists You Can't Take It with You Nov 6-8 2026, Little Mermaid, Jr. Apr 19-21 2024, Mean Girls, High School Version Mar 8-10 2024)"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/Mean-GirlsHigh-School-Version-3854607",
+      "title": "BroadwayWorld listing: Mean Girls, High School Version at Park Tudor School, March 8-10, 2024 (fetched)"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/Little-MermaidJr--3854608",
+      "title": "BroadwayWorld listing: Little Mermaid, Jr. at Park Tudor School, April 19-21, 2024 (fetched)"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/You-Can-t-Take-It-with-You-4416457",
+      "title": "BroadwayWorld listing: You Can't Take It with You at Park Tudor School, November 6-8, 2026 (fetched)"
+    },
+    {
+      "id": "s5",
+      "url": "https://myemail.constantcontact.com/Park-Tudor-Times-5-1-25.html?soid=1011102847358&aid=Ic-7zf0QODw",
+      "title": "Park Tudor Times newsletter, May 1, 2025 (fetched): Middle School Musical Newsies, Jr., May concerts in Ayres Auditorium, Senior Serenade"
+    },
+    {
+      "id": "s6",
+      "url": "https://myemail.constantcontact.com/Park-Tudor-Times-8-14-25.html?soid=1011102847358&aid=AmPINFJbr7w",
+      "title": "Park Tudor Times newsletter, August 14, 2025 (fetched): Brisket and Brews fundraiser for Park Tudor Fine Arts, Park Tudor Arts Guild"
+    },
+    {
+      "id": "s7",
+      "url": "https://issuu.com/parktudor/docs/park_tudor_spring_phoenix_2025",
+      "title": "Park Tudor Spring Phoenix 2025 on Issuu (flipbook text not fetchable; a web-search excerpt reproduced on 2026-12-10 shows a caption for the Upper School Spring Musical, Firebringer)"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/upper-school-presents-the-fall-play-macbeth",
+      "title": "Park Tudor news: Upper School Presents the Fall Play, Macbeth (not requested directly; web-search excerpt reproduced on 2026-12-10; performances Fri Nov 2 to Sun Nov 4, year not shown)"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/LEGALLY-BLONDE-249876",
+      "title": "BroadwayWorld listing: Legally Blonde at Park Tudor School, 3/8/2019 to 3/10/2019 (web-search excerpt reproduced on 2026-12-10; the page itself now redirects to a general index)"
+    },
+    {
+      "id": "s13",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/MUSIC-MAN-JR-11955",
+      "title": "BroadwayWorld listing: Music Man Jr at Park Tudor School, dated 1/11/2012 (web-search excerpt reproduced on 2026-12-10; page now redirects)"
+    },
+    {
+      "id": "s14",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/DISNEY-S-BEAUTY-AND-THE-BEAST-JR-219614",
+      "title": "BroadwayWorld listing: Disney's Beauty and the Beast JR. at Park Tudor School, listed 6/13/2017 to 6/13/2018 (web-search excerpt reproduced on 2026-12-10; page now redirects)"
+    },
+    {
+      "id": "s15",
+      "url": "https://summerstockstage.com/production-history/",
+      "title": "Summer Stock Stage: Production History, 2004 to 2026 (fetched)"
+    },
+    {
+      "id": "s16",
+      "url": "https://townepost.com/indiana/north-indy/summer-stock-stage-returns-to-park-tudor-school/",
+      "title": "Towne Post, June 2015: Summer Stock Stage Returns to Park Tudor School (fetched; housed at Park Tudor since its inception, 2015 shows in Ayres Auditorium, co-founder is a Park Tudor graduate)"
+    },
+    {
+      "id": "s17",
+      "url": "https://www.broadwayworld.com/indianapolis/regional/WEST-SIDE-STORY-48811",
+      "title": "BroadwayWorld listing: West Side Story at Park Tudor School, 7/25/2013 to 7/28/2013 (web-search excerpt from the first pass only; page now redirects; the answer also rests on s15 and s16)"
+    },
+    {
+      "id": "s18",
+      "url": "https://tomalvarez.studio/2017/08/02/summer-stock-stages-pippin-gleams-and-sparkles/",
+      "title": "Tom Alvarez review, Aug 2, 2017: Summer Stock Stage's Pippin at Park Tudor School (fetched)"
+    },
+    {
+      "id": "s19",
+      "url": "https://tomalvarez.studio/2018/07/26/secret-garden-features-young-phenom-in-the-lead-role/",
+      "title": "Tom Alvarez review, July 26, 2018: Summer Stock Stage's The Secret Garden, theatre on the Park Tudor campus (fetched)"
+    },
+    {
+      "id": "s20",
+      "url": "https://tomalvarez.studio/?p=6492",
+      "title": "Tom Alvarez review, June 24, 2023: Summer Stock Stage's Tuck Everlasting in the renovated Ayres Auditorium at Park Tudor (fetched)"
+    },
+    {
+      "id": "s21",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Wikipedia: Park Tudor School (fetched; infobox lists The Tribune as school newspaper)"
+    },
+    {
+      "id": "s26",
+      "url": "https://issuu.com/parktudor",
+      "title": "Park Tudor School on Issuu, publication list pages 1 and 2 (fetched; Phoenix issues 2008 to 2026, Tribune issues 2014 to 2015, Annual Report, Viewbook, The Park Tudor Story, Curriculum Guide, PT2020)"
+    },
+    {
+      "id": "s27",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Park_Tudor_School&rvlimit=1&rvstart=2019-06-01T00:00:00Z&rvprop=content%7Cids%7Ctimestamp&format=json&rvslots=main",
+      "title": "Wikipedia: Park Tudor School, revision 898368919 of 2019-05-23 (fetched; Chronicle yearbook, The Red and Black renamed The Apple Press)"
+    },
+    {
+      "id": "s28",
+      "url": "https://ncte.org/wp-content/uploads/Indiana-2025.pdf",
+      "title": "NCTE REALM 2025, Indiana (PDF fetched and read; Park Tudor School, The Artisan, REALM First Class)"
+    },
+    {
+      "id": "s29",
+      "url": "https://ncte.org/wp-content/uploads/Indiana-2024.pdf",
+      "title": "NCTE REALM 2024, Indiana (PDF fetched and read; Park Tudor School, The Artisan, First Class)"
+    },
+    {
+      "id": "s30",
+      "url": "https://library.indianapolis.iu.edu/node/144",
+      "title": "IU Indianapolis University Library: Park Tudor School Legacy Initiative collection (fetched; anthology series Words of War: Wartime Memories)"
+    },
+    {
+      "id": "s31",
+      "url": "https://indyencyclopedia.org/park-tudor-school/",
+      "title": "Encyclopedia of Indianapolis: Park Tudor School (fetched; cites Beck and Hendrickson, Park Tudor School: The First 100 Years, 2002)"
+    },
+    {
+      "id": "s32",
+      "url": "https://resources.finalsite.net/images/v1747226803/parktudor/ugmqltc4b1wl0m4hpg1k/2026_27OverviewCalendar.pdf",
+      "title": "Park Tudor Overview Calendar 2026-27 (PDF fetched and read; Senior Breakfast and Senior Serenade)"
+    },
+    {
+      "id": "s33",
+      "url": "https://thecenterpresents.org/tickets-events/events/2425/rental/park-tudor-upper-school-spring-concert",
+      "title": "Center for the Performing Arts, 2024-25 season: Park Tudor Upper School Spring Concert at the Palladium, Wednesday April 30 (web-search excerpt reproduced on 2026-12-10; the page returned 404 when fetched)"
+    },
+    {
+      "id": "s34",
+      "url": "https://issma.net/downloads/sestatestring2026.pdf",
+      "title": "ISSMA State Solo & Ensemble schedule, wind, percussion and string events, February 28, 2026 (PDF fetched and read; Park Tudor School entries in violin, violoncello and string trio)"
+    },
+    {
+      "id": "s36",
+      "url": "https://issuu.com/parktudor/docs/2023_phoenix_summer_digital_8-4-23",
+      "title": "Park Tudor Summer Phoenix 2023 on Issuu (web-search excerpt reproduced on 2026-12-10: Upper School Applied Music students performed at The Cabaret on May 16, 2023)"
+    },
+    {
+      "id": "s37",
+      "url": "https://townepost.com/?p=3038",
+      "title": "Towne Post, June 2014: Park Tudor Legacy Initiative (fetched; six Words of War books)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "student-stage-productions",
+      "category": "Campus & Student Life",
+      "text": "Name a play or musical that Park Tudor Upper School or Middle School students have staged since 2011.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "You Can't Take It with You",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mean Girls",
+          "tier": "plankton",
+          "aliases": [
+            "Mean Girls: High School Version",
+            "Mean Girls the Musical"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Firebringer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Newsies Jr.",
+          "tier": "schooler",
+          "aliases": [
+            "Newsies",
+            "Newsies Junior",
+            "Disney's Newsies Jr."
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "The Little Mermaid Jr.",
+          "tier": "schooler",
+          "aliases": [
+            "The Little Mermaid",
+            "Little Mermaid",
+            "Little Mermaid Junior",
+            "Disney's The Little Mermaid Jr."
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Legally Blonde",
+          "tier": "rare",
+          "aliases": [
+            "Legally Blonde the Musical"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Macbeth",
+          "tier": "deepcut",
+          "aliases": [
+            "The Tragedy of Macbeth",
+            "The Scottish Play"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Beauty and the Beast Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "Beauty and the Beast",
+            "Beauty and the Beast Junior",
+            "Disney's Beauty and the Beast Jr."
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "The Music Man Jr.",
+          "tier": "krillion",
+          "aliases": [
+            "The Music Man",
+            "Music Man",
+            "Music Man Junior"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        }
+      ],
+      "notes": "Membership: a title that a public listing, school newsletter or school news item places at Park Tudor as a school production, 2011 to November 2026, as checked on 2026-12-10. Years: Music Man Jr listed January 2012, Beauty and the Beast Jr 2017-18, Legally Blonde March 8-10 2019, Mean Girls March 8-10 2024, Little Mermaid Jr April 19-21 2024, Firebringer spring 2025, Newsies Jr May 2-4 2025, You Can't Take It with You November 6-8 2026. Macbeth is a fall play whose school news post shows Friday November 2 without a year; the calendar fits 2018 (also 2012 and 2007), and 2018 is the likely one, so treat it as the weakest entry. Not complete: most fall plays and several spring musicals were not found. Removed in the skeptic pass because no page or search excerpt could be reproduced: Grease (2023), Matilda the Musical and Moana Jr. (2022), The Addams Family (2016); restore them if someone confirms them from the school magazine. Summer Stock Stage shows on the same stage are a separate question."
+    },
+    {
+      "key": "summer-stock-stage-shows",
+      "category": "Campus & Student Life",
+      "text": "Name a musical that Summer Stock Stage, the teen summer theatre company co-founded by a Park Tudor alum, performed at Park Tudor.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Grease",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Les Misérables",
+          "tier": "plankton",
+          "aliases": [
+            "Les Mis",
+            "Les Miz"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Beauty and the Beast",
+          "tier": "plankton",
+          "aliases": [
+            "Disney's Beauty and the Beast"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "West Side Story",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Mary Poppins",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "The Little Mermaid",
+          "tier": "schooler",
+          "aliases": [
+            "Little Mermaid",
+            "Disney's The Little Mermaid"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Into the Woods",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Hairspray",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Footloose",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Rent",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Cinderella",
+          "tier": "schooler",
+          "aliases": [
+            "Rodgers and Hammerstein's Cinderella"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Peter Pan",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Seussical",
+          "tier": "rare",
+          "aliases": [
+            "Seussical the Musical"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Godspell",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Hair",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "The King and I",
+          "tier": "rare",
+          "aliases": [
+            "King and I"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "A Chorus Line",
+          "tier": "rare",
+          "aliases": [
+            "Chorus Line"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "The Secret Garden",
+          "tier": "rare",
+          "aliases": [
+            "Secret Garden"
+          ],
+          "sourceIds": [
+            "s15",
+            "s19"
+          ]
+        },
+        {
+          "answer": "Urinetown",
+          "tier": "deepcut",
+          "aliases": [
+            "Urinetown the Musical"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Ragtime",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Pippin",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s18"
+          ]
+        },
+        {
+          "answer": "The 25th Annual Putnam County Spelling Bee",
+          "tier": "deepcut",
+          "aliases": [
+            "Putnam County Spelling Bee",
+            "Spelling Bee",
+            "25th Annual Putnam County Spelling Bee"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Tuck Everlasting",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s15",
+            "s20"
+          ]
+        },
+        {
+          "answer": "Titanic",
+          "tier": "krillion",
+          "aliases": [
+            "Titanic the Musical"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        }
+      ],
+      "notes": "Membership: the mainstage shows of the 2004 to 2015 seasons in the company's own production history (s15), because Towne Post (s16, June 2015) says the company had been housed at Park Tudor since its inception and puts both 2015 shows in Ayres Auditorium; plus three later shows that a review places on the Park Tudor campus: Pippin (2017), The Secret Garden (2018) and Tuck Everlasting (2023). Academy camp shows and anniversary cabarets are left out. Left out for lack of a venue source: Bonnie & Clyde and Shrek (2016), Aladdin (2017), Dogfight and Urinetown (2018), and the 2020 to 2022 seasons. Spring Awakening (2017) and Thoroughly Modern Millie (2019) were at other venues. The company now performs at Butler University. For 2004 to 2014 the venue is inferred from the \"since its inception\" statement, with West Side Story (July 2013) confirmed separately by a BroadwayWorld listing excerpt."
+    },
+    {
+      "key": "school-publications",
+      "category": "History & Legacy",
+      "text": "Name a publication put out by Park Tudor, its students or its predecessor schools, past or present.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "The Tribune",
+          "tier": "plankton",
+          "aliases": [
+            "Park Tudor Tribune",
+            "PT Tribune"
+          ],
+          "sourceIds": [
+            "s21",
+            "s26"
+          ]
+        },
+        {
+          "answer": "Chronicle",
+          "tier": "schooler",
+          "aliases": [
+            "The Chronicle",
+            "Park Tudor Chronicle"
+          ],
+          "sourceIds": [
+            "s27"
+          ]
+        },
+        {
+          "answer": "The Artisan",
+          "tier": "schooler",
+          "aliases": [
+            "Artisan magazine",
+            "The Artisan magazine"
+          ],
+          "sourceIds": [
+            "s28",
+            "s29"
+          ]
+        },
+        {
+          "answer": "The Phoenix",
+          "tier": "plankton",
+          "aliases": [
+            "Park Tudor Phoenix",
+            "Phoenix magazine",
+            "The Phoenix magazine"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Park Tudor Times",
+          "tier": "schooler",
+          "aliases": [
+            "PT Times",
+            "The Park Tudor Times",
+            "The Park Tudor Times Online"
+          ],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Annual Report",
+          "tier": "rare",
+          "aliases": [
+            "Park Tudor Annual Report"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Curriculum Guide",
+          "tier": "rare",
+          "aliases": [
+            "Upper School Curriculum Guide",
+            "Park Tudor Upper School Curriculum Guide"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Words of War",
+          "tier": "rare",
+          "aliases": [
+            "Words of War: Wartime Memories"
+          ],
+          "sourceIds": [
+            "s30",
+            "s37"
+          ]
+        },
+        {
+          "answer": "The Apple Press",
+          "tier": "deepcut",
+          "aliases": [
+            "Apple Press"
+          ],
+          "sourceIds": [
+            "s27"
+          ]
+        },
+        {
+          "answer": "Viewbook",
+          "tier": "deepcut",
+          "aliases": [
+            "Park Tudor Viewbook"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "The Park Tudor Story",
+          "tier": "deepcut",
+          "aliases": [
+            "Park Tudor Story"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "PT2020",
+          "tier": "deepcut",
+          "aliases": [
+            "Strategic Plan PT2020",
+            "Park Tudor Strategic Plan PT2020",
+            "Strategic Plan"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Park Tudor School: The First 100 Years",
+          "tier": "deepcut",
+          "aliases": [
+            "The First 100 Years",
+            "First 100 Years"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "answer": "The Red and Black",
+          "tier": "krillion",
+          "aliases": [
+            "Red and Black"
+          ],
+          "sourceIds": [
+            "s27"
+          ]
+        }
+      ],
+      "notes": "Membership: a named newspaper, yearbook, magazine, newsletter, book or booklet that a retrieved page attributes to Park Tudor, its students, Tudor Hall or Park School. As of 2026-12-10. The Tribune is the student newspaper (Wikipedia infobox; issues from 2014 and 2015 are on the school's Issuu page). Chronicle is the yearbook name carried over from Tudor Hall, and The Red and Black was the Park School newspaper before it became The Apple Press; these three facts come from a 2019 Wikipedia revision and were later cut from the live article, so whether the yearbook is still called Chronicle is unconfirmed. The Artisan is the Upper School literary and arts magazine (NCTE REALM First Class 2024 and 2025). The Phoenix is the school magazine, three issues a year on Issuu from 2008 to 2026. Words of War is the Legacy Initiative anthology series. The First 100 Years is the 2002 centennial history by Bill Beck and Lisa Hendrickson. The club list in the live bank names Panther Post and Zine; neither could be confirmed as a publication title here and both are left out."
+    },
+    {
+      "key": "arts-events-2022-2026",
+      "category": "Campus & Student Life",
+      "text": "Name a concert, show or other arts event that Park Tudor students or the fine arts program took part in between 2022 and 2026.",
+      "type": "event",
+      "answers": [
+        {
+          "answer": "Upper School Spring Musical",
+          "tier": "plankton",
+          "aliases": [
+            "Spring Musical",
+            "US Spring Musical",
+            "Upper School Musical"
+          ],
+          "sourceIds": [
+            "s7",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Fall Play",
+          "tier": "plankton",
+          "aliases": [
+            "Upper School Fall Play",
+            "US Fall Play"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Senior Serenade",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s32"
+          ]
+        },
+        {
+          "answer": "Middle School Musical",
+          "tier": "schooler",
+          "aliases": [
+            "MS Musical"
+          ],
+          "sourceIds": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Upper School Spring Concert",
+          "tier": "schooler",
+          "aliases": [
+            "Spring Concert",
+            "US Spring Concert",
+            "Palladium concert"
+          ],
+          "sourceIds": [
+            "s33"
+          ]
+        },
+        {
+          "answer": "ISSMA Solo & Ensemble",
+          "tier": "rare",
+          "aliases": [
+            "ISSMA",
+            "Solo and Ensemble",
+            "ISSMA State Solo & Ensemble",
+            "State Solo and Ensemble"
+          ],
+          "sourceIds": [
+            "s34"
+          ]
+        },
+        {
+          "answer": "Brisket and Brews",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Young Strings Concert",
+          "tier": "rare",
+          "aliases": [
+            "Young Strings"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "7th/8th Grade Choir Concert",
+          "tier": "rare",
+          "aliases": [
+            "7th and 8th Grade Choir Concert",
+            "7/8 Choir Concert"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "7th/8th Grade Instrumental Concert",
+          "tier": "deepcut",
+          "aliases": [
+            "7th and 8th Grade Instrumental Concert",
+            "7/8 Instrumental Concert"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "6th Grade Concert",
+          "tier": "deepcut",
+          "aliases": [
+            "Sixth Grade Concert"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "5th Grade Concert",
+          "tier": "deepcut",
+          "aliases": [
+            "Fifth Grade Concert"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Applied Music at The Cabaret",
+          "tier": "krillion",
+          "aliases": [
+            "The Cabaret",
+            "Cabaret performance",
+            "Applied Music Cabaret"
+          ],
+          "sourceIds": [
+            "s36"
+          ]
+        }
+      ],
+      "notes": "Membership: an arts event named in a school newsletter, the school magazine or an outside listing dated 2022 to 2026, as of 2026-12-10. Dates found: Upper School spring musicals March 2024 and spring 2025; fall play November 6-8, 2026 (BroadwayWorld lists You Can't Take It with You); Middle School Musical April 2024 and May 2-4, 2025; Senior Serenade May 16, 2025; Upper School Spring Concert at the Palladium, April 30, 2025; ISSMA State Solo & Ensemble February 28, 2026 (Park Tudor string entries); Brisket and Brews (Arts Guild fundraiser for Park Tudor Fine Arts) September 27, 2025; Young Strings Concert May 6, 2025; 6th and 5th Grade Concerts May 14, 2025; 7th/8th Grade concerts May 15, 2025; Applied Music at The Cabaret May 16, 2023. Not complete: winter concerts and art shows were not found. Vocal and Piano Recitals (May 2022) was removed in the skeptic pass because its only source could not be reproduced. Senior Serenade also appears in the general annual-events question of the pt-student-life pack."
+    }
+  ],
+  "verification": {
+    "method": "First pass: WebFetch of public pages plus web searches. Skeptic pass on 2026-12-10: every fetchable source was opened again (BroadwayWorld venue page, Summer Stock Stage production history, Towne Post, three Tom Alvarez reviews, Wikipedia live and 2019 revision, Issuu publication list pages 1 and 2, two Park Tudor Times newsletters, IU library page, Encyclopedia of Indianapolis, and the NCTE, ISSMA and calendar PDFs read with pdftotext). parktudor.org was never requested. Excerpt-only sources were re-run as searches until the shared search budget ran out; answers whose excerpt could not be reproduced were removed.",
+    "excerptOnlySources": [
+      "s7",
+      "s10",
+      "s11",
+      "s13",
+      "s14",
+      "s17",
+      "s33",
+      "s36"
+    ],
+    "removedInSkepticPass": {
+      "questions": [
+        "arts-and-media-alumni: duplicates arts-and-entertainment-alumni in pt2-alumni.json; its Jake Lloyd entry rested only on Wikipedia's flagged alumni list"
+      ],
+      "answers": [
+        "student-stage-productions: Grease, Matilda the Musical, Moana Jr., The Addams Family",
+        "arts-events-2022-2026: Vocal and Piano Recitals"
+      ]
+    },
+    "people": "No person appears as an answer in this file. No student names appear anywhere in this file."
+  }
+}

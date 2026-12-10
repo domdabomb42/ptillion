@@ -1,0 +1,1479 @@
+{
+  "pack": "pt2-clubs-competitions",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Brain_Game_(1972_game_show)",
+      "title": "Brain Game (1972 game show) - Wikipedia (champions table, 1988 to 2015)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/National_Academic_Quiz_Tournaments",
+      "title": "National Academic Quiz Tournaments - Wikipedia (2026 small school award)"
+    },
+    {
+      "id": "s3",
+      "url": "https://iasp.org/student-programs/quiz-bowl/",
+      "title": "Quiz Bowl - Indiana Association of School Principals (Park Tudor A, 2026 Small School NAQT National Champions, Open Division)"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cum_Laude_Society_chapters",
+      "title": "List of Cum Laude Society chapters - Wikipedia"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Midwest_Prep_Hockey_League",
+      "title": "Midwest Prep Hockey League - Wikipedia"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/National_Catapult_Contest",
+      "title": "National Catapult Contest - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/Siemens_Competition",
+      "title": "Siemens Competition - Wikipedia (2010 team winners)"
+    },
+    {
+      "id": "s8",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Wood",
+      "title": "Melanie Wood - Wikipedia"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.duosmium.org/results/schools/p",
+      "title": "Duosmium Results, schools by letter P (Park Tudor School at the Indiana Science Olympiad State Tournament)"
+    },
+    {
+      "id": "s10",
+      "url": "https://ncte.org/wp-content/uploads/Indiana-2025.pdf",
+      "title": "NCTE 2025 Recognizing Excellence in Art and Literary Magazines, Indiana"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.inspeechanddebate.org/recognition/event-history",
+      "title": "Event History - Indiana speech and debate association (IHSFA)"
+    },
+    {
+      "id": "s12",
+      "url": "https://en.wikipedia.org/wiki/National_Speech_and_Debate_Association",
+      "title": "National Speech and Debate Association - Wikipedia (event abbreviations)"
+    },
+    {
+      "id": "s13",
+      "url": "https://en.wikipedia.org/wiki/National_Science_Bowl",
+      "title": "National Science Bowl - Wikipedia"
+    },
+    {
+      "id": "s14",
+      "url": "https://www.soinc.org/events/2027-division-c-events",
+      "title": "2027 Division C Events - Science Olympiad"
+    },
+    {
+      "id": "s15",
+      "url": "https://en.wikipedia.org/wiki/Character_class_(Dungeons_%26_Dragons)",
+      "title": "Character class (Dungeons & Dragons) - Wikipedia"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/List_of_specialized_agencies_of_the_United_Nations",
+      "title": "List of specialized agencies of the United Nations - Wikipedia"
+    },
+    {
+      "id": "s17",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship",
+      "title": "World Chess Championship - Wikipedia"
+    },
+    {
+      "id": "s18",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Park Tudor School - Wikipedia"
+    },
+    {
+      "id": "s19",
+      "url": "https://en.wikipedia.org/wiki/Midwxst",
+      "title": "Midwxst - Wikipedia"
+    }
+  ],
+  "questions": [
+    {
+      "key": "brain-game-champions-1988-2015",
+      "category": "Campus & Student Life",
+      "type": "school",
+      "text": "Name a school that won the Brain Game championship between 1988 and 2015.",
+      "answers": [
+        {
+          "answer": "Park Tudor",
+          "tier": "plankton",
+          "aliases": [
+            "PT",
+            "Park Tudor School"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "schooler",
+          "aliases": [
+            "NC",
+            "NCHS"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "schooler",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit Preparatory School"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Cathedral",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "rare",
+          "aliases": [
+            "Zionsville Community"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Perry Meridian",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Scecina Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "Scecina"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Shelbyville",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Complete for the Wikipedia champions table, 1988 to 2015: Park Tudor 8 titles (1994, 1997, 1999-2004), North Central 5 (2011-2015), Perry Meridian 4 (1991-1993, 1998), Scecina 2 (1988, 1989), Brebeuf Jesuit 2 (2005, 2006), and one each for Shelbyville 1990, Cathedral 1995, Southport 1996, Pike 2007, Center Grove 2008, Zionsville 2009, Cardinal Ritter 2010. Champions before 1988 and after 2015 are not in the source. Skeptic check 2026-12-10: all 28 rows re-read. Overlaps pt-pt2-history-deep-brain-game-finalists (winners and runners-up together); kept because the rule here is winners only. The runners-up question, the title-years question and the catapult-names question that were in this pack were removed as duplicates of questions in pt2-history-deep.json."
+    },
+    {
+      "key": "pt-non-ihsaa-competition-honors",
+      "category": "History & Legacy",
+      "type": "event",
+      "text": "Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament.",
+      "answers": [
+        {
+          "answer": "Brain Game",
+          "tier": "plankton",
+          "aliases": [
+            "WTHR Brain Game"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "NAQT Small School National Championship",
+          "tier": "schooler",
+          "aliases": [
+            "NAQT",
+            "SSNCT",
+            "Small School National Championship Tournament",
+            "NAQT Small School Nationals",
+            "Small School Nationals",
+            "Quiz Bowl Nationals"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Science Olympiad State Tournament",
+          "tier": "rare",
+          "aliases": [
+            "Science Olympiad",
+            "Science Olympiad State",
+            "Science Olympiad State Tournament"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "International Mathematical Olympiad",
+          "tier": "rare",
+          "aliases": [
+            "IMO",
+            "International Math Olympiad",
+            "Math Olympiad"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Siemens Competition",
+          "tier": "deepcut",
+          "aliases": [
+            "Siemens",
+            "Siemens Competition in Math, Science and Technology"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "NCTE REALM",
+          "tier": "deepcut",
+          "aliases": [
+            "REALM",
+            "Recognizing Excellence in Art and Literary Magazines",
+            "REALM Awards"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Midwest Prep Hockey League",
+          "tier": "deepcut",
+          "aliases": [
+            "MPHL"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "National Catapult Contest",
+          "tier": "krillion",
+          "aliases": [
+            "Catapult Contest"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Only results found on pages retrieved on 2026-12-10, so the set is open, not complete. Brain Game: 8 championships between 1994 and 2004. NAQT: Park Tudor A, 2026 small school national champions, Open Division (IASP); Wikipedia lists Park Tudor in the small school column of the 2026 HSNCT row, so the two sources disagree on which NAQT tournament carried the title. Science Olympiad: Indiana state tournament in 2012, 2013 and 2014 (Division C, 17th, 29th and 19th) and in 2018 and 2022 (Division B, 27th and 15th). International Mathematical Olympiad: alumna Melanie Wood, silver medals in 1998 and 1999 while a Park Tudor student. Siemens Competition: a Park Tudor student was on the 2010 team winner. NCTE REALM: The Artisan was ranked First Class, the top Indiana rank, in 2025. Midwest Prep Hockey League: champions in 2000-01 and 2001-02. National Catapult Contest: a Park-Tudor entry won the first national contest in 1972. Skeptic check 2026-12-10: all eight re-read against their sources (REALM PDF prints The Artisan alone under REALM First Class; Duosmium shows the five state placements; Siemens page lists a Park Tudor student in the 2010 national team winner)."
+    },
+    {
+      "key": "midwest-prep-hockey-league-schools",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a school that has been a member or champion of the Midwest Prep Hockey League, which Park Tudor joined as one of its six original members in 2000.",
+      "answers": [
+        {
+          "answer": "Park Tudor",
+          "tier": "plankton",
+          "aliases": [
+            "PT",
+            "Park Tudor School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Culver Academies",
+          "tier": "schooler",
+          "aliases": [
+            "Culver",
+            "Culver Military Academy"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lake Forest Academy",
+          "tier": "rare",
+          "aliases": [
+            "Lake Forest"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Shady Side Academy",
+          "tier": "rare",
+          "aliases": [
+            "Shady Side"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gilmour Academy",
+          "tier": "rare",
+          "aliases": [
+            "Gilmour"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ridley College",
+          "tier": "deepcut",
+          "aliases": [
+            "Ridley"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "St. Andrew's College",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "St. Francis High School",
+          "tier": "deepcut",
+          "aliases": [
+            "St. Francis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Orchard Lake St. Mary's",
+          "tier": "deepcut",
+          "aliases": [
+            "Orchard Lake"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Stanstead College",
+          "tier": "deepcut",
+          "aliases": [
+            "Stanstead"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bishop's College School",
+          "tier": "deepcut",
+          "aliases": [
+            "Bishop's College"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Edge School",
+          "tier": "deepcut",
+          "aliases": [
+            "Edge"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "National Sports Academy",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Rice Memorial High School",
+          "tier": "deepcut",
+          "aliases": [
+            "Rice Memorial"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Rothesay Netherwood School",
+          "tier": "deepcut",
+          "aliases": [
+            "RNS",
+            "RNS Prep",
+            "Rothesay Netherwood"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "King's-Edgehill School",
+          "tier": "krillion",
+          "aliases": [
+            "King's-Edgehill"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Schools named on the Wikipedia page as of 2026-12-10. Original six in 2000: Culver Academies, Gilmour Academy, Lake Forest Academy, Park Tudor, Shady Side Academy, St. Francis High School. Park Tudor won the first two league titles, 2000-01 and 2001-02, and is no longer in the league. Champions since then that were never listed as founders: Orchard Lake St. Mary's, National Sports Academy, St. Andrew's College, Edge School, Stanstead College, Ridley College, Bishop's College School. Current table adds King's-Edgehill, Rice Memorial and Rothesay Netherwood; the 2024-25 champion is printed as RNS Prep, taken here to be Rothesay Netherwood. Loyola Academy is named on the page without a stated role and is left out. Skeptic check 2026-12-10: the page names four founders from Gilmour, Lake Forest, Shady Side and St. Francis, so the prompt says Park Tudor was an original member instead of a founder. The page text says ten teams but its table lists nine."
+    },
+    {
+      "key": "science-olympiad-division-c-events-2027",
+      "category": "Academics",
+      "type": "generic",
+      "text": "Name a high school (Division C) Science Olympiad event for the 2027 season.",
+      "answers": [
+        {
+          "answer": "Astronomy",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Anatomy and Physiology",
+          "tier": "plankton",
+          "aliases": [
+            "Anatomy",
+            "A&P"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Forensics",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Chemistry Lab",
+          "tier": "schooler",
+          "aliases": [
+            "Chem Lab"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Botany",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Rocks and Minerals",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Thermodynamics",
+          "tier": "rare",
+          "aliases": [
+            "Thermo"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Circuit Lab",
+          "tier": "rare",
+          "aliases": [
+            "Circuits"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Electric Vehicle",
+          "tier": "rare",
+          "aliases": [
+            "EV"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Disease Detectives",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Water Quality",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Experimental Design",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Hovercraft",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Codebusters",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Engineering CAD",
+          "tier": "rare",
+          "aliases": [
+            "CAD"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Remote Sensing",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Dynamic Planet",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Designer Genes",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Protein Modeling",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Wright Stuff",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Mission Possible",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Ping Pong Parachute",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Boomilever",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        }
+      ],
+      "notes": "Complete: the 23 events on the official 2027 Division C list at soinc.org, read 2026-12-10. Events rotate every season, so this needs a refresh for 2028. Park Tudor tie-in: the school placed at the Indiana Science Olympiad State Tournament in Division C in 2012, 2013 and 2014 and in Division B in 2018 and 2022 (Duosmium results)."
+    },
+    {
+      "key": "indiana-state-speech-debate-events",
+      "category": "Campus & Student Life",
+      "type": "event",
+      "text": "Name an event contested at the Indiana state speech or debate tournament.",
+      "answers": [
+        {
+          "answer": "Lincoln-Douglas Debate",
+          "tier": "plankton",
+          "aliases": [
+            "LD",
+            "Lincoln Douglas",
+            "LD Debate"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Policy Debate",
+          "tier": "plankton",
+          "aliases": [
+            "Policy",
+            "CX"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Public Forum Debate",
+          "tier": "schooler",
+          "aliases": [
+            "PF",
+            "Public Forum"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Congress",
+          "tier": "schooler",
+          "aliases": [
+            "Congressional Debate"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Impromptu",
+          "tier": "schooler",
+          "aliases": [
+            "Impromptu Speaking"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Original Oratory",
+          "tier": "rare",
+          "aliases": [
+            "OO",
+            "Oratory"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Dramatic Interpretation",
+          "tier": "rare",
+          "aliases": [
+            "DI",
+            "Dramatic Interp",
+            "Drama"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Humorous Interpretation",
+          "tier": "rare",
+          "aliases": [
+            "HI",
+            "Humorous Interp",
+            "Humor"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Duo Interpretation",
+          "tier": "rare",
+          "aliases": [
+            "Duo"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Poetry",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Prose",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "World Schools Debate",
+          "tier": "rare",
+          "aliases": [
+            "WSD",
+            "World Schools"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "United States Extemporaneous",
+          "tier": "rare",
+          "aliases": [
+            "USX",
+            "US Extemp",
+            "United States Extemp",
+            "United States Extemporaneous Speaking"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "International Extemporaneous",
+          "tier": "rare",
+          "aliases": [
+            "IX",
+            "International Extemp",
+            "International Extemporaneous Speaking"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Informative",
+          "tier": "deepcut",
+          "aliases": [
+            "Informative Speaking"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Programmed Oral Interpretation",
+          "tier": "deepcut",
+          "aliases": [
+            "POI",
+            "Program Oral Interpretation"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Broadcasting",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Discussion",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Original Performance",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Complete for the events marked as running to the present on the state association's Event History page on 2026-12-10: 14 speech events and 5 debate events. Retired events are left out (Boys and Girls Extemp to 1985; Declamation, Memorized Duo and Scripted Duo to 2016). Abbreviations come from the NSDA event list. Park Tudor tie-in: the bank lists a Speech Team and a Debate Team in pt-22."
+    },
+    {
+      "key": "national-science-bowl-categories",
+      "category": "Academics",
+      "type": "generic",
+      "text": "Name a subject category that is or once was used in the National Science Bowl.",
+      "answers": [
+        {
+          "answer": "Biology",
+          "tier": "plankton",
+          "aliases": [
+            "Bio"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "plankton",
+          "aliases": [
+            "Chem"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Physics",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Mathematics",
+          "tier": "schooler",
+          "aliases": [
+            "Math",
+            "Maths"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Earth and Space Science",
+          "tier": "schooler",
+          "aliases": [
+            "Earth and Space"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Energy",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Astronomy",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Earth Science",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Computer Science",
+          "tier": "deepcut",
+          "aliases": [
+            "CS",
+            "Comp Sci"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "General Science",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Current Events",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        }
+      ],
+      "notes": "Complete for the Wikipedia article on 2026-12-10. Current six: Biology, Chemistry, Earth and Space Science, Energy, Mathematics, Physics. Former: Astronomy and Earth Science (merged into Earth and Space Science in 2011), Computer Science (dropped late 2002), Current Events (2005 only), General Science (dropped). Park Tudor tie-in: Science Bowl is a club in pt-22."
+    },
+    {
+      "key": "dnd-fifth-edition-classes",
+      "category": "Campus & Student Life",
+      "type": "generic",
+      "text": "Name a character class in fifth-edition Dungeons & Dragons.",
+      "answers": [
+        {
+          "answer": "Wizard",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Fighter",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Rogue",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Barbarian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Paladin",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Bard",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Cleric",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Druid",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Ranger",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Sorcerer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Warlock",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Monk",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Artificer",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        }
+      ],
+      "notes": "Closed set of 13: the 12 classes of the 2014 Player's Handbook, all kept in the 2024 edition, plus the Artificer from Eberron: Rising from the Last War (2019). Subclasses and classes from earlier editions do not count. Park Tudor tie-in: Dungeons and Dragons is a club in pt-22."
+    },
+    {
+      "key": "un-specialized-agencies",
+      "category": "Campus & Student Life",
+      "type": "generic",
+      "text": "Name a specialized agency of the United Nations.",
+      "answers": [
+        {
+          "answer": "World Health Organization",
+          "tier": "plankton",
+          "aliases": [
+            "WHO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "UNESCO",
+          "tier": "schooler",
+          "aliases": [
+            "United Nations Educational, Scientific and Cultural Organization"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Monetary Fund",
+          "tier": "schooler",
+          "aliases": [
+            "IMF"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "World Bank Group",
+          "tier": "schooler",
+          "aliases": [
+            "World Bank",
+            "WBG"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Food and Agriculture Organization",
+          "tier": "rare",
+          "aliases": [
+            "FAO",
+            "Food and Agriculture Organization of the United Nations"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Labour Organization",
+          "tier": "rare",
+          "aliases": [
+            "ILO",
+            "International Labor Organization"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "UN Tourism",
+          "tier": "deepcut",
+          "aliases": [
+            "UNWTO",
+            "World Tourism Organization",
+            "United Nations World Tourism Organization"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "World Intellectual Property Organization",
+          "tier": "deepcut",
+          "aliases": [
+            "WIPO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Civil Aviation Organization",
+          "tier": "deepcut",
+          "aliases": [
+            "ICAO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "World Meteorological Organization",
+          "tier": "deepcut",
+          "aliases": [
+            "WMO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Maritime Organization",
+          "tier": "deepcut",
+          "aliases": [
+            "IMO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Telecommunication Union",
+          "tier": "deepcut",
+          "aliases": [
+            "ITU"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Universal Postal Union",
+          "tier": "deepcut",
+          "aliases": [
+            "UPU"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "United Nations Industrial Development Organization",
+          "tier": "deepcut",
+          "aliases": [
+            "UNIDO"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "International Fund for Agricultural Development",
+          "tier": "krillion",
+          "aliases": [
+            "IFAD"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        }
+      ],
+      "notes": "Closed set of 15 current specialized agencies per Wikipedia on 2026-12-10. UNICEF, UNHCR, the IAEA and the WTO are not specialized agencies and do not count; the former International Refugee Organization (1946 to 1952) is left out. Park Tudor tie-in: Model UN is a club in pt-22."
+    },
+    {
+      "key": "world-chess-champions",
+      "category": "Campus & Student Life",
+      "type": "person",
+      "text": "Name an undisputed or classical World Chess Champion.",
+      "answers": [
+        {
+          "answer": "Magnus Carlsen",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Bobby Fischer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Garry Kasparov",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Gukesh Dommaraju",
+          "tier": "rare",
+          "aliases": [
+            "Gukesh",
+            "Gukesh D",
+            "D Gukesh"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Ding Liren",
+          "tier": "rare",
+          "aliases": [
+            "Ding"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Viswanathan Anand",
+          "tier": "rare",
+          "aliases": [
+            "Vishy Anand",
+            "Vishy"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Anatoly Karpov",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Javokhir Sindarov",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Vladimir Kramnik",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Boris Spassky",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Mikhail Tal",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "José Raúl Capablanca",
+          "tier": "deepcut",
+          "aliases": [
+            "Jose Capablanca"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Alexander Alekhine",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Emanuel Lasker",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Mikhail Botvinnik",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Tigran Petrosian",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Wilhelm Steinitz",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Vasily Smyslov",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Max Euwe",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        }
+      ],
+      "notes": "Closed set of 19 from Steinitz (1886) to the holder on 2026-12-10, Javokhir Sindarov, who beat Gukesh in the 2026 match per Wikipedia. Kasparov and Kramnik count through the classical line of 1993 to 2006. Champions who held only the separate FIDE title in those years (Khalifman, Ponomariov, Kasimdzhanov, Topalov) do not count. Park Tudor tie-in: Chess Club is a club in pt-22."
+    }
+  ]
+}

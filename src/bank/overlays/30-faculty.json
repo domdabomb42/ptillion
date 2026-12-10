@@ -1,0 +1,306 @@
+{
+  "_comment": "Faculty domain. Only skeptic-verified entities from research/faculty-staff.json were added or aliased; see the agent report for what was left out.",
+  "pt-1": {
+    "type": "person",
+    "text": "Name a Park Tudor English teacher."
+  },
+  "pt-2": {
+    "type": "person",
+    "aliases": {
+      "Joseph Fumusa": [
+        "Joseph K. Fumusa"
+      ]
+    }
+  },
+  "pt-3": {
+    "type": "person"
+  },
+  "pt-4": {
+    "type": "person"
+  },
+  "pt-5": {
+    "type": "person"
+  },
+  "pt-28": {
+    "type": "person"
+  },
+  "pt-29": {
+    "type": "person"
+  },
+  "pt-30": {
+    "type": "person"
+  },
+  "pt-31": {
+    "type": "person",
+    "rename": {
+      "Camille T. Wiggins, Esq.": "Camille Wiggins"
+    },
+    "aliases": {
+      "Camille Wiggins": [
+        "Camille T. Wiggins"
+      ],
+      "Carrie Poehlein": [
+        "Carrie A. Poehlein"
+      ]
+    }
+  },
+  "pt-32": {
+    "type": "person"
+  },
+  "pt-33": {
+    "type": "person",
+    "aliases": {
+      "Joseph Fumusa": [
+        "Joseph K. Fumusa"
+      ]
+    }
+  },
+  "pt-34": {
+    "type": "person"
+  },
+  "pt-35": {
+    "type": "person"
+  },
+  "pt-36": {
+    "type": "person",
+    "add": [
+      {
+        "answer": "Mariel Greenlee",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-37": {
+    "type": "person",
+    "aliases": {
+      "Sarah Webster": [
+        "Sarah K. Webster"
+      ],
+      "Shari Sutton": [
+        "Shari M. Sutton"
+      ]
+    }
+  },
+  "pt-38": {
+    "type": "person",
+    "remove": [
+      "Tim Adams"
+    ]
+  },
+  "pt-39": {
+    "type": "person"
+  },
+  "pt-40": {
+    "type": "person"
+  },
+  "pt-41": {
+    "type": "person"
+  },
+  "pt-42": {
+    "type": "person",
+    "aliases": {
+      "Joseph Fumusa": [
+        "Joseph K. Fumusa"
+      ]
+    }
+  },
+  "pt-43": {
+    "type": "person"
+  },
+  "pt-44": {
+    "type": "person",
+    "aliases": {
+      "Nombulelo Mundawarara": [
+        "Nombi Mundawarara",
+        "Nombi"
+      ]
+    }
+  },
+  "pt-45": {
+    "type": "person",
+    "aliases": {
+      "Carrie Poehlein": [
+        "Carrie A. Poehlein"
+      ]
+    }
+  },
+  "pt-46": {
+    "type": "person"
+  },
+  "pt-47": {
+    "type": "person",
+    "aliases": {
+      "Shari Sutton": [
+        "Shari M. Sutton"
+      ]
+    }
+  },
+  "pt-48": {
+    "type": "person",
+    "rename": {
+      "Camille T. Wiggins, Esq.": "Camille Wiggins"
+    },
+    "aliases": {
+      "Camille Wiggins": [
+        "Camille T. Wiggins"
+      ],
+      "Sarah Webster": [
+        "Sarah K. Webster"
+      ]
+    }
+  },
+  "pt-49": {
+    "type": "person"
+  },
+  "pt-50": {
+    "type": "person",
+    "rename": {
+      "Camille T. Wiggins, Esq.": "Camille Wiggins"
+    },
+    "add": [
+      {
+        "answer": "José Valencia",
+        "tier": "schooler",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Camille Wiggins": [
+        "Camille T. Wiggins"
+      ],
+      "Carrie Poehlein": [
+        "Carrie A. Poehlein"
+      ]
+    }
+  },
+  "pt-51": {
+    "type": "person",
+    "aliases": {
+      "Sarah Webster": [
+        "Sarah K. Webster"
+      ],
+      "Joseph Fumusa": [
+        "Joseph K. Fumusa"
+      ]
+    }
+  },
+  "pt-52": {
+    "type": "person",
+    "aliases": {
+      "Shari Sutton": [
+        "Shari M. Sutton"
+      ]
+    }
+  },
+  "pt-53": {
+    "type": "person",
+    "add": [
+      {
+        "answer": "Mariel Greenlee",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-54": {
+    "type": "person"
+  },
+  "pt-55": {
+    "type": "person"
+  },
+  "pt-56": {
+    "type": "person"
+  },
+  "pt-57": {
+    "type": "person"
+  },
+  "pt-58": {
+    "type": "person",
+    "add": [
+      {
+        "answer": "Mariel Greenlee",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-59": {
+    "type": "person"
+  },
+  "pt-60": {
+    "type": "person",
+    "aliases": {
+      "Carrie Poehlein": [
+        "Carrie A. Poehlein"
+      ],
+      "Shari Sutton": [
+        "Shari M. Sutton"
+      ]
+    }
+  },
+  "pt-61": {
+    "type": "person",
+    "aliases": {
+      "Sarah Webster": [
+        "Sarah K. Webster"
+      ]
+    }
+  },
+  "pt-62": {
+    "type": "person",
+    "rename": {
+      "Camille T. Wiggins, Esq.": "Camille Wiggins"
+    },
+    "remove": [
+      "Tim Adams"
+    ],
+    "aliases": {
+      "Camille Wiggins": [
+        "Camille T. Wiggins"
+      ]
+    }
+  },
+  "pt-63": {
+    "type": "person"
+  },
+  "pt-64": {
+    "type": "person"
+  },
+  "pt-65": {
+    "type": "person"
+  },
+  "pt-66": {
+    "type": "firstName",
+    "add": [
+      {
+        "answer": "Andrea",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Jacqueline",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-77": {
+    "type": "person"
+  },
+  "pt-78": {
+    "type": "person",
+    "aliases": {
+      "Joseph Fumusa": [
+        "Joseph K. Fumusa"
+      ],
+      "Nombulelo Mundawarara": [
+        "Nombi Mundawarara",
+        "Nombi"
+      ]
+    }
+  },
+  "pt-79": {
+    "type": "person"
+  }
+}

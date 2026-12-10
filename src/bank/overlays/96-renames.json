@@ -1,0 +1,105 @@
+{
+ "_note": "Display-name corrections for faculty and staff: the spelling the school directory uses, without the middle initial. Hand-maintained. Applied after 95-rarity.json, which keys its tiers by the older spelling; the older spelling stays as an alias. This file never sets a tier: research/rarity/scripts/set-tiers.mjs reads it so that both spellings count as one person.",
+ "pt-31": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-48": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-50": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-62": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-park-tudor-deep-cuts-named-administrators-2026-27": {
+  "rename": {
+   "Sarah K. Webster": "Sarah Webster",
+   "Carrie A. Poehlein": "Carrie Poehlein",
+   "Joseph K. Fumusa": "Joseph Fumusa",
+   "Shari M. Sutton": "Shari Sutton"
+  },
+  "removeAliases": {
+   "Sarah Webster": [
+    "sarah webster"
+   ],
+   "Carrie Poehlein": [
+    "carrie poehlein"
+   ],
+   "Joseph Fumusa": [
+    "joseph fumusa"
+   ],
+   "Shari Sutton": [
+    "shari sutton"
+   ]
+  }
+ },
+ "pt-pt-faculty-director-in-job-title": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-pt3-faculty-first-name-double-letter": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-pt3-faculty-last-name-double-letter": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ },
+ "pt-pt3-faculty-school-administration-page": {
+  "rename": {
+   "Camille T. Wiggins": "Camille Wiggins"
+  },
+  "removeAliases": {
+   "Camille Wiggins": [
+    "Camille Wiggins"
+   ]
+  }
+ }
+}

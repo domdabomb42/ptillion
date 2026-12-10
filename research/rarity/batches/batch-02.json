@@ -1,0 +1,1065 @@
+[
+ {
+  "id": "pt-15",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in girls volleyball.",
+  "answers": [
+   {
+    "answer": "Anderson Preparatory Academy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Bethesda Christian",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Covenant Christian",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Decatur Central",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Heritage Christian",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Herron",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Arsenal Tech",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Bishop Chatard",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Cardinal Ritter",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Shortridge",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "International School of Indiana",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Scecina",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Phalen Leadership Academy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Providence Cristo Rey",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Riverside",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sheridan",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Speedway",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Traders Point Christian",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "University",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Victory College Prep",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Warren Central",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Purdue Polytechnic",
+    "workbookTier": null
+   },
+   {
+    "answer": "Monrovia",
+    "workbookTier": null
+   },
+   {
+    "answer": "Southport",
+    "workbookTier": null
+   },
+   {
+    "answer": "Union County",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clinton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana School for the Deaf",
+    "workbookTier": null
+   },
+   {
+    "answer": "Horizon Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Liberty Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Central Christian Academy",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-16",
+  "category": "Academics",
+  "text": "Name a Park Tudor English class.",
+  "answers": [
+   {
+    "answer": "AP English Language and Composition",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "AP English Literature and Composition",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Creative Writing: Poetry",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Creative Writing: Short Stories",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "English I",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "English I Plus",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "English II",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "English II Plus",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "English III",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "English IV",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Marketing Communications",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-17",
+  "category": "Academics",
+  "text": "Name a Park Tudor fine arts class.",
+  "answers": [
+   {
+    "answer": "Acting: Text in Performance",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Advanced Graphic Design",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Advanced Photography",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Advanced Studio Art",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "AP Art History",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "AP Music Theory",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Band",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Ceramics",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Contemporary Theatre Practice",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Drawing I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Drawing II",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Graphic Design",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Music Theory",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "New Edition",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Orchestra",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Painting I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Painting II",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Park Tudor Singers",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Photography I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Repertory Theatre",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Speech",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Technical Theatre I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Technical Theatre II",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Technical Theatre III",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Technical Theatre IV",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Yearbook Writing & Design",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Drawing & Painting",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madrigal Singers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Applied Music: Musical Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Comics and Graphic Novels",
+    "workbookTier": null
+   },
+   {
+    "answer": "Digital Art Illustration",
+    "workbookTier": null
+   },
+   {
+    "answer": "Digital Content Creation",
+    "workbookTier": null
+   },
+   {
+    "answer": "Studio 72",
+    "workbookTier": null
+   },
+   {
+    "answer": "Photography II",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-18",
+  "category": "Academics",
+  "text": "Name a Park Tudor math class.",
+  "answers": [
+   {
+    "answer": "Advanced Algebra II with Trigonometry",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Algebra I",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Algebra II",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Algebra II with Trigonometry",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Calculus BC",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Calculus I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Calculus II",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Statistics",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Elements of Calculus",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Functions, Statistics and Trigonometry",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Geometry",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Mathematics Seminar",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Pre-Calculus",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Pre-Calculus/Differential Calculus",
+    "workbookTier": "rare"
+   }
+  ]
+ },
+ {
+  "id": "pt-19",
+  "category": "Academics",
+  "text": "Name a Park Tudor science class.",
+  "answers": [
+   {
+    "answer": "Advanced Interdisciplinary Studies I",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Advanced Interdisciplinary Studies II",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Human Anatomy & Physiology",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "AP Biology",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Chemistry",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Physics",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Biology",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Chemistry",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Environmental Science",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Introduction to Biochemistry and Organic Chemistry",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Microbiology",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Physics",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Psychology",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "AP Computer Science Principles",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Computer Science A",
+    "workbookTier": null
+   },
+   {
+    "answer": "Advanced Chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Data Structures",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bioinformatics and Data Science",
+    "workbookTier": null
+   },
+   {
+    "answer": "Computer Science Seminar",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-20",
+  "category": "Academics",
+  "text": "Name a Park Tudor social studies class.",
+  "answers": [
+   {
+    "answer": "AP U.S. History",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "AP World History",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Gender and Race Studies",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "International Relations",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Introduction to Business Administration",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Macroeconomics",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Microeconomics",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Social History and Ethics Seminar",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Sociology",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "U.S. Government and Political History",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "U.S. History",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "World Civilizations I",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "World Civilizations II",
+    "workbookTier": "plankton"
+   }
+  ]
+ },
+ {
+  "id": "pt-21",
+  "category": "Academics",
+  "text": "Name a Park Tudor world languages class.",
+  "answers": [
+   {
+    "answer": "Chinese I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chinese II",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chinese III",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chinese IV",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "French I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "French II",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "French III",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "French IV",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "French V AP",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "French VI Seminar",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Latin I",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Latin II",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Latin III",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Latin IV AP",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Spanish I",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Spanish II",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Spanish III",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Spanish IV",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Spanish V AP",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Spanish VI: Seminar",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-22",
+  "category": "Campus & Student Life",
+  "text": "Name a Park Tudor club or organization.",
+  "answers": [
+   {
+    "answer": "Amnesty International",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Art Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Asian Student Union",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Aviation Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Baking Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Banana Splits",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Bio Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Black Student Union",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Bring Change to Mind",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Chemistry Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Chess Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Christian Student Union",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Computer Science Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Contemporary Legal Issues and Politics Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Dance Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Debate Team",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "DECA",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Dungeons and Dragons",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Environmental Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Flag Football",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "French Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Genders & Sexualities Alliance",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Girl 2 Girl",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Handwritten Hearts",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "HOSA",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Indian and Pakistani Student Union",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jewish Student Union",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Key Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Legacy Initiative Project",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Math Club",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Medical Association",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Mock Trial",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Model UN",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Muslim Student Union",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Nutrition Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Panther Post",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Panther Robotics",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Peer Tutoring",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Pickleball",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "PT Drumline",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "PT Radio",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "PT REV Racing Team",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "PT Thespian Society",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "PT Ultimate Frisbee",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Public Health",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Quiz Bowl",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Science and Research Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Science Bowl",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Spanish Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Speech Team",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Student Council",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Students for Riley",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Studio 72",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Sweet Treats",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ted Talk",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "The Artisan",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Winter Sports Enthusiasts",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Women In Business",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Women's Empowerment Association",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Young Democrats",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Young Investors",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Young Republicans",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Youth for Neuro",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Youth Medical Club",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Zine",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Park Tudor Singers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madrigal Singers",
+    "workbookTier": null
+   },
+   {
+    "answer": "New Edition",
+    "workbookTier": null
+   },
+   {
+    "answer": "Panther Pals",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Parents Association",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Booster Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Science Olympiad",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cum Laude Society",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Tribune",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Badminton Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "EC Compass",
+    "workbookTier": null
+   },
+   {
+    "answer": "Finance Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Girls for Engineering",
+    "workbookTier": null
+   },
+   {
+    "answer": "Latino Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Book Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor CPR and Emergency Response Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Student Journalism",
+    "workbookTier": null
+   },
+   {
+    "answer": "Part-Time Writers",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT American Red Cross Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Cubing",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Random Acts of Kindness Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Caroline Symmes Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Claw Crew",
+    "workbookTier": null
+   },
+   {
+    "answer": "Unicef",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women in Leadership",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Entrepreneurs",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-23",
+  "category": "Athletics",
+  "text": "Name a Park Tudor sport.",
+  "answers": [
+   {
+    "answer": "Baseball",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Basketball",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Boys Volleyball",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Cheerleading",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Crew",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Cross Country",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Football",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Girls Volleyball",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Golf",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lacrosse",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Soccer",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Softball",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Swimming & Diving",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Tennis",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Track & Field",
+    "workbookTier": "plankton"
+   }
+  ]
+ }
+]

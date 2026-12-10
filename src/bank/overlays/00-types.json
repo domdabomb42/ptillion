@@ -1,0 +1,240 @@
+{
+  "_about": "Answer type of each question in the live bank. Seeded from section1_classification of research/bank-audit.json (person-full-name and person-with-letter-constraint -> person, first-name-only -> firstName, building -> place, donor-or-couple -> donor, calendar-event -> event, restaurant -> business).",
+  "pt-1": {
+    "type": "person"
+  },
+  "pt-2": {
+    "type": "person"
+  },
+  "pt-3": {
+    "type": "person"
+  },
+  "pt-4": {
+    "type": "person"
+  },
+  "pt-5": {
+    "type": "person"
+  },
+  "pt-6": {
+    "type": "school"
+  },
+  "pt-7": {
+    "type": "school"
+  },
+  "pt-8": {
+    "type": "school"
+  },
+  "pt-9": {
+    "type": "school"
+  },
+  "pt-10": {
+    "type": "school"
+  },
+  "pt-11": {
+    "type": "school"
+  },
+  "pt-12": {
+    "type": "school"
+  },
+  "pt-13": {
+    "type": "school"
+  },
+  "pt-14": {
+    "type": "school"
+  },
+  "pt-15": {
+    "type": "school"
+  },
+  "pt-16": {
+    "type": "course"
+  },
+  "pt-17": {
+    "type": "course"
+  },
+  "pt-18": {
+    "type": "course"
+  },
+  "pt-19": {
+    "type": "course"
+  },
+  "pt-20": {
+    "type": "course"
+  },
+  "pt-21": {
+    "type": "course"
+  },
+  "pt-22": {
+    "type": "club"
+  },
+  "pt-23": {
+    "type": "sport"
+  },
+  "pt-24": {
+    "type": "person"
+  },
+  "pt-25": {
+    "type": "place"
+  },
+  "pt-26": {
+    "type": "donor"
+  },
+  "pt-27": {
+    "type": "event"
+  },
+  "pt-28": {
+    "type": "person"
+  },
+  "pt-29": {
+    "type": "person"
+  },
+  "pt-30": {
+    "type": "person"
+  },
+  "pt-31": {
+    "type": "person"
+  },
+  "pt-32": {
+    "type": "person"
+  },
+  "pt-33": {
+    "type": "person"
+  },
+  "pt-34": {
+    "type": "person"
+  },
+  "pt-35": {
+    "type": "person"
+  },
+  "pt-36": {
+    "type": "person"
+  },
+  "pt-37": {
+    "type": "person"
+  },
+  "pt-38": {
+    "type": "person"
+  },
+  "pt-39": {
+    "type": "person"
+  },
+  "pt-40": {
+    "type": "person"
+  },
+  "pt-41": {
+    "type": "person"
+  },
+  "pt-42": {
+    "type": "person"
+  },
+  "pt-43": {
+    "type": "person"
+  },
+  "pt-44": {
+    "type": "person"
+  },
+  "pt-45": {
+    "type": "person"
+  },
+  "pt-46": {
+    "type": "person"
+  },
+  "pt-47": {
+    "type": "person"
+  },
+  "pt-48": {
+    "type": "person"
+  },
+  "pt-49": {
+    "type": "person"
+  },
+  "pt-50": {
+    "type": "person"
+  },
+  "pt-51": {
+    "type": "person"
+  },
+  "pt-52": {
+    "type": "person"
+  },
+  "pt-53": {
+    "type": "person"
+  },
+  "pt-54": {
+    "type": "person"
+  },
+  "pt-55": {
+    "type": "person"
+  },
+  "pt-56": {
+    "type": "person"
+  },
+  "pt-57": {
+    "type": "person"
+  },
+  "pt-58": {
+    "type": "person"
+  },
+  "pt-59": {
+    "type": "person"
+  },
+  "pt-60": {
+    "type": "person"
+  },
+  "pt-61": {
+    "type": "person"
+  },
+  "pt-62": {
+    "type": "person"
+  },
+  "pt-63": {
+    "type": "person"
+  },
+  "pt-64": {
+    "type": "person"
+  },
+  "pt-65": {
+    "type": "person"
+  },
+  "pt-66": {
+    "type": "firstName"
+  },
+  "pt-67": {
+    "type": "school"
+  },
+  "pt-68": {
+    "type": "school"
+  },
+  "pt-69": {
+    "type": "school"
+  },
+  "pt-70": {
+    "type": "school"
+  },
+  "pt-71": {
+    "type": "school"
+  },
+  "pt-72": {
+    "type": "school"
+  },
+  "pt-73": {
+    "type": "school"
+  },
+  "pt-74": {
+    "type": "business"
+  },
+  "pt-75": {
+    "type": "city"
+  },
+  "pt-76": {
+    "type": "street"
+  },
+  "pt-77": {
+    "type": "person"
+  },
+  "pt-78": {
+    "type": "person"
+  },
+  "pt-79": {
+    "type": "person"
+  }
+}

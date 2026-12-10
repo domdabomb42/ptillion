@@ -1,0 +1,1290 @@
+{
+  "pack": "pt-academics",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf",
+      "title": "Park Tudor School 2026-2027 College Profile (PDF, dated 07-15-26)"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.parktudor.org/academics/upper-school/english",
+      "title": "English - Park Tudor School (Upper School department page)"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.parktudor.org/academics/upper-school/math",
+      "title": "Mathematics - Park Tudor School"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.parktudor.org/academics/upper-school/science",
+      "title": "Science - Park Tudor School"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.parktudor.org/academics/upper-school/social-studies",
+      "title": "Social Studies - Park Tudor School"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.parktudor.org/academics/upper-school/world-languages",
+      "title": "World Languages - Park Tudor School"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.parktudor.org/academics/upper-school/fine-arts",
+      "title": "Fine Arts - Park Tudor School"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.parktudor.org/academics/upper-school/physical-education-health",
+      "title": "Health and Wellness - Park Tudor School"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.parktudor.org/fs/pages/102",
+      "title": "Course List (parktudor.org)"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.parktudor.org/uploaded/documents/AP-Plus-Classes-Overview.pdf",
+      "title": "\"Plus,\" AP Classes and Special Opportunities at Park Tudor: An Overview (PDF)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "ap-classes",
+      "category": "Academics",
+      "text": "Name an AP class offered at Park Tudor.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "AP U.S. History",
+          "tier": "plankton",
+          "aliases": [
+            "APUSH",
+            "AP United States History",
+            "AP American History"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "AP Biology",
+          "tier": "plankton",
+          "aliases": [
+            "AP Bio"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "AP English Language and Composition",
+          "tier": "plankton",
+          "aliases": [
+            "AP Lang",
+            "AP Language",
+            "AP English Language",
+            "AP English Lang",
+            "AP Lang and Comp",
+            "AP Language and Composition",
+            "AP English III",
+            "English III AP"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "AP Chemistry",
+          "tier": "plankton",
+          "aliases": [
+            "AP Chem"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "AP English Literature and Composition",
+          "tier": "plankton",
+          "aliases": [
+            "AP Lit",
+            "AP Literature",
+            "AP English Literature",
+            "AP English Lit",
+            "AP Lit and Comp",
+            "AP Literature and Composition",
+            "AP English IV",
+            "English IV AP"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "AP Calculus BC",
+          "tier": "schooler",
+          "aliases": [
+            "Calc BC",
+            "BC Calc",
+            "BC Calculus"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "AP Statistics",
+          "tier": "schooler",
+          "aliases": [
+            "AP Stats"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "AP Calculus I",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "AP Physics",
+          "tier": "schooler",
+          "aliases": [
+            "AP Physics C",
+            "Physics C"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "AP World History",
+          "tier": "schooler",
+          "aliases": [
+            "AP World",
+            "APWH",
+            "WHAP",
+            "AP World History: Modern"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "AP Computer Science A",
+          "tier": "schooler",
+          "aliases": [
+            "AP CSA",
+            "CSA",
+            "AP CS A",
+            "AP Comp Sci A",
+            "Comp Sci A"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "AP Computer Science Principles",
+          "tier": "schooler",
+          "aliases": [
+            "AP CSP",
+            "CSP",
+            "AP CS Principles",
+            "CS Principles",
+            "AP Comp Sci Principles",
+            "Comp Sci Principles",
+            "Computer Science Principles"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Spanish V AP",
+          "tier": "rare",
+          "aliases": [
+            "AP Spanish",
+            "AP Spanish Language",
+            "AP Spanish Language and Culture",
+            "Spanish V"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "AP Calculus II",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "AP Art History",
+          "tier": "rare",
+          "aliases": [
+            "APAH",
+            "AP Art Hist"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "French V AP",
+          "tier": "rare",
+          "aliases": [
+            "AP French",
+            "AP French Language",
+            "AP French Language and Culture",
+            "French V"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "AP Music Theory",
+          "tier": "deepcut",
+          "aliases": [
+            "AP Theory",
+            "APMT"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Latin IV AP",
+          "tier": "krillion",
+          "aliases": [
+            "AP Latin",
+            "Latin IV"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Membership: the 18 AP courses in the Upper School curriculum block of the 2026-27 College Profile (s1), which states that 18 AP courses are offered. AP exams that students sat by independent study (AP Psychology, AP Environmental Science, AP U.S. Government, AP European History, AP Macroeconomics, AP Microeconomics, AP Physics 1, AP Chinese, AP German) are not courses and are not answers. No course is titled AP Calculus AB, so no AB alias is given."
+    },
+    {
+      "key": "one-semester-classes",
+      "category": "Academics",
+      "text": "Name a one-semester class at Park Tudor.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Health",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Speech",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ceramics",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Microeconomics",
+          "tier": "schooler",
+          "aliases": [
+            "Microecon",
+            "Economics: Micro",
+            "Econ Micro"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Macroeconomics",
+          "tier": "schooler",
+          "aliases": [
+            "Macroecon",
+            "Economics: Macro",
+            "Econ Macro"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "U.S. Government and Political History",
+          "tier": "schooler",
+          "aliases": [
+            "Gov",
+            "Government",
+            "US Government",
+            "United States Government",
+            "American Government",
+            "Government and Political History",
+            "U.S. Govt. & Political History",
+            "United States Government and Political History"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Photography I",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Yoga and Mindfulness",
+          "tier": "schooler",
+          "aliases": [
+            "Yoga",
+            "Mindfulness"
+          ],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Conditioning and Fitness",
+          "tier": "schooler",
+          "aliases": [
+            "Fitness and Conditioning"
+          ],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Advanced Strength and Performance",
+          "tier": "schooler",
+          "aliases": [
+            "Advanced Strength",
+            "Strength and Performance",
+            "Adv Strength and Performance"
+          ],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Drawing & Painting",
+          "tier": "schooler",
+          "aliases": [
+            "Drawing/Painting",
+            "Painting and Drawing",
+            "Drawing",
+            "Painting"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Creative Writing: Poetry",
+          "tier": "rare",
+          "aliases": [
+            "Poetry",
+            "Poetry Writing"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Creative Writing: Short Stories",
+          "tier": "rare",
+          "aliases": [
+            "Creative Writing: Short Story",
+            "Short Story",
+            "Short Stories",
+            "Short Story Writing"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "International Relations",
+          "tier": "rare",
+          "aliases": [
+            "Intl Relations"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Sociology",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gender and Race Studies",
+          "tier": "rare",
+          "aliases": [
+            "Gender and Race",
+            "Race and Gender Studies",
+            "Race and Gender",
+            "Gender Studies"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Music Theory",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "AP Music Theory",
+          "tier": "rare",
+          "aliases": [
+            "AP Theory",
+            "APMT"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Acting: Text in Performance",
+          "tier": "rare",
+          "aliases": [
+            "Acting",
+            "Text in Performance"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Advanced Studio Art",
+          "tier": "rare",
+          "aliases": [
+            "Adv Studio Art",
+            "Advanced Studio"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Photography II",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Advanced Photography",
+          "tier": "rare",
+          "aliases": [
+            "Adv Photography",
+            "Adv Photo"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Comics and Graphic Novels",
+          "tier": "rare",
+          "aliases": [
+            "Comics",
+            "Graphic Novels"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Digital Art Illustration",
+          "tier": "rare",
+          "aliases": [
+            "Digital Art",
+            "Digital Illustration",
+            "Digital Art & Illustration"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Digital Content Creation",
+          "tier": "rare",
+          "aliases": [
+            "Content Creation",
+            "Digital Content"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Marketing Communications",
+          "tier": "deepcut",
+          "aliases": [
+            "Marketing Comm",
+            "Marketing Comms",
+            "MarComm"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Contemporary Theatre Practice",
+          "tier": "deepcut",
+          "aliases": [
+            "Contemporary Theatre"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Social History and Ethics Seminar",
+          "tier": "krillion",
+          "aliases": [
+            "Social History and Ethics",
+            "Ethics Seminar",
+            "Social History",
+            "Social History Seminar"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Membership: every course marked with the semester asterisk in the Upper School curriculum block of the 2026-27 College Profile (s1), 28 courses. Microbiology is not asterisked there and is not an answer, so the short form \"Micro\" belongs to Microeconomics alone here."
+    },
+    {
+      "key": "single-word-classes",
+      "category": "Academics",
+      "text": "Name a Park Tudor class whose title is a single word.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Biology",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Physics",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Geometry",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Health",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Speech",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Band",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Orchestra",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Psychology",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Ceramics",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Macroeconomics",
+          "tier": "rare",
+          "aliases": [
+            "Macroecon",
+            "Economics: Macro",
+            "Econ Macro"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Microeconomics",
+          "tier": "rare",
+          "aliases": [
+            "Microecon",
+            "Economics: Micro",
+            "Econ Micro"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Sociology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Microbiology",
+          "tier": "krillion",
+          "aliases": [
+            "Microbio"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4",
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Membership: Upper School courses in the 2026-27 College Profile curriculum block (s1) whose full title is one word. AP, numbered and multi-word titles do not count."
+    },
+    {
+      "key": "advanced-or-seminar-classes",
+      "category": "Academics",
+      "text": "Name a Park Tudor class with \"Advanced\" or \"Seminar\" in its title.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Advanced Algebra II with Trigonometry",
+          "tier": "plankton",
+          "aliases": [
+            "Advanced Algebra II",
+            "Adv Algebra II",
+            "Adv Alg II",
+            "Adv Algebra II with Trig"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Advanced Strength and Performance",
+          "tier": "schooler",
+          "aliases": [
+            "Advanced Strength",
+            "Strength and Performance",
+            "Adv Strength and Performance"
+          ],
+          "sourceIds": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Advanced Chemistry",
+          "tier": "schooler",
+          "aliases": [
+            "Adv Chem",
+            "Adv Chemistry"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Advanced Interdisciplinary Studies I",
+          "tier": "schooler",
+          "aliases": [
+            "AIS I",
+            "Advanced Interdisciplinary Science I"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Spanish VI: Seminar",
+          "tier": "schooler",
+          "aliases": [
+            "Spanish Seminar",
+            "Spanish VI"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Advanced Interdisciplinary Studies II",
+          "tier": "rare",
+          "aliases": [
+            "AIS II",
+            "Advanced Interdisciplinary Science II"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Advanced Photography",
+          "tier": "rare",
+          "aliases": [
+            "Adv Photography",
+            "Adv Photo"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Advanced Studio Art",
+          "tier": "rare",
+          "aliases": [
+            "Adv Studio Art",
+            "Advanced Studio"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "French VI Seminar",
+          "tier": "rare",
+          "aliases": [
+            "French Seminar",
+            "French VI"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6",
+            "s11"
+          ]
+        },
+        {
+          "answer": "Mathematics Seminar",
+          "tier": "rare",
+          "aliases": [
+            "Math Seminar",
+            "Advanced Mathematics Seminar"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Social History and Ethics Seminar",
+          "tier": "deepcut",
+          "aliases": [
+            "Social History and Ethics",
+            "Ethics Seminar",
+            "Social History",
+            "Social History Seminar"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Computer Science Seminar",
+          "tier": "krillion",
+          "aliases": [
+            "CS Seminar",
+            "Comp Sci Seminar"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Membership: Upper School courses verified against the 2026-27 College Profile (s1) whose catalogue title contains the word Advanced or Seminar. \"Advanced Placement\" does not count, so AP courses are out. Advanced Graphic Design (department web page only, not in the profile) was left out as unverified."
+    },
+    {
+      "key": "visual-arts-classes",
+      "category": "Academics",
+      "text": "Name a Park Tudor visual arts class.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Ceramics",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Photography I",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Drawing & Painting",
+          "tier": "schooler",
+          "aliases": [
+            "Drawing/Painting",
+            "Painting and Drawing",
+            "Drawing",
+            "Painting"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Yearbook Writing & Design",
+          "tier": "schooler",
+          "aliases": [
+            "Yearbook",
+            "Yearbook Design"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "AP Art History",
+          "tier": "schooler",
+          "aliases": [
+            "APAH",
+            "AP Art Hist"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Advanced Photography",
+          "tier": "rare",
+          "aliases": [
+            "Adv Photography",
+            "Adv Photo"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Photography II",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Advanced Studio Art",
+          "tier": "rare",
+          "aliases": [
+            "Adv Studio Art",
+            "Advanced Studio"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Digital Art Illustration",
+          "tier": "rare",
+          "aliases": [
+            "Digital Art",
+            "Digital Illustration",
+            "Digital Art & Illustration"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Studio 72",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Digital Content Creation",
+          "tier": "deepcut",
+          "aliases": [
+            "Content Creation",
+            "Digital Content"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Comics and Graphic Novels",
+          "tier": "krillion",
+          "aliases": [
+            "Comics",
+            "Graphic Novels"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Membership: the VISUAL ARTS courses in the 2025-26 curriculum block of the 2026-27 College Profile (s1). Six older titles that appear only on the department web page (Drawing I, Drawing II, Painting I, Painting II, Graphic Design, Advanced Graphic Design) were left out as unverified, so bare \"Drawing\" and \"Painting\" point at the combined course."
+    },
+    {
+      "key": "music-classes-and-ensembles",
+      "category": "Academics",
+      "text": "Name a Park Tudor music class or ensemble.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Band",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Orchestra",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Park Tudor Singers",
+          "tier": "schooler",
+          "aliases": [
+            "Park Tudor Singers/Advanced Applied Music",
+            "PT Singers",
+            "Advanced Applied Music",
+            "Vocal Music: Park Tudor Singers"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Music Theory",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "AP Music Theory",
+          "tier": "rare",
+          "aliases": [
+            "AP Theory",
+            "APMT"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "answer": "New Edition",
+          "tier": "rare",
+          "aliases": [
+            "New Edition/Applied Music",
+            "Vocal Music: New Edition",
+            "New Edition Choir"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Madrigal Singers",
+          "tier": "deepcut",
+          "aliases": [
+            "Madrigals",
+            "Madrigal",
+            "Vocal Music: Madrigal Singers",
+            "Madrigal Choir"
+          ],
+          "sourceIds": [
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Applied Music: Musical Theatre",
+          "tier": "krillion",
+          "aliases": [
+            "Musical Theatre"
+          ],
+          "sourceIds": [
+            "s1",
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Membership: the MUSIC courses and vocal or instrumental ensembles in the 2026-27 College Profile curriculum block (s1) and the school course list (s10). Bare \"Singers\", \"Applied Music\", \"Choir\" and \"Theory\" fit more than one answer and are not aliases."
+    },
+    {
+      "key": "upper-level-language-classes",
+      "category": "Academics",
+      "text": "Name a Park Tudor world language class at level IV or higher.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Spanish IV",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Spanish V AP",
+          "tier": "schooler",
+          "aliases": [
+            "AP Spanish",
+            "AP Spanish Language",
+            "AP Spanish Language and Culture",
+            "Spanish V"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "French IV",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "French V AP",
+          "tier": "rare",
+          "aliases": [
+            "AP French",
+            "AP French Language",
+            "AP French Language and Culture",
+            "French V"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Latin IV AP",
+          "tier": "rare",
+          "aliases": [
+            "AP Latin",
+            "Latin IV"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Chinese IV",
+          "tier": "deepcut",
+          "aliases": [
+            "Mandarin IV",
+            "Mandarin Chinese IV"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Spanish VI: Seminar",
+          "tier": "deepcut",
+          "aliases": [
+            "Spanish Seminar",
+            "Spanish VI"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "French VI Seminar",
+          "tier": "krillion",
+          "aliases": [
+            "French Seminar",
+            "French VI"
+          ],
+          "sourceIds": [
+            "s1",
+            "s6",
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Membership: World Languages courses numbered IV, V or VI in the 2026-27 College Profile (s1) and the department page (s6). The profile prints the sixth-level courses as \"French Seminar\" and \"Spanish Seminar\". There is no non-AP Latin IV."
+    }
+  ]
+}

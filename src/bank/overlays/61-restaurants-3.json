@@ -1,0 +1,30 @@
+{
+ "_note": "Restaurant status check slice 3 of 3 (research/restaurants-status-3.json, retrieved 2026-12-10). No removals: the only restaurant in this slice positively found closed, Apocalypse Burger, is already removed by 60-local.json. Aroma is flagged in the research file as possibly out of range but was not positively confirmed, so it stays. Aliases are names seen on the pages retrieved.",
+ "pt-74": {
+  "aliases": {
+   "Jazz Kitchen": [
+    "The Jazz Kitchen"
+   ],
+   "Harry & Izzy's": [
+    "Harry & Izzy's Northside",
+    "Harry and Izzy's"
+   ],
+   "HotBox Pizza": [
+    "HotBox"
+   ],
+   "The District Tap": [
+    "District Tap"
+   ],
+   "Aroma": [
+    "Aroma Indian Cuisine",
+    "Aroma Indian Cuisine & Bar"
+   ],
+   "BRICS": [
+    "BRICS Indy"
+   ],
+   "P.F. Chang's": [
+    "PF Chang's"
+   ]
+  }
+ }
+}

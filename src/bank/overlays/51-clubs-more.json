@@ -1,0 +1,62 @@
+{
+  "_about": "Clubs overlay 2 (clubs-competitions angle). Only names supported by a page retrieved on 2026-12-10; parktudor.org could not be read, so the current club list was not re-checked. Tiers are provisional; 90-tiers.json keeps Legacy Initiative Project as the krillion.",
+  "_sources": {
+    "Science Olympiad": "https://www.duosmium.org/results/schools/p (Park Tudor School at the Indiana state tournament: Division C 2012-2014, Division B 2018 and 2022). No result after 2022 was found, so the team may be inactive.",
+    "Cum Laude Society": "https://en.wikipedia.org/wiki/List_of_Cum_Laude_Society_chapters (Park Tudor School, Indianapolis, active chapter).",
+    "The Tribune": "https://en.wikipedia.org/wiki/Park_Tudor_School (infobox newspaper). May be an earlier name of the Panther Post; if the owner confirms that, turn this answer into an alias of Panther Post.",
+    "Park Tudor Band": "https://en.wikipedia.org/wiki/Midwxst (joined the Park Tudor School band).",
+    "Quiz Bowl aliases": "https://en.wikipedia.org/wiki/Brain_Game_(1972_game_show) (eight Brain Game titles) and https://iasp.org/student-programs/quiz-bowl/ (Park Tudor A, 2026 small school NAQT national champions).",
+    "Key Club and HOSA aliases": "https://en.wikipedia.org/wiki/Key_Club and https://en.wikipedia.org/wiki/HOSA_(organization) (official names)."
+  },
+  "pt-22": {
+    "add": [
+      {
+        "answer": "Science Olympiad",
+        "tier": "deepcut",
+        "aliases": [
+          "SciOly",
+          "Science Olympiad Team"
+        ]
+      },
+      {
+        "answer": "Cum Laude Society",
+        "tier": "deepcut",
+        "aliases": [
+          "Cum Laude"
+        ]
+      },
+      {
+        "answer": "The Tribune",
+        "tier": "deepcut",
+        "aliases": [
+          "Tribune",
+          "PT Tribune",
+          "Park Tudor Tribune"
+        ]
+      },
+      {
+        "answer": "Park Tudor Band",
+        "tier": "rare",
+        "aliases": [
+          "Band",
+          "PT Band",
+          "School Band"
+        ]
+      }
+    ],
+    "aliases": {
+      "Quiz Bowl": [
+        "Brain Game",
+        "Brain Game Team",
+        "Quiz Bowl Team"
+      ],
+      "Key Club": [
+        "Key Club International"
+      ],
+      "HOSA": [
+        "HOSA Future Health Professionals",
+        "Future Health Professionals"
+      ]
+    }
+  }
+}

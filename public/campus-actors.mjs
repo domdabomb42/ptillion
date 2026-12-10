@@ -44,11 +44,60 @@ function soundWaves(c,x,y,t,phase,color='#f7dbad'){
   }
   c.restore();
 }
+// Name plates never change, but their glow (shadowBlur) is costly to rasterize.
+// Each plate is rendered once per scale into a small sprite and blitted afterwards.
+const PLATE_FONT='bold 9px VT323, monospace';
+const PLATE_HEIGHT=11;
+const PLATE_PADDING=8;
+const PLATE_GLOW_BLUR=6;
+// Room around the plate, in canvas pixels, for the glow to fade out.
+const PLATE_GLOW_MARGIN=PLATE_GLOW_BLUR*2;
+const PLATE_CACHE_LIMIT=64;
+const plateCache=new Map();
+// A plate drawn before the pixel font arrived would keep the fallback font.
+if(typeof document!=='undefined')document.fonts?.addEventListener?.('loadingdone',()=>plateCache.clear());
+function plateWidth(c,name){
+  c.save();c.font=PLATE_FONT;
+  const width=Math.ceil(c.measureText(name).width)+PLATE_PADDING;
+  c.restore();
+  return width;
+}
+// Paints one plate with its anchor (text centre, baseline + 1) at the origin.
+function paintPlate(c,name,color,width){
+  c.font=PLATE_FONT;c.textAlign='center';
+  box(c,Math.round(-width/2),-9,width,PLATE_HEIGHT,'#091522de');
+  c.shadowColor=color;c.shadowBlur=PLATE_GLOW_BLUR;c.fillStyle=color;c.fillText(name,0,-1);
+}
+function plateSprite(c,name,color,scaleX,scaleY){
+  const key=`${name}|${color}|${scaleX.toFixed(4)}|${scaleY.toFixed(4)}`;
+  const cached=plateCache.get(key);
+  if(cached)return cached;
+  const width=plateWidth(c,name);
+  const canvas=document.createElement('canvas');
+  const originX=Math.ceil(width/2*scaleX)+PLATE_GLOW_MARGIN;
+  const originY=Math.ceil(9*scaleY)+PLATE_GLOW_MARGIN;
+  canvas.width=originX*2;
+  canvas.height=originY+Math.ceil((PLATE_HEIGHT-9)*scaleY)+PLATE_GLOW_MARGIN;
+  const sprite=canvas.getContext('2d');
+  sprite.setTransform(scaleX,0,0,scaleY,originX,originY);
+  paintPlate(sprite,name,color,width);
+  const plate={canvas,originX,originY};
+  if(plateCache.size>=PLATE_CACHE_LIMIT)plateCache.clear();
+  plateCache.set(key,plate);
+  return plate;
+}
 function nameplate(c,name,x,y,color='#ffecae'){
-  c.save();c.font='bold 9px VT323, monospace';c.textAlign='center';
-  const width=Math.ceil(c.measureText(name).width)+8;
-  box(c,Math.round(x-width/2),y-9,width,11,'#091522de');
-  c.shadowColor=color;c.shadowBlur=6;c.fillStyle=color;c.fillText(name,x,y-1);
+  const m=c.getTransform();
+  c.save();
+  if(typeof document==='undefined'||m.b!==0||m.c!==0){
+    // Sprites only suit the axis-aligned scaling used by the panorama.
+    c.translate(x,y);
+    paintPlate(c,name,color,plateWidth(c,name));
+  }else{
+    const plate=plateSprite(c,name,color,m.a,m.d);
+    c.setTransform(1,0,0,1,0,0);
+    c.drawImage(plate.canvas,Math.round(m.a*x+m.e)-plate.originX,Math.round(m.d*y+m.f)-plate.originY);
+  }
   c.restore();
 }
 export function drawActors(c,scene,t){

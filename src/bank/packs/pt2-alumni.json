@@ -1,0 +1,2804 @@
+{
+  "pack": "pt2-alumni",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "pt",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Wikipedia: Park Tudor School (notable alumni section, raw wikitext)"
+    },
+    {
+      "id": "cat",
+      "url": "https://en.wikipedia.org/wiki/Category:Park_Tudor_School_alumni",
+      "title": "Wikipedia: Category Park Tudor School alumni"
+    },
+    {
+      "id": "jjj",
+      "url": "https://en.wikipedia.org/wiki/Jaren_Jackson_Jr.",
+      "title": "Wikipedia: Jaren Jackson Jr."
+    },
+    {
+      "id": "yogi",
+      "url": "https://en.wikipedia.org/wiki/Yogi_Ferrell",
+      "title": "Wikipedia: Yogi Ferrell"
+    },
+    {
+      "id": "blu",
+      "url": "https://en.wikipedia.org/wiki/Trevon_Bluiett",
+      "title": "Wikipedia: Trevon Bluiett"
+    },
+    {
+      "id": "mj",
+      "url": "https://en.wikipedia.org/wiki/Micah_Johnson_(baseball)",
+      "title": "Wikipedia: Micah Johnson (baseball)"
+    },
+    {
+      "id": "ec",
+      "url": "https://en.wikipedia.org/wiki/Ed_Carpenter_(racing_driver)",
+      "title": "Wikipedia: Ed Carpenter (racing driver)"
+    },
+    {
+      "id": "funk",
+      "url": "https://en.wikipedia.org/wiki/Neil_Funk",
+      "title": "Wikipedia: Neil Funk"
+    },
+    {
+      "id": "cig",
+      "url": "https://en.wikipedia.org/wiki/Carlie_Irsay-Gordon",
+      "title": "Wikipedia: Carlie Irsay-Gordon"
+    },
+    {
+      "id": "simon",
+      "url": "https://en.wikipedia.org/wiki/Eli_Simon",
+      "title": "Wikipedia: Eli Simon"
+    },
+    {
+      "id": "elliott",
+      "url": "https://en.wikipedia.org/wiki/Drew_Elliott",
+      "title": "Wikipedia: Drew Elliott"
+    },
+    {
+      "id": "flanner",
+      "url": "https://en.wikipedia.org/wiki/Janet_Flanner",
+      "title": "Wikipedia: Janet Flanner"
+    },
+    {
+      "id": "rogers",
+      "url": "https://en.wikipedia.org/wiki/J._B._Rogers",
+      "title": "Wikipedia: J. B. Rogers"
+    },
+    {
+      "id": "mclane",
+      "url": "https://en.wikipedia.org/wiki/David_McLane",
+      "title": "Wikipedia: David McLane"
+    },
+    {
+      "id": "binford",
+      "url": "https://en.wikipedia.org/wiki/Tom_Binford",
+      "title": "Wikipedia: Tom Binford"
+    },
+    {
+      "id": "bass",
+      "url": "https://en.wikipedia.org/wiki/Anne_Hendricks_Bass",
+      "title": "Wikipedia: Anne Hendricks Bass"
+    },
+    {
+      "id": "lilly",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Lilly",
+      "title": "Wikipedia: Ruth Lilly"
+    },
+    {
+      "id": "ruck",
+      "url": "https://en.wikipedia.org/wiki/John_C._Ruckelshaus",
+      "title": "Wikipedia: John C. Ruckelshaus"
+    },
+    {
+      "id": "corn",
+      "url": "https://en.wikipedia.org/wiki/David_L._Cornwell",
+      "title": "Wikipedia: David L. Cornwell"
+    },
+    {
+      "id": "hicks",
+      "url": "https://en.wikipedia.org/wiki/Douglas_A._Hicks",
+      "title": "Wikipedia: Douglas A. Hicks"
+    },
+    {
+      "id": "bv",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Vonnegut",
+      "title": "Wikipedia: Bernard Vonnegut"
+    },
+    {
+      "id": "wood",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Wood",
+      "title": "Wikipedia: Melanie Wood"
+    },
+    {
+      "id": "halliday",
+      "url": "https://en.wikipedia.org/wiki/Ayun_Halliday",
+      "title": "Wikipedia: Ayun Halliday"
+    },
+    {
+      "id": "riverton",
+      "url": "https://en.wikipedia.org/wiki/Mia_Riverton",
+      "title": "Wikipedia: Mia Riverton"
+    },
+    {
+      "id": "midwxst",
+      "url": "https://en.wikipedia.org/wiki/Midwxst",
+      "title": "Wikipedia: Midwxst"
+    },
+    {
+      "id": "brashear",
+      "url": "https://en.wikipedia.org/wiki/Allison_Brashear",
+      "title": "Wikipedia: Allison Brashear"
+    },
+    {
+      "id": "pantzer",
+      "url": "https://en.wikipedia.org/wiki/Katharine_F._Pantzer",
+      "title": "Wikipedia: Katharine F. Pantzer"
+    },
+    {
+      "id": "sawyer",
+      "url": "https://en.wikipedia.org/wiki/Gertrude_Sawyer",
+      "title": "Wikipedia: Gertrude Sawyer"
+    },
+    {
+      "id": "hillis",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Hillis",
+      "title": "Wikipedia: Margaret Hillis"
+    },
+    {
+      "id": "devoe",
+      "url": "https://en.wikipedia.org/wiki/Chuck_DeVoe",
+      "title": "Wikipedia: Chuck DeVoe"
+    },
+    {
+      "id": "fletcher",
+      "url": "https://en.wikipedia.org/wiki/Bruz_Fletcher",
+      "title": "Wikipedia: Bruz Fletcher"
+    },
+    {
+      "id": "foltz",
+      "url": "https://en.wikipedia.org/wiki/Bertina_Foltz",
+      "title": "Wikipedia: Bertina Foltz"
+    },
+    {
+      "id": "lbm",
+      "url": "https://en.wikipedia.org/wiki/Lucy_Bowen_McCauley",
+      "title": "Wikipedia: Lucy Bowen McCauley"
+    },
+    {
+      "id": "hodges",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Hodges",
+      "title": "Wikipedia: Margaret Hodges"
+    },
+    {
+      "id": "wmu",
+      "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Western_Michigan_Broncos_men%27s_basketball_team",
+      "title": "Wikipedia: 2017-18 Western Michigan Broncos men's basketball team (roster)"
+    },
+    {
+      "id": "vandy",
+      "url": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Vanderbilt_Commodores_men%27s_basketball_team",
+      "title": "Wikipedia: 2019-20 Vanderbilt Commodores men's basketball team (roster)"
+    },
+    {
+      "id": "nd",
+      "url": "https://en.wikipedia.org/wiki/2015_Notre_Dame_Fighting_Irish_football_team",
+      "title": "Wikipedia: 2015 Notre Dame Fighting Irish football team (recruiting class)"
+    },
+    {
+      "id": "iu",
+      "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Indiana_Hoosiers_men%27s_basketball_team",
+      "title": "Wikipedia: 2013-14 Indiana Hoosiers men's basketball team (roster)"
+    },
+    {
+      "id": "pfw",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Purdue_Fort_Wayne_Mastodons_men%27s_basketball_team",
+      "title": "Wikipedia: 2023-24 Purdue Fort Wayne Mastodons men's basketball team (roster)"
+    },
+    {
+      "id": "ust",
+      "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_St._Thomas_Tommies_(Minnesota)_men%27s_basketball_team",
+      "title": "Wikipedia: 2024-25 St. Thomas Tommies (Minnesota) men's basketball team (roster)"
+    },
+    {
+      "id": "search",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Park+Tudor%22&srlimit=150&format=json",
+      "title": "Wikipedia API: full-text search for pages whose source mentions Park Tudor (also run for Tudor Hall, Park School and Brooks School with Indianapolis)"
+    },
+    {
+      "id": "kalen",
+      "url": "https://en.wikipedia.org/wiki/Kalen_Jackson",
+      "title": "Wikipedia: Kalen Jackson"
+    },
+    {
+      "id": "casey",
+      "url": "https://en.wikipedia.org/wiki/Casey_Foyt",
+      "title": "Wikipedia: Casey Foyt"
+    },
+    {
+      "id": "vandy18",
+      "url": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Vanderbilt_Commodores_men%27s_basketball_team",
+      "title": "Wikipedia: 2018-19 Vanderbilt Commodores men's basketball team (roster)"
+    },
+    {
+      "id": "wmu15",
+      "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Western_Michigan_Broncos_men%27s_basketball_team",
+      "title": "Wikipedia: 2015-16 Western Michigan Broncos men's basketball team (recruiting class and roster)"
+    },
+    {
+      "id": "eoipage",
+      "url": "https://indyencyclopedia.org/ruth-page/",
+      "title": "Encyclopedia of Indianapolis: Ruth Page"
+    }
+  ],
+  "questions": [
+    {
+      "key": "arts-and-entertainment-alumni",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a Park Tudor alum known as a writer, performer, musician, filmmaker, artist or fashion figure (Tudor Hall, Park School and Brooks School alumni count).",
+      "answers": [
+        {
+          "answer": "Midwxst",
+          "tier": "plankton",
+          "aliases": [
+            "Edgar Sarratt",
+            "Edgar Sarratt III"
+          ],
+          "sourceIds": [
+            "midwxst",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Drew Elliott",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "pt",
+            "elliott"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "mj",
+            "pt"
+          ]
+        },
+        {
+          "answer": "J. B. Rogers",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "rogers",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Janet Flanner",
+          "tier": "rare",
+          "aliases": [
+            "Genet"
+          ],
+          "sourceIds": [
+            "flanner",
+            "pt"
+          ]
+        },
+        {
+          "answer": "David McLane",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "mclane",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Mia Riverton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "riverton"
+          ]
+        },
+        {
+          "answer": "Ayun Halliday",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Lucy Bowen McCauley",
+          "tier": "deepcut",
+          "aliases": [
+            "Lucy Bowen"
+          ],
+          "sourceIds": [
+            "lbm",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Anne Hendricks Bass",
+          "tier": "deepcut",
+          "aliases": [
+            "Anne Bass",
+            "Anne Hendricks"
+          ],
+          "sourceIds": [
+            "bass",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Margaret Hodges",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "Margaret Hillis",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "Bertina Foltz",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "foltz",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Ruth Page",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "eoipage"
+          ]
+        },
+        {
+          "answer": "Bruz Fletcher",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "fletcher"
+          ]
+        }
+      ],
+      "notes": "Membership: a person whose English Wikipedia biography (or the Park Tudor School article, or for Ruth Page the Encyclopedia of Indianapolis) says they attended Park Tudor, Tudor Hall, Park School or Brooks School, and whose article describes them as a writer, journalist, actor, musician, conductor, dancer, film or TV director or producer, visual artist or fashion creative director. Retrieved 2026-12-10. Midwxst is the stage name of Edgar Sarratt III (born 2003, attended for high school); the school article lists him under his birth name. Micah Johnson counts for his art career after baseball. Drew Elliott is listed with citations in the school article; his own biography does not mention the school. Lucy Bowen McCauley's graduation is tagged citation-needed on her page. Margaret Hillis is described as a student conductor at Tudor Hall; her page does not say she graduated. Bruz Fletcher attended Brooks School for Boys. Genet is Flanner's New Yorker pen name. Ruth Page (1899-1991), choreographer and dancer, attended Tudor Hall according to her Encyclopedia of Indianapolis entry; her Wikipedia page does not mention the school. Excluded: Jake Lloyd (his own page says Carmel High School) and Katharine Pantzer (a bibliographer, placed in the scholarship question)."
+    },
+    {
+      "key": "sports-figures-alumni",
+      "category": "Athletics",
+      "type": "person",
+      "text": "Name a Park Tudor alum who became a pro athlete, a pro sports broadcaster, or an owner or top executive of a pro team (Park School alumni count).",
+      "answers": [
+        {
+          "answer": "Jaren Jackson Jr.",
+          "tier": "plankton",
+          "aliases": [
+            "JJJ",
+            "The Block Panther",
+            "Block Panther"
+          ],
+          "sourceIds": [
+            "jjj",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "yogi",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "schooler",
+          "aliases": [
+            "Carlie Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blu",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Ed Carpenter",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "ec",
+            "pt",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "mj",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Kalen Jackson",
+          "tier": "rare",
+          "aliases": [
+            "Kalen Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "kalen"
+          ]
+        },
+        {
+          "answer": "Casey Foyt",
+          "tier": "rare",
+          "aliases": [
+            "Casey Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "casey"
+          ]
+        },
+        {
+          "answer": "Neil Funk",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "funk",
+            "pt",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Tom Binford",
+          "tier": "deepcut",
+          "aliases": [
+            "Thomas Binford",
+            "Thomas W. Binford"
+          ],
+          "sourceIds": [
+            "binford",
+            "pt",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Chuck DeVoe",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "devoe"
+          ]
+        }
+      ],
+      "notes": "Membership: named as an alum on Wikipedia (own biography, the school article or the alumni category) and described there as a professional athlete, a professional sports broadcaster, or an owner, president or chief official of a professional team or race. Retrieved 2026-12-10. Jackson attended for three years and finished high school at La Lumiere. Foyt and Jackson are Colts co-owners named as alumni in their sister's article; Kalen Irsay and Casey Irsay are their birth names, and their own biographies describe each as a Colts co-owner without mentioning the school. Binford led the group that bought the Pacers in 1975, was team president for a year and was Indianapolis 500 chief steward. DeVoe co-founded the Pacers and was team president 1968-1975; his page says he played basketball and football at Park School. Carpenter and Funk rest on the school article's cited list and the alumni category; their own biographies do not discuss the school. College-only athletes are in a separate question."
+    },
+    {
+      "key": "scholars-leaders-alumni",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count).",
+      "answers": [
+        {
+          "answer": "Eli Simon",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "simon",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "plankton",
+          "aliases": [
+            "Carlie Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "lilly",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Melanie Wood",
+          "tier": "rare",
+          "aliases": [
+            "Melanie Matchett Wood"
+          ],
+          "sourceIds": [
+            "wood",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Bernard Vonnegut",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bv",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Tom Binford",
+          "tier": "rare",
+          "aliases": [
+            "Thomas Binford",
+            "Thomas W. Binford"
+          ],
+          "sourceIds": [
+            "binford",
+            "pt",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Douglas A. Hicks",
+          "tier": "deepcut",
+          "aliases": [
+            "Douglas Hicks"
+          ],
+          "sourceIds": [
+            "hicks",
+            "cat"
+          ]
+        },
+        {
+          "answer": "John C. Ruckelshaus",
+          "tier": "deepcut",
+          "aliases": [
+            "John Ruckelshaus"
+          ],
+          "sourceIds": [
+            "ruck",
+            "pt"
+          ]
+        },
+        {
+          "answer": "David L. Cornwell",
+          "tier": "deepcut",
+          "aliases": [
+            "David Cornwell"
+          ],
+          "sourceIds": [
+            "corn",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Allison Brashear",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "brashear"
+          ]
+        },
+        {
+          "answer": "Anne Hendricks Bass",
+          "tier": "deepcut",
+          "aliases": [
+            "Anne Bass",
+            "Anne Hendricks"
+          ],
+          "sourceIds": [
+            "bass",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Chuck DeVoe",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "devoe"
+          ]
+        },
+        {
+          "answer": "Gertrude Sawyer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sawyer"
+          ]
+        },
+        {
+          "answer": "Katharine F. Pantzer",
+          "tier": "krillion",
+          "aliases": [
+            "Katharine Pantzer"
+          ],
+          "sourceIds": [
+            "pantzer"
+          ]
+        }
+      ],
+      "notes": "Membership: named as an alum on Wikipedia and described there as a scientist, mathematician, physician, scholar, college president, architect, business chief executive or owner, elected official or philanthropist. Retrieved 2026-12-10. Simon (class of 2006) is CEO of Simon Property Group; Irsay-Gordon (class of 1999) is principal owner and CEO of the Colts; Wood is a Harvard mathematician; Vonnegut discovered silver-iodide cloud seeding; Hicks (class of 1986) is president of Davidson College; Brashear is a neurologist and medical school dean; Ruckelshaus was an Indiana state senator; Cornwell was a one-term U.S. representative (his page says he graduated from Park in 1964); Sawyer (Tudor Hall 1914) was an architect; Pantzer was the bibliographer who revised the Short-Title Catalogue; DeVoe ran L. M. DeVoe Co.; Bass is described as an investor and philanthropist."
+    },
+    {
+      "key": "tudor-hall-alumnae",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970.",
+      "answers": [
+        {
+          "answer": "Ruth Lilly",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "lilly",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Janet Flanner",
+          "tier": "rare",
+          "aliases": [
+            "Genet"
+          ],
+          "sourceIds": [
+            "flanner",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Anne Hendricks Bass",
+          "tier": "rare",
+          "aliases": [
+            "Anne Bass",
+            "Anne Hendricks"
+          ],
+          "sourceIds": [
+            "bass",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Margaret Hillis",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "Margaret Hodges",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "Bertina Foltz",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "foltz",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Katharine F. Pantzer",
+          "tier": "deepcut",
+          "aliases": [
+            "Katharine Pantzer"
+          ],
+          "sourceIds": [
+            "pantzer"
+          ]
+        },
+        {
+          "answer": "Ruth Page",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "eoipage"
+          ]
+        },
+        {
+          "answer": "Gertrude Sawyer",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "sawyer"
+          ]
+        }
+      ],
+      "notes": "Membership: a woman with a published biography that says she attended or graduated from Tudor Hall School for Girls in Indianapolis. As of 2026-12-10 the list holds every woman whose English Wikipedia biography says so (found through the alumni category and a full-text search for Tudor Hall with Indianapolis), plus Ruth Page, the choreographer, whose Encyclopedia of Indianapolis entry says she attended Tudor Hall; the encyclopedia was not searched in full. Lilly graduated 1933, Bass 1959, Foltz 1915, Sawyer 1914; Flanner, Hodges, Pantzer, Hillis and Page are described as attending. Alice Vonnegut is named as a Tudor Hall student in her father's article but has no biography of her own and is left out. Two answers are named Ruth and two Margaret. The men of Park School and Brooks School have their own question in the pt2-history-deep pack."
+    },
+    {
+      "key": "alumni-born-1980-or-later",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a Park Tudor alum born in 1980 or later who has a Wikipedia article.",
+      "answers": [
+        {
+          "answer": "Jaren Jackson Jr.",
+          "tier": "plankton",
+          "aliases": [
+            "JJJ",
+            "The Block Panther",
+            "Block Panther"
+          ],
+          "sourceIds": [
+            "jjj",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "yogi",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Midwxst",
+          "tier": "schooler",
+          "aliases": [
+            "Edgar Sarratt",
+            "Edgar Sarratt III"
+          ],
+          "sourceIds": [
+            "midwxst",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blu",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "schooler",
+          "aliases": [
+            "Carlie Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Eli Simon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "simon",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Ed Carpenter",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "ec",
+            "pt",
+            "cat"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "mj",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Casey Foyt",
+          "tier": "rare",
+          "aliases": [
+            "Casey Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "casey"
+          ]
+        },
+        {
+          "answer": "Kalen Jackson",
+          "tier": "rare",
+          "aliases": [
+            "Kalen Irsay"
+          ],
+          "sourceIds": [
+            "cig",
+            "kalen"
+          ]
+        },
+        {
+          "answer": "Drew Elliott",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "elliott",
+            "pt"
+          ]
+        },
+        {
+          "answer": "Melanie Wood",
+          "tier": "krillion",
+          "aliases": [
+            "Melanie Matchett Wood"
+          ],
+          "sourceIds": [
+            "wood",
+            "pt"
+          ]
+        }
+      ],
+      "notes": "Complete set as of 2026-12-10, from the Wikipedia alumni category, the school article list, the Carlie Irsay-Gordon article and a full-text search of Wikipedia for pages that mention the school. Birth dates from each biography: Irsay-Gordon 29 Sep 1980, Carpenter 3 Mar 1981, Elliott 27 Apr 1981, Wood 1981, Foyt 10 Feb 1983, Kalen Jackson 6 Jul 1987, Simon 1987 or 1988, Johnson 18 Dec 1990, Ferrell 9 May 1993, Bluiett 5 Nov 1994, Jaren Jackson 15 Sep 1999, Midwxst 5 Jun 2003. Casey Foyt and Kalen Jackson are named as Park Tudor alumni in their sister's article; their own pages do not mention the school. Mia Riverton (born 1977 or 1978) misses the cut. J. B. Rogers, David McLane, Douglas Hicks and Allison Brashear have no birth year on their pages and finished school before 1990. Jake Lloyd (born 1989) is on the school article's list, but his own biography says Carmel High School, so he is left out. Bare Jackson fits two answers."
+    },
+    {
+      "key": "division-i-athletes",
+      "category": "Athletics",
+      "type": "person",
+      "text": "Name a Park Tudor alum from the class of 2017 or earlier who played or signed to play a varsity sport at a Division I university, according to Wikipedia.",
+      "answers": [
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "yogi",
+            "iu"
+          ]
+        },
+        {
+          "answer": "Jaren Jackson Jr.",
+          "tier": "plankton",
+          "aliases": [
+            "JJJ",
+            "The Block Panther",
+            "Block Panther"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Bryce Moore",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "wmu15",
+            "wmu"
+          ]
+        },
+        {
+          "answer": "Brandon Tiassum",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "nd"
+          ]
+        },
+        {
+          "answer": "Isaiah Rice",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "vandy18",
+            "vandy"
+          ]
+        },
+        {
+          "answer": "Chuck DeVoe",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "devoe"
+          ]
+        }
+      ],
+      "notes": "Membership: a Park Tudor (or Park School) alum whose Wikipedia biography, or a Wikipedia team-season page that lists Park Tudor as the high school, shows them on a varsity team at a university that plays in NCAA Division I. Retrieved 2026-12-10. Ferrell (Indiana basketball 2012-16), Jackson (Michigan State basketball 2017-18; three years at Park Tudor before transferring), Bluiett (Xavier basketball 2014-18), Johnson (Indiana baseball), Moore (Western Michigan basketball, in the 2015 recruiting class and a junior guard in 2017-18), Rice (Vanderbilt basketball, a sophomore guard in 2018-19 and a junior in 2019-20, so high school class of 2017), Tiassum (defensive tackle in Notre Dame football's 2015 signing class) and DeVoe (Princeton basketball 1949-52 and tennis, before the NCAA had numbered divisions; Princeton is a Division I school today). A class of 2023 alum on the Purdue Fort Wayne and St. Thomas rosters is left out because of the cut-off, which keeps recent graduates out of the answers."
+    },
+    {
+      "key": "division-i-colleges",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a university where a Park Tudor alum has played or signed to play a Division I sport, according to Wikipedia.",
+      "answers": [
+        {
+          "answer": "Indiana University",
+          "tier": "plankton",
+          "aliases": [
+            "IU",
+            "Indiana",
+            "Indiana Hoosiers",
+            "IU Bloomington"
+          ],
+          "sourceIds": [
+            "yogi",
+            "iu",
+            "mj"
+          ]
+        },
+        {
+          "answer": "Michigan State University",
+          "tier": "plankton",
+          "aliases": [
+            "Michigan State",
+            "MSU",
+            "Michigan State Spartans"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "schooler",
+          "aliases": [
+            "Xavier",
+            "Xavier Musketeers"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "rare",
+          "aliases": [
+            "Notre Dame"
+          ],
+          "sourceIds": [
+            "nd"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "rare",
+          "aliases": [
+            "Vanderbilt",
+            "Vandy"
+          ],
+          "sourceIds": [
+            "vandy"
+          ]
+        },
+        {
+          "answer": "Western Michigan University",
+          "tier": "deepcut",
+          "aliases": [
+            "Western Michigan",
+            "WMU"
+          ],
+          "sourceIds": [
+            "wmu"
+          ]
+        },
+        {
+          "answer": "Princeton University",
+          "tier": "deepcut",
+          "aliases": [
+            "Princeton"
+          ],
+          "sourceIds": [
+            "devoe"
+          ]
+        },
+        {
+          "answer": "Purdue University Fort Wayne",
+          "tier": "deepcut",
+          "aliases": [
+            "Purdue Fort Wayne",
+            "PFW",
+            "IPFW"
+          ],
+          "sourceIds": [
+            "pfw"
+          ]
+        },
+        {
+          "answer": "University of St. Thomas",
+          "tier": "krillion",
+          "aliases": [
+            "St. Thomas",
+            "St. Thomas Minnesota",
+            "UST"
+          ],
+          "sourceIds": [
+            "ust"
+          ]
+        }
+      ],
+      "notes": "Complete set as of 2026-12-10 from Wikipedia biographies and the team-season pages that list Park Tudor as a player's high school: Indiana (Yogi Ferrell, basketball; Micah Johnson, baseball), Michigan State (Jaren Jackson Jr.), Xavier (Trevon Bluiett), Notre Dame (football signing class of 2015), Vanderbilt and Western Michigan (basketball rosters), Princeton (Chuck DeVoe, Park School, basketball 1949-52), Purdue Fort Wayne (2023-24 roster) and St. Thomas of Minnesota (2024-25 roster). IPFW is the former name of Purdue Fort Wayne athletics."
+    },
+    {
+      "key": "alumni-colleges",
+      "category": "Academics",
+      "type": "school",
+      "text": "Name a college or university that a notable Park Tudor alum attended (Tudor Hall and Park School alumni count).",
+      "answers": [
+        {
+          "answer": "Indiana University",
+          "tier": "plankton",
+          "aliases": [
+            "IU",
+            "Indiana",
+            "IU Bloomington"
+          ],
+          "sourceIds": [
+            "yogi",
+            "mj",
+            "hillis",
+            "mclane",
+            "ruck",
+            "brashear",
+            "kalen",
+            "casey"
+          ]
+        },
+        {
+          "answer": "Michigan State University",
+          "tier": "plankton",
+          "aliases": [
+            "Michigan State",
+            "MSU"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "schooler",
+          "aliases": [
+            "Harvard"
+          ],
+          "sourceIds": [
+            "riverton",
+            "hicks",
+            "pantzer"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "schooler",
+          "aliases": [
+            "Xavier"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "schooler",
+          "aliases": [
+            "Duke"
+          ],
+          "sourceIds": [
+            "wood",
+            "hicks"
+          ]
+        },
+        {
+          "answer": "Princeton University",
+          "tier": "schooler",
+          "aliases": [
+            "Princeton"
+          ],
+          "sourceIds": [
+            "wood",
+            "devoe",
+            "binford"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "rare",
+          "aliases": [
+            "Notre Dame"
+          ],
+          "sourceIds": [
+            "ruck",
+            "nd"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "rare",
+          "aliases": [
+            "Penn",
+            "UPenn",
+            "Wharton"
+          ],
+          "sourceIds": [
+            "simon"
+          ]
+        },
+        {
+          "answer": "Massachusetts Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "MIT"
+          ],
+          "sourceIds": [
+            "bv"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "rare",
+          "aliases": [
+            "NYU"
+          ],
+          "sourceIds": [
+            "elliott"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "rare",
+          "aliases": [
+            "Northwestern"
+          ],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "rare",
+          "aliases": [
+            "Vanderbilt",
+            "Vandy"
+          ],
+          "sourceIds": [
+            "vandy"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "rare",
+          "aliases": [
+            "DePauw"
+          ],
+          "sourceIds": [
+            "brashear"
+          ]
+        },
+        {
+          "answer": "Syracuse University",
+          "tier": "deepcut",
+          "aliases": [
+            "Syracuse"
+          ],
+          "sourceIds": [
+            "funk"
+          ]
+        },
+        {
+          "answer": "Vassar College",
+          "tier": "deepcut",
+          "aliases": [
+            "Vassar"
+          ],
+          "sourceIds": [
+            "bass",
+            "foltz",
+            "pantzer",
+            "hodges"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "deepcut",
+          "aliases": [
+            "UChicago"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Skidmore College",
+          "tier": "deepcut",
+          "aliases": [
+            "Skidmore"
+          ],
+          "sourceIds": [
+            "cig"
+          ]
+        },
+        {
+          "answer": "Davidson College",
+          "tier": "deepcut",
+          "aliases": [
+            "Davidson"
+          ],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "University of Cambridge",
+          "tier": "deepcut",
+          "aliases": [
+            "Cambridge",
+            "Cambridge University",
+            "Trinity College, Cambridge"
+          ],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "University of Illinois",
+          "tier": "deepcut",
+          "aliases": [
+            "Illinois",
+            "UIUC"
+          ],
+          "sourceIds": [
+            "sawyer"
+          ]
+        },
+        {
+          "answer": "University of Virginia",
+          "tier": "deepcut",
+          "aliases": [
+            "UVA",
+            "Virginia"
+          ],
+          "sourceIds": [
+            "fletcher"
+          ]
+        },
+        {
+          "answer": "Juilliard School",
+          "tier": "deepcut",
+          "aliases": [
+            "Juilliard"
+          ],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "Western Michigan University",
+          "tier": "deepcut",
+          "aliases": [
+            "Western Michigan",
+            "WMU"
+          ],
+          "sourceIds": [
+            "wmu"
+          ]
+        },
+        {
+          "answer": "Herron School of Art",
+          "tier": "deepcut",
+          "aliases": [
+            "Herron",
+            "Herron School of Art and Design"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Hillsdale College",
+          "tier": "krillion",
+          "aliases": [
+            "Hillsdale"
+          ],
+          "sourceIds": [
+            "corn"
+          ]
+        }
+      ],
+      "notes": "Membership: a college or university that the Wikipedia biography of a Park Tudor, Tudor Hall, Park School or Brooks School alum says the person attended, plus two colleges from Wikipedia rosters that list Park Tudor as a player's high school (Vanderbilt, Western Michigan). Retrieved 2026-12-10. Indiana: Ferrell, Micah Johnson, Hillis, McLane, Ruckelshaus (law), Brashear (medicine), Kalen Jackson, Casey Foyt. Harvard: Riverton, Hicks, Pantzer. Duke: Wood, Hicks. Princeton: Wood (PhD), DeVoe, Binford. Notre Dame: Ruckelshaus. Penn: Eli Simon (Wharton). MIT: Bernard Vonnegut. NYU: Elliott. Northwestern: Halliday. DePauw: Brashear. Syracuse: Funk. Vassar: Bass, Foltz, Pantzer, Hodges. Chicago: Flanner. Skidmore: Irsay-Gordon. Davidson: Hicks. Cambridge: Wood (Trinity College). Illinois: Sawyer. Virginia: Fletcher. Juilliard: Hillis (infobox). Herron: Ruth Lilly. Hillsdale: Cornwell. Left out: Butler (Ed Carpenter; the claim is tagged citation-needed), Argosy University and the American College of Monaco (not completed, obscure), and the Cambridge School of Domestic and Landscape Architecture (Sawyer; it would collide with the Cambridge alias)."
+    },
+    {
+      "key": "alumni-screen-credits",
+      "category": "History & Legacy",
+      "type": "generic",
+      "text": "Name a film or TV series that a Park Tudor alum directed, produced, created, acted in or judged, according to their Wikipedia page.",
+      "answers": [
+        {
+          "answer": "American Pie 2",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "America's Next Top Model",
+          "tier": "plankton",
+          "aliases": [
+            "ANTM",
+            "Top Model"
+          ],
+          "sourceIds": [
+            "elliott"
+          ]
+        },
+        {
+          "answer": "American Pie",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "There's Something About Mary",
+          "tier": "schooler",
+          "aliases": [
+            "Something About Mary"
+          ],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "Gorgeous Ladies of Wrestling",
+          "tier": "rare",
+          "aliases": [
+            "GLOW",
+            "GLOW: Gorgeous Ladies of Wrestling"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Me, Myself & Irene",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "Hall Pass",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "Women of Wrestling",
+          "tier": "rare",
+          "aliases": [
+            "WOW",
+            "WOW - Women of Wrestling"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Spare Parts",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "riverton"
+          ]
+        },
+        {
+          "answer": "Say It Isn't So",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "Red Doors",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "riverton"
+          ]
+        },
+        {
+          "answer": "Demoted",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "The Pool Boys",
+          "tier": "deepcut",
+          "aliases": [
+            "Pool Boys"
+          ],
+          "sourceIds": [
+            "rogers"
+          ]
+        },
+        {
+          "answer": "Open House",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "riverton"
+          ]
+        },
+        {
+          "answer": "Dancing Across Borders",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bass"
+          ]
+        },
+        {
+          "answer": "Pro Beach Hockey",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Triple Crown of Polo",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "13 Dead Men",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "riverton"
+          ]
+        }
+      ],
+      "notes": "Membership: a film or TV series credited on the Wikipedia page of a Park Tudor alum. Retrieved 2026-12-10. J. B. Rogers directed American Pie 2, Say It Isn't So, Demoted and The Pool Boys, was second unit director on American Pie and a producer of There's Something About Mary, Me Myself & Irene and Hall Pass. Drew Elliott was creative consultant and judge on America's Next Top Model cycles 23 and 24. David McLane created Gorgeous Ladies of Wrestling (1986), Women of Wrestling (2000) and ESPN's Pro Beach Hockey (1997) and Triple Crown of Polo (2003). Mia Riverton acted in Red Doors, Open House, Spare Parts and 13 Dead Men. Anne Hendricks Bass (Tudor Hall 1959) directed the documentary Dancing Across Borders (2010)."
+    },
+    {
+      "key": "alumni-books",
+      "category": "History & Legacy",
+      "type": "generic",
+      "text": "Name a book written by a Park Tudor or Tudor Hall alum, according to the author's Wikipedia page.",
+      "answers": [
+        {
+          "answer": "Saint George and the Dragon",
+          "tier": "schooler",
+          "aliases": [
+            "St. George and the Dragon"
+          ],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "Paris Was Yesterday",
+          "tier": "schooler",
+          "aliases": [
+            "Paris Was Yesterday, 1925-1939"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "An American in Paris",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "No Touch Monkey!",
+          "tier": "rare",
+          "aliases": [
+            "No Touch Monkey! And Other Travel Lessons Learned Too Late"
+          ],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Paris Journal",
+          "tier": "rare",
+          "aliases": [
+            "Paris Journal, 1944-1965",
+            "Paris Journal, 1965-1970"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "The Big Rumpus",
+          "tier": "deepcut",
+          "aliases": [
+            "Mama Lama Ding Dong"
+          ],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Dirty Sugar Cookies",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Job Hopper",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "The Zinester's Guide to NYC",
+          "tier": "deepcut",
+          "aliases": [
+            "Zinester's Guide to NYC"
+          ],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Peanut",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Creative, Not Famous",
+          "tier": "deepcut",
+          "aliases": [
+            "Creative, Not Famous: The Small Potato Manifesto"
+          ],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Panther City",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "Always Lots of Heinies at the Zoo",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        },
+        {
+          "answer": "The Cubical City",
+          "tier": "deepcut",
+          "aliases": [
+            "Cubical City"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "London Was Yesterday",
+          "tier": "deepcut",
+          "aliases": [
+            "London Was Yesterday, 1939-1945"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Men and Monuments",
+          "tier": "deepcut",
+          "aliases": [
+            "Men & Monuments: Profiles of Picasso, Matisse, Braque, & Malraux"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Conversation Pieces",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Darlinghissima",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Janet Flanner's World",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Pétain: The Old Man of France",
+          "tier": "deepcut",
+          "aliases": [
+            "Petain"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Merlin and the Making of the King",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "What's for Lunch, Charley?",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "Money Enough",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "With God on All Sides",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "Religion and the Workplace",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "Inequality and Christian Ethics",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "For the Hostess",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "foltz"
+          ]
+        },
+        {
+          "answer": "Corned Beef and Caviar",
+          "tier": "krillion",
+          "aliases": [
+            "Corned Beef and Caviar (for the Live-Aloner)"
+          ],
+          "sourceIds": [
+            "foltz"
+          ]
+        }
+      ],
+      "notes": "Membership: a book listed on the Wikipedia page of an author whom Wikipedia names as a Park Tudor or Tudor Hall alum. Retrieved 2026-12-10. Janet Flanner (Tudor Hall): 11 titles, with the two Paris Journal volumes merged into one answer; her page marks the list as incomplete, and the 2020 French translation is left out. Ayun Halliday (Park Tudor): 9 titles; the Creative, Not Famous Activity Book is left out because it would collide with Creative, Not Famous; Mama Lama Ding Dong is the UK title of The Big Rumpus. Margaret Hodges (Tudor Hall): the three books her page calls best known; Saint George and the Dragon won the 1985 Caldecott Medal. Douglas A. Hicks (class of 1986): 4 titles. Bertina Foltz (Tudor Hall 1915) wrote For the Hostess (1929) and co-wrote Corned Beef and Caviar (1937) with Marjorie Hillis. Panther City (2025) is Halliday's book about a third-grade class project."
+    },
+    {
+      "key": "alumni-led-organizations",
+      "category": "History & Legacy",
+      "type": "generic",
+      "text": "Name a team, company, school or arts group that a Park Tudor alum has founded, owned or led as its top officer (Tudor Hall and Park School alumni count).",
+      "answers": [
+        {
+          "answer": "Indianapolis Colts",
+          "tier": "plankton",
+          "aliases": [
+            "Colts"
+          ],
+          "sourceIds": [
+            "cig"
+          ]
+        },
+        {
+          "answer": "Simon Property Group",
+          "tier": "plankton",
+          "aliases": [
+            "Simon Property",
+            "Simon Malls"
+          ],
+          "sourceIds": [
+            "simon"
+          ]
+        },
+        {
+          "answer": "Indiana Pacers",
+          "tier": "schooler",
+          "aliases": [
+            "Pacers"
+          ],
+          "sourceIds": [
+            "devoe",
+            "binford"
+          ]
+        },
+        {
+          "answer": "Ed Carpenter Racing",
+          "tier": "rare",
+          "aliases": [
+            "ECR"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Gorgeous Ladies of Wrestling",
+          "tier": "rare",
+          "aliases": [
+            "GLOW"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Davidson College",
+          "tier": "rare",
+          "aliases": [
+            "Davidson"
+          ],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "Women of Wrestling",
+          "tier": "deepcut",
+          "aliases": [
+            "WOW"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "deepcut",
+          "aliases": [
+            "DePauw"
+          ],
+          "sourceIds": [
+            "binford"
+          ]
+        },
+        {
+          "answer": "Indianapolis Racers",
+          "tier": "deepcut",
+          "aliases": [
+            "Racers"
+          ],
+          "sourceIds": [
+            "devoe"
+          ]
+        },
+        {
+          "answer": "Chicago Symphony Chorus",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "Bowen McCauley Dance Company",
+          "tier": "deepcut",
+          "aliases": [
+            "Bowen McCauley Dance",
+            "BMDC"
+          ],
+          "sourceIds": [
+            "lbm"
+          ]
+        },
+        {
+          "answer": "UC Davis School of Medicine",
+          "tier": "deepcut",
+          "aliases": [
+            "University of California, Davis School of Medicine",
+            "UC Davis Medical School"
+          ],
+          "sourceIds": [
+            "brashear"
+          ]
+        },
+        {
+          "answer": "Jacobs School of Medicine and Biomedical Sciences",
+          "tier": "deepcut",
+          "aliases": [
+            "Jacobs School of Medicine",
+            "Jacobs School"
+          ],
+          "sourceIds": [
+            "brashear"
+          ]
+        },
+        {
+          "answer": "Oxford College of Emory University",
+          "tier": "deepcut",
+          "aliases": [
+            "Oxford College",
+            "Oxford College of Emory"
+          ],
+          "sourceIds": [
+            "hicks"
+          ]
+        },
+        {
+          "answer": "Indiana National Corporation",
+          "tier": "deepcut",
+          "aliases": [
+            "Indiana National"
+          ],
+          "sourceIds": [
+            "binford"
+          ]
+        },
+        {
+          "answer": "World Roller Hockey League",
+          "tier": "deepcut",
+          "aliases": [
+            "WRHL"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Pro Beach Hockey",
+          "tier": "deepcut",
+          "aliases": [
+            "PBH"
+          ],
+          "sourceIds": [
+            "mclane"
+          ]
+        },
+        {
+          "answer": "Chorus America",
+          "tier": "deepcut",
+          "aliases": [
+            "American Choral Foundation"
+          ],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "L. M. DeVoe Co.",
+          "tier": "deepcut",
+          "aliases": [
+            "L. M. DeVoe Company"
+          ],
+          "sourceIds": [
+            "devoe"
+          ]
+        },
+        {
+          "answer": "Theater of the Apes",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "halliday"
+          ]
+        }
+      ],
+      "notes": "Membership: an organization that the Wikipedia biography of a Park Tudor, Tudor Hall or Park School alum says the person founded, co-founded, owns, or headed as CEO, president, dean, chair or artistic director. Retrieved 2026-12-10. Colts: Carlie Irsay-Gordon, principal owner and CEO since 2025. Simon Property Group: Eli Simon, CEO since 2026. Pacers: Chuck DeVoe co-founded the team and was president 1968-75; Tom Binford led the 1975 ownership group and was president for a year. Indianapolis Racers: co-founded by DeVoe. Ed Carpenter Racing: founded 2012. GLOW (1986), Women of Wrestling (2000), World Roller Hockey League (1992) and Pro Beach Hockey (1997): created by David McLane. Davidson College: Douglas Hicks, president since 2022; he was also dean of Oxford College of Emory. DePauw: Binford was acting president 1975-76; he was chairman and CEO of Indiana National Corporation 1976-81. Chicago Symphony Chorus and the American Choral Foundation (now Chorus America): founded by Margaret Hillis. Bowen McCauley Dance Company: founded 1996. Allison Brashear was dean of the UC Davis School of Medicine and is dean of the Jacobs School at the University at Buffalo. L. M. DeVoe Co.: DeVoe was president. Theater of the Apes: co-founded by Ayun Halliday."
+    },
+    {
+      "key": "alumni-major-honors",
+      "category": "History & Legacy",
+      "type": "generic",
+      "text": "Name an award, prize or honor that a Park Tudor alum has won, according to their Wikipedia page (Tudor Hall and Park School alumni count).",
+      "answers": [
+        {
+          "answer": "NBA All-Star",
+          "tier": "plankton",
+          "aliases": [
+            "All-Star",
+            "NBA All Star selection"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "NBA Defensive Player of the Year",
+          "tier": "plankton",
+          "aliases": [
+            "Defensive Player of the Year",
+            "DPOY"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "McDonald's All-American",
+          "tier": "schooler",
+          "aliases": [
+            "McDonald's All American Game"
+          ],
+          "sourceIds": [
+            "jjj",
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Grammy Award",
+          "tier": "schooler",
+          "aliases": [
+            "Grammy",
+            "Grammys"
+          ],
+          "sourceIds": [
+            "hillis"
+          ]
+        },
+        {
+          "answer": "All-American",
+          "tier": "rare",
+          "aliases": [
+            "College All-American",
+            "Consensus All-American"
+          ],
+          "sourceIds": [
+            "yogi",
+            "blu"
+          ]
+        },
+        {
+          "answer": "NBA All-Rookie Team",
+          "tier": "rare",
+          "aliases": [
+            "All-Rookie Team",
+            "All-Rookie First Team",
+            "All-Rookie Second Team"
+          ],
+          "sourceIds": [
+            "jjj",
+            "yogi"
+          ]
+        },
+        {
+          "answer": "NBA All-Defensive Team",
+          "tier": "rare",
+          "aliases": [
+            "All-Defensive Team",
+            "All-Defensive First Team"
+          ],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Indianapolis 500 pole position",
+          "tier": "rare",
+          "aliases": [
+            "Indy 500 pole",
+            "Indianapolis 500 pole"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "MacArthur Fellowship",
+          "tier": "rare",
+          "aliases": [
+            "MacArthur",
+            "MacArthur genius grant",
+            "Genius Grant"
+          ],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "Caldecott Medal",
+          "tier": "deepcut",
+          "aliases": [
+            "Caldecott"
+          ],
+          "sourceIds": [
+            "hodges"
+          ]
+        },
+        {
+          "answer": "National Book Award",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Big Ten Defensive Player of the Year",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Big Ten Freshman of the Year",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "jjj"
+          ]
+        },
+        {
+          "answer": "Legion of Honour",
+          "tier": "deepcut",
+          "aliases": [
+            "Legion of Honor",
+            "Légion d'honneur"
+          ],
+          "sourceIds": [
+            "flanner"
+          ]
+        },
+        {
+          "answer": "Phi Beta Kappa",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "binford",
+            "riverton"
+          ]
+        },
+        {
+          "answer": "National Academy of Sciences",
+          "tier": "deepcut",
+          "aliases": [
+            "NAS"
+          ],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "Putnam Fellow",
+          "tier": "deepcut",
+          "aliases": [
+            "Putnam",
+            "Putnam Competition"
+          ],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "Alan T. Waterman Award",
+          "tier": "deepcut",
+          "aliases": [
+            "Waterman Award"
+          ],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "Morgan Prize",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "wood"
+          ]
+        },
+        {
+          "answer": "EuroCup Top Scorer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Emmy Award",
+          "tier": "deepcut",
+          "aliases": [
+            "Emmy"
+          ],
+          "sourceIds": [
+            "funk"
+          ]
+        },
+        {
+          "answer": "Guggenheim Fellowship",
+          "tier": "deepcut",
+          "aliases": [
+            "Guggenheim"
+          ],
+          "sourceIds": [
+            "pantzer"
+          ]
+        },
+        {
+          "answer": "Ig Nobel Prize",
+          "tier": "krillion",
+          "aliases": [
+            "Ig Nobel"
+          ],
+          "sourceIds": [
+            "bv"
+          ]
+        }
+      ],
+      "notes": "Membership: an award, prize, elected honor or record-book distinction listed on the Wikipedia page of a Park Tudor, Tudor Hall or Park School alum. Retrieved 2026-12-10. Jaren Jackson Jr.: NBA All-Star (twice), Defensive Player of the Year, All-Defensive and All-Rookie First Team, Big Ten Defensive Player and Freshman of the Year, McDonald's All-American. Yogi Ferrell: McDonald's All-American, second- and third-team All-American (2016), NBA All-Rookie Second Team, EuroCup Top Scorer (2023). Trevon Bluiett: consensus second-team All-American (2018). Ed Carpenter: Indianapolis 500 pole in 2013, 2014 and 2018. Melanie Wood: MacArthur Fellowship (2022), Putnam Fellow (2002), Morgan Prize (2004), Waterman Award (2021), National Academy of Sciences (2025). Margaret Hillis: nine Grammys for choral performance. Margaret Hodges: Caldecott Medal (1985; the medal goes to the illustrator of her book Saint George and the Dragon, and her page lists it as her award). Janet Flanner: National Book Award (1966) and Knight of the Legion of Honour (1948). Tom Binford and Mia Riverton: Phi Beta Kappa. Neil Funk: an Emmy Award in 1989 for his 76ers telecasts. Katharine Pantzer: Guggenheim Fellowship (1991). Bernard Vonnegut: 1997 Ig Nobel Prize for a paper on chicken plucking as a measure of tornado wind speed. The list is a selection of the best-known honors, not every line of every infobox."
+    },
+    {
+      "key": "ferrell-bluiett-minor-and-overseas-clubs",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name a G League or overseas pro basketball club that Yogi Ferrell or Trevon Bluiett has played for.",
+      "answers": [
+        {
+          "answer": "Salt Lake City Stars",
+          "tier": "schooler",
+          "aliases": [
+            "SLC Stars"
+          ],
+          "sourceIds": [
+            "yogi",
+            "blu"
+          ]
+        },
+        {
+          "answer": "Westchester Knicks",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Long Island Nets",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Panathinaikos",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Shanghai Sharks",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Cedevita Olimpija",
+          "tier": "deepcut",
+          "aliases": [
+            "Olimpija",
+            "Olimpija Ljubljana"
+          ],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Budućnost",
+          "tier": "deepcut",
+          "aliases": [
+            "Budućnost VOLI",
+            "Buducnost Podgorica"
+          ],
+          "sourceIds": [
+            "yogi"
+          ]
+        },
+        {
+          "answer": "Beşiktaş",
+          "tier": "deepcut",
+          "aliases": [
+            "Beşiktaş Icrypex"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Hamburg Towers",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Limoges CSP",
+          "tier": "deepcut",
+          "aliases": [
+            "Limoges"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "Victoria Libertas Pesaro",
+          "tier": "deepcut",
+          "aliases": [
+            "Pesaro",
+            "VL Pesaro"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        },
+        {
+          "answer": "MKS Dąbrowa Górnicza",
+          "tier": "krillion",
+          "aliases": [
+            "Dąbrowa Górnicza"
+          ],
+          "sourceIds": [
+            "blu"
+          ]
+        }
+      ],
+      "notes": "Complete set as of 2026-12-10 from the career-history infoboxes on the two players' Wikipedia pages. Ferrell: Long Island Nets (2016-17), Salt Lake City Stars (2021), Panathinaikos (Greece, 2021), Cedevita Olimpija (Slovenia, 2021-23), Shanghai Sharks (China, 2023), Budućnost (Montenegro, 2023-present). Bluiett: Westchester Knicks (2018), Salt Lake City Stars (2019-21), Beşiktaş (Turkey, 2021-22), Hamburg Towers (Germany, 2022), MKS Dąbrowa Górnicza (Poland, 2022-23), Victoria Libertas Pesaro (Italy, 2023-24), Limoges CSP (France, 2024-25). NBA teams are left out; an existing question covers them."
+    },
+    {
+      "key": "micah-johnson-teams",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name a major or minor league baseball team that Park Tudor alum Micah Johnson played for.",
+      "answers": [
+        {
+          "answer": "Chicago White Sox",
+          "tier": "plankton",
+          "aliases": [
+            "White Sox"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Los Angeles Dodgers",
+          "tier": "schooler",
+          "aliases": [
+            "Dodgers",
+            "LA Dodgers"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Atlanta Braves",
+          "tier": "schooler",
+          "aliases": [
+            "Braves"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Durham Bulls",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Charlotte Knights",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Oklahoma City Dodgers",
+          "tier": "deepcut",
+          "aliases": [
+            "OKC Dodgers"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Gwinnett Braves",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Birmingham Barons",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Winston-Salem Dash",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Kannapolis Intimidators",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Rome Braves",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Gulf Coast Braves",
+          "tier": "deepcut",
+          "aliases": [
+            "GCL Braves"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Arizona League White Sox",
+          "tier": "deepcut",
+          "aliases": [
+            "AZL White Sox"
+          ],
+          "sourceIds": [
+            "mj"
+          ]
+        },
+        {
+          "answer": "Great Falls Voyagers",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "mj"
+          ]
+        }
+      ],
+      "notes": "Complete set of the teams on his Wikipedia page, retrieved 2026-12-10. Named in the article text: White Sox (2015), Dodgers (2016), Braves (2017) in the majors; Great Falls Voyagers (2012), Kannapolis Intimidators and Winston-Salem Dash (2013), Birmingham Barons (2013-14), Charlotte Knights (2014), Oklahoma City Dodgers (2016), Gwinnett Braves (2017) and Durham Bulls (2018) in the minors. Rome Braves, Gulf Coast Braves and Arizona League White Sox appear only in the page's player categories. The Reds, Giants and Rays only claimed him on waivers and are left out, as are the Cotuit Kettleers and Vermont Mountaineers summer college teams. Bare city names are not aliases, and bare White Sox, Dodgers and Braves point at the major league clubs."
+    },
+    {
+      "key": "ed-carpenter-racing-teams",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name a racing team that Park Tudor alum Ed Carpenter has driven for in IndyCar or Indy Lights.",
+      "answers": [
+        {
+          "answer": "Ed Carpenter Racing",
+          "tier": "plankton",
+          "aliases": [
+            "ECR"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "A. J. Foyt Enterprises",
+          "tier": "schooler",
+          "aliases": [
+            "AJ Foyt Racing",
+            "Foyt"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Sarah Fisher Racing",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Panther Racing",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Vision Racing",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "CFH Racing",
+          "tier": "deepcut",
+          "aliases": [
+            "Carpenter Fisher Hartman Racing"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Red Bull Cheever Racing",
+          "tier": "deepcut",
+          "aliases": [
+            "Cheever Racing"
+          ],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "Sinden Racing",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "ec"
+          ]
+        },
+        {
+          "answer": "PDM Racing",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "ec"
+          ]
+        }
+      ],
+      "notes": "Complete set from the career sections and results tables of his Wikipedia article, retrieved 2026-12-10. IndyCar: PDM Racing (2003), Red Bull Cheever Racing (2004), Vision Racing (2005-09), Panther Racing (2010), Sarah Fisher Racing (2011), Ed Carpenter Racing (2012-14 and 2016 on), CFH Racing (2015). Indy Lights: Sinden Racing (2002), A. J. Foyt Enterprises (2003), Vision Racing (2005). USAC midget and sprint car teams are left out. Wikipedia names him as a Park Tudor alum in the school article and alumni category."
+    },
+    {
+      "key": "midwxst-releases",
+      "category": "Campus & Student Life",
+      "type": "generic",
+      "text": "Name an album, EP, mixtape or song by Midwxst, the rapper who went to Park Tudor, that is named on his Wikipedia page.",
+      "answers": [
+        {
+          "answer": "Trying",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "E3",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Back in Action",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Summer03",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Archangel",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Tally",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "I Know You Hate Me",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Better Luck Next Time.",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Secrets",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        },
+        {
+          "answer": "Solitude In Silence",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "midwxst"
+          ]
+        }
+      ],
+      "notes": "Membership: a release named on the Midwxst Wikipedia page, retrieved 2026-12-10. Studio albums E3 (2023), Archangel (2025) and Solitude In Silence (July 2026); EPs Secrets (2020), Summer03 (2021), Back in Action (2021) and Better Luck Next Time. (2022); songs Trying, Tally (with Denzel Curry) and I Know You Hate Me. Back in Action 3.0 (2022 EP) and Back in Action 4.0 (2024 mixtape) are folded into the Back in Action answer because the numbered titles would grade as each other. Midwxst is Edgar Sarratt III, born 2003; his page says he attended Park Tudor for high school."
+    },
+    {
+      "key": "ruth-lilly-colleges",
+      "category": "History & Legacy",
+      "type": "school",
+      "text": "Name a college or university that Tudor Hall alumna Ruth Lilly supported with her philanthropy, according to her Wikipedia page.",
+      "answers": [
+        {
+          "answer": "Indiana University",
+          "tier": "plankton",
+          "aliases": [
+            "IU",
+            "Indiana"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "Butler"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "UIndy"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "rare",
+          "aliases": [
+            "DePauw"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "rare",
+          "aliases": [
+            "Marian"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "rare",
+          "aliases": [
+            "Wabash"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "deepcut",
+          "aliases": [
+            "Duke"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Hanover College",
+          "tier": "deepcut",
+          "aliases": [
+            "Hanover"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Franklin College",
+          "tier": "deepcut",
+          "aliases": [
+            "Franklin"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Anderson University",
+          "tier": "deepcut",
+          "aliases": [
+            "Anderson"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        },
+        {
+          "answer": "Tufts University",
+          "tier": "krillion",
+          "aliases": [
+            "Tufts"
+          ],
+          "sourceIds": [
+            "lilly"
+          ]
+        }
+      ],
+      "notes": "Complete set of the eleven colleges and universities her Wikipedia page lists as recipients of her giving, retrieved 2026-12-10. Lilly graduated from Tudor Hall in 1933. Her gift to Poetry magazine and the buildings named for her are outside this question."
+    }
+  ]
+}

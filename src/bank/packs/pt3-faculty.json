@@ -1,0 +1,4176 @@
+{
+  "pack": "pt3-faculty",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://www.parktudor.org/about/faculty-directory",
+      "title": "Park Tudor faculty directory, complete (199 people with titles), read 2026-12-10"
+    },
+    {
+      "id": "site-athletics-staff",
+      "url": "https://www.parktudor.org/athletics/athletics-staff",
+      "title": "Park Tudor athletics staff and head coaches, read 2026-12-10"
+    },
+    {
+      "id": "site-booster-club",
+      "url": "https://www.parktudor.org/athletics/booster-club",
+      "title": "Park Tudor Booster Club Crown Awards, Coach of the Year winners, read 2026-12-10"
+    },
+    {
+      "id": "site-administration",
+      "url": "https://www.parktudor.org/about/school-administration",
+      "title": "Park Tudor school administration, read 2026-12-10"
+    },
+    {
+      "id": "site-college-counseling",
+      "url": "https://www.parktudor.org/academics/college-counseling",
+      "title": "Park Tudor college counseling staff, read 2026-12-10"
+    }
+  ],
+  "questions": [
+    {
+      "key": "world-language-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor world language teacher in any division.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Loïc André",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ying-Sin Chen",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Diaz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Francisco Hidalgo",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ivone Razzino",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Elizabeth Recio-Wentz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Blair Richards",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michael Saridakis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Charlie Stewart",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janice Vote",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title names French, Spanish, Chinese, Latin or World Language. Lower, Middle and Upper School all count."
+    },
+    {
+      "key": "art-theatre-dance-staff",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor teacher or director of visual art, theatre or dance.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Rebecca Belu-Henss",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Missy Berny",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nolan Brokamp",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Brosius",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tracey Petrov",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "David Pritchard",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Teets",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nicole Tremblay",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title names Art, Ceramics and Graphic Design, Theatre, Drama, Dance or Director of Fine Arts. Music teachers are pt-4 and are outside this rule."
+    },
+    {
+      "key": "wellness-and-athletics-staff",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor health and wellness teacher or athletics administrator.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Brian Clarke",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ann Kizer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff"
+          ]
+        },
+        {
+          "answer": "A.J. McIntosh",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mitch Poetter",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff"
+          ]
+        },
+        {
+          "answer": "Toby Rogers",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eddy Wagner",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Courtney Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title names Health and Wellness, Strength and Conditioning, Director of Athletics or an athletic director role (including Middle School Athletic Director)."
+    },
+    {
+      "key": "technology-staff",
+      "category": "Faculty & Staff",
+      "text": "Name a member of Park Tudor's technology staff or its computer science teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Sandi Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mallory Jurkash",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Barb Laughner",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ahrod Lloyd",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sara Rogers",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Douglas Stotts",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michael Webster",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title names Technology (director or integrator), Help Desk, Systems or Computer Science."
+    },
+    {
+      "key": "upper-school-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor Upper School teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Rebecca Belu-Henss",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Gary Bender",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sarah Bigler",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Autumn Brown",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ying-Sin Chen",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Rachel Couch",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Katrina Dawson",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emma DePrez",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sven Dubie",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sarah Freehauf",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Joseph Fumusa",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Laura Gellin",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Griffiths",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Francisco Hidalgo",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Maxwell Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Inga Kahre",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Kelleher",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Scott McDougall",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Matthew McGrath",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Les McSparrin",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Mossakowski",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamie Napier",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nisha Padhye",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eric Petenbrink",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Fred Pinch",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "David Pritchard",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Seth Risinger",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michael Saridakis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tyra Seldon",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jane Sidey",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jessica Siebert",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Peter Smith",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carmen Taylor",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nicole Tremblay",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nathan Uhl",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Dario Untama",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janice Vote",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Madilyn Wincek",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: a directory title that says Teacher and names the Upper School (the Middle & Upper School drama teacher and \"Teacher - US French\" count). Teachers whose title names no division (health and wellness, \"Teacher - French\") are outside the rule. The bank holds every one of them at plankton or schooler; the yearbook teacher, whose main title is in communications, is the krillion."
+    },
+    {
+      "key": "middle-school-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor Middle School teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Loïc André",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Drew Bogan",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Brosius",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Butler",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Carmody",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bethanie Cosman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Diaz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lily Forrestal",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "T.J. Gee",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lina Kesner",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacob Kowal",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lizzie Muller",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Alexandra Nahmias",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Liz Odmark",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ivone Razzino",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nicole Tremblay",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tiffany Venturi",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: a directory title that says Teacher and names the Middle School, including the Lower School/Middle School art teacher and the Middle & Upper School drama teacher. 5th grade teachers are listed by grade and are in the grades 1 to 5 question."
+    },
+    {
+      "key": "middle-school-staff-not-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Middle School\" in their job title who is not listed as a teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Marshay Allen",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tracy Borel",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tomi Hsiao",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelin Mark",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Dede Moore",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sara Rogers",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tami Roth",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title contains the words Middle School and no part of the title says Teacher (director, counselor, administrative assistant, athletic director, technology integrator, academic coach, permanent sub, student support specialist)."
+    },
+    {
+      "key": "grades-1-5-classroom-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor classroom teacher in grades 1 through 5.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Ashley Bennett",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Blankenbaker",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Annie Crafton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Davison",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily DeLaney",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kirsten Edwards",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamey Everett",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lili Helmuth",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Herman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Audra McAllister",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lori Morales",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Grace Perry",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Madison Quinnette",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Rees",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lane Waters",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Brandi Williams",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title is Teacher plus a grade from 1 to 5 (5th grade English, math and science teachers count). Specialists such as art, music, Spanish and science are outside the rule."
+    },
+    {
+      "key": "kindergarten-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor junior kindergarten or senior kindergarten teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Stephanie Behringer",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chloe English",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Stephen Greiner",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lindsey Lawrence",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Mehringer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Molly Murphy",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Schick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Winda Setyaweni",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title is Teacher or Co-Teacher of Junior Kindergarten, JK or Senior Kindergarten (Hilbert Early Education Center). No one here has a common tier in the bank, so every tier was lifted one step."
+    },
+    {
+      "key": "instructional-assistants",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor instructional assistant.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Sheila Bilimoria",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Makenzie Cerny",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shannon Chapman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jackie Doyle",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacqueline Fish",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Allison Flook",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Katy Gentry McCord",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Hohlt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tami Hunt",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hope Kerber",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emma Kirby",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Laura Murphy",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Becky Nelson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacqueline Rosen",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carolyn Schilling",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Stewart",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Leslie Trtan",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Andrea Untama",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Monica Untama",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Rachael Wendling",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ariana Wiggins",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Wilhelm",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Holly Wood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Wright",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shelle Wright",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Martha Zetzl",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title is Instructional Assistant or Lower School Instructional Assistant. The bank has no prominence signal for this group: four people are set to schooler as a placeholder (the two listed without a division and the two who share a surname with an Upper School teacher), everyone else is deepcut."
+    },
+    {
+      "key": "counselors-and-psychologists",
+      "category": "Faculty & Staff",
+      "text": "Name a member of Park Tudor's college counseling staff or a school counselor or psychologist.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Marshay Allen",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lori Colcord",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chris Cowie",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-college-counseling"
+          ]
+        },
+        {
+          "answer": "Joseph Fumusa",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-college-counseling"
+          ]
+        },
+        {
+          "answer": "Cassie Nelson Craig",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lisa Picha",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Poehlein",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-college-counseling"
+          ]
+        },
+        {
+          "answer": "Neelum Shah",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shari Sutton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-college-counseling"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-college-counseling"
+          ]
+        }
+      ],
+      "notes": "Closed set: the five people on the college counseling page (the registrar is listed there) plus every directory title that says Counselor or Psychologist."
+    },
+    {
+      "key": "admissions-and-development-staff",
+      "category": "Faculty & Staff",
+      "text": "Name a member of Park Tudor's admissions or development staff.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Katie Berline",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kate Broadbent",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Ford",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Groves",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janine Huber",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Morgan Johnson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tom McTamney",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Norton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "April Thomas",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Beth Whitehead",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title names Admissions, Enrollment, Development, Alumni Relations, Annual Fund, Major Gifts or Prospect Research. The bank holds all ten at deepcut, so the two directors and the Upper School admissions contact are set to schooler as a placeholder."
+    },
+    {
+      "key": "department-chairs-and-division-directors",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor academic department chair or the director of the Lower, Middle or Upper School.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Francisco Hidalgo",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Maxwell Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelin Mark",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mary McGonagle",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Matthew McGrath",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Les McSparrin",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Seth Risinger",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sarah Webster",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title says Department Chair (interim chairs count) or Director of Lower, Middle or Upper School. Assistant directors are outside the rule."
+    },
+    {
+      "key": "school-administration-page",
+      "category": "Faculty & Staff",
+      "text": "Name a member of Park Tudor's senior administration as listed on the school's School Administration page.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Chris Front",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Marty Mehringer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Jamie Elkins",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Mary McGonagle",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Kelin Mark",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Sarah Webster",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Camille T. Wiggins",
+          "tier": "schooler",
+          "aliases": [
+            "Camille Wiggins"
+          ],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Abby Ford",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        },
+        {
+          "answer": "Emily Groves",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-administration"
+          ]
+        }
+      ],
+      "notes": "Closed set: the ten people on parktudor.org/about/school-administration, all also in the directory. Integration 2026-12-10: pt-pt3-history-school-administration-page was dropped as a duplicate of this question and 0 of its aliases were merged in."
+    },
+    {
+      "key": "assistant-and-associate-directors",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee whose job title says Assistant Director, Associate Director, Assistant Athletic Director or Assistant Head of School.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Brian Clarke",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chris Cowie",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emma DePrez",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamie Elkins",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Joseph Fumusa",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janine Huber",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ann Kizer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mitch Poetter",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Toby Rogers",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamie Salatich",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shari Sutton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "April Thomas",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Beth Whitehead",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set from the directory titles. Senior Associate Director counts."
+    },
+    {
+      "key": "coordinators-and-managers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Coordinator\" or \"Manager\" in their job title.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Chris Arney",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Diaz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Melody Finchum",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Barb Laughner",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lindsey Lawrence",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kathryn Lerch",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tom McTamney",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Teets",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "April Thomas",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michael Webster",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set from the directory titles; a second or third title counts (Trips Coordinator, AP Test Coordinator, Aftercare Manager, Financial Aid Manager)."
+    },
+    {
+      "key": "specialists-and-officers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Specialist\" or \"Officer\" in their job title.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Katie Berline",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kate Broadbent",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Krista Fox",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Morgan Johnson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kathy Knisely",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ahrod Lloyd",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kristy Lynch",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Marty Mehringer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Dede Moore",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Norton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set from the directory titles, including the Chief Financial and Operations Officer."
+    },
+    {
+      "key": "private-lesson-faculty",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor private-lesson or adjunct music or dance instructor.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "David Ackerman",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Missy Berny",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Phil Lashley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Colin Oakley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Julie Scull",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jessica Spiars",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nathan Uhl",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title says Private (voice, piano, guitar/ukulele, percussion, strings, dance) or Adjunct Faculty."
+    },
+    {
+      "key": "lower-school-staff-not-assistants",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Lower School\" in their job title who is not an instructional assistant.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Emily Brosius",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lori Colcord",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lara Daniel",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Melissa Garcia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mallory Jurkash",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lindsey Lawrence",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mary McGonagle",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tracey Petrov",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lisa Picha",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Elizabeth Recio-Wentz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamie Salatich",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Wendy Sibbitt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Charlie Stewart",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory title contains the words Lower School and is not Instructional Assistant (director, assistant director, counselor, psychologist, administrative assistant, technology integrator, art, music, science and Spanish teachers, aftercare manager)."
+    },
+    {
+      "key": "employees-who-coach",
+      "category": "Athletics",
+      "text": "Name a current Park Tudor faculty or staff member who is also a coach or a past Booster Club Coach of the Year.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Autumn Brown",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kirsten Edwards",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff"
+          ]
+        },
+        {
+          "answer": "Lizzie Muller",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eddy Wagner",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-athletics-staff",
+            "site-booster-club"
+          ]
+        },
+        {
+          "answer": "Tami Roth",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-booster-club"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-booster-club"
+          ]
+        },
+        {
+          "answer": "Courtney Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-booster-club"
+          ]
+        }
+      ],
+      "notes": "Closed set: directory people whose title names a sport they coach (volleyball, softball, boys basketball), the football head coach on the athletics staff page, and directory people among the Booster Club Coach of the Year winners (Tami Roth 2023, Spencer Summerville 2021, Courtney Whitehead 2012, Ryan Ritz 2009). Head coaches who are not in the faculty directory are outside the rule."
+    },
+    {
+      "key": "last-name-starts-with-h",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name starts with H.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Lili Helmuth",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Herman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Francisco Hidalgo",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Hohlt",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tomi Hsiao",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janine Huber",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tami Hunt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory. The only starting or ending letter with at least 8 people that had no question yet."
+    },
+    {
+      "key": "same-initials",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty member whose first name and last name begin with the same letter.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Cathy Chapelle",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chris Cowie",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Herman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Hohlt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kathy Knisely",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lindsey Lawrence",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mary McGonagle",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Matthew McGrath",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Marty Mehringer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Molly Murphy",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sara South",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shari Sutton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory, first letter of the first name against first letter of the surname."
+    },
+    {
+      "key": "first-name-three-letters-or-fewer",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty member whose first name has three letters or fewer.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "T.J. Gee",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ann Kizer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "A.J. McIntosh",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Les McSparrin",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tom McTamney",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Liz Odmark",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eli Salatich",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Amy Schmidt",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings; the initials T.J. and A.J. count as two letters."
+    },
+    {
+      "key": "first-name-eight-letters-or-more",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty member whose first name has eight or more letters.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Stephanie Behringer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Makenzie Cerny",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bethanie Cosman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Davison",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacqueline Fish",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Francisco Hidalgo",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eva-Maria Lemon",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Mehringer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Alexandra Nahmias",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Elizabeth Recio-Wentz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacqueline Rosen",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Courtney Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings; hyphens are not counted (Chia-Chee is eight letters, Eva-Maria is eight)."
+    },
+    {
+      "key": "first-name-double-letter",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty member whose first name has a double letter.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Rebecca Belu-Henss",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Missy Berny",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Blankenbaker",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Bragg",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shannon Chapman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Annie Crafton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Davison",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emma DePrez",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Diaz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Allison Flook",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Ford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Melissa Garcia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Griffiths",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Herman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Maxwell Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mallory Jurkash",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Kelleher",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emma Kirby",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ann Kizer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Scott McDougall",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Matthew McGrath",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Mehringer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lizzie Muller",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Molly Murphy",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Cassie Nelson Craig",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Norton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Poehlein",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Rees",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Neelum Shah",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jessica Siebert",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jessica Spiars",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Stewart",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tiffany Venturi",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eddy Wagner",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Camille T. Wiggins",
+          "tier": "schooler",
+          "aliases": [
+            "Camille Wiggins"
+          ],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "LiAnn Wolfe",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Holly Wood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hannah Wright",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shelle Wright",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings: two identical letters side by side in the first name (Abby, Allison, Scott)."
+    },
+    {
+      "key": "last-name-four-letters-or-fewer",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name has four letters or fewer.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Ying-Sin Chen",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Diaz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jacqueline Fish",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abby Ford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Krista Fox",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "T.J. Gee",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tami Hunt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelin Mark",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Rees",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Tami Roth",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Neelum Shah",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nathan Uhl",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Janice Vote",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Holly Wood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings."
+    },
+    {
+      "key": "last-name-ten-letters-or-more",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name has ten or more letters.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Ariel Baker-Alfeld",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Blankenbaker",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Katy Gentry McCord",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Audra McAllister",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Mossakowski",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Cassie Nelson Craig",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eric Petenbrink",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Elizabeth Recio-Wentz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings; hyphenated and two-word surnames count all their letters."
+    },
+    {
+      "key": "last-name-starts-with-vowel",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name begins with a vowel.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "David Ackerman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Marshay Allen",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Loïc André",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chris Arney",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kirsten Edwards",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamie Elkins",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Brent England",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chloe English",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamey Everett",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Laura Isaacson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Colin Oakley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Liz Odmark",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Nathan Uhl",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Andrea Untama",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Dario Untama",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Monica Untama",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory: surnames beginning with A, E, I, O or U."
+    },
+    {
+      "key": "last-name-double-letter",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name has a double letter.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Marshay Allen",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Rebecca Belu-Henss",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ashley Bennett",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carrie Bragg",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Cathy Chapelle",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jamey Everett",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kate Fallon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Allison Flook",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lily Forrestal",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Sarah Freehauf",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "T.J. Gee",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Laura Gellin",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Katy Gentry McCord",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Griffiths",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Laura Isaacson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "William Kelleher",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ahrod Lloyd",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Audra McAllister",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Scott McDougall",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Les McSparrin",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Dede Moore",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ryan Mossakowski",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Lizzie Muller",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Grace Perry",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mitch Poetter",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Madison Quinnette",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ivone Razzino",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Kelly Rees",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Carolyn Schilling",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Julie Scull",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Wendy Sibbitt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Douglas Stotts",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shari Sutton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Heather Teets",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Michelle VanderPlaats",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ariana Wiggins",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Camille T. Wiggins",
+          "tier": "schooler",
+          "aliases": [
+            "Camille Wiggins"
+          ],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Brandi Williams",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Holly Wood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from the directory spellings: two identical letters side by side inside one word of the surname."
+    },
+    {
+      "key": "hyphenated-or-two-word-names",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member with a hyphenated first name, a hyphenated last name or a two-word last name.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Ariel Baker-Alfeld",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Rebecca Belu-Henss",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Ying-Sin Chen",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Chia-Chee Chiu",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Katy Gentry McCord",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Eva-Maria Lemon",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Cassie Nelson Craig",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Elizabeth Recio-Wentz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set from the directory: hyphenated surnames, the two-word surnames Gentry McCord and Nelson Craig, and hyphenated first names."
+    },
+    {
+      "key": "shared-surnames",
+      "category": "Last Names",
+      "text": "Name a surname shared by at least two Park Tudor faculty or staff members.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Edwards",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Johnson",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mehringer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Murphy",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Rogers",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Salatich",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Stewart",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Untama",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Webster",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Wiggins",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Wright",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set computed from exact directory surnames: Edwards (2), Johnson (4), Mehringer (2), Murphy (2), Rogers (2), Salatich (2), Stewart (2), Untama (3), Webster (2), Whitehead (2), Wiggins (2), Wright (2). Each tier is the most common tier of anyone holding the surname. The answer is the surname alone."
+    },
+    {
+      "key": "emily-or-jennifer",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty or staff member whose first name is Emily or Jennifer.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Emily Brosius",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Butler",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Davison",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily DeLaney",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Groves",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Hoff",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Hufford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Mehringer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jennifer Nie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Schick",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Emily Wilhelm",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Closed set from the directory: the two most common first names on staff."
+    }
+  ]
+}

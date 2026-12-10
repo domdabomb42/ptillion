@@ -1,4 +1,4 @@
-import { mkdir, writeFile, copyFile, readFile } from 'node:fs/promises';
+import { mkdir, writeFile, copyFile, readFile, access } from 'node:fs/promises';
 import sharp from 'sharp';
 import { fish, squid, angler } from './pixel-art.mjs';
 import { siClaude, siPerplexity, siGooglegemini } from 'simple-icons';
@@ -11,6 +11,8 @@ const pantherImage='Pixel-Art Park Tudor Panther Logo.png';
 await copyFile(pantherImage,'public/assets/panther.png');
 // Preserve the supplied transparent sprite art exactly; align all three poses to one baseline.
 const pantherSheet='public/assets/KrillionPanthers.png';
+// Maximum deflate effort keeps every pixel and more than halves the bytes the mascot frames cost to download.
+const LOSSLESS_SPRITE_PNG={compressionLevel:9,adaptiveFiltering:true,palette:false};
 for(const [name,region,left,top] of [
   ['panther-sit.png',{left:36,top:242,width:320,height:314},96,0],
   ['panther-run-1.png',{left:360,top:296,width:484,height:220},14,94],
@@ -18,7 +20,42 @@ for(const [name,region,left,top] of [
 ]){
   const sprite=await sharp(pantherSheet).extract(region).png().toBuffer();
   await sharp({create:{width:512,height:320,channels:4,background:'#00000000'}})
-    .composite([{input:sprite,left,top}]).png().toFile(`public/assets/${name}`);
+    .composite([{input:sprite,left,top}]).png(LOSSLESS_SPRITE_PNG).toFile(`public/assets/${name}`);
+}
+// Tier icons arrive from the artists at up to 1024px yet never render above 88 CSS px (.land-icon), so the served
+// copies are three times that, which is one image pixel per device pixel on a 3x phone. Full-size originals live
+// outside public/ in assets-src/tier-icons and are never served.
+// These are detailed illustrations whose blocks do not land on a 264px grid: nearest-neighbour shreds the lettering
+// and rings, while Lanczos reproduces the smooth downscale browsers already applied to the full-size files.
+const TIER_ICON_SOURCE='assets-src/tier-icons',TIER_ICON_BOX=264,PALETTE_MAX_ERROR=8;
+const TIER_ICONS=['University.png','BrebuefBraveLevel.png','TooPanther.png','Panther1.png','PanthRare.png','PantherPull.png','OneInPtillion.png'];
+const TRUECOLOUR_ICON_PNG={compressionLevel:9,adaptiveFiltering:true,palette:false,effort:10};
+const INDEXED_ICON_PNG={compressionLevel:9,palette:true,colours:256,quality:100,dither:0,effort:10};
+// Largest per-channel difference as composited on screen, so colour hidden under zero alpha does not count.
+const visibleError=async(a,b)=>{
+  const[x,y]=await Promise.all([a,b].map(buffer=>sharp(buffer).ensureAlpha().raw().toBuffer()));
+  let worst=0;
+  for(let i=0;i<x.length;i+=4){
+    const ax=x[i+3]/255,ay=y[i+3]/255;
+    worst=Math.max(worst,Math.abs(x[i+3]-y[i+3]),Math.abs(x[i]*ax-y[i]*ay),Math.abs(x[i+1]*ax-y[i+1]*ay),Math.abs(x[i+2]*ax-y[i+2]*ay));
+  }
+  return worst;
+};
+await mkdir(TIER_ICON_SOURCE,{recursive:true});
+for(const name of TIER_ICONS){
+  const served=`public/assets/${name}`,original=`${TIER_ICON_SOURCE}/${name}`;
+  const dropped=await sharp(served).metadata().catch(()=>null);
+  // A served file larger than the box is new full-size art dropped straight into public/: adopt it as the original.
+  if(dropped&&Math.max(dropped.width,dropped.height)>TIER_ICON_BOX)await copyFile(served,original);
+  else if(!await access(original).then(()=>true,()=>false)){
+    if(!dropped)throw new Error(`Tier icon ${name} has neither an original in ${TIER_ICON_SOURCE} nor a served copy`);
+    console.warn(`Tier icon ${name}: no original in ${TIER_ICON_SOURCE}; leaving the served copy as it is.`);
+    continue;
+  }
+  const truecolour=await sharp(original).resize(TIER_ICON_BOX,TIER_ICON_BOX,{fit:'inside',kernel:'lanczos3',withoutEnlargement:true}).png(TRUECOLOUR_ICON_PNG).toBuffer();
+  const indexed=await sharp(truecolour).png(INDEXED_ICON_PNG).toBuffer();
+  // Keep the 256-colour version only when it is smaller and no visible channel moves by more than PALETTE_MAX_ERROR.
+  await writeFile(served,indexed.length<truecolour.length&&await visibleError(truecolour,indexed)<=PALETTE_MAX_ERROR?indexed:truecolour);
 }
 for(const[name,svg]of Object.entries({'schooler':fish(),'tooclever':fish(true),'rare':squid(),'deepcut':angler()}))await writeFile('public/assets/'+name+'.svg',svg);
 await copyFile('node_modules/@fontsource/vt323/files/vt323-latin-400-normal.woff2','public/assets/vt323-latin-400-normal.woff2');

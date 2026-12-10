@@ -1,0 +1,677 @@
+[
+ {
+  "id": "pt-pt3-student-life-basketball-team-levels",
+  "category": "Athletics",
+  "text": "Name a basketball team Park Tudor fields, from sixth grade through varsity, by level and by boys or girls.",
+  "answers": [
+   {
+    "answer": "Varsity Boys",
+    "workbookTier": null
+   },
+   {
+    "answer": "Varsity Girls",
+    "workbookTier": null
+   },
+   {
+    "answer": "JV Boys",
+    "workbookTier": null
+   },
+   {
+    "answer": "JV Girls",
+    "workbookTier": null
+   },
+   {
+    "answer": "7th/8th Boys",
+    "workbookTier": null
+   },
+   {
+    "answer": "7th/8th Girls",
+    "workbookTier": null
+   },
+   {
+    "answer": "6th Grade Boys",
+    "workbookTier": null
+   },
+   {
+    "answer": "6th Grade Girls",
+    "workbookTier": null
+   },
+   {
+    "answer": "JV White Boys",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-business-law-politics-clubs",
+  "category": "Campus & Student Life",
+  "text": "Name an Upper School club on Park Tudor's official club list that is about business, investing, law, politics or leadership.",
+  "answers": [
+   {
+    "answer": "DECA",
+    "workbookTier": null
+   },
+   {
+    "answer": "Model United Nations",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mock Trial",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Democrats",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Republicans",
+    "workbookTier": null
+   },
+   {
+    "answer": "Finance Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Investors",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women in Business",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Entrepreneurs",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women in Leadership",
+    "workbookTier": null
+   },
+   {
+    "answer": "Contemporary Legal Issues and Politics",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-clubs-without-club-in-name",
+  "category": "Campus & Student Life",
+  "text": "Name an Upper School club on Park Tudor's official club list that does not have the word \"Club\" in its name.",
+  "answers": [
+   {
+    "answer": "DECA",
+    "workbookTier": null
+   },
+   {
+    "answer": "Model United Nations",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mock Trial",
+    "workbookTier": null
+   },
+   {
+    "answer": "Debate Team",
+    "workbookTier": null
+   },
+   {
+    "answer": "Quiz Bowl",
+    "workbookTier": null
+   },
+   {
+    "answer": "WRPT",
+    "workbookTier": null
+   },
+   {
+    "answer": "Black Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Asian Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Science Bowl",
+    "workbookTier": null
+   },
+   {
+    "answer": "Students for Riley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Ultimate Frisbee",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Drumline",
+    "workbookTier": null
+   },
+   {
+    "answer": "Artisan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Studio 72",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gender and Sexualities Alliance",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jewish Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Latino Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muslim Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Christian Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indian & Pakistani Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Democrats",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Republicans",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Investors",
+    "workbookTier": null
+   },
+   {
+    "answer": "Young Entrepreneurs",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women in Business",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women in Leadership",
+    "workbookTier": null
+   },
+   {
+    "answer": "Women's Empowerment Association",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bring Change to Mind",
+    "workbookTier": null
+   },
+   {
+    "answer": "Medical Association",
+    "workbookTier": null
+   },
+   {
+    "answer": "Unicef",
+    "workbookTier": null
+   },
+   {
+    "answer": "REV Racing Team",
+    "workbookTier": null
+   },
+   {
+    "answer": "Girls for Engineering",
+    "workbookTier": null
+   },
+   {
+    "answer": "Handwritten Hearts",
+    "workbookTier": null
+   },
+   {
+    "answer": "Contemporary Legal Issues and Politics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor Student Journalism",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Cubing",
+    "workbookTier": null
+   },
+   {
+    "answer": "Part-Time Writers",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Claw Crew",
+    "workbookTier": null
+   },
+   {
+    "answer": "EC Compass",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-fast-facts-numbers",
+  "category": "Academics",
+  "text": "Name a number printed in Park Tudor's Fast Facts, such as its count of clubs.",
+  "answers": [
+   {
+    "answer": "9",
+    "workbookTier": null
+   },
+   {
+    "answer": "44",
+    "workbookTier": null
+   },
+   {
+    "answer": "80",
+    "workbookTier": null
+   },
+   {
+    "answer": "14",
+    "workbookTier": null
+   },
+   {
+    "answer": "21",
+    "workbookTier": null
+   },
+   {
+    "answer": "15",
+    "workbookTier": null
+   },
+   {
+    "answer": "68",
+    "workbookTier": null
+   },
+   {
+    "answer": "30",
+    "workbookTier": null
+   },
+   {
+    "answer": "5 million",
+    "workbookTier": null
+   },
+   {
+    "answer": "20",
+    "workbookTier": null
+   },
+   {
+    "answer": "41",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-janet-flanner-visiting-artists",
+  "category": "Campus & Student Life",
+  "text": "Name a person who has appeared in Park Tudor's Janet Flanner Visiting Artist Series since 2011.",
+  "answers": [
+   {
+    "answer": "Sha Collier",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chris Stack",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ted Somerville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eric Esau",
+    "workbookTier": null
+   },
+   {
+    "answer": "Douglas Haines",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sarah Urist Green",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nicholas Livanos",
+    "workbookTier": null
+   },
+   {
+    "answer": "Julia Reich",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marianne Williams Tobias",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bruce Buchanan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tasha Beckwith",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tim O'Brien",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sarah Terry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jingo M. de la Rosa",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beatriz Vásquez",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jackie Head",
+    "workbookTier": null
+   },
+   {
+    "answer": "Penelope Dullaghan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rosanna Hardin Hall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dale Bernstein",
+    "workbookTier": null
+   },
+   {
+    "answer": "Courtland Blade",
+    "workbookTier": null
+   },
+   {
+    "answer": "Andy J. Miller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bruce Armstrong",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ted Green",
+    "workbookTier": null
+   },
+   {
+    "answer": "Terry Rhodes",
+    "workbookTier": null
+   },
+   {
+    "answer": "Susannah Rhodes Stewart",
+    "workbookTier": null
+   },
+   {
+    "answer": "Forrest Formsma",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cathy Robohm Watkins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Melissa Parrott Quimby",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gautam Rao",
+    "workbookTier": null
+   },
+   {
+    "answer": "Steve Nyktas",
+    "workbookTier": null
+   },
+   {
+    "answer": "Freddie Kelvin",
+    "workbookTier": null
+   },
+   {
+    "answer": "J.B. Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "William Snyder",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tasha Lewis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rachel Bleil",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cassie Jones",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anila Quayyum Agha",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lesley Baker",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Clark",
+    "workbookTier": null
+   },
+   {
+    "answer": "Casey Roberts",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-middle-school-clubs-lower-school-activities",
+  "category": "Campus & Student Life",
+  "text": "Name a Middle School annual club or a Lower School activity listed on Park Tudor's Clubs & Activities page.",
+  "answers": [
+   {
+    "answer": "Robotics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Field trips",
+    "workbookTier": null
+   },
+   {
+    "answer": "Halloween Costume Parade",
+    "workbookTier": null
+   },
+   {
+    "answer": "Book Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "MathCounts",
+    "workbookTier": null
+   },
+   {
+    "answer": "Panther Pals",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fall Family Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "Grandparents' morning",
+    "workbookTier": null
+   },
+   {
+    "answer": "Family style lunch",
+    "workbookTier": null
+   },
+   {
+    "answer": "Music program performances",
+    "workbookTier": null
+   },
+   {
+    "answer": "Community Meetings",
+    "workbookTier": null
+   },
+   {
+    "answer": "After School Exploration classes",
+    "workbookTier": null
+   },
+   {
+    "answer": "Global Exchange Program with Uruguay",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Learning Curve",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-music-page-ensembles-and-programs",
+  "category": "Academics",
+  "text": "Name a grades 7-12 music class or ensemble, or a music program, listed on the Music page of Park Tudor's website.",
+  "answers": [
+   {
+    "answer": "Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Orchestra",
+    "workbookTier": null
+   },
+   {
+    "answer": "Choir Ensembles",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jazz Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pep Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Upper School Drumline",
+    "workbookTier": null
+   },
+   {
+    "answer": "Applied Musical Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Private Study in Music",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Young Strings Program",
+    "workbookTier": null
+   },
+   {
+    "answer": "Music Readiness Program",
+    "workbookTier": null
+   },
+   {
+    "answer": "Renaissance Ensemble",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-service-and-health-clubs",
+  "category": "Campus & Student Life",
+  "text": "Name an Upper School club on Park Tudor's official club list that is devoted to service, charity, kindness or health.",
+  "answers": [
+   {
+    "answer": "Key Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Students for Riley",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT American Red Cross Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Unicef",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bring Change to Mind",
+    "workbookTier": null
+   },
+   {
+    "answer": "Medical Association",
+    "workbookTier": null
+   },
+   {
+    "answer": "PT Random Acts of Kindness Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor CPR and Emergency Response Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Handwritten Hearts",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Caroline Symmes Club",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-student-life-student-unions-and-alliances",
+  "category": "Campus & Student Life",
+  "text": "Name an Upper School club on Park Tudor's official club list with \"Union\" or \"Alliance\" in its name.",
+  "answers": [
+   {
+    "answer": "Black Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Asian Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gender and Sexualities Alliance",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jewish Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Latino Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muslim Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indian & Pakistani Student Union",
+    "workbookTier": null
+   },
+   {
+    "answer": "Christian Student Union",
+    "workbookTier": null
+   }
+  ]
+ }
+]

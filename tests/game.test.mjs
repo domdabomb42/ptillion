@@ -6,12 +6,15 @@ import worker, { validateReference } from '../src/worker.mjs';
 import { DEMO } from '../src/demo.mjs';
 import { SITE } from '../src/config.mjs';
 import { documents, aiLinks } from '../src/docs.mjs';
-import { etDate, resetAt, normalize, matchAnswer, shareText, TIERS } from '../public/rules.mjs';
+import { etDate, resetAt, normalize, shareText, TIERS } from '../public/rules.mjs';
+import { grade, matchAnswer } from '../src/grading/index.mjs';
 import { homePage } from '../src/html.mjs';
 import { parkTudorPuzzle, PARK_CATEGORIES } from '../src/park-tudor.mjs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
 import { SCENE_NAMES, sceneForScore } from '../public/panorama.mjs';
 
+/** Statements whose rows a batch hands back, as D1 and libSQL do. */
+const READS=/^\s*SELECT\b|\bRETURNING\b/i;
 function database(){
   const db=new DatabaseSync(':memory:');
   db.exec(readFileSync(new URL('../migrations/0001_initial.sql',import.meta.url),'utf8'));
@@ -22,6 +25,7 @@ function database(){
     bind(...args){
       const s=db.prepare(sql);
       return {
+        sql,
         async first(){return s.get(...args)||null},
         async all(){return {results:s.all(...args)}},
         async run(){const r=s.run(...args);return {success:true,meta:{changes:Number(r.changes)}}},
@@ -29,7 +33,7 @@ function database(){
     },
     async first(){return db.prepare(sql).get()||null},
   });
-  return{prepare,async batch(statements){db.exec('BEGIN');try{const r=[];for(const s of statements)r.push(await s.run());db.exec('COMMIT');return r}catch(e){db.exec('ROLLBACK');throw e}},close:()=>db.close()};
+  return{prepare,async batch(statements){db.exec('BEGIN');try{const r=[];for(const s of statements)r.push(READS.test(s.sql)?{success:true,results:(await s.all()).results,meta:{changes:0}}:await s.run());db.exec('COMMIT');return r}catch(e){db.exec('ROLLBACK');throw e}},close:()=>db.close()};
 }
 function service(){const env={DB:database(),BUCKET:{put:async()=>{},get:async()=>null},LOCAL_DEVELOPMENT:'true',REFERENCE_SYNC:'false',ASSETS:{fetch:async()=>new Response('not found',{status:404})}};let cookie='';return{env,async call(path,data,extra={}){const r=await worker.fetch(new Request('http://localhost:3051'+path,{...(data===undefined?{}:{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Cookie':cookie,...extra}}),...(data===undefined?{headers:{Cookie:cookie,...extra}}:{})}),env,{});if(r.headers.get('Set-Cookie'))cookie=r.headers.get('Set-Cookie').split(';')[0];return{status:r.status,body:await r.json()}},cookie:()=>cookie};}
 
@@ -53,8 +57,8 @@ test('reference import validates date, question identity and tier whitelist',()=
   reveal.prompts[0].text='Different question';assert.throws(()=>validateReference(today,reveal,date));
 });
 test('Park Tudor daily chooses one question per category and keeps normal practice separate',async()=>{
-  assert.equal(PARK_TUDOR_QUESTIONS.length,79);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),2137);
+  assert.equal(PARK_TUDOR_QUESTIONS.length,320);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),6771);
   const s=service();const today=(await s.call('/api/today')).body;
   const puzzle=parkTudorPuzzle(today.date);
   assert.deepEqual(puzzle.prompts.map(p=>p.category),PARK_CATEGORIES);
@@ -155,4 +159,209 @@ test('SSR SEO exposes an expandable guide, correct canonical and no crawler-spec
 });
 test('public docs GET and HEAD are readable UTF-8 and not SPA HTML',async()=>{
   const s=service();for(const path of Object.keys(documents()))for(const method of ['GET','HEAD']){const r=await worker.fetch(new Request('http://localhost:3051'+path,{method}),s.env,{});assert.equal(r.status,200);assert.match(r.headers.get('Content-Type'),/text\/plain; charset=utf-8/);const body=await r.text();if(method==='HEAD')assert.equal(body,'');else{assert.ok(body.startsWith('# PTillion'));assert.ok(!body.includes('<!doctype html>'));}}s.env.DB.close();
+});
+
+// ---- /api/answer: grading outcomes mapped onto the response protocol ----
+
+const GNOCCHI = DEMO.prompts[0].answers.find(a => a.answer === 'Gnocchi');
+const practiceRun = async s => (await s.call('/api/start', { practice: true })).body.runId;
+const submit = (s, runId, answer, extra = {}) => s.call('/api/answer', { runId, round: 0, answer, ...extra });
+const answerRows = (s, runId) => s.env.DB.prepare('SELECT COUNT(*) AS n, SUM(score) AS score FROM answers WHERE run_id=?').bind(runId).first();
+
+test('accept: the listed answer scores at once with no confirmation step', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  assert.equal(grade('Gnocchi', DEMO.prompts[0]).outcome, 'accept');
+  const { body } = await submit(s, runId, 'Gnocchi');
+  assert.equal(body.correction, undefined);
+  assert.equal(body.result.answer, 'Gnocchi');
+  assert.equal(body.result.score, TIERS[GNOCCHI.tier].score);
+  assert.equal(body.state.round, 1);
+  s.env.DB.close();
+});
+
+test('correct: a typo is previewed, then scores when re-sent with confirm', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  assert.equal(grade('Gnochi', DEMO.prompts[0]).outcome, 'correct');
+  const preview = await submit(s, runId, 'Gnochi');
+  assert.deepEqual(preview.body, { correction: 'Gnocchi', original: 'Gnochi' });
+  assert.equal((await answerRows(s, runId)).n, 0);
+  const confirmed = await submit(s, runId, 'Gnochi', { confirm: true });
+  assert.equal(confirmed.body.result.answer, 'Gnocchi');
+  assert.equal(confirmed.body.result.rawAnswer, 'Gnochi');
+  assert.equal(confirmed.body.result.score, TIERS[GNOCCHI.tier].score);
+  s.env.DB.close();
+});
+
+test('correct: the client flow of re-sending the corrected text scores it', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  const { correction } = (await submit(s, runId, 'Gnochi')).body;
+  const confirmed = await submit(s, runId, correction, { confirm: true });
+  assert.equal(confirmed.body.result.answer, 'Gnocchi');
+  const skipped = service();
+  const otherRun = await practiceRun(skipped);
+  const direct = await submit(skipped, otherRun, 'Gnochi', { previewCorrection: false });
+  assert.equal(direct.body.result.answer, 'Gnocchi');
+  s.env.DB.close();
+  skipped.env.DB.close();
+});
+
+test('more: asks for detail, scores nothing and never reveals an answer', async () => {
+  const s = service();
+  const daily = (await s.call('/api/start', {})).body;
+  const prompt = parkTudorPuzzle(daily.date).prompts[0];
+  const firstNames = [...new Set(prompt.answers.map(a => a.answer.split(' ')[0]))];
+  const vague = firstNames.find(name => grade(name, prompt).outcome === 'more');
+  assert.ok(vague, 'the faculty prompt has a first name that needs a surname');
+  const { status, body } = await submit(s, daily.runId, vague);
+  assert.equal(status, 200);
+  assert.equal(body.rejected, true);
+  assert.equal(body.needMore, true);
+  assert.equal(body.message, `“${vague}” is not enough to pick an answer. add a last name`);
+  for (const { answer } of prompt.answers) assert.ok(!body.message.includes(answer), answer);
+  assert.equal(body.candidates, undefined);
+  assert.equal((await answerRows(s, daily.runId)).n, 0);
+  assert.equal((await s.call('/api/state?run=' + daily.runId)).body.round, 0);
+  s.env.DB.close();
+});
+
+test('more: other reasons get their own hint', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  assert.equal(grade('potatoes', DEMO.prompts[0]).outcome, 'more');
+  const { body } = await submit(s, runId, 'potatoes');
+  assert.equal(body.needMore, true);
+  assert.equal(body.message, '“potatoes” fits more than one answer. be more specific');
+  s.env.DB.close();
+});
+
+test('reject: nothing plausible keeps the existing rejected response', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  const { body } = await submit(s, runId, 'zzzzzzzzzz');
+  assert.deepEqual(body, { rejected: true, message: '“zzzzzzzzzz”: no echo. try again' });
+  assert.equal((await answerRows(s, runId)).n, 0);
+  s.env.DB.close();
+});
+
+test('timeout: a confident typo scores without confirmation, a vague answer scores zero', async () => {
+  const typo = service();
+  const typoRun = await practiceRun(typo);
+  const scored = await submit(typo, typoRun, 'Gnochi', { timeout: true });
+  assert.equal(scored.body.result.answer, 'Gnocchi');
+  assert.equal(scored.body.result.score, TIERS[GNOCCHI.tier].score);
+  assert.equal(scored.body.state.round, 1);
+
+  const vague = service();
+  const vagueRun = await practiceRun(vague);
+  const zero = await submit(vague, vagueRun, 'potatoes', { timeout: true });
+  assert.equal(zero.body.rejected, undefined);
+  assert.equal(zero.body.result.answer, null);
+  assert.equal(zero.body.result.score, 0);
+  assert.equal(zero.body.result.rawAnswer, 'potatoes');
+  assert.equal(zero.body.state.round, 1);
+  typo.env.DB.close();
+  vague.env.DB.close();
+});
+
+test('timeout grace: a timed submission just past the window scores, a manual one does not', async () => {
+  const windowAgo = ms => Date.now() - 25000 - ms;
+  const graced = service();
+  const gracedRun = await practiceRun(graced);
+  graced.env.LOCAL_DEVELOPMENT = 'false';
+  await graced.env.DB.prepare('UPDATE runs SET round_start=? WHERE id=?').bind(windowAgo(500), gracedRun).run();
+  const inGrace = await submit(graced, gracedRun, 'Gnocchi', { timeout: true });
+  assert.equal(inGrace.body.result.score, TIERS[GNOCCHI.tier].score);
+
+  const manual = service();
+  const manualRun = await practiceRun(manual);
+  manual.env.LOCAL_DEVELOPMENT = 'false';
+  await manual.env.DB.prepare('UPDATE runs SET round_start=? WHERE id=?').bind(windowAgo(500), manualRun).run();
+  const tooLate = await submit(manual, manualRun, 'Gnocchi');
+  assert.equal(tooLate.body.result.score, 0);
+  assert.equal(tooLate.body.result.answer, null);
+  graced.env.DB.close();
+  manual.env.DB.close();
+});
+
+test('duplicate and concurrent submissions score a round exactly once', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  const replies = await Promise.all([1, 2, 3, 4].map(() => submit(s, runId, 'Gnocchi')));
+  for (const { status, body } of replies) {
+    assert.equal(status, 200);
+    assert.equal(body.state.results.length, 1);
+    assert.equal(body.state.score, TIERS[GNOCCHI.tier].score);
+    assert.equal(body.state.round, 1);
+  }
+  const different = await submit(s, runId, 'Aligot');
+  assert.equal(different.body.alreadyScored, true);
+  assert.equal(different.body.state.score, TIERS[GNOCCHI.tier].score);
+  assert.deepEqual({ ...(await answerRows(s, runId)) }, { n: 1, score: TIERS[GNOCCHI.tier].score });
+
+  const racing = service();
+  const racingRun = await practiceRun(racing);
+  const [first, second] = await Promise.all([submit(racing, racingRun, 'Gnocchi'), submit(racing, racingRun, 'Aligot')]);
+  assert.equal(first.body.state.results.length, 1);
+  assert.deepEqual(second.body.state.results, first.body.state.results);
+  assert.equal((await answerRows(racing, racingRun)).n, 1);
+  s.env.DB.close();
+  racing.env.DB.close();
+});
+
+/** Counts database round trips, split into rate-limiter statements and the rest. */
+function countRoundTrips(env) {
+  const counts = { limiter: 0, other: 0 };
+  const { DB } = env;
+  // A limiter statement writes rate_limits. The run read also looks at it (the round's probe count) and is not one.
+  const tally = sql => { counts[/^\s*(INSERT INTO|DELETE FROM) rate_limits\b/.test(sql) ? 'limiter' : 'other']++; };
+  const counted = (sql, statement) => ({
+    first: (...args) => { tally(sql); return statement.first(...args); },
+    all: (...args) => { tally(sql); return statement.all(...args); },
+    run: (...args) => statement.run(...args),
+  });
+  env.DB = {
+    ...DB,
+    prepare(sql) {
+      const prepared = DB.prepare(sql);
+      return { ...counted(sql, prepared), bind: (...args) => ({ sql, ...counted(sql, prepared.bind(...args)) }) };
+    },
+    batch(statements) { counts.other++; return DB.batch(statements); },
+  };
+  return { counts, restore: () => { env.DB = DB; } };
+}
+
+test('an accepted answer reads the run once and the answers once', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  const { counts, restore } = countRoundTrips(s.env);
+  const { body } = await submit(s, runId, 'Gnocchi');
+  restore();
+  assert.equal(body.result.answer, 'Gnocchi');
+  // SELECT run, one batch (insert answer + advance run), SELECT answers.
+  assert.equal(counts.other, 3);
+  assert.ok(counts.limiter >= 1);
+
+  await s.call('/api/next', { runId });
+  const rejected = countRoundTrips(s.env);
+  const reply = await s.call('/api/answer', { runId, round: 1, answer: 'zzzzzzzzzz' });
+  rejected.restore();
+  assert.equal(reply.body.rejected, true);
+  assert.equal(rejected.counts.other, 1);
+  s.env.DB.close();
+});
+
+test('the rate limiter still counts every POST and blocks past the limit', async () => {
+  const s = service();
+  const runId = await practiceRun(s);
+  assert.equal((await s.env.DB.prepare('SELECT SUM(count) AS n FROM rate_limits').first()).n, 1);
+  await submit(s, runId, 'zzzzzzzzzz');
+  assert.equal((await s.env.DB.prepare('SELECT SUM(count) AS n FROM rate_limits').first()).n, 2);
+  await s.env.DB.prepare('UPDATE rate_limits SET count=?').bind(100).run();
+  const blocked = await submit(s, runId, 'Gnocchi');
+  assert.equal(blocked.status, 429);
+  assert.equal((await answerRows(s, runId)).n, 0);
+  s.env.DB.close();
 });

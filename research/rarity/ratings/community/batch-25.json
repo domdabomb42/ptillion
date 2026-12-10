@@ -1,0 +1,200 @@
+{
+  "pt-pt3-student-life-basketball-team-levels": {
+    "scores": {
+      "Varsity Boys": 5,
+      "Varsity Girls": 5,
+      "JV Boys": 4,
+      "JV Girls": 3,
+      "7th/8th Boys": 2,
+      "7th/8th Girls": 2,
+      "6th Grade Boys": 2,
+      "6th Grade Girls": 1,
+      "JV White Boys": 1
+    },
+    "gem": "JV White Boys"
+  },
+  "pt-pt3-student-life-business-law-politics-clubs": {
+    "scores": {
+      "DECA": 5,
+      "Model United Nations": 5,
+      "Mock Trial": 4,
+      "Young Democrats": 3,
+      "Young Republicans": 3,
+      "Finance Club": 3,
+      "Young Investors": 2,
+      "Women in Business": 2,
+      "Young Entrepreneurs": 2,
+      "Women in Leadership": 1,
+      "Contemporary Legal Issues and Politics": 1
+    },
+    "gem": "Women in Business"
+  },
+  "pt-pt3-student-life-clubs-without-club-in-name": {
+    "scores": {
+      "DECA": 5,
+      "Model United Nations": 5,
+      "Mock Trial": 4,
+      "Debate Team": 4,
+      "Quiz Bowl": 4,
+      "WRPT": 2,
+      "Black Student Union": 4,
+      "Asian Student Union": 3,
+      "Science Bowl": 3,
+      "Students for Riley": 3,
+      "Park Tudor Ultimate Frisbee": 2,
+      "PT Drumline": 2,
+      "Artisan": 2,
+      "Studio 72": 2,
+      "Gender and Sexualities Alliance": 3,
+      "Jewish Student Union": 2,
+      "Latino Student Union": 2,
+      "Muslim Student Union": 2,
+      "Christian Student Union": 2,
+      "Indian & Pakistani Student Union": 2,
+      "Young Democrats": 2,
+      "Young Republicans": 2,
+      "Young Investors": 1,
+      "Young Entrepreneurs": 1,
+      "Women in Business": 2,
+      "Women in Leadership": 1,
+      "Women's Empowerment Association": 1,
+      "Bring Change to Mind": 2,
+      "Medical Association": 1,
+      "Unicef": 2,
+      "REV Racing Team": 1,
+      "Girls for Engineering": 1,
+      "Handwritten Hearts": 1,
+      "Contemporary Legal Issues and Politics": 1,
+      "Park Tudor Student Journalism": 1,
+      "PT Cubing": 1,
+      "Part-Time Writers": 1,
+      "The Claw Crew": 1,
+      "EC Compass": 1
+    },
+    "gem": "Artisan"
+  },
+  "pt-pt3-student-life-fast-facts-numbers": {
+    "scores": {
+      "9": 4,
+      "14": 3,
+      "15": 2,
+      "20": 2,
+      "21": 2,
+      "30": 2,
+      "41": 1,
+      "44": 5,
+      "68": 2,
+      "80": 2,
+      "5 million": 1
+    },
+    "gem": "68"
+  },
+  "pt-pt3-student-life-janet-flanner-visiting-artists": {
+    "scores": {
+      "Sha Collier": 3,
+      "Chris Stack": 2,
+      "Ted Somerville": 1,
+      "Eric Esau": 1,
+      "Douglas Haines": 1,
+      "Sarah Urist Green": 2,
+      "Nicholas Livanos": 1,
+      "Julia Reich": 1,
+      "Marianne Williams Tobias": 2,
+      "Bruce Buchanan": 1,
+      "Tasha Beckwith": 2,
+      "Tim O'Brien": 2,
+      "Sarah Terry": 1,
+      "Jingo M. de la Rosa": 1,
+      "Beatriz Vásquez": 1,
+      "Jackie Head": 1,
+      "Penelope Dullaghan": 1,
+      "Rosanna Hardin Hall": 1,
+      "Dale Bernstein": 1,
+      "Courtland Blade": 1,
+      "Andy J. Miller": 1,
+      "Bruce Armstrong": 1,
+      "Ted Green": 2,
+      "Terry Rhodes": 1,
+      "Susannah Rhodes Stewart": 1,
+      "Forrest Formsma": 1,
+      "Cathy Robohm Watkins": 1,
+      "Melissa Parrott Quimby": 1,
+      "Gautam Rao": 1,
+      "Steve Nyktas": 1,
+      "Freddie Kelvin": 1,
+      "J.B. Rogers": 1,
+      "William Snyder": 1,
+      "Tasha Lewis": 1,
+      "Rachel Bleil": 1,
+      "Cassie Jones": 1,
+      "Anila Quayyum Agha": 2,
+      "Lesley Baker": 1,
+      "Emily Clark": 1,
+      "Casey Roberts": 1
+    },
+    "gem": "Sarah Urist Green"
+  },
+  "pt-pt3-student-life-middle-school-clubs-lower-school-activities": {
+    "scores": {
+      "Robotics": 5,
+      "Field trips": 3,
+      "Halloween Costume Parade": 4,
+      "Book Club": 3,
+      "MathCounts": 4,
+      "Panther Pals": 2,
+      "Fall Family Festival": 2,
+      "Grandparents' morning": 3,
+      "Family style lunch": 2,
+      "Music program performances": 2,
+      "Community Meetings": 1,
+      "After School Exploration classes": 1,
+      "Global Exchange Program with Uruguay": 1,
+      "The Learning Curve": 1
+    },
+    "gem": "Panther Pals"
+  },
+  "pt-pt3-student-life-music-page-ensembles-and-programs": {
+    "scores": {
+      "Band": 5,
+      "Orchestra": 5,
+      "Choir Ensembles": 5,
+      "Jazz Band": 4,
+      "Pep Band": 3,
+      "Upper School Drumline": 2,
+      "Applied Musical Theatre": 2,
+      "Private Study in Music": 1,
+      "The Young Strings Program": 2,
+      "Music Readiness Program": 1,
+      "Renaissance Ensemble": 1
+    },
+    "gem": "Renaissance Ensemble"
+  },
+  "pt-pt3-student-life-service-and-health-clubs": {
+    "scores": {
+      "Key Club": 5,
+      "Students for Riley": 4,
+      "PT American Red Cross Club": 3,
+      "Unicef": 3,
+      "Bring Change to Mind": 3,
+      "Medical Association": 2,
+      "PT Random Acts of Kindness Club": 2,
+      "Park Tudor CPR and Emergency Response Club": 1,
+      "Handwritten Hearts": 1,
+      "The Caroline Symmes Club": 2
+    },
+    "gem": "The Caroline Symmes Club"
+  },
+  "pt-pt3-student-life-student-unions-and-alliances": {
+    "scores": {
+      "Black Student Union": 5,
+      "Asian Student Union": 4,
+      "Gender and Sexualities Alliance": 4,
+      "Jewish Student Union": 3,
+      "Latino Student Union": 3,
+      "Muslim Student Union": 2,
+      "Indian & Pakistani Student Union": 2,
+      "Christian Student Union": 2
+    },
+    "gem": "Christian Student Union"
+  }
+}

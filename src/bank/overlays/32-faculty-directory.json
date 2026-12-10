@@ -1,0 +1,406 @@
+{
+  "_comment": "Faculty questions rebuilt as closed sets from the complete faculty directory at https://www.parktudor.org/about/faculty-directory (199 people, read 2026-12-10, saved in research/site/faculty-directory.txt). For each question the answer list after 30-faculty.json and 31-faculty-more.json was compared with the set computed from the directory: people missing from the directory are removed, qualifying people who were missing are added.",
+  "_rules": "Subject questions pt-1 to pt-5 use the directory titles in any division (English; History, Social Studies or Humanities; Math including Math Fellows and math support; Music including band, choral and orchestra directors and private or adjunct music faculty; Science or Chemistry, not Computer Science). Letter questions compare the first letter or last letter of the first name or surname after removing accents and punctuation. pt-66 is recomputed from exact first-name spellings. pt-28 only loses the people who left; the directory does not record who is an alum.",
+  "_departed": "Removed because they are not in the directory: Andrea Calvert Sanders, Betsy Dykstra, Cyrus Hart, Eddie Wardell, Ellen Todd, John Frederick, Kimberly Wright, Mariel Greenlee, Neysa Leichty, Nombulelo Mundawarara, Rachel Thomas, Ryan Martin, Sarah LaFay, Susan Watson, Tami Crowe, Todd Schmidt. Removed as duplicates of a directory spelling that each question already holds or no longer fits: Jenny Mehringer (directory: Jennifer Mehringer) and Lisa Picha Stewart (directory: Lisa Picha). Andrea leaves pt-66 because only one Andrea remains.",
+  "_krillion": "pt-51 and pt-78 lose their krillion (Sarah LaFay, Nombulelo Mundawarara), who are removed here; the new krillions are Hannah Wright (pt-51) and Sheila Bilimoria (pt-78). 90-tiers.json no longer names the two departed people for those questions. In the pt-faculty pack question for last names starting with G the departed krillion Mariel Greenlee is replaced by Emily Groves. The patch for pt-pt-faculty-fine-arts-music-dance-staff was deleted when that question was dropped as a near-duplicate of pt-4 (see src/bank/dropped-questions.json). This file no longer sets those krillions itself: every tier comes from 95-rarity.json and 97-hand-tiers.json.",
+  "_two_word_surnames": "Katy Gentry McCord stays in pt-44 (M) and Cassie Nelson Craig stays in pt-40 (C): validate.mjs reads the last word as the last name for starts-with rules and would reject them under G and N.",
+  "_site_spelling": "Review pass: the directory and the School Administration page print \"Camille T. Wiggins, Esq.\". 30-faculty.json shortened the canonical name to Camille Wiggins; pt-31, pt-48, pt-50 and pt-62 are renamed here to Camille T. Wiggins (the site spelling without the Esq. suffix, the same way Dr. and Miss are dropped elsewhere). The short form stays as an alias through the rename.",
+  "pt-1": {
+    "remove": [
+      "Ryan Martin"
+    ]
+  },
+  "pt-5": {
+    "add": [
+      {
+        "answer": "Les McSparrin",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Nisha Padhye",
+        "tier": "schooler",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-28": {
+    "remove": [
+      "Cyrus Hart",
+      "Rachel Thomas"
+    ]
+  },
+  "pt-29": {
+    "remove": [
+      "Andrea Calvert Sanders"
+    ]
+  },
+  "pt-30": {
+    "remove": [
+      "Betsy Dykstra"
+    ]
+  },
+  "pt-31": {
+    "rename": {
+      "Camille Wiggins": "Camille T. Wiggins"
+    }
+  },
+  "pt-32": {
+    "remove": [
+      "Eddie Wardell",
+      "Ellen Todd"
+    ]
+  },
+  "pt-33": {
+    "remove": [
+      "Jenny Mehringer",
+      "John Frederick"
+    ]
+  },
+  "pt-34": {
+    "remove": [
+      "Kimberly Wright"
+    ]
+  },
+  "pt-35": {
+    "remove": [
+      "Lisa Picha Stewart"
+    ]
+  },
+  "pt-36": {
+    "remove": [
+      "Mariel Greenlee"
+    ]
+  },
+  "pt-37": {
+    "remove": [
+      "Sarah LaFay",
+      "Susan Watson"
+    ]
+  },
+  "pt-38": {
+    "remove": [
+      "Tami Crowe",
+      "Todd Schmidt"
+    ],
+    "add": [
+      {
+        "answer": "Tomi Hsiao",
+        "tier": "rare",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-40": {
+    "remove": [
+      "Tami Crowe"
+    ]
+  },
+  "pt-41": {
+    "remove": [
+      "Betsy Dykstra"
+    ]
+  },
+  "pt-42": {
+    "remove": [
+      "John Frederick"
+    ]
+  },
+  "pt-44": {
+    "remove": [
+      "Jenny Mehringer",
+      "Nombulelo Mundawarara",
+      "Ryan Martin"
+    ]
+  },
+  "pt-47": {
+    "remove": [
+      "Andrea Calvert Sanders",
+      "Lisa Picha Stewart",
+      "Todd Schmidt"
+    ]
+  },
+  "pt-48": {
+    "rename": {
+      "Camille Wiggins": "Camille T. Wiggins"
+    },
+    "remove": [
+      "Eddie Wardell",
+      "Kimberly Wright",
+      "Susan Watson"
+    ]
+  },
+  "pt-49": {
+    "remove": [
+      "Andrea Calvert Sanders",
+      "Lisa Picha Stewart",
+      "Neysa Leichty"
+    ]
+  },
+  "pt-50": {
+    "rename": {
+      "Camille Wiggins": "Camille T. Wiggins"
+    },
+    "remove": [
+      "Eddie Wardell"
+    ]
+  },
+  "pt-51": {
+    "remove": [
+      "Sarah LaFay"
+    ]
+  },
+  "pt-52": {
+    "remove": [
+      "Tami Crowe"
+    ],
+    "add": [
+      {
+        "answer": "Tomi Hsiao",
+        "tier": "rare",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-53": {
+    "remove": [
+      "Mariel Greenlee"
+    ]
+  },
+  "pt-54": {
+    "remove": [
+      "Ellen Todd",
+      "John Frederick",
+      "Ryan Martin",
+      "Susan Watson"
+    ]
+  },
+  "pt-56": {
+    "remove": [
+      "Betsy Dykstra",
+      "Jenny Mehringer",
+      "Kimberly Wright"
+    ]
+  },
+  "pt-57": {
+    "remove": [
+      "Ellen Todd"
+    ]
+  },
+  "pt-58": {
+    "remove": [
+      "Tami Crowe",
+      "Mariel Greenlee"
+    ]
+  },
+  "pt-60": {
+    "remove": [
+      "Ryan Martin",
+      "Susan Watson"
+    ]
+  },
+  "pt-61": {
+    "remove": [
+      "Jenny Mehringer"
+    ]
+  },
+  "pt-62": {
+    "rename": {
+      "Camille Wiggins": "Camille T. Wiggins"
+    },
+    "remove": [
+      "Andrea Calvert Sanders"
+    ]
+  },
+  "pt-63": {
+    "remove": [
+      "Kimberly Wright",
+      "Lisa Picha Stewart",
+      "Todd Schmidt"
+    ]
+  },
+  "pt-64": {
+    "remove": [
+      "Neysa Leichty",
+      "Sarah LaFay"
+    ]
+  },
+  "pt-66": {
+    "remove": [
+      "Andrea"
+    ]
+  },
+  "pt-77": {
+    "remove": [
+      "Neysa Leichty",
+      "Sarah LaFay"
+    ]
+  },
+  "pt-78": {
+    "remove": [
+      "Betsy Dykstra",
+      "Nombulelo Mundawarara"
+    ]
+  },
+  "pt-79": {
+    "remove": [
+      "Eddie Wardell"
+    ]
+  },
+  "pt-pt-faculty-director-in-job-title": {
+    "add": [
+      {
+        "answer": "Carrie Bragg",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Nolan Brokamp",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Cathy Chapelle",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Brian Clarke",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Rachel Dabertin",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Jeff Edwards",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Brent England",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Kali Flores",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Chuck Flowers",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Abby Ford",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Emily Groves",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Janine Huber",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Ann Kizer",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Kelin Mark",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Mary McGonagle",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Mitch Poetter",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Toby Rogers",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Eli Salatich",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Jamie Salatich",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Jane Sidey",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Douglas Stotts",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Spencer Summerville",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "April Thomas",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Nicole Tremblay",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Beth Whitehead",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Courtney Whitehead",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Camille T. Wiggins",
+        "tier": "schooler",
+        "aliases": [
+          "Camille Wiggins"
+        ]
+      },
+      {
+        "answer": "LiAnn Wolfe",
+        "tier": "schooler",
+        "aliases": []
+      }
+    ]
+  },
+  "pt-pt-faculty-last-name-starts-with-g": {
+    "remove": [
+      "Mariel Greenlee"
+    ]
+  },
+  "pt-pt-faculty-last-name-ends-with-k": {
+    "remove": [
+      "John Frederick"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "_note": "This file used to set hand-picked tiers and krillions for the 79 original questions. Every tier entry was removed: src/bank/overlays/95-rarity.json, written by research/rarity/scripts/set-tiers.mjs, is the only source of tiers. The old entries and their reasons are kept in research/rarity/archive/old-method/overlays/90-tiers.json."
+}

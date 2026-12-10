@@ -1,0 +1,271 @@
+{
+  "pack": "pt-student-life",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://resources.finalsite.net/images/v1747226803/parktudor/ugmqltc4b1wl0m4hpg1k/2026_27OverviewCalendar.pdf",
+      "title": "Overview Calendar for 2026-27 School Year (Park Tudor)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Park Tudor School - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/park-tudor-graduation-traditions-2024",
+      "title": "Park Tudor Graduation Traditions 2024"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/homecoming-2025",
+      "title": "Homecoming 2025"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/homecoming-all-school-spirit-night-tailgate-tomorrow",
+      "title": "Homecoming All-School Spirit Night Tailgate Tomorrow"
+    },
+    {
+      "id": "s15",
+      "url": "https://www.parktudor.org/portal-links/alumni/alumni-events-reunion",
+      "title": "Alumni Events & Reunion - Park Tudor School"
+    },
+    {
+      "id": "s21",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/save-the-date-ptpa-fall-family-festival-on-friday-september-25",
+      "title": "Save the Date! PTPA Fall Family Festival on Friday, September 25"
+    }
+  ],
+  "questions": [
+    {
+      "key": "pt-annual-events-and-traditions",
+      "category": "Campus & Student Life",
+      "text": "Name an annual Park Tudor event or tradition that is not a break or day off.",
+      "type": "event",
+      "answers": [
+        {
+          "answer": "Homecoming",
+          "tier": "plankton",
+          "aliases": [
+            "Hoco",
+            "Homecoming Week",
+            "Homecoming Game"
+          ],
+          "sourceIds": [
+            "s8",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Commencement",
+          "tier": "plankton",
+          "aliases": [
+            "Graduation",
+            "Graduation Day"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Semester Exams",
+          "tier": "schooler",
+          "aliases": [
+            "Final Exams",
+            "Finals Week",
+            "Exam Week",
+            "First Semester Exams",
+            "Second Semester Exams"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Senior Serenade",
+          "tier": "schooler",
+          "aliases": [
+            "Serenade"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "All-School Spirit Night",
+          "tier": "schooler",
+          "aliases": [
+            "Spirit Night"
+          ],
+          "sourceIds": [
+            "s10",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Freshman Retreat",
+          "tier": "rare",
+          "aliases": [
+            "9th Grade Retreat"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Senior Retreat",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "PSAT Day",
+          "tier": "rare",
+          "aliases": [
+            "PSAT Testing"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Upper School Awards Day",
+          "tier": "rare",
+          "aliases": [
+            "US Awards Day",
+            "Awards Day"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Senior Breakfast",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Fall Family Festival",
+          "tier": "rare",
+          "aliases": [
+            "PTPA Fall Family Festival",
+            "Fall Festival",
+            "Family Festival"
+          ],
+          "sourceIds": [
+            "s21"
+          ]
+        },
+        {
+          "answer": "Alumni Weekend",
+          "tier": "deepcut",
+          "aliases": [
+            "Reunion Weekend",
+            "Alumni Reunion"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "ERB Testing",
+          "tier": "krillion",
+          "aliases": [
+            "ERB",
+            "ERBs",
+            "CTP",
+            "CTP Testing",
+            "ERB/CTP Standardized Testing"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Membership: a named recurring event on the 2026-27 Overview Calendar or in the school newsletters, excluding breaks and days off (those are pt-27). First and second semester exams are merged into one answer so \"finals\" style inputs are not ambiguous. Homecoming and All-School Spirit Night were separate dates in 2025, so both stand. No dates are stored; the Homecoming date in the research was rejected. The history-legacy research proposes a narrower senior and alumni traditions question that would share Senior Serenade, Senior Breakfast and Commencement."
+    },
+    {
+      "key": "pt-building-years",
+      "category": "Campus & Student Life",
+      "text": "Name a year in which a current Park Tudor campus building was built.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2021",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1967",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1970",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1976",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1997",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1988",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1989",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "1927",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Membership: the build year Wikipedia gives for each standing building. 1927 Foster Hall (from the Foster Hall article), 1967 Lower School and Clowes Commons, 1970 Upper School, 1976 Fine Arts Building and Ayres Auditorium, 1988 Middle School, 1989 Ruth Lilly Science Center, 1997 Hilbert Early Education Center, 2021 Irsay Family Sports Center (Wikipedia says 2021-22; it opened December 2021). Years must match exactly; fuzzy correction to a neighbouring year would be wrong. The history-legacy research proposes a \"decade a building opened\" question with only six answers; keep one of the two."
+    }
+  ]
+}

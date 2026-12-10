@@ -1,0 +1,1150 @@
+[
+ {
+  "id": "pt-indiana-hs-sports-mic-mascots",
+  "category": "Athletics",
+  "text": "Name the mascot of a current member of the Metropolitan Interscholastic Conference (MIC).",
+  "answers": [
+   {
+    "answer": "Panthers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greyhounds",
+    "workbookTier": null
+   },
+   {
+    "answer": "Giants",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wildcats",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warriors",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trojans",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bears",
+    "workbookTier": null
+   },
+   {
+    "answer": "Red Devils",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-mic-members",
+  "category": "Athletics",
+  "text": "Name a school that is or has been a member of the Metropolitan Interscholastic Conference (MIC).",
+  "answers": [
+   {
+    "answer": "North Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Carmel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ben Davis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence North",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warren Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pike",
+    "workbookTier": null
+   },
+   {
+    "answer": "Center Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Terre Haute South",
+    "workbookTier": null
+   },
+   {
+    "answer": "Terre Haute North",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-mr-basketball-high-schools",
+  "category": "Athletics",
+  "text": "Name a high school that has produced an Indiana Mr. Basketball.",
+  "answers": [
+   {
+    "answer": "Indianapolis North Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Carmel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence North",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ben Davis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hamilton Southeastern",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pike",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Center Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Westfield",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crispus Attucks",
+    "workbookTier": null
+   },
+   {
+    "answer": "Arsenal Tech",
+    "workbookTier": null
+   },
+   {
+    "answer": "Noblesville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mt. Vernon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greenfield-Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muncie Burris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Southport",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greenwood",
+    "workbookTier": null
+   },
+   {
+    "answer": "Franklin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Washington",
+    "workbookTier": null
+   },
+   {
+    "answer": "Washington",
+    "workbookTier": null
+   },
+   {
+    "answer": "Milan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kokomo",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anderson",
+    "workbookTier": null
+   },
+   {
+    "answer": "New Castle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bloomington North",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bloomington South",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Manual",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lebanon",
+    "workbookTier": null
+   },
+   {
+    "answer": "New Albany",
+    "workbookTier": null
+   },
+   {
+    "answer": "Homestead",
+    "workbookTier": null
+   },
+   {
+    "answer": "Penn",
+    "workbookTier": null
+   },
+   {
+    "answer": "Blackhawk Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marion",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muncie Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shelbyville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bedford North Lawrence",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Luers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lafayette Jefferson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeffersonville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Valparaiso",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warsaw",
+    "workbookTier": null
+   },
+   {
+    "answer": "Richmond",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madison",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gary Roosevelt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Connersville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Peru",
+    "workbookTier": null
+   },
+   {
+    "answer": "DeKalb",
+    "workbookTier": null
+   },
+   {
+    "answer": "Floyd Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madison Heights",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michigan City Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michigan City Elston",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne South Side",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Harding",
+    "workbookTier": null
+   },
+   {
+    "answer": "South Bend Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "South Bend LaSalle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hanover Southwestern",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-paac-mascots",
+  "category": "Athletics",
+  "text": "Name the mascot of a school in the Pioneer Conference (PAAC), Park Tudor's athletic conference.",
+  "answers": [
+   {
+    "answer": "Panthers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trailblazers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gryphons",
+    "workbookTier": null
+   },
+   {
+    "answer": "Blue Devils",
+    "workbookTier": null
+   },
+   {
+    "answer": "Achaeans",
+    "workbookTier": null
+   },
+   {
+    "answer": "Patriots",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jets",
+    "workbookTier": null
+   },
+   {
+    "answer": "Owls",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lions",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cardinals",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-hamilton-county-cities-towns",
+  "category": "Campus & Student Life",
+  "text": "Name an incorporated city or town in Hamilton County.",
+  "answers": [
+   {
+    "answer": "Carmel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fishers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Noblesville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Westfield",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cicero",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sheridan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Arcadia",
+    "workbookTier": null
+   },
+   {
+    "answer": "Atlanta",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-hamilton-county-townships",
+  "category": "Campus & Student Life",
+  "text": "Name a Hamilton County township.",
+  "answers": [
+   {
+    "answer": "Clay Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fall Creek Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Delaware Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Noblesville Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Westfield Washington Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wayne Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "White River Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jackson Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "Adams Township",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indiana-state-parks",
+  "category": "Campus & Student Life",
+  "text": "Name an Indiana state park.",
+  "answers": [
+   {
+    "answer": "Brown County State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Turkey Run State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Dunes State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Harrison State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "McCormick's Creek State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clifty Falls State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shades State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spring Mill State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pokagon State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "White River State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mounds State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Prophetstown State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Potato Creek State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chain O' Lakes State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Falls of the Ohio State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lincoln State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Versailles State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Summit Lake State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Charlestown State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Harmonie State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "O'Bannon Woods State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ouabache State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tippecanoe River State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Whitewater Memorial State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shakamak State Park",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indianapolis-annual-events",
+  "category": "Campus & Student Life",
+  "text": "Name an annual event or festival held in the Indianapolis area.",
+  "answers": [
+   {
+    "answer": "Indianapolis 500",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana State Fair",
+    "workbookTier": null
+   },
+   {
+    "answer": "500 Festival Mini-Marathon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Penrod Art Fair",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gen Con",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brickyard 400",
+    "workbookTier": null
+   },
+   {
+    "answer": "500 Festival Parade",
+    "workbookTier": null
+   },
+   {
+    "answer": "Circle of Lights",
+    "workbookTier": null
+   },
+   {
+    "answer": "Winterlights",
+    "workbookTier": null
+   },
+   {
+    "answer": "Broad Ripple Art Fair",
+    "workbookTier": null
+   },
+   {
+    "answer": "NFL Scouting Combine",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Pride Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Black Expo Summer Celebration",
+    "workbookTier": null
+   },
+   {
+    "answer": "Circle City Classic",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Monumental Marathon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Irish Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "Italian Street Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "St. Patrick's Day Parade",
+    "workbookTier": null
+   },
+   {
+    "answer": "Heartland International Film Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "Harvest Nights",
+    "workbookTier": null
+   },
+   {
+    "answer": "Grand Prix of Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Jazz Fest",
+    "workbookTier": null
+   },
+   {
+    "answer": "Historic Irvington Halloween Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "Drum Corps International World Class Championship",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana High School Boys Basketball Tournament",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marion County Fair",
+    "workbookTier": null
+   },
+   {
+    "answer": "NHRA U.S. Nationals",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Film Fest",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Theatre Fringe Festival",
+    "workbookTier": null
+   },
+   {
+    "answer": "PopCon Indy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Starbase Indy",
+    "workbookTier": null
+   },
+   {
+    "answer": "FDIC International",
+    "workbookTier": null
+   },
+   {
+    "answer": "Butter Fine Art Fair",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Classic",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pennzoil 250",
+    "workbookTier": null
+   },
+   {
+    "answer": "IMSA Battle on the Bricks",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis 8 Hour",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indianapolis-area-malls",
+  "category": "Campus & Student Life",
+  "text": "Name a shopping mall in the Indianapolis area, open or closed.",
+  "answers": [
+   {
+    "answer": "The Fashion Mall at Keystone",
+    "workbookTier": null
+   },
+   {
+    "answer": "Castleton Square",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clay Terrace",
+    "workbookTier": null
+   },
+   {
+    "answer": "Glendale Town Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Circle Centre Mall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hamilton Town Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greenwood Park Mall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Washington Square Mall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lafayette Square Mall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eastgate Consumer Mall",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indianapolis-area-museums",
+  "category": "Campus & Student Life",
+  "text": "Name a museum in the Indianapolis area.",
+  "answers": [
+   {
+    "answer": "The Children's Museum of Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Museum of Art at Newfields",
+    "workbookTier": null
+   },
+   {
+    "answer": "Conner Prairie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana State Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eiteljorg Museum of American Indians and Western Art",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Motor Speedway Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "NCAA Hall of Champions",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indy Art Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kurt Vonnegut Museum and Library",
+    "workbookTier": null
+   },
+   {
+    "answer": "Benjamin Harrison Presidential Site",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana War Memorial Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eugene and Marilyn Glick Indiana History Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rhythm! Discovery Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Medical History Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oldfields–Lilly House & Gardens",
+    "workbookTier": null
+   },
+   {
+    "answer": "James Whitcomb Riley Museum Home",
+    "workbookTier": null
+   },
+   {
+    "answer": "Harrison Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Artsgarden",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crispus Attucks Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Stutz Car Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana State Police Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Firefighters Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Benton House",
+    "workbookTier": null
+   },
+   {
+    "answer": "Freetown Village",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ray Bradbury Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Museum of 20th Century Warfare",
+    "workbookTier": null
+   },
+   {
+    "answer": "Murphy Art Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emil A. Blackmore Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gallery 924",
+    "workbookTier": null
+   },
+   {
+    "answer": "Garfield Park Arts Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Herron Galleries",
+    "workbookTier": null
+   },
+   {
+    "answer": "Howard L. Schrott Center for the Arts",
+    "workbookTier": null
+   },
+   {
+    "answer": "Masonic Library and Museum of Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Indianapolis Art Gallery",
+    "workbookTier": null
+   },
+   {
+    "answer": "Carmel Clay History Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clay Township Military Library and Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Great American Songbook Foundation",
+    "workbookTier": null
+   },
+   {
+    "answer": "Museum of Miniature Houses and Other Collections",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hamilton County Museum of History",
+    "workbookTier": null
+   },
+   {
+    "answer": "SullivanMunce Cultural Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Westfield Washington Historical Museum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Antique Fan Museum",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indianapolis-area-venues",
+  "category": "Campus & Student Life",
+  "text": "Name a stadium, arena, theater or concert venue in the Indianapolis area.",
+  "answers": [
+   {
+    "answer": "Gainbridge Fieldhouse",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lucas Oil Stadium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Motor Speedway",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ruoff Music Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Victory Field",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hinkle Fieldhouse",
+    "workbookTier": null
+   },
+   {
+    "answer": "Old National Centre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clowes Memorial Hall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Everwise Amphitheater",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fishers Event Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Palladium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Corteva Coliseum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hilbert Circle Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Repertory Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beef & Boards Dinner Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Emerson Theater",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jazz Kitchen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael A. Carroll Stadium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Natatorium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lucas Oil Indianapolis Raceway Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Convention Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Phoenix Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "The Cabaret",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fountain Square Theatre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Melody Inn",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madam Walker Legacy Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Athenæum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Major Taylor Velodrome",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Speedrome",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis World Sports Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Cross Country Arena",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kuntz Memorial Soccer Stadium",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indy-places-indianapolis-cultural-districts",
+  "category": "Campus & Student Life",
+  "text": "Name an official Indianapolis cultural district.",
+  "answers": [
+   {
+    "answer": "Broad Ripple Village",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mass Ave Cultural Arts District",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fountain Square",
+    "workbookTier": null
+   },
+   {
+    "answer": "SoBro and East 46th Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "Canal and White River State Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Irvington",
+    "workbookTier": null
+   },
+   {
+    "answer": "Garfield Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wholesale District",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Avenue",
+    "workbookTier": null
+   },
+   {
+    "answer": "Midtown Arts District",
+    "workbookTier": null
+   },
+   {
+    "answer": "Market East",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fletcher Place",
+    "workbookTier": null
+   },
+   {
+    "answer": "Riverside",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cottage Home",
+    "workbookTier": null
+   },
+   {
+    "answer": "Franklin Township",
+    "workbookTier": null
+   },
+   {
+    "answer": "10 East Arts",
+    "workbookTier": null
+   },
+   {
+    "answer": "Little Flower",
+    "workbookTier": null
+   },
+   {
+    "answer": "East 38th Street Corridor",
+    "workbookTier": null
+   },
+   {
+    "answer": "Community Heights",
+    "workbookTier": null
+   }
+  ]
+ }
+]

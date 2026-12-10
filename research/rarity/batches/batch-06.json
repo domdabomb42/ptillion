@@ -1,0 +1,1069 @@
+[
+ {
+  "id": "pt-71",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in girls tennis.",
+  "answers": [
+   {
+    "answer": "Carmel",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Cathedral",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Westfield",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Zionsville",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Bishop Chatard",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Brebeuf Jesuit",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Brownsburg",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Center Grove",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Columbus North",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Fishers",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Guerin Catholic",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Hamilton Southeastern",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "International School of Indiana",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Jasper",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Noblesville",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Penn",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "University",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Pike",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-72",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in softball.",
+  "answers": [
+   {
+    "answer": "Brebeuf Jesuit",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Christel House at Manual",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Herron",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Arsenal Tech",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Pike",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Bethesda Christian",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Heritage Christian",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Horizon Christian",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Cardinal Ritter",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Shortridge",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Scecina",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Providence Cristo Rey",
+    "workbookTier": "schooler"
+   }
+  ]
+ },
+ {
+  "id": "pt-73",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor competes against in track and field (boys or girls).",
+  "answers": [
+   {
+    "answer": "Anderson Preparatory Academy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Fortune Academy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Greenwood Christian Academy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Herron",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Indiana School for the Deaf",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Cardinal Ritter",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Indianapolis Lutheran",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Scecina",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Shortridge",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "International School of Indiana",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Morristown",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Providence Cristo Rey",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Seton Catholic",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Traders Point Christian",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "University",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Wisdom Builders",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Heritage Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brebeuf Jesuit",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cathedral",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Chatard",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Arsenal Tech",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue Polytechnic",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tindley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Triton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "KIPP Indy Legacy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Math and Science Academy",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-74",
+  "category": "Campus & Student Life",
+  "text": "Name a restaurant within 5 miles of Park Tudor.",
+  "answers": [
+   {
+    "answer": "317 Burger",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ambrosia",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Arby's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Aristocrat Pub",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Aroma",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Athens on 86th",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Bazbeaux",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Benihana",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Binkley's Kitchen and Bar",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Blind Owl Brewery",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "BRICS",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Broad Ripple Brewpub",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "BRU Burger Bar",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Buffalo Wild Wings",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Burger King",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Byrne's Grilled Pizza",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Cafe Bistro at Nordstrom",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Cafe Patachou",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Canal Bistro",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Capri Ristorante",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Captain Sushi",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Chick-fil-A",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Chicken Salad Chick",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chipotle",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Church's Chicken",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Cornerstone",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Corridor",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Culinary Dropout",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Culver's",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Delicia",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Desi Chowrastha Indian Eatery",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Diavola Pizza",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Doc B's Restaurant",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "DQ Grill & Chill",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Dunkin'",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Fat Dan's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Fazoli's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Fire by the Monon",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Firebirds Wood Fired Grill",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Flatwater",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Food King Chinese Restaurant",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Giordano's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Golden's Fish Chicken Gyro",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Greek's Pizzeria",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Half Liter BBQ",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Happy Dragon",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Hardee's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Harmony Tea Shoppe",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Harry & Izzy's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Hoagies and Hops",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Hollyhock Hill",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "HotBox Pizza",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Illumine Coffee",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jaggers",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Jazz Kitchen",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jersey Mike's Subs",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jimmy John's",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Jinnie's Italian Kitchen",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Keystone Sports Review",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kyoto Nora Hibachi Express Ramen and Sushi",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "La Guanaquita 3",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "La Piedad",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Late Harvest Kitchen",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Le Peep",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Luciana's Mexican Restaurant & Cantina",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lulu's Coffee & Bakehouse",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Maggiano's Little Italy",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Mama Carolla's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "McDonald's",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Meridian Restaurant & Bar",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Metro Diner",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Mississippi Belle",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Moon India Restaurant",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Mousetrap",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Mr A Pizza and Wings",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Northside Kitchenette",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Ocean Prime",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "P.F. Chang's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Paco's Taqueria",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Panda Express",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Panera Bread",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Papa John's",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Piada Italian Street Food",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Playa Bowls",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Pots and Pans Pie Company",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Puccini's Pizza Pasta",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ramen Ray",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Red Key Tavern",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Rusty Bucket",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sahara Restaurant",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Seasons 52",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Shalimar Indian Restaurant",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Starbucks",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Sullivan's Steakhouse",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Swig",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Taco Bell",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Tacos Toluca",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Terra Gaucha Brazilian Steakhouse",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Thai Station",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "The Cake Bake Shop",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "The Cheesecake Factory",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "The District Tap",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "The Northside Social",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Twenty Tap",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Wendy's",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Xing Fu Tang",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Yats",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Dave's Hot Chicken",
+    "workbookTier": null
+   },
+   {
+    "answer": "Flower Child",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ruth's Chris Steakhouse",
+    "workbookTier": null
+   },
+   {
+    "answer": "Poke Bros",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-75",
+  "category": "Campus & Student Life",
+  "text": "Name a town or city within 30 minutes of Park Tudor.",
+  "answers": [
+   {
+    "answer": "Brownsburg",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Carmel",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Fishers",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Indianapolis",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Noblesville",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Zionsville",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Beech Grove",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Clermont",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Cumberland",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Homecroft",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lawrence",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "McCordsville",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Southport",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Speedway",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Westfield",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Whitestown",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Meridian Hills",
+    "workbookTier": null
+   },
+   {
+    "answer": "Williams Creek",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rocky Ripple",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crows Nest",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Crows Nest",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spring Hill",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wynnedale",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warren Park",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-76",
+  "category": "Campus & Student Life",
+  "text": "Name a street within 3 miles of Park Tudor.",
+  "answers": [
+   {
+    "answer": "62nd Street",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "65th Street",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "82nd Street",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "96th Street",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Broad Ripple Avenue",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Carrollton Avenue",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Cornell Avenue",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ditch Road",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Westfield Boulevard",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Ferguson Street",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Guilford Avenue",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Haver Way",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Keystone Crossing",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Michigan Road",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "College Avenue",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Illinois Street",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Keystone Avenue",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Meridian Street",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Pennsylvania Street",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "River Crossing Boulevard",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "River Road",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ruth Drive",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Union Chapel Road",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Westlane Road",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Winthrop Avenue",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "86th Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "71st Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kessler Boulevard",
+    "workbookTier": null
+   },
+   {
+    "answer": "79th Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "54th Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "66th Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "52nd Street",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rural Street",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-77",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name starts with L.",
+  "answers": [
+   {
+    "answer": "Ahrod Lloyd",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Barb Laughner",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Bill Langley-Bostick",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Eva-Maria Lemon",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kathryn Lerch",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kristy Lynch",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lindsey Lawrence",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Phil Lashley",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-78",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name ends with A.",
+  "answers": [
+   {
+    "answer": "Andrea Untama",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Dario Untama",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Joseph Fumusa",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "José Valencia",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lisa Picha",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Melissa Garcia",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Monica Untama",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Sheila Bilimoria",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-79",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name ends with L.",
+  "answers": [
+   {
+    "answer": "Jacob Kowal",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Julie Scull",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lara Daniel",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lily Forrestal",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Martha Zetzl",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Nathan Uhl",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Scott McDougall",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Tracy Borel",
+    "workbookTier": "rare"
+   }
+  ]
+ }
+]

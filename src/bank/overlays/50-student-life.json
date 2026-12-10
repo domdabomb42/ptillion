@@ -1,0 +1,239 @@
+{
+  "_about": "Student-life overlay built from research/student-life-campus.json (verified entities only). Tiers are left to the tier-balancing pass.",
+  "pt-22": {
+    "type": "club",
+    "rename": {
+      "Genders & Sexualities Alliance (GSA)": "Genders & Sexualities Alliance",
+      "Health Occupations Students of America (HOSA)": "HOSA",
+      "Women's Empowerment Association (WEA)": "Women's Empowerment Association",
+      "Panther Robotics Club and Competition Teams": "Panther Robotics"
+    },
+    "add": [
+      {
+        "answer": "Park Tudor Singers",
+        "tier": "rare",
+        "aliases": [
+          "PT Singers"
+        ]
+      },
+      {
+        "answer": "Madrigal Singers",
+        "tier": "rare",
+        "aliases": [
+          "Madrigals"
+        ]
+      },
+      {
+        "answer": "New Edition",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Panther Pals",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Park Tudor Parents Association",
+        "tier": "deepcut",
+        "aliases": [
+          "PTPA",
+          "Parents Association",
+          "PT Parents Association",
+          "Park Tudor Parents Association (PTPA)"
+        ]
+      },
+      {
+        "answer": "PT Booster Club",
+        "tier": "deepcut",
+        "aliases": [
+          "Boosters",
+          "Park Tudor Booster Club",
+          "Athletic Boosters"
+        ]
+      }
+    ],
+    "aliases": {
+      "Genders & Sexualities Alliance": [
+        "GSA",
+        "Gender and Sexuality Alliance",
+        "Gender Sexuality Alliance"
+      ],
+      "HOSA": [
+        "Health Occupations Students of America",
+        "Health Occupations"
+      ],
+      "Women's Empowerment Association": [
+        "WEA",
+        "Women's Empowerment"
+      ],
+      "Panther Robotics": [
+        "Robotics",
+        "Robotics Team",
+        "Robotics Club",
+        "PT Robotics"
+      ],
+      "Model UN": [
+        "MUN",
+        "Model United Nations",
+        "PTMUN",
+        "PT MUN"
+      ],
+      "Student Council": [
+        "StuCo",
+        "Stu Co",
+        "Student Government"
+      ],
+      "Dungeons and Dragons": [
+        "D&D",
+        "DnD",
+        "Dungeons n Dragons"
+      ],
+      "Computer Science Club": [
+        "CS Club",
+        "Comp Sci Club",
+        "CompSci"
+      ],
+      "Bio Club": [
+        "Biology Club"
+      ],
+      "Chemistry Club": [
+        "Chem Club"
+      ],
+      "Bring Change to Mind": [
+        "BC2M",
+        "Bring Change 2 Mind"
+      ],
+      "Contemporary Legal Issues and Politics Club": [
+        "CLIP",
+        "Contemporary Legal Issues"
+      ],
+      "Legacy Initiative Project": [
+        "Legacy Initiative",
+        "Words of War"
+      ],
+      "Girl 2 Girl": [
+        "Girl to Girl",
+        "G2G"
+      ],
+      "PT Thespian Society": [
+        "Thespians"
+      ],
+      "The Artisan": [
+        "Artisan Magazine"
+      ],
+      "Young Democrats": [
+        "Young Dems"
+      ],
+      "Amnesty International": [
+        "Amnesty"
+      ],
+      "Science and Research Club": [
+        "Research Club"
+      ]
+    }
+  },
+  "pt-25": {
+    "type": "place",
+    "rename": {
+      "Frederic M. Ayres Jr. Auditorium and Fine Arts Building": "Ayres Auditorium",
+      "Irsay Family Sports Center for Health and Wellness": "Irsay Family Sports Center"
+    },
+    "aliases": {
+      "Ayres Auditorium": [
+        "Ayres",
+        "Frederic M. Ayres Jr. Auditorium",
+        "Fine Arts Building",
+        "Fine Arts",
+        "Fine Arts Center",
+        "Arts Building",
+        "Ayres Auditorium and Fine Arts Building"
+      ],
+      "Irsay Family Sports Center": [
+        "Irsay",
+        "Irsay Center",
+        "Irsay Sports Center",
+        "Sports Center",
+        "Wellness Center"
+      ],
+      "Clowes Commons": [
+        "Clowes",
+        "Commons",
+        "Allen W. Clowes Commons",
+        "Allen Clowes Commons",
+        "Dining Hall",
+        "Cafeteria",
+        "Lunchroom"
+      ],
+      "Ruth Lilly Science Center": [
+        "Ruth Lilly",
+        "Lilly Science Center",
+        "Science Center",
+        "Science Building",
+        "Ruth Lilly Center"
+      ],
+      "Upper School": [
+        "Jane Holton Upper School",
+        "High School"
+      ],
+      "Lower School": [
+        "Elementary School"
+      ],
+      "Hilbert Early Education Center": [
+        "Hilbert",
+        "Hilbert Center",
+        "Early Education Center"
+      ]
+    }
+  },
+  "pt-27": {
+    "type": "event",
+    "rename": {
+      "October conference day": "October Conference Day"
+    },
+    "add": [
+      {
+        "answer": "February 12 School Closure",
+        "tier": "deepcut",
+        "aliases": [
+          "Feb 12",
+          "February 12",
+          "School Closed February 12",
+          "Friday before Presidents Day"
+        ]
+      }
+    ],
+    "aliases": {
+      "Martin Luther King Jr. Day": [
+        "MLK",
+        "MLK Day",
+        "MLK Jr. Day",
+        "MLK Weekend",
+        "King Day",
+        "Dr. King Day",
+        "Dr. M. L. King, Jr. Day"
+      ],
+      "Winter Break": [
+        "Christmas Break",
+        "Holiday Break",
+        "Xmas Break",
+        "December Break"
+      ],
+      "Thanksgiving Break": [
+        "Thanksgiving Week",
+        "November Break"
+      ],
+      "Fall Break": [
+        "October Break",
+        "Autumn Break"
+      ],
+      "Parent-teacher conference day": [
+        "March Conference Day",
+        "March Conferences",
+        "Spring Conferences",
+        "March Parent/Teacher Conference Day",
+        "Lower and Middle School Parent/Teacher Conferences"
+      ]
+    }
+  }
+}

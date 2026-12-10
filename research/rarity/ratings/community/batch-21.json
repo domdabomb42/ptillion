@@ -1,0 +1,351 @@
+{
+  "pt-pt2-programs-numbers-colleges-two-or-more-class-of-2026": {
+    "scores": {
+      "Harvard University": 3,
+      "New York University": 3,
+      "Ball State University": 3,
+      "Butler University": 4,
+      "Case Western Reserve University": 1,
+      "DePauw University": 3,
+      "Indiana University Bloomington": 5,
+      "Indiana University Indianapolis": 2,
+      "Purdue University": 5,
+      "University of Michigan": 3,
+      "University of Notre Dame": 3,
+      "University of Wisconsin": 2,
+      "Wabash College": 2,
+      "Washington University in St. Louis": 2,
+      "Clemson University": 1,
+      "Duke University": 2,
+      "Southern Methodist University": 1,
+      "University of Miami": 2,
+      "Vanderbilt University": 2,
+      "Wake Forest University": 1,
+      "University of Southern California": 2
+    },
+    "gem": "Wabash College"
+  },
+  "pt-pt2-programs-numbers-colleges-west-region": {
+    "scores": {
+      "California Institute of Technology": 3,
+      "California Polytechnic State University, San Luis Obispo": 1,
+      "Chapman University": 1,
+      "Claremont McKenna College": 2,
+      "Colorado State University": 1,
+      "San Diego State University": 2,
+      "Stanford University": 5,
+      "University of Arizona": 3,
+      "University of California, Los Angeles": 5,
+      "University of California, Santa Barbara": 2,
+      "University of Colorado Boulder": 3,
+      "University of Denver": 2,
+      "University of Hawaii, Manoa": 1,
+      "University of Oregon": 2,
+      "University of Southern California": 4,
+      "University of Washington": 2
+    },
+    "gem": "University of Hawaii, Manoa"
+  },
+  "pt-pt2-programs-numbers-colleges-with-compass-direction-in-name": {
+    "scores": {
+      "Northeastern University": 4,
+      "Case Western Reserve University": 3,
+      "Indiana University Southeast": 1,
+      "Northwestern University": 5,
+      "Southwestern Illinois College": 1,
+      "University of Southern Indiana": 2,
+      "Western Michigan University": 2,
+      "Nova Southeastern University": 1,
+      "Southern Methodist University": 2,
+      "University of North Carolina at Chapel Hill": 4,
+      "University of North Carolina at Charlotte": 1,
+      "University of North Carolina School of the Arts": 1,
+      "University of South Carolina": 3,
+      "University of South Carolina Beaufort": 1,
+      "University of West Georgia": 1,
+      "West Virginia University": 2,
+      "University of Southern California": 4
+    },
+    "gem": "University of Southern Indiana"
+  },
+  "pt-pt2-programs-numbers-colleges-with-state-in-name": {
+    "scores": {
+      "Penn State University": 4,
+      "Ball State University": 5,
+      "Indiana State University": 3,
+      "The Ohio State University": 5,
+      "Youngstown State University": 1,
+      "Louisiana State University": 2,
+      "California Polytechnic State University, San Luis Obispo": 1,
+      "Colorado State University": 2,
+      "San Diego State University": 2
+    },
+    "gem": "Louisiana State University"
+  },
+  "pt-pt2-programs-numbers-gpa-scale-values": {
+    "scores": {
+      "4.0": 5,
+      "3.0": 4,
+      "2.0": 3,
+      "1.0": 3,
+      "3.667": 2,
+      "3.333": 2,
+      "2.667": 1,
+      "2.333": 1
+    },
+    "gem": "3.667"
+  },
+  "pt-pt2-programs-numbers-graduation-required-courses": {
+    "scores": {
+      "English I": 4,
+      "Biology": 5,
+      "U.S. History": 4,
+      "English II": 2,
+      "English III": 2,
+      "English IV": 2,
+      "Chemistry": 4,
+      "World Civilizations I": 3,
+      "World Civilizations II": 2,
+      "Physics": 3
+    },
+    "gem": "World Civilizations II"
+  },
+  "pt-pt2-programs-numbers-profile-honors-and-recognitions": {
+    "scores": {
+      "National Merit Finalist": 5,
+      "National Merit Semifinalist": 4,
+      "AP Scholar": 4,
+      "Cum Laude Society": 4,
+      "National Merit Commended Student": 3,
+      "National Merit Scholar": 3,
+      "AP Scholar with Honor": 2,
+      "AP Scholar with Distinction": 2,
+      "Presidential Scholar Candidate": 2,
+      "Presidential Scholar Semifinalist": 1
+    },
+    "gem": "Presidential Scholar Candidate"
+  },
+  "pt-pt2-programs-numbers-sec-on-matriculation-list": {
+    "scores": {
+      "University of Kentucky": 4,
+      "Louisiana State University": 2,
+      "The University of Alabama": 4,
+      "University of Florida": 3,
+      "University of Georgia": 3,
+      "University of South Carolina": 2,
+      "University of Tennessee": 3,
+      "University of Texas": 2,
+      "Vanderbilt University": 5
+    },
+    "gem": "University of Texas"
+  },
+  "pt-pt2-programs-numbers-states-on-matriculation-list": {
+    "scores": {
+      "Indiana": 5,
+      "Ohio": 4,
+      "Illinois": 4,
+      "California": 4,
+      "New York": 4,
+      "Michigan": 4,
+      "Massachusetts": 3,
+      "Florida": 3,
+      "Texas": 3,
+      "Tennessee": 3,
+      "North Carolina": 3,
+      "Pennsylvania": 3,
+      "Kentucky": 3,
+      "Georgia": 2,
+      "Virginia": 2,
+      "Colorado": 2,
+      "Wisconsin": 2,
+      "South Carolina": 2,
+      "Connecticut": 2,
+      "Missouri": 2,
+      "New Jersey": 2,
+      "Maryland": 1,
+      "District of Columbia": 2,
+      "Alabama": 2,
+      "Louisiana": 1,
+      "Arizona": 2,
+      "Rhode Island": 1,
+      "Washington": 1,
+      "Oregon": 1,
+      "Minnesota": 1,
+      "Maine": 1,
+      "West Virginia": 1,
+      "Vermont": 1,
+      "Hawaii": 1
+    },
+    "gem": "Rhode Island"
+  },
+  "pt-pt2-programs-numbers-theatre-and-speech-classes": {
+    "scores": {
+      "Speech": 5,
+      "Technical Theatre I": 4,
+      "Repertory Theatre": 3,
+      "Acting: Text in Performance": 2,
+      "Technical Theatre II": 3,
+      "Contemporary Theatre Practice": 1,
+      "Technical Theatre III": 2,
+      "Technical Theatre IV": 1
+    },
+    "gem": "Acting: Text in Performance"
+  },
+  "pt-pt3-athletics-athletics-department-staff": {
+    "scores": {
+      "Courtney Whitehead": 5,
+      "Toby Rogers": 3,
+      "Dylan Brown": 3,
+      "Mitch Poetter": 3,
+      "Ann Kizer": 2,
+      "Brian Clarke": 3,
+      "Jeff Edwards": 2,
+      "Michael Bender": 1
+    },
+    "gem": "Ann Kizer"
+  },
+  "pt-pt3-athletics-coach-of-the-year": {
+    "scores": {
+      "Courtney Whitehead": 4,
+      "Spencer Summerville": 4,
+      "Andrew Kiernan": 3,
+      "Ryan Ritz": 3,
+      "Tami Roth": 2,
+      "Mark O'Malley": 2,
+      "Ed Schilling": 2,
+      "Leslie Sherman": 2,
+      "Patrick McCue": 2,
+      "John Simmonds": 2,
+      "Josh Adams": 2,
+      "Andrea Calvert Sanders": 1,
+      "Lisa Trimpe": 1,
+      "Steve Curry": 1,
+      "Patrick Carlson": 1,
+      "Jelani Williams": 1,
+      "Jonathan McDowell": 1,
+      "Kevin Gill": 1,
+      "Erin Nixon": 1,
+      "Rana Hoffbauer": 1,
+      "Casey LeFevre": 1,
+      "Dave Heffern": 1,
+      "Mike Pennington": 1,
+      "Michael Hasch": 1,
+      "Steve Math": 1,
+      "Candi Parry": 1
+    },
+    "gem": "Ed Schilling"
+  },
+  "pt-pt3-athletics-fall-head-coaches": {
+    "scores": {
+      "Spencer Summerville": 5,
+      "Kirsten Edwards": 3,
+      "Andrew Kiernan": 3,
+      "Abbie Markey": 3,
+      "Hector Clavijo": 2,
+      "Shelby Denny": 2,
+      "Steve Lebovits": 2,
+      "Jessie Sondhi": 1,
+      "Andre Kleijn": 1
+    },
+    "gem": "Hector Clavijo"
+  },
+  "pt-pt3-athletics-fall-sports": {
+    "scores": {
+      "Football": 5,
+      "Soccer": 5,
+      "Girls Volleyball": 4,
+      "Cross Country": 4,
+      "Tennis": 3,
+      "Golf": 3,
+      "Cheerleading": 2,
+      "Crew": 1
+    },
+    "gem": "Crew"
+  },
+  "pt-pt3-athletics-middle-school-sports": {
+    "scores": {
+      "Basketball": 5,
+      "Soccer": 5,
+      "Football": 4,
+      "Baseball": 3,
+      "Girls Volleyball": 4,
+      "Lacrosse": 3,
+      "Tennis": 3,
+      "Cross Country": 3,
+      "Track & Field": 3,
+      "Swimming & Diving": 2,
+      "Softball": 2,
+      "Boys Volleyball": 1,
+      "Golf": 2
+    },
+    "gem": "Boys Volleyball"
+  },
+  "pt-pt3-athletics-teams-with-jv": {
+    "scores": {
+      "Boys Basketball": 5,
+      "Football": 4,
+      "Boys Soccer": 4,
+      "Girls Volleyball": 4,
+      "Girls Basketball": 3,
+      "Girls Soccer": 3,
+      "Baseball": 3,
+      "Boys Golf": 1
+    },
+    "gem": "Boys Golf"
+  },
+  "pt-pt3-athletics-varsity-teams": {
+    "scores": {
+      "Boys Basketball": 5,
+      "Football": 5,
+      "Boys Soccer": 4,
+      "Girls Soccer": 4,
+      "Girls Basketball": 4,
+      "Girls Volleyball": 4,
+      "Baseball": 4,
+      "Boys Tennis": 3,
+      "Girls Tennis": 3,
+      "Boys Lacrosse": 3,
+      "Girls Lacrosse": 3,
+      "Softball": 2,
+      "Boys Cross Country": 2,
+      "Girls Cross Country": 2,
+      "Boys Track & Field": 2,
+      "Girls Track & Field": 2,
+      "Boys Golf": 2,
+      "Girls Golf": 2,
+      "Boys Swimming & Diving": 2,
+      "Girls Swimming & Diving": 1,
+      "Boys Volleyball": 1
+    },
+    "gem": "Boys Volleyball"
+  },
+  "pt-pt3-athletics-winter-spring-sports": {
+    "scores": {
+      "Basketball": 5,
+      "Baseball": 4,
+      "Lacrosse": 4,
+      "Track & Field": 4,
+      "Swimming & Diving": 3,
+      "Tennis": 3,
+      "Softball": 2,
+      "Golf": 2,
+      "Boys Volleyball": 1
+    },
+    "gem": "Boys Volleyball"
+  },
+  "pt-pt3-faculty-admissions-and-development-staff": {
+    "scores": {
+      "Katie Berline": 1,
+      "Kate Broadbent": 1,
+      "Abby Ford": 3,
+      "Emily Groves": 2,
+      "Janine Huber": 3,
+      "Morgan Johnson": 1,
+      "Tom McTamney": 2,
+      "Kelly Norton": 1,
+      "April Thomas": 1,
+      "Beth Whitehead": 2
+    },
+    "gem": "Tom McTamney"
+  }
+}

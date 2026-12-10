@@ -1,0 +1,1369 @@
+{
+  "pack": "park-tudor-deep-cuts",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Wikipedia: Park Tudor School (live article, wikitext read 2026-12-10)"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/State%20Championship%20History.pdf",
+      "title": "IHSAA State Championship History (PDF, last update July 8, 2026; covers titles through the 2025-26 school year)"
+    },
+    {
+      "id": "s4",
+      "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf",
+      "title": "Park Tudor School 2026-2027 College Profile (school PDF dated 07-15-26)"
+    },
+    {
+      "id": "s5",
+      "url": "https://resources.finalsite.net/images/v1752158810/parktudor/d9kzjafii6xhm6tubliw/PrivateStudy_202526.pdf",
+      "title": "Park Tudor Private Music Study 2026-2027 brochure, with Private Dance Study pages still headed 2025-2026 (school PDF)"
+    },
+    {
+      "id": "s6",
+      "url": "https://resources.finalsite.net/images/v1747226803/parktudor/ugmqltc4b1wl0m4hpg1k/2026_27OverviewCalendar.pdf",
+      "title": "Park Tudor Overview Calendar for 2026-27 School Year (school PDF)"
+    },
+    {
+      "id": "s7",
+      "url": "https://boostmyschool.com/orgs/parktudor/events/parktudor-alumni-weekend/schedule",
+      "title": "Park Tudor 2025 Alumni Weekend schedule (school event page)"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Boys%20Tennis%20Records%20Book_0.pdf",
+      "title": "IHSAA Boys Tennis Records Book (PDF, team finals listed through 2026-27)"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Girls%20Tennis%20Records%20Book.pdf",
+      "title": "IHSAA Girls Tennis Records Book (PDF)"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Baseball%20Records%20Book.pdf",
+      "title": "IHSAA Baseball Records Book (PDF)"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201415BBBMediaInformation.pdf",
+      "title": "IHSAA 2014-15 Boys Basketball State Finals media information (PDF, printed before the 2015 finals; lists the Frankton vs. Park Tudor pairing and results of earlier finals)"
+    },
+    {
+      "id": "s13",
+      "url": "https://ihsaa.org/2022-23-class-1a-boys-soccer-state-finals-recap",
+      "title": "IHSAA 2022-23 Class 1A boys soccer state finals recap"
+    },
+    {
+      "id": "s14",
+      "url": "https://ihsaa.org/2022-23-class-1a-girls-soccer-state-finals-recap",
+      "title": "IHSAA 2022-23 Class 1A girls soccer state finals recap"
+    },
+    {
+      "id": "s15",
+      "url": "https://www.ihsaa.org/sports/girls/soccer/2023-24-tournament",
+      "title": "IHSAA 2023-24 girls soccer tournament page"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Crossroads_Conference",
+      "title": "Wikipedia: Indiana Crossroads Conference (wikitext read 2026-12-10)"
+    },
+    {
+      "id": "s17",
+      "url": "https://en.wikipedia.org/wiki/Foster_Hall_(Indianapolis,_Indiana)",
+      "title": "Wikipedia: Foster Hall (Indianapolis, Indiana)"
+    },
+    {
+      "id": "s18",
+      "url": "https://ihsaa.org/media/news/park-tudor-claims-first-soccer-state-title",
+      "title": "IHSAA news: Park Tudor claims first soccer state title (2019)"
+    },
+    {
+      "id": "s19",
+      "url": "https://www.ihsaa.org/sports/girls/soccer/2026-27-tournament",
+      "title": "IHSAA 2026-27 soccer state tournament page (fall 2026 boys and girls finals, all classes)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "campus-namesakes",
+      "category": "History & Legacy",
+      "text": "Name a person or family that a Park Tudor building or campus space is named after.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Irsay family",
+          "tier": "plankton",
+          "aliases": [
+            "irsay",
+            "irsays",
+            "the irsays",
+            "irsay family"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "plankton",
+          "aliases": [
+            "lilly",
+            "lily",
+            "ruth lily"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Allen W. Clowes",
+          "tier": "schooler",
+          "aliases": [
+            "clowes",
+            "allen clowes",
+            "clows",
+            "clowes family"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Frederic M. Ayres Jr.",
+          "tier": "schooler",
+          "aliases": [
+            "ayres",
+            "frederic ayres",
+            "fred ayres",
+            "ayers",
+            "frederick ayres",
+            "frederic m ayres",
+            "frederic ayres jr"
+          ],
+          "sourceIds": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Stephen Foster",
+          "tier": "rare",
+          "aliases": [
+            "foster",
+            "stephen foster",
+            "steven foster"
+          ],
+          "sourceIds": [
+            "s1",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Hilbert family",
+          "tier": "rare",
+          "aliases": [
+            "hilbert",
+            "hilberts",
+            "the hilberts"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Jane Holton",
+          "tier": "deepcut",
+          "aliases": [
+            "holton",
+            "jane holton",
+            "holten"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Marianne Williams Tobias",
+          "tier": "krillion",
+          "aliases": [
+            "tobias",
+            "marianne tobias",
+            "marianne williams tobias"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Eight namesakes supported by retrieved pages; the true set is larger, so this list is incomplete. Building names come from the live Wikipedia article (Foster Hall, Allen W. Clowes Commons, Frederic M. Ayres Auditorium, Jane Holton Upper School, Hilbert Early Education Center, Ruth Lilly Science Center, Irsay Family Sports Center for Health and Wellness). The school's 2025 Alumni Weekend schedule prints the auditorium as the Frederic M. Ayres Jr. Auditorium and names the Marianne Williams Tobias Lobby. Wikipedia states a namesake only for Foster Hall (composer Stephen Foster); the other people are read directly off the building names. Hilbert and Irsay are recorded as families because the sources give only the surname. Fields, the stadium and other named spaces are missing because parktudor.org returned HTTP 403 and no other retrieved page names them, so a correct answer outside this list will be marked wrong. Bare \"allen\" is not an alias for Clowes and bare \"ruth\" is not an alias for Ruth Lilly. Reviewed 2026-12-10. Integration 2026-12-10: pt-pt-history-building-namesakes was dropped as a duplicate of this question and 0 of its aliases were merged in."
+    },
+    {
+      "key": "state-championship-years",
+      "category": "Athletics",
+      "text": "Name a calendar year in which a Park Tudor team won an IHSAA state championship.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2022",
+          "tier": "plankton",
+          "aliases": [
+            "'22",
+            "22"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s13",
+            "s14"
+          ]
+        },
+        {
+          "answer": "2023",
+          "tier": "plankton",
+          "aliases": [
+            "'23",
+            "23"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s15"
+          ]
+        },
+        {
+          "answer": "2019",
+          "tier": "schooler",
+          "aliases": [
+            "'19",
+            "19"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s18"
+          ]
+        },
+        {
+          "answer": "2015",
+          "tier": "schooler",
+          "aliases": [
+            "'15",
+            "15"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "schooler",
+          "aliases": [
+            "'14",
+            "14"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "answer": "2012",
+          "tier": "rare",
+          "aliases": [
+            "'12",
+            "12"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "answer": "2011",
+          "tier": "rare",
+          "aliases": [
+            "'11",
+            "11"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "answer": "2009",
+          "tier": "rare",
+          "aliases": [
+            "'09",
+            "09"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "2008",
+          "tier": "deepcut",
+          "aliases": [
+            "'08",
+            "08"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "answer": "2007",
+          "tier": "deepcut",
+          "aliases": [
+            "'07",
+            "07"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "answer": "2006",
+          "tier": "deepcut",
+          "aliases": [
+            "'06",
+            "06"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "answer": "2005",
+          "tier": "deepcut",
+          "aliases": [
+            "'05",
+            "05"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "answer": "2002",
+          "tier": "deepcut",
+          "aliases": [
+            "'02",
+            "02"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "2000",
+          "tier": "deepcut",
+          "aliases": [
+            "'00",
+            "00"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "answer": "1999",
+          "tier": "deepcut",
+          "aliases": [
+            "'99",
+            "99"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "answer": "1998",
+          "tier": "deepcut",
+          "aliases": [
+            "'98",
+            "98"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "answer": "1997",
+          "tier": "deepcut",
+          "aliases": [
+            "'97",
+            "97"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "1996",
+          "tier": "deepcut",
+          "aliases": [
+            "'96",
+            "96"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "answer": "1990",
+          "tier": "krillion",
+          "aliases": [
+            "'90",
+            "90"
+          ],
+          "sourceIds": [
+            "s3",
+            "s1",
+            "s8"
+          ]
+        }
+      ],
+      "notes": "Closed set of 19 calendar years covering Park Tudor's 22 IHSAA team titles: boys tennis 1990, 1996, 1997, 1998, 2002, 2006, 2009; girls tennis 1998, 2000, 2005, 2006, 2007, 2008; baseball 1999; boys basketball 2011, 2012, 2014, 2015; girls soccer 2019, 2022, 2023; boys soccer 2022. The year is the calendar year the final was played, so the IHSAA school-year labels convert as follows: fall sports take the first year (boys tennis 1990-91 is 1990, soccer 2022-23 is 2022) and winter and spring sports take the second (girls tennis 1997-98 is 1998, baseball 1998-99 is 1999, boys basketball 2010-11 is 2011). Years with two titles: 1998, 2006 and 2022. Checked against the IHSAA State Championship History updated July 8, 2026, which shows no titles for 2024-25 or 2025-26. For fall 2026 the IHSAA soccer tournament page and the boys tennis records book show other champions; other fall 2026 sports were not checked one by one. The 2001 boys lacrosse title is outside the IHSAA and rests only on a Wikipedia table that earlier carried a citation-needed tag, so 2001 was removed in review and the question now says IHSAA. Two-digit forms are aliases. Reviewed 2026-12-10. Integration 2026-12-10: pt-pt-athletics-pt-state-title-years was dropped as a duplicate of this question and 0 of its aliases were merged in."
+    },
+    {
+      "key": "state-final-opponents",
+      "category": "Athletics",
+      "text": "Name a school Park Tudor beat in the final of an IHSAA team state championship.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Fort Wayne Canterbury",
+          "tier": "plankton",
+          "aliases": [
+            "canterbury",
+            "fw canterbury",
+            "ft wayne canterbury",
+            "fort wayne canterbury"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian",
+          "tier": "plankton",
+          "aliases": [
+            "greenwood christian",
+            "greenwood christian academy",
+            "gca"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Lafayette Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "lafayette central catholic",
+            "central catholic",
+            "lcc",
+            "lafayette cc"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Frankton",
+          "tier": "rare",
+          "aliases": [
+            "frankton",
+            "frankton eagles"
+          ],
+          "sourceIds": [
+            "s11",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "rare",
+          "aliases": [
+            "westview",
+            "west view"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Bowman Academy",
+          "tier": "rare",
+          "aliases": [
+            "bowman",
+            "bowman academy",
+            "gary bowman",
+            "thea bowman"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Hammond Bishop Noll",
+          "tier": "rare",
+          "aliases": [
+            "bishop noll",
+            "noll",
+            "hammond bishop noll",
+            "hammond noll",
+            "bni"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Munster",
+          "tier": "deepcut",
+          "aliases": [
+            "munster"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Evansville Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "evansville memorial",
+            "memorial",
+            "reitz memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Terre Haute South",
+          "tier": "deepcut",
+          "aliases": [
+            "terre haute south",
+            "th south",
+            "terre haute south vigo"
+          ],
+          "sourceIds": [
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "answer": "Bloomington South",
+          "tier": "deepcut",
+          "aliases": [
+            "bloomington south"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "deepcut",
+          "aliases": [
+            "center grove",
+            "cg",
+            "centre grove"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Homestead",
+          "tier": "deepcut",
+          "aliases": [
+            "homestead",
+            "fort wayne homestead"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Kokomo",
+          "tier": "deepcut",
+          "aliases": [
+            "kokomo"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "South Bend St. Joseph",
+          "tier": "deepcut",
+          "aliases": [
+            "south bend st joseph",
+            "south bend st josephs",
+            "st joseph",
+            "st josephs",
+            "st joe",
+            "south bend st joe",
+            "saint joseph",
+            "sb st joe",
+            "south bend saint joseph",
+            "sb st joseph"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Milan",
+          "tier": "krillion",
+          "aliases": [
+            "milan"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Closed set of 16: the runner-up in each of Park Tudor's 22 IHSAA team title finals, complete through the fall 2026 season. Boys tennis: 1990 and 2002 South Bend St. Joseph, 1996 Terre Haute South, 1997 Center Grove, 1998 Kokomo, 2006 Homestead, 2009 Bloomington South. Girls tennis: 1998 and 2005 Evansville Memorial, 2000 Terre Haute South, 2006, 2007 and 2008 Munster. Baseball: 1999 Milan. Boys basketball: 2011 Hammond Bishop Noll, 2012 Bowman Academy, 2014 Westview, 2015 Frankton. Girls soccer: 2019 Lafayette Central Catholic, 2022 and 2023 Fort Wayne Canterbury. Boys soccer: 2022 Greenwood Christian. The 2015 opponent comes from the IHSAA finals pairing (Frankton vs. Park Tudor) read together with the IHSAA title list, since the media guide was printed before the game. Finals Park Tudor lost do not count (Wheeler in 2010 boys basketball; North Central in 2013 and 2015 boys tennis; Indianapolis Cathedral in 2019 girls tennis). Bare city names (greenwood, lafayette, terre haute, bloomington) were removed as aliases in review because each also names a different high school. Reviewed 2026-12-10."
+    },
+    {
+      "key": "upper-school-curriculum-areas",
+      "category": "Academics",
+      "text": "Name one of the ten subject-area headings in Park Tudor's Upper School curriculum.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "English",
+          "tier": "plankton",
+          "aliases": [
+            "english",
+            "eng",
+            "english department",
+            "ela"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mathematics",
+          "tier": "plankton",
+          "aliases": [
+            "math",
+            "maths",
+            "mathematics",
+            "math department"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Science",
+          "tier": "plankton",
+          "aliases": [
+            "science",
+            "sciences",
+            "sci",
+            "science department"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Social Studies",
+          "tier": "schooler",
+          "aliases": [
+            "social studies",
+            "history",
+            "social science",
+            "ss",
+            "social studies department"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "World Languages",
+          "tier": "schooler",
+          "aliases": [
+            "world languages",
+            "world language",
+            "languages",
+            "language",
+            "foreign language",
+            "foreign languages"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fine Arts",
+          "tier": "schooler",
+          "aliases": [
+            "fine arts",
+            "music",
+            "fine art"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Visual Arts",
+          "tier": "rare",
+          "aliases": [
+            "visual arts",
+            "visual art",
+            "art",
+            "studio art"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Health and Wellness",
+          "tier": "rare",
+          "aliases": [
+            "health and wellness",
+            "health",
+            "wellness",
+            "pe",
+            "p.e.",
+            "physical education",
+            "health & wellness",
+            "gym"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Global Scholars Program",
+          "tier": "deepcut",
+          "aliases": [
+            "global scholars",
+            "global scholars program",
+            "gsp",
+            "global scholar"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Theatre & Speech",
+          "tier": "krillion",
+          "aliases": [
+            "theatre and speech",
+            "theater and speech",
+            "theatre",
+            "theater",
+            "speech",
+            "theatre & speech",
+            "drama"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Closed set of ten: the headings of the \"Upper School Curriculum 2025-2026\" block printed in the 2026-2027 College Profile (the newest curriculum list the school has published). Under Fine Arts the profile prints vocal music, musical theatre, band, orchestra and music theory, while Theatre & Speech and Visual Arts have their own headings, so \"music\" maps to Fine Arts, \"art\" to Visual Arts and \"theatre\" to Theatre & Speech. Bare \"arts\" and \"performing arts\" were removed as aliases in review because they sit between three headings. \"History\" is accepted for Social Studies and \"PE\" for Health and Wellness. Computer science courses are printed under Science and are not a separate answer. Reviewed 2026-12-10."
+    },
+    {
+      "key": "private-study-areas",
+      "category": "Campus & Student Life",
+      "text": "Name an area of study offered through Park Tudor's private music and dance study program.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Piano",
+          "tier": "plankton",
+          "aliases": [
+            "piano",
+            "piano lessons",
+            "keyboard"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Voice",
+          "tier": "plankton",
+          "aliases": [
+            "voice",
+            "singing",
+            "vocal",
+            "voice lessons",
+            "vocals",
+            "vocal lessons"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Guitar",
+          "tier": "plankton",
+          "aliases": [
+            "guitar",
+            "guitar lessons"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Dance",
+          "tier": "schooler",
+          "aliases": [
+            "dance",
+            "dancing",
+            "dance lessons"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Strings",
+          "tier": "schooler",
+          "aliases": [
+            "strings",
+            "string",
+            "string lessons",
+            "string instruments"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Percussion",
+          "tier": "schooler",
+          "aliases": [
+            "percussion",
+            "drums",
+            "drum",
+            "drum lessons"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ballet",
+          "tier": "rare",
+          "aliases": [
+            "ballet"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Hip-Hop",
+          "tier": "rare",
+          "aliases": [
+            "hip hop",
+            "hip-hop",
+            "hiphop"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jazz / Musical Theatre",
+          "tier": "rare",
+          "aliases": [
+            "jazz",
+            "musical theatre",
+            "musical theater",
+            "jazz dance",
+            "jazz musical theatre"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Tap",
+          "tier": "deepcut",
+          "aliases": [
+            "tap",
+            "tap dance",
+            "tap dancing"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ukulele",
+          "tier": "krillion",
+          "aliases": [
+            "ukulele",
+            "uke",
+            "ukelele"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Closed set of 11 from the school's Private Music Study 2026-2027 brochure (areas of study: Dance, Piano, Strings, Percussion, Guitar/Ukulele, Voice) and its Private Dance Study pages (private disciplines Ballet, Tap, Jazz / Musical Theatre; after-school group classes add Hip-Hop). The dance pages in the same PDF are still headed 2025-2026. Guitar/Ukulele is one column in the brochure and is split into two answers. \"Strings\" is printed without naming instruments, so violin, viola, cello and bass are not aliases. Hip-Hop is offered only as a group class. Reviewed 2026-12-10."
+    },
+    {
+      "key": "calendar-events-2026-27",
+      "category": "Campus & Student Life",
+      "text": "Name an event printed on Park Tudor's 2026-27 overview calendar that is not a break, holiday or conference day.",
+      "type": "event",
+      "answers": [
+        {
+          "answer": "Commencement",
+          "tier": "plankton",
+          "aliases": [
+            "commencement",
+            "graduation",
+            "grad"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Semester Exams",
+          "tier": "plankton",
+          "aliases": [
+            "semester exams",
+            "exams",
+            "finals",
+            "final exams",
+            "exam week",
+            "finals week",
+            "midterms"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "First Day of School",
+          "tier": "plankton",
+          "aliases": [
+            "first day of school",
+            "first day",
+            "first day for all students",
+            "first day of classes"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Final Day of Classes",
+          "tier": "schooler",
+          "aliases": [
+            "last day of school",
+            "last day",
+            "final day of classes",
+            "last day of classes",
+            "final day"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "PSAT Testing",
+          "tier": "schooler",
+          "aliases": [
+            "psat",
+            "psat testing",
+            "psats",
+            "psat day"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Senior Retreat",
+          "tier": "schooler",
+          "aliases": [
+            "senior retreat"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Freshman Retreat",
+          "tier": "schooler",
+          "aliases": [
+            "freshman retreat",
+            "freshmen retreat",
+            "9th grade retreat"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "US Awards Day",
+          "tier": "schooler",
+          "aliases": [
+            "awards day",
+            "us awards day",
+            "upper school awards day",
+            "awards"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Senior Serenade",
+          "tier": "rare",
+          "aliases": [
+            "senior serenade",
+            "serenade"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Senior Breakfast",
+          "tier": "rare",
+          "aliases": [
+            "senior breakfast"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "New Student Orientation",
+          "tier": "rare",
+          "aliases": [
+            "new student orientation",
+            "orientation",
+            "student orientation"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Standardized Testing (ERB/CTP)",
+          "tier": "rare",
+          "aliases": [
+            "erb",
+            "erbs",
+            "ctp",
+            "standardized testing",
+            "erb testing",
+            "erb/ctp"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Freshman First Day",
+          "tier": "rare",
+          "aliases": [
+            "freshman first day",
+            "freshmen first day"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Commencement Rehearsal",
+          "tier": "deepcut",
+          "aliases": [
+            "commencement rehearsal",
+            "graduation rehearsal",
+            "grad rehearsal",
+            "graduation practice"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "First Day of Second Semester",
+          "tier": "deepcut",
+          "aliases": [
+            "first day of second semester",
+            "first day of 2nd semester",
+            "second semester",
+            "start of second semester",
+            "2nd semester"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Exam Make-up Day",
+          "tier": "deepcut",
+          "aliases": [
+            "exam make up day",
+            "exam makeup day",
+            "make up day",
+            "makeup day",
+            "exam make-up day"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "College Application Work Day",
+          "tier": "deepcut",
+          "aliases": [
+            "college application work day",
+            "college app work day",
+            "college application day",
+            "college app day"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "JK/SK Open House",
+          "tier": "deepcut",
+          "aliases": [
+            "jk/sk open house",
+            "open house",
+            "jk sk open house",
+            "kindergarten open house"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Faculty Meetings",
+          "tier": "deepcut",
+          "aliases": [
+            "faculty meetings",
+            "faculty meeting",
+            "teacher meetings"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "New Faculty Orientation",
+          "tier": "krillion",
+          "aliases": [
+            "new faculty orientation",
+            "faculty orientation",
+            "new teacher orientation"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "From the school's Overview Calendar for the 2026-27 School Year. Breaks, holidays, campus closures and conference days are excluded because the existing bank already asks for breaks and long weekends. Semester Exams covers both the December and May exam windows; 'midterms' is accepted for the December window. 'Final Day of Classes' is printed for JK/SK (May 26, 2027) and Grades 1-5 (May 27, 2027). The calendar is an overview, so dances, Homecoming and other student events are not printed on it and are not answers here. All 20 re-read against the calendar PDF on 2026-12-10; a player who names a real event that the overview does not print will be marked wrong, which the question text now signals with \"printed on\"."
+    },
+    {
+      "key": "named-administrators-2026-27",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor staff member printed with a job title in the school's 2026-27 College Profile or its Private Music Study brochure.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Chris Front",
+          "tier": "plankton",
+          "aliases": [
+            "front",
+            "dr front",
+            "mr front",
+            "christopher front",
+            "chris front"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Sarah K. Webster",
+          "tier": "plankton",
+          "aliases": [
+            "webster",
+            "sarah webster",
+            "ms webster",
+            "mrs webster",
+            "dr webster"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Carrie A. Poehlein",
+          "tier": "schooler",
+          "aliases": [
+            "poehlein",
+            "carrie poehlein",
+            "ms poehlein",
+            "mrs poehlein",
+            "pohlein",
+            "poelein"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Joseph K. Fumusa",
+          "tier": "schooler",
+          "aliases": [
+            "fumusa",
+            "joe fumusa",
+            "joseph fumusa",
+            "mr fumusa",
+            "fumosa"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Shari M. Sutton",
+          "tier": "rare",
+          "aliases": [
+            "sutton",
+            "shari sutton",
+            "ms sutton",
+            "mrs sutton",
+            "sherry sutton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chris Cowie",
+          "tier": "rare",
+          "aliases": [
+            "cowie",
+            "mr cowie",
+            "chris cowie",
+            "cowey"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lamonte Kuskye",
+          "tier": "rare",
+          "aliases": [
+            "kuskye",
+            "lamonte kuskye",
+            "mr kuskye",
+            "kusky"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Heather Teets",
+          "tier": "deepcut",
+          "aliases": [
+            "teets",
+            "heather teets",
+            "ms teets",
+            "mrs teets"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "krillion",
+          "aliases": [
+            "gulino",
+            "jennifer gulino",
+            "ms gulino",
+            "mrs gulino",
+            "jen gulino"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Titles as printed. College Profile (dated 07-15-26): Chris Front, Head of School; Sarah K. Webster, Director of the Upper School; Carrie A. Poehlein, Director of college counseling; Shari M. Sutton, Senior Associate Director; Joseph K. Fumusa and Chris Cowie, Associate Directors; Jennifer Gulino, Registrar. Private Study brochure: Heather Teets, Director of Fine Arts; Lamonte Kuskye, Private Study Coordinator and Middle & Upper School Vocal Music Director. Private lesson teachers named in the brochure without a job title are excluded because the existing music teacher question already covers them. Bare 'chris' is not an alias because two answers share that first name. The full administrative team page on parktudor.org could not be retrieved (HTTP 403), so division heads other than the Upper School director are not in this set. Review 2026-12-10: all nine names and titles re-read in the two PDFs. Heather Teets appears only on the Private Dance Study page, which is still headed 2025-2026, so her title is confirmed for that year only. The membership rule depends on two documents a player has probably not read, so real administrators outside them will be marked wrong; consider this question lower priority. Bare first names were removed as aliases."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 307,
+    "answersRemoved": 26,
+    "answersAdded": 0,
+    "questionsDropped": [
+      "predecessor-school-heads",
+      "state-championship-sports"
+    ],
+    "method": "Skeptic re-read of every source on 2026-12-10. Whole lists compared for every closed set: College Profile PDF (27 AP subjects, 153 colleges, 10 curriculum headings, 7 named staff), Private Study PDF (11 areas, 2 staff), Overview Calendar PDF (20 events), IHSAA State Championship History PDF plus the boys tennis, girls tennis and baseball records books, the 2014-15 basketball media guide and four IHSAA soccer pages (22 titles and 22 final opponents), Wikipedia Indiana Crossroads Conference tables (8 schools), live Wikipedia Park Tudor article and the 2025 Alumni Weekend schedule (8 namesakes). Fall 2026 soccer and boys tennis finals were checked for new titles and none involve Park Tudor. Dropped predecessor-school-heads: 17 of its 18 names rest only on an unsourced list in a 2017 Wikipedia revision that the live article no longer carries, and the one independent page retrieved (Encyclopedia of Indianapolis) confirms only Fredonia Allen. Dropped state-championship-sports: six verified IHSAA answers is below the eight-answer floor, the seventh (boys lacrosse 2001) rests only on a Wikipedia table, and bare \"soccer\" and \"tennis\" each fit two answers. Removed 2001 from the years question for the same lacrosse reason. Web search quota ran out during review, so no further corroboration of the lacrosse title, the predecessor heads or current job titles was possible."
+  }
+}

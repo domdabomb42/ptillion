@@ -1,0 +1,6472 @@
+{
+  "pack": "indy-places",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Marion_County,_Indiana",
+      "title": "Marion County, Indiana - Wikipedia"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Hamilton_County,_Indiana",
+      "title": "Hamilton County, Indiana - Wikipedia"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indiana_state_parks",
+      "title": "List of Indiana state parks - Wikipedia"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_Cultural_Districts",
+      "title": "Indianapolis Cultural Districts - Wikipedia"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_neighborhoods",
+      "title": "List of Indianapolis neighborhoods - Wikipedia"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/List_of_parks_in_Indianapolis",
+      "title": "List of parks in Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/List_of_attractions_and_events_in_Indianapolis",
+      "title": "List of attractions and events in Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s9",
+      "url": "https://en.wikipedia.org/wiki/White_River_State_Park",
+      "title": "White River State Park - Wikipedia"
+    },
+    {
+      "id": "s10",
+      "url": "https://en.wikipedia.org/wiki/Category:Shopping_malls_in_Indiana",
+      "title": "Category:Shopping malls in Indiana - Wikipedia"
+    },
+    {
+      "id": "s11",
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_metropolitan_area",
+      "title": "Indianapolis metropolitan area - Wikipedia"
+    },
+    {
+      "id": "s12",
+      "url": "https://en.wikipedia.org/wiki/List_of_museums_in_Indiana",
+      "title": "List of museums in Indiana - Wikipedia"
+    },
+    {
+      "id": "s13",
+      "url": "https://en.wikipedia.org/wiki/Ruoff_Music_Center",
+      "title": "Ruoff Music Center - Wikipedia"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/Circle_Centre_Mall",
+      "title": "Circle Centre Mall - Wikipedia"
+    },
+    {
+      "id": "s17",
+      "url": "https://en.wikipedia.org/wiki/Lafayette_Square_Mall",
+      "title": "Lafayette Square Mall - Wikipedia"
+    },
+    {
+      "id": "s18",
+      "url": "https://en.wikipedia.org/wiki/Indiana_World_War_Memorial_Plaza",
+      "title": "Indiana World War Memorial Plaza - Wikipedia"
+    },
+    {
+      "id": "s19",
+      "url": "https://en.wikipedia.org/wiki/Fishers_Event_Center",
+      "title": "Fishers Event Center - Wikipedia"
+    },
+    {
+      "id": "s20",
+      "url": "https://en.wikipedia.org/wiki/Carmel,_Indiana",
+      "title": "Carmel, Indiana - Wikipedia"
+    },
+    {
+      "id": "s21",
+      "url": "https://en.wikipedia.org/wiki/Indiana_State_Road_134",
+      "title": "Indiana State Road 134 - Wikipedia"
+    },
+    {
+      "id": "s22",
+      "url": "https://en.wikipedia.org/wiki/Pennzoil_250",
+      "title": "Pennzoil 250 - Wikipedia"
+    },
+    {
+      "id": "s23",
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_8_Hour",
+      "title": "Indianapolis 8 Hour - Wikipedia"
+    },
+    {
+      "id": "s24",
+      "url": "https://en.wikipedia.org/wiki/PopCon_Indy",
+      "title": "PopCon Indy - Wikipedia"
+    },
+    {
+      "id": "s25",
+      "url": "https://en.wikipedia.org/wiki/Starbase_Indy",
+      "title": "Starbase Indy - Wikipedia"
+    }
+  ],
+  "questions": [
+    {
+      "key": "marion-county-townships",
+      "category": "Campus & Student Life",
+      "text": "Name a Marion County township.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Washington Township",
+          "tier": "plankton",
+          "aliases": [
+            "Washington",
+            "Washington Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lawrence Township",
+          "tier": "plankton",
+          "aliases": [
+            "Lawrence",
+            "Lawrence Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Pike Township",
+          "tier": "schooler",
+          "aliases": [
+            "Pike",
+            "Pike Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Center Township",
+          "tier": "schooler",
+          "aliases": [
+            "Center",
+            "Center Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Warren Township",
+          "tier": "schooler",
+          "aliases": [
+            "Warren",
+            "Warren Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wayne Township",
+          "tier": "rare",
+          "aliases": [
+            "Wayne",
+            "Wayne Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Perry Township",
+          "tier": "rare",
+          "aliases": [
+            "Perry",
+            "Perry Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Franklin Township",
+          "tier": "rare",
+          "aliases": [
+            "Franklin",
+            "Franklin Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Decatur Township",
+          "tier": "deepcut",
+          "aliases": [
+            "Decatur",
+            "Decatur Twp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the nine townships of Marion County, Indiana. Park Tudor sits in Washington Township. No krillion assigned because none of the nine is truly obscure to a local."
+    },
+    {
+      "key": "hamilton-county-cities-towns",
+      "category": "Campus & Student Life",
+      "text": "Name an incorporated city or town in Hamilton County.",
+      "type": "city",
+      "answers": [
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [
+            "Carmel Indiana"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "plankton",
+          "aliases": [
+            "Fisher"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Noblesville",
+          "tier": "schooler",
+          "aliases": [
+            "Nobelsville",
+            "Noblesvile"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Westfield",
+          "tier": "schooler",
+          "aliases": [
+            "West field"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Cicero",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Sheridan",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Arcadia",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Atlanta",
+          "tier": "krillion",
+          "aliases": [
+            "Atlanta Indiana"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the four cities (Carmel, Fishers, Noblesville, Westfield) and four towns (Arcadia, Atlanta, Cicero, Sheridan) of Hamilton County, Indiana. Unincorporated places such as Home Place and Strawtown are excluded. Overlaps partly with the existing \"town or city within 30 minutes\" question but uses a county rule. Re-read 2026-12-10: eight municipalities, matching the page."
+    },
+    {
+      "key": "hamilton-county-townships",
+      "category": "Campus & Student Life",
+      "text": "Name a Hamilton County township.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Clay Township",
+          "tier": "plankton",
+          "aliases": [
+            "Clay",
+            "Clay Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Fall Creek Township",
+          "tier": "schooler",
+          "aliases": [
+            "Fall Creek",
+            "Fall Creek Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Delaware Township",
+          "tier": "schooler",
+          "aliases": [
+            "Delaware",
+            "Delaware Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Noblesville Township",
+          "tier": "schooler",
+          "aliases": [
+            "Noblesville",
+            "Noblesville Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Westfield Washington Township",
+          "tier": "rare",
+          "aliases": [
+            "Westfield Washington",
+            "Westfield Washington Twp",
+            "Washington",
+            "Washington Township",
+            "Westfield",
+            "Westfield Township",
+            "Westfield-Washington"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Wayne Township",
+          "tier": "rare",
+          "aliases": [
+            "Wayne",
+            "Wayne Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "White River Township",
+          "tier": "deepcut",
+          "aliases": [
+            "White River",
+            "White River Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Jackson Township",
+          "tier": "deepcut",
+          "aliases": [
+            "Jackson",
+            "Jackson Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Adams Township",
+          "tier": "krillion",
+          "aliases": [
+            "Adams",
+            "Adams Twp"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the nine townships of Hamilton County, Indiana as named on the Wikipedia county page. Washington Township is listed there as \"Westfield Washington\"; both forms are accepted."
+    },
+    {
+      "key": "indiana-state-parks",
+      "category": "Campus & Student Life",
+      "text": "Name an Indiana state park.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Brown County State Park",
+          "tier": "plankton",
+          "aliases": [
+            "Brown County",
+            "Brown Co",
+            "Brown County Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Turkey Run State Park",
+          "tier": "plankton",
+          "aliases": [
+            "Turkey Run"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Dunes State Park",
+          "tier": "plankton",
+          "aliases": [
+            "Indiana Dunes",
+            "Dunes",
+            "The Dunes",
+            "Dunes State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Fort Harrison State Park",
+          "tier": "plankton",
+          "aliases": [
+            "Fort Harrison",
+            "Fort Ben",
+            "Ft Harrison",
+            "Ft. Harrison",
+            "Fort Benjamin Harrison",
+            "Fort Benjamin Harrison State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "McCormick's Creek State Park",
+          "tier": "schooler",
+          "aliases": [
+            "McCormick's Creek",
+            "McCormicks Creek",
+            "McCormick Creek",
+            "McCormicks Creek State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Clifty Falls State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Clifty Falls",
+            "Clifty"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Shades State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Shades"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Spring Mill State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Spring Mill"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Pokagon State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Pokagon",
+            "Pokagan"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "White River State Park",
+          "tier": "schooler",
+          "aliases": [
+            "White River"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Mounds State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Mounds"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Prophetstown State Park",
+          "tier": "rare",
+          "aliases": [
+            "Prophetstown",
+            "Prophets Town"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Potato Creek State Park",
+          "tier": "rare",
+          "aliases": [
+            "Potato Creek"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Chain O' Lakes State Park",
+          "tier": "rare",
+          "aliases": [
+            "Chain O' Lakes",
+            "Chain O Lakes",
+            "Chain of Lakes",
+            "Chain O Lakes State Park",
+            "Chain of Lakes State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Falls of the Ohio State Park",
+          "tier": "rare",
+          "aliases": [
+            "Falls of the Ohio",
+            "Falls of Ohio"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Lincoln State Park",
+          "tier": "rare",
+          "aliases": [
+            "Lincoln"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Versailles State Park",
+          "tier": "rare",
+          "aliases": [
+            "Versailles"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Summit Lake State Park",
+          "tier": "rare",
+          "aliases": [
+            "Summit Lake"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Charlestown State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Charlestown"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Harmonie State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Harmonie",
+            "Harmony",
+            "Harmony State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "O'Bannon Woods State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "O'Bannon Woods",
+            "OBannon Woods",
+            "O'Bannon",
+            "OBannon",
+            "OBannon Woods State Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Ouabache State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ouabache",
+            "Oubache",
+            "Ouabache Park"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Tippecanoe River State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Tippecanoe River",
+            "Tippecanoe"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Whitewater Memorial State Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Whitewater Memorial",
+            "Whitewater"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Shakamak State Park",
+          "tier": "krillion",
+          "aliases": [
+            "Shakamak",
+            "Shakamac"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the 25 state parks in the Wikipedia list as retrieved 2026-12-10. That list counts White River State Park (Indianapolis) and Falls of the Ohio. State recreation areas (Deam Lake, Starve Hollow), reservoirs, state forests and the former Muscatatuck State Park are excluded. Indiana Dunes State Park is the state park, distinct from Indiana Dunes National Park; \"Dunes\" is accepted."
+    },
+    {
+      "key": "marion-county-major-highways",
+      "category": "Campus & Student Life",
+      "text": "Name an interstate, U.S. route or state road that runs through Marion County.",
+      "type": "street",
+      "answers": [
+        {
+          "answer": "Interstate 465",
+          "tier": "plankton",
+          "aliases": [
+            "I-465",
+            "I465",
+            "I 465",
+            "465"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Interstate 65",
+          "tier": "plankton",
+          "aliases": [
+            "I-65",
+            "I65",
+            "I 65",
+            "65"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Interstate 70",
+          "tier": "plankton",
+          "aliases": [
+            "I-70",
+            "I70",
+            "I 70",
+            "70"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Interstate 69",
+          "tier": "schooler",
+          "aliases": [
+            "I-69",
+            "I69",
+            "I 69",
+            "69"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Route 31",
+          "tier": "schooler",
+          "aliases": [
+            "US 31",
+            "US-31",
+            "US31",
+            "U.S. 31",
+            "Highway 31",
+            "Route 31",
+            "31"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Interstate 74",
+          "tier": "schooler",
+          "aliases": [
+            "I-74",
+            "I74",
+            "I 74",
+            "74"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Route 40",
+          "tier": "rare",
+          "aliases": [
+            "US 40",
+            "US-40",
+            "US40",
+            "U.S. 40",
+            "Highway 40",
+            "Route 40",
+            "40",
+            "National Road"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Route 36",
+          "tier": "rare",
+          "aliases": [
+            "US 36",
+            "US-36",
+            "US36",
+            "U.S. 36",
+            "Highway 36",
+            "Route 36",
+            "36"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Route 52",
+          "tier": "rare",
+          "aliases": [
+            "US 52",
+            "US-52",
+            "US52",
+            "U.S. 52",
+            "Highway 52",
+            "Route 52",
+            "52"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Route 421",
+          "tier": "rare",
+          "aliases": [
+            "US 421",
+            "US-421",
+            "US421",
+            "U.S. 421",
+            "Highway 421",
+            "Route 421",
+            "421"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "State Road 135",
+          "tier": "deepcut",
+          "aliases": [
+            "SR 135",
+            "SR-135",
+            "SR135",
+            "Indiana 135",
+            "IN-135",
+            "State Route 135",
+            "Highway 135",
+            "135"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "State Road 67",
+          "tier": "deepcut",
+          "aliases": [
+            "SR 67",
+            "SR-67",
+            "SR67",
+            "Indiana 67",
+            "IN-67",
+            "State Route 67",
+            "Highway 67",
+            "67"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "State Road 134",
+          "tier": "deepcut",
+          "aliases": [
+            "SR 134",
+            "SR-134",
+            "SR134",
+            "Indiana 134",
+            "IN-134",
+            "State Route 134",
+            "Highway 134",
+            "134"
+          ],
+          "sourceIds": [
+            "s1",
+            "s21"
+          ]
+        },
+        {
+          "answer": "U.S. Route 136",
+          "tier": "krillion",
+          "aliases": [
+            "US 136",
+            "US-136",
+            "US136",
+            "U.S. 136",
+            "Highway 136",
+            "Route 136",
+            "136"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Closed set: the 14 routes in the \"Major highways\" list on the Wikipedia Marion County page, re-read 2026-12-10: five interstates, six U.S. routes, three state roads. SR 134 (the short spur from the Indiana Women's Prison to US 136) was checked on its own Wikipedia page, which still describes it as a current state road. I-865 and SR 37 are not on the list and are not answers. Bare numbers are accepted and are unique within the set. Street names the routes follow (Meridian Street, Michigan Road, Washington Street) are not aliases because the existing street question covers them; \"National Road\" is kept for US 40."
+    },
+    {
+      "key": "indianapolis-cultural-districts",
+      "category": "Campus & Student Life",
+      "text": "Name an official Indianapolis cultural district.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Broad Ripple Village",
+          "tier": "plankton",
+          "aliases": [
+            "Broad Ripple",
+            "BRip",
+            "Broadripple",
+            "Broad Ripple Village Cultural District"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mass Ave Cultural Arts District",
+          "tier": "plankton",
+          "aliases": [
+            "Mass Ave",
+            "Massachusetts Avenue",
+            "Massachusetts Ave",
+            "Mass Avenue"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fountain Square",
+          "tier": "schooler",
+          "aliases": [
+            "Fountain Sq"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "SoBro and East 46th Street",
+          "tier": "schooler",
+          "aliases": [
+            "SoBro",
+            "South Broad Ripple",
+            "East 46th Street",
+            "46th Street",
+            "SoBro and 46th Street"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Canal and White River State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Canal",
+            "The Canal",
+            "White River State Park",
+            "Canal District",
+            "Canal & White River State Park"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Irvington",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Garfield Park",
+          "tier": "rare",
+          "aliases": [
+            "Garfield"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wholesale District",
+          "tier": "rare",
+          "aliases": [
+            "Wholesale"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana Avenue",
+          "tier": "rare",
+          "aliases": [
+            "Indiana Ave"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Midtown Arts District",
+          "tier": "rare",
+          "aliases": [
+            "Midtown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Market East",
+          "tier": "deepcut",
+          "aliases": [
+            "Market East District"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fletcher Place",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Riverside",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Cottage Home",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Franklin Township",
+          "tier": "deepcut",
+          "aliases": [
+            "Franklin Twp"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "10 East Arts",
+          "tier": "deepcut",
+          "aliases": [
+            "10 East",
+            "Ten East",
+            "10th East",
+            "10 East Arts Hub",
+            "Tenth East"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Little Flower",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "East 38th Street Corridor",
+          "tier": "deepcut",
+          "aliases": [
+            "38th Street",
+            "East 38th Street",
+            "38th Street Corridor",
+            "East 38th"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Community Heights",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Complete closed set per the Wikipedia \"Indianapolis Cultural Districts\" page, re-read 2026-12-10: five designated in 2003 (Broad Ripple Village, Canal and White River State Park, Fountain Square, Mass Ave, Wholesale District), Indiana Avenue (2004), Market East (2014) and the twelve designated in 2025, 19 in total. \"Franklin Township\" here is the cultural district of that name."
+    },
+    {
+      "key": "indianapolis-neighborhood-areas",
+      "category": "Campus & Student Life",
+      "text": "Name one of the 99 city-designated neighborhood areas of Indianapolis.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Broad Ripple",
+          "tier": "plankton",
+          "aliases": [
+            "BRip",
+            "Broadripple"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Downtown",
+          "tier": "plankton",
+          "aliases": [
+            "Downtown Indy",
+            "Downtown Indianapolis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Meridian–Kessler",
+          "tier": "plankton",
+          "aliases": [
+            "Meridian-Kessler",
+            "Meridian Kessler",
+            "MK",
+            "Meridian Kesler"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Butler–Tarkington / Rocky Ripple",
+          "tier": "plankton",
+          "aliases": [
+            "Butler-Tarkington / Rocky Ripple",
+            "Butler Tarkington / Rocky Ripple",
+            "Butler–Tarkington Rocky Ripple",
+            "Butler–Tarkington/Rocky Ripple",
+            "Butler–Tarkington and Rocky Ripple",
+            "Butler–Tarkington",
+            "Butler-Tarkington",
+            "Butler Tarkington",
+            "Rocky Ripple",
+            "BT",
+            "Butler Tark"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Nora / Far Northside",
+          "tier": "plankton",
+          "aliases": [
+            "Nora Far Northside",
+            "Nora/Far Northside",
+            "Nora and Far Northside",
+            "Nora",
+            "Far Northside"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Castleton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Geist",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Keystone at the Crossing",
+          "tier": "plankton",
+          "aliases": [
+            "Keystone Crossing",
+            "Keystone"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Glendale",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Meridian Hills / Williams Creek",
+          "tier": "schooler",
+          "aliases": [
+            "Meridian Hills Williams Creek",
+            "Meridian Hills/Williams Creek",
+            "Meridian Hills and Williams Creek",
+            "Meridian Hills",
+            "Williams Creek"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Fountain Square",
+          "tier": "schooler",
+          "aliases": [
+            "Fountain Sq"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Irvington",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lawrence",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eagle Creek",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Allisonville",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Crooked Creek",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Canterbury–Chatard",
+          "tier": "schooler",
+          "aliases": [
+            "Canterbury-Chatard",
+            "Canterbury Chatard",
+            "Canterbury",
+            "Chatard"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "St. Vincent / Greenbriar",
+          "tier": "schooler",
+          "aliases": [
+            "St. Vincent Greenbriar",
+            "St. Vincent/Greenbriar",
+            "St. Vincent and Greenbriar",
+            "St. Vincent",
+            "Greenbriar",
+            "St Vincent / Greenbriar",
+            "Saint Vincent / Greenbriar",
+            "St Vincent Greenbriar",
+            "Saint Vincent Greenbriar",
+            "St Vincent/Greenbriar",
+            "Saint Vincent/Greenbriar",
+            "St Vincent and Greenbriar",
+            "Saint Vincent and Greenbriar",
+            "St Vincent",
+            "Saint Vincent",
+            "Greenbrier"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ravenswood",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Crown Hill",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Fairgrounds",
+          "tier": "schooler",
+          "aliases": [
+            "State Fairgrounds"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Mapleton–Fall Creek",
+          "tier": "schooler",
+          "aliases": [
+            "Mapleton-Fall Creek",
+            "Mapleton Fall Creek",
+            "Mapleton",
+            "MFC"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Beech Grove",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Traders Point",
+          "tier": "schooler",
+          "aliases": [
+            "Trader's Point"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "College Park",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Delaware Trails",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Millersville",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Garfield Park",
+          "tier": "schooler",
+          "aliases": [
+            "Garfield"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Airport",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Northside",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Eastside",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Crows Nest",
+          "tier": "rare",
+          "aliases": [
+            "Crow's Nest"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Wynnedale / Spring Hill",
+          "tier": "rare",
+          "aliases": [
+            "Wynnedale Spring Hill",
+            "Wynnedale/Spring Hill",
+            "Wynnedale and Spring Hill",
+            "Wynnedale",
+            "Spring Hill"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Brendonwood",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Devonshire",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Devon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Clearwater",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Martindale–Brightwood",
+          "tier": "rare",
+          "aliases": [
+            "Martindale-Brightwood",
+            "Martindale Brightwood",
+            "Martindale",
+            "Brightwood"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Meadows",
+          "tier": "rare",
+          "aliases": [
+            "The Meadows"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Augusta / New Augusta",
+          "tier": "rare",
+          "aliases": [
+            "Augusta New Augusta",
+            "Augusta/New Augusta",
+            "Augusta and New Augusta",
+            "Augusta",
+            "New Augusta"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lawrence–Fort Ben–Oaklandon",
+          "tier": "rare",
+          "aliases": [
+            "Lawrence-Fort Ben-Oaklandon",
+            "Lawrence Fort Ben Oaklandon",
+            "Fort Ben",
+            "Oaklandon",
+            "Fort Benjamin Harrison"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "I-69 / Fall Creek",
+          "tier": "rare",
+          "aliases": [
+            "I-69 Fall Creek",
+            "I-69/Fall Creek",
+            "I-69 and Fall Creek",
+            "I-69",
+            "Fall Creek",
+            "I69 Fall Creek"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Cumberland",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Clermont",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eastside",
+          "tier": "rare",
+          "aliases": [
+            "East Side"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Far Eastside",
+          "tier": "rare",
+          "aliases": [
+            "Far East Side"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "International Marketplace",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Marian–Cold Springs",
+          "tier": "rare",
+          "aliases": [
+            "Marian-Cold Springs",
+            "Marian Cold Springs",
+            "Marian",
+            "Cold Springs"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Westside",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Southside",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Southeast",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Near Northwest – Riverside",
+          "tier": "rare",
+          "aliases": [
+            "Near Northwest-Riverside",
+            "Near Northwest Riverside",
+            "Riverside",
+            "Near Northwest"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Park 100",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Devington",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Homecroft",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "West Indianapolis",
+          "tier": "rare",
+          "aliases": [
+            "West Indy"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "University Heights",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Wanamaker",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Acton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Snacks / Guion Creek",
+          "tier": "rare",
+          "aliases": [
+            "Snacks Guion Creek",
+            "Snacks/Guion Creek",
+            "Snacks and Guion Creek",
+            "Snacks",
+            "Guion Creek"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Forest Manor",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Arlington Woods",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Christian Park",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eagledale",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Mars Hill",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Camby",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ameriplex",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Chapel Hill–Ben Davis",
+          "tier": "deepcut",
+          "aliases": [
+            "Chapel Hill-Ben Davis",
+            "Chapel Hill Ben Davis",
+            "Chapel Hill",
+            "Ben Davis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "East Warren",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Edgewood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Five Points",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gallaudet",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Garden City",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Glenns Valley",
+          "tier": "deepcut",
+          "aliases": [
+            "Glens Valley"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Hill Valley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "I-65 / South Emerson",
+          "tier": "deepcut",
+          "aliases": [
+            "I-65 South Emerson",
+            "I-65/South Emerson",
+            "I-65 and South Emerson",
+            "I-65",
+            "South Emerson",
+            "I65 South Emerson"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Key Meadows",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Maywood",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "New Bethel",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "North Perry",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Northwest High School",
+          "tier": "deepcut",
+          "aliases": [
+            "Northwest"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Park Fletcher",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Poplar Grove",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Raymond Park",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "South Franklin",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "South Perry",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southdale",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southeast",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southeast Warren",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southern Dunes",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Stout Field",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Sunshine Gardens",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Valley Mills",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "West Newton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eastgate",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Linden Wood",
+          "tier": "krillion",
+          "aliases": [
+            "Lindenwood"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the 99 \"city-designated neighborhood areas\" in the Wikipedia list as retrieved 2026-12-10, which organise the consolidated city-county for statistical purposes. Combined areas (for example \"Butler-Tarkington / Rocky Ripple\") accept either half. The hundreds of subdivisions listed under each area and the roughly 500 self-registered neighborhood associations are excluded, so popular names such as SoBro, Mass Ave and Meridian Park are not answers here. Near-duplicates kept apart on purpose: Lawrence vs Lawrence-Fort Ben-Oaklandon (the latter takes \"Fort Ben\" and \"Oaklandon\" only); Eastside vs Near Eastside vs Far Eastside; Southeast vs Near Southeast vs Southeast Warren; Devon vs Devonshire; \"Fall Creek\" alone maps to I-69 / Fall Creek while Mapleton-Fall Creek takes \"Mapleton\"; \"Riverside\" maps to Near Northwest - Riverside. Reviewer check 2026-12-10: all 99 names matched the list one for one."
+    },
+    {
+      "key": "indianapolis-metro-counties",
+      "category": "Campus & Student Life",
+      "text": "Name a county in the Indianapolis metropolitan area.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Marion County",
+          "tier": "plankton",
+          "aliases": [
+            "Marion",
+            "Marion Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Hamilton County",
+          "tier": "plankton",
+          "aliases": [
+            "Hamilton",
+            "Hamilton Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Hendricks County",
+          "tier": "schooler",
+          "aliases": [
+            "Hendricks",
+            "Hendricks Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Boone County",
+          "tier": "schooler",
+          "aliases": [
+            "Boone",
+            "Boone Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Johnson County",
+          "tier": "schooler",
+          "aliases": [
+            "Johnson",
+            "Johnson Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Hancock County",
+          "tier": "rare",
+          "aliases": [
+            "Hancock",
+            "Hancock Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Madison County",
+          "tier": "rare",
+          "aliases": [
+            "Madison",
+            "Madison Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Morgan County",
+          "tier": "rare",
+          "aliases": [
+            "Morgan",
+            "Morgan Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Shelby County",
+          "tier": "rare",
+          "aliases": [
+            "Shelby",
+            "Shelby Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Brown County",
+          "tier": "deepcut",
+          "aliases": [
+            "Brown",
+            "Brown Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Tipton County",
+          "tier": "krillion",
+          "aliases": [
+            "Tipton",
+            "Tipton Co"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the 11 counties of the Indianapolis-Carmel-Greenwood, IN Metropolitan Statistical Area as listed on Wikipedia, retrieved 2026-12-10. The nine extra counties of the wider Combined Statistical Area (Delaware, Bartholomew, Howard, Henry, Jackson, Montgomery, Putnam, Miami, Decatur) are excluded. Membership follows the federal MSA definition, so nearby Monroe, Putnam and Delaware counties are not answers."
+    },
+    {
+      "key": "white-river-state-park-sites",
+      "category": "Campus & Student Life",
+      "text": "Name an attraction or site in White River State Park.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Indianapolis Zoo",
+          "tier": "plankton",
+          "aliases": [
+            "Zoo",
+            "Indy Zoo",
+            "The Zoo"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Victory Field",
+          "tier": "plankton",
+          "aliases": [
+            "Indians stadium",
+            "Victory Feild"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Indiana State Museum",
+          "tier": "schooler",
+          "aliases": [
+            "State Museum",
+            "IMAX",
+            "IMAX Theatre",
+            "IMAX Theater"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Eiteljorg Museum of American Indians and Western Art",
+          "tier": "schooler",
+          "aliases": [
+            "Eiteljorg",
+            "Eiteljorg Museum",
+            "Eitlejorg",
+            "Eiteljourg"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "NCAA Hall of Champions",
+          "tier": "schooler",
+          "aliases": [
+            "Hall of Champions"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Everwise Amphitheater",
+          "tier": "schooler",
+          "aliases": [
+            "Everwise",
+            "TCU Amphitheater",
+            "The Lawn",
+            "Farm Bureau Insurance Lawn",
+            "Lawn at White River",
+            "White River Amphitheater",
+            "Amphitheater"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Downtown Canal",
+          "tier": "schooler",
+          "aliases": [
+            "Canal",
+            "The Canal",
+            "Canal Walk",
+            "Central Canal"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "White River Gardens",
+          "tier": "rare",
+          "aliases": [
+            "Gardens",
+            "Zoo Gardens"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Military Park",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "NCAA National Office",
+          "tier": "rare",
+          "aliases": [
+            "NCAA Headquarters",
+            "NCAA HQ",
+            "NCAA Office"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Medal of Honor Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "Medal of Honor"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "West Washington Street Pumping Station",
+          "tier": "deepcut",
+          "aliases": [
+            "Pumphouse",
+            "Historic Pumphouse",
+            "Pump House",
+            "Pumping Station"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Old Washington Street Bridge",
+          "tier": "deepcut",
+          "aliases": [
+            "Washington Street Bridge",
+            "Pedestrian Bridge",
+            "Historic Washington Street Pedestrian Bridge"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Urban Wilderness Trail",
+          "tier": "deepcut",
+          "aliases": [
+            "Urban Wilderness"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Indiana Cross Country Arena",
+          "tier": "deepcut",
+          "aliases": [
+            "Cross Country Arena"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "NFHS Headquarters",
+          "tier": "deepcut",
+          "aliases": [
+            "NFHS",
+            "National Federation of State High School Associations"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "River Promenade",
+          "tier": "deepcut",
+          "aliases": [
+            "White River Promenade",
+            "The Promenade",
+            "Promenade"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "McCormick Cabin Site",
+          "tier": "krillion",
+          "aliases": [
+            "McCormick Cabin",
+            "McCormick's Cabin"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "The 13 map-numbered sites on the Wikipedia page plus five further features named in its text (Old Washington Street Bridge, Urban Wilderness Trail, River Promenade, Indiana Cross Country Arena, NFHS headquarters), re-read 2026-12-10. The IMAX theatre is inside the Indiana State Museum and resolves to it. Bare \"NCAA\" is deliberately not an alias because it could mean the Hall of Champions or the National Office. The Indianapolis Cultural Trail passes through but is not a park site; the visitors centre, rental stand and concert series are excluded."
+    },
+    {
+      "key": "indianapolis-area-museums",
+      "category": "Campus & Student Life",
+      "text": "Name a museum in the Indianapolis area.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "The Children's Museum of Indianapolis",
+          "tier": "plankton",
+          "aliases": [
+            "Children's Museum",
+            "Childrens Museum",
+            "The Childrens Museum",
+            "TCM",
+            "Children's Museum of Indianapolis",
+            "Childrens Museum of Indianapolis"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Museum of Art at Newfields",
+          "tier": "plankton",
+          "aliases": [
+            "Newfields",
+            "IMA",
+            "Indianapolis Museum of Art",
+            "Art Museum",
+            "New Fields"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Conner Prairie",
+          "tier": "plankton",
+          "aliases": [
+            "Connor Prairie",
+            "Conner Prarie",
+            "Connor Prarie"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana State Museum",
+          "tier": "schooler",
+          "aliases": [
+            "State Museum"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Eiteljorg Museum of American Indians and Western Art",
+          "tier": "schooler",
+          "aliases": [
+            "Eiteljorg",
+            "Eiteljorg Museum",
+            "Eitlejorg",
+            "Eiteljourg"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Motor Speedway Museum",
+          "tier": "schooler",
+          "aliases": [
+            "IMS Museum",
+            "Speedway Museum",
+            "Indy 500 Museum",
+            "Motor Speedway Museum"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "NCAA Hall of Champions",
+          "tier": "schooler",
+          "aliases": [
+            "Hall of Champions",
+            "NCAA"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Art Center",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Art Center",
+            "Art Center"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Kurt Vonnegut Museum and Library",
+          "tier": "rare",
+          "aliases": [
+            "Vonnegut Museum",
+            "Vonnegut",
+            "Kurt Vonnegut Museum",
+            "Vonnegut Library"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Benjamin Harrison Presidential Site",
+          "tier": "rare",
+          "aliases": [
+            "Benjamin Harrison Home",
+            "Harrison Home",
+            "Benjamin Harrison House",
+            "Benjamin Harrison",
+            "President Benjamin Harrison Home"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana War Memorial Museum",
+          "tier": "rare",
+          "aliases": [
+            "Indiana War Memorial",
+            "War Memorial",
+            "War Memorial Museum",
+            "Indiana War Memorial & Museum"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Eugene and Marilyn Glick Indiana History Center",
+          "tier": "rare",
+          "aliases": [
+            "Indiana History Center",
+            "Indiana Historical Society",
+            "History Center",
+            "Glick History Center",
+            "Historical Society"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Rhythm! Discovery Center",
+          "tier": "rare",
+          "aliases": [
+            "Rhythm Discovery Center",
+            "Rhythm Discovery"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana Medical History Museum",
+          "tier": "rare",
+          "aliases": [
+            "Medical History Museum",
+            "Medical Museum"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Oldfields–Lilly House & Gardens",
+          "tier": "rare",
+          "aliases": [
+            "Lilly House",
+            "Oldfields",
+            "Oldfields-Lilly House",
+            "Oldfields Lilly House",
+            "Oldfields-Lilly House and Gardens"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "James Whitcomb Riley Museum Home",
+          "tier": "rare",
+          "aliases": [
+            "Riley Home",
+            "Riley Museum Home",
+            "James Whitcomb Riley Home",
+            "Riley House",
+            "Riley Museum"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Harrison Center",
+          "tier": "rare",
+          "aliases": [
+            "Harrison Center for the Arts"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Artsgarden",
+          "tier": "rare",
+          "aliases": [
+            "Artsgarden",
+            "Arts Garden",
+            "The Artsgarden"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks Museum",
+          "tier": "rare",
+          "aliases": [
+            "Attucks Museum",
+            "Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "The Stutz Car Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Stutz Museum",
+            "Stutz",
+            "Stutz Car Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Indiana State Police Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "State Police Museum",
+            "Police Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Indianapolis Firefighters Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Firefighters Museum",
+            "Fire Museum",
+            "Fire Fighters Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Benton House",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Freetown Village",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ray Bradbury Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Bradbury Center",
+            "Center for Ray Bradbury Studies"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Museum of 20th Century Warfare",
+          "tier": "deepcut",
+          "aliases": [
+            "20th Century Warfare Museum",
+            "Museum of Twentieth Century Warfare"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Murphy Art Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Murphy Arts Center",
+            "The Murphy",
+            "Murphy Building"
+          ],
+          "sourceIds": [
+            "s12",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Emil A. Blackmore Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Blackmore Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Gallery 924",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Garfield Park Arts Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Garfield Park Art Center"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Herron Galleries",
+          "tier": "deepcut",
+          "aliases": [
+            "Herron Gallery",
+            "Herron"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Howard L. Schrott Center for the Arts",
+          "tier": "deepcut",
+          "aliases": [
+            "Schrott Center",
+            "Schrott Center for the Arts",
+            "Schrott"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Masonic Library and Museum of Indiana",
+          "tier": "deepcut",
+          "aliases": [
+            "Masonic Museum",
+            "Masonic Library and Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis Art Gallery",
+          "tier": "deepcut",
+          "aliases": [
+            "UIndy Art Gallery",
+            "UIndy Gallery"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Carmel Clay History Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Carmel History Museum",
+            "Carmel Clay Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Clay Township Military Library and Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Clay Township Military Museum",
+            "Carmel Military Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Great American Songbook Foundation",
+          "tier": "deepcut",
+          "aliases": [
+            "Great American Songbook",
+            "Songbook Foundation",
+            "Songbook Museum",
+            "Great American Songbook Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Museum of Miniature Houses and Other Collections",
+          "tier": "deepcut",
+          "aliases": [
+            "Museum of Miniature Houses",
+            "Miniature Museum",
+            "Miniature House Museum",
+            "Museum of Miniatures"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Hamilton County Museum of History",
+          "tier": "deepcut",
+          "aliases": [
+            "Hamilton County Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "SullivanMunce Cultural Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Sullivan Munce",
+            "SullivanMunce",
+            "Sullivan Munce Cultural Center"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Westfield Washington Historical Museum",
+          "tier": "deepcut",
+          "aliases": [
+            "Westfield Historical Museum",
+            "Westfield Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Antique Fan Museum",
+          "tier": "krillion",
+          "aliases": [
+            "Fan Museum"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        }
+      ],
+      "notes": "Scope: every non-defunct entry in the Wikipedia \"List of museums in Indiana\" table whose town is Indianapolis, Speedway, Lawrence, Carmel, Fishers, Noblesville, Zionsville or Westfield, retrieved 2026-12-10 (42 entries). Defunct entries on that page (Indianapolis Contemporary, Morris-Butler House, National Art Museum of Sport, Colonel Eli Lilly Civil War Museum, Carter's Toy Museum) are excluded. The list treats art centres and galleries as museums, so they count. The Indianapolis Zoo is not on the museum list and is not an answer. \"Harrison Center\" (art) and \"Benjamin Harrison Presidential Site\" (historic house) are different places; bare \"Harrison\" is not an alias of either. Reviewer check 2026-12-10: all 42 rows re-read against the list. The list is the membership rule; it does not give opening status, and the Rhythm! Discovery Center article does not confirm whether that museum is open to visitors in 2026."
+    },
+    {
+      "key": "indianapolis-parks",
+      "category": "Campus & Student Life",
+      "text": "Name a park in Indianapolis.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Acton Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Acton"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Alfred \"Al\" E. Polin Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Al Polin Park",
+            "Polin Park",
+            "Al E. Polin Park",
+            "Alfred Polin Park",
+            "Alfred \"Al\" E. Polin"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Alice Carter Place",
+          "tier": "deepcut",
+          "aliases": [
+            "Alice Carter Park"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Andrew Ramsey Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Andrew Ramsey"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Arsenal Park",
+          "tier": "rare",
+          "aliases": [
+            "Arsenal"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "ArtsPark",
+          "tier": "rare",
+          "aliases": [
+            "Arts Park",
+            "Art Center ArtsPark",
+            "Indy Art Center ArtsPark"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Babe Denny Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Babe Denny"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ball Nurses' Sunken Garden and Convalescent Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ball Nurses Sunken Garden",
+            "Ball Nurses' Sunken Garden",
+            "Convalescent Park",
+            "Ball Nurses' Sunken Garden and Convalescent"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Barton Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Barton"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Basswood Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Basswood"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Beckwith Memorial Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Beckwith Park",
+            "Beckwith Memorial"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bel-Aire Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bel Aire Park",
+            "Belaire Park",
+            "Bel-Aire"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bellamy Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bellamy"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bertha Ross Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bertha Ross"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Beville Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Beville"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Blickman Educational Trail Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Blickman Trail",
+            "Blickman Park",
+            "Blickman Educational Trail"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bluff Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bluff"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bowman Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bowman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Brightwood Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Brightwood"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Broad Ripple Park",
+          "tier": "plankton",
+          "aliases": [
+            "BRip Park",
+            "Broadripple Park",
+            "Broad Ripple"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Brookside Park",
+          "tier": "rare",
+          "aliases": [
+            "Brookside"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Brown's Corner Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Browns Corner Park",
+            "Browns Corner",
+            "Brown's Corner"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Canterbury Park",
+          "tier": "rare",
+          "aliases": [
+            "Canterbury"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Carroll & 42nd Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Carroll & 42nd",
+            "Carroll and 42nd Park",
+            "Carroll and 42nd"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Carson Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Carson"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Centennial & 20th Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Centennial & 20th",
+            "Centennial and 20th Park",
+            "Centennial and 20th"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Centennial & Groff Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Centennial & Groff",
+            "Centennial and Groff Park",
+            "Centennial and Groff"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Central Greens Sports Field",
+          "tier": "deepcut",
+          "aliases": [
+            "Central Greens"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Century Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Century"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Chapel Hill Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Chapel Hill"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Charles L. Whistler Memorial Plaza",
+          "tier": "deepcut",
+          "aliases": [
+            "Whistler Plaza",
+            "Whistler Memorial Plaza"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Christian Park",
+          "tier": "rare",
+          "aliases": [
+            "Christian"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Christina Oaks Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Christina Oaks"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Chuck Klein Sports Complex",
+          "tier": "deepcut",
+          "aliases": [
+            "Chuck Klein",
+            "Chuck Klein Park"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Clayton & LaSalle Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Clayton & LaSalle",
+            "Clayton and LaSalle Park",
+            "Clayton and LaSalle"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Cloverleaf Conservation Area",
+          "tier": "deepcut",
+          "aliases": [
+            "Cloverleaf"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Colorado & 29th Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Colorado & 29th",
+            "Colorado and 29th Park",
+            "Colorado and 29th"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Colts Canal Playspace",
+          "tier": "rare",
+          "aliases": [
+            "Colts Playspace",
+            "Canal Playspace"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Commons Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Commons"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Copper Grove Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Copper Grove"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Dan Wakefield Park",
+          "tier": "rare",
+          "aliases": [
+            "Wakefield Park",
+            "Dan Wakefield"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Daubenspeck Community Nature Park",
+          "tier": "rare",
+          "aliases": [
+            "Daubenspeck",
+            "Daubenspeck Park",
+            "Daubenspeck Nature Park",
+            "Daubenspeck Community Nature"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Denver Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Denver"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "DeQuincy Park",
+          "tier": "deepcut",
+          "aliases": [
+            "DeQuincy"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Dollar Hide Creek Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Dollarhide Creek Park",
+            "Dollar Hide Creek"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Doris Cowherd Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Doris Cowherd"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Dr. Martin Luther King Jr. Park",
+          "tier": "rare",
+          "aliases": [
+            "MLK Park",
+            "Martin Luther King Park",
+            "Martin Luther King Jr. Park",
+            "MLK Jr Park",
+            "King Park",
+            "Dr. MLK Park",
+            "Dr. Martin Luther King Jr."
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Dubarry Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Dubarry"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Eagle Creek Park",
+          "tier": "plankton",
+          "aliases": [
+            "Eagle Creek"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Eagle Highlands Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Eagle Highlands"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Edna Balz Lacy Family Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Lacy Park",
+            "Edna Balz Lacy Park",
+            "Edna Balz Lacy Family"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ellenberger Park",
+          "tier": "rare",
+          "aliases": [
+            "Ellenburger Park",
+            "Ellenburger",
+            "Ellenberger"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Elwood & Mary Black Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Black Park",
+            "Elwood & Mary Black",
+            "Elwood and Mary Black Park",
+            "Elwood and Mary Black"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Emhardt Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Emhardt"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Eva C. Talley Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Eva Talley Park",
+            "Talley Park",
+            "Eva C. Talley"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Faculty Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Faculty"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Fall Creek & 30th Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Fall Creek & 30th",
+            "Fall Creek and 30th Park",
+            "Fall Creek and 30th"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Fall Creek Pkwy. Preserve",
+          "tier": "deepcut",
+          "aliases": [
+            "Fall Creek Parkway Preserve"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Fall Creek Trail at Geist Dam",
+          "tier": "deepcut",
+          "aliases": [
+            "Geist Dam",
+            "Geist Dam Trail"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Finch Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Finch"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Five Points & Edgewood Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Five Points & Edgewood",
+            "Five Points and Edgewood Park",
+            "Five Points and Edgewood"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Forest Manor Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Forest Manor"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Fort Harrison State Park",
+          "tier": "schooler",
+          "aliases": [
+            "Fort Ben",
+            "Fort Harrison",
+            "Ft Harrison",
+            "Fort Benjamin Harrison",
+            "Fort Benjamin Harrison State Park"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Fox Hill Manor Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Fox Hill Park",
+            "Fox Hill Manor"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Frank Young Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Frank Young"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Frank & Judy O'Bannon Park",
+          "tier": "deepcut",
+          "aliases": [
+            "O'Bannon Park",
+            "OBannon Park",
+            "Frank and Judy OBannon Park",
+            "Frank & Judy O'Bannon",
+            "Frank and Judy O'Bannon Park",
+            "Frank and Judy O'Bannon"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Franklin & 38th Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Franklin & 38th",
+            "Franklin and 38th Park",
+            "Franklin and 38th"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Franklin Township Community Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Franklin Township Park",
+            "Franklin Township Community"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Frederick Douglass Park",
+          "tier": "rare",
+          "aliases": [
+            "Douglass Park",
+            "Douglas Park",
+            "Frederick Douglas Park",
+            "Frederick Douglass"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Friedman Park",
+          "tier": "rare",
+          "aliases": [
+            "Friedman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Garfield Park",
+          "tier": "schooler",
+          "aliases": [
+            "Garfield Park Conservatory",
+            "Garfield"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Gardner Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Gardner"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Gateway West Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Gateway West"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "George E. Kessler Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Kessler Park",
+            "George Kessler Park",
+            "George E. Kessler"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Glenns Valley Nature Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Glenns Valley Park",
+            "Glens Valley Nature Park",
+            "Glenns Valley Nature"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Grassy Creek Regional Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Grassy Creek Park",
+            "Grassy Creek",
+            "Grassy Creek Regional"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Grassy Creek Wood Conservation Area",
+          "tier": "deepcut",
+          "aliases": [
+            "Grassy Creek Woods"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Gray Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Gray"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Griffin Woods",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Gustafson Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Gustafson"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hanover North Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Hanover North"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Haughville Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Haughville"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hawthorne Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Hawthorne"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "\"The Heart\" of Cummins Green",
+          "tier": "deepcut",
+          "aliases": [
+            "Cummins Green",
+            "The Heart of Cummins Green",
+            "Heart of Cummins Green"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hendricks Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Hendricks"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Highland Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Highland"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Highway Parcel #15 Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Highway Parcel 15",
+            "Highway Parcel 15 Park",
+            "Highway Parcel #15"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Holliday Park",
+          "tier": "plankton",
+          "aliases": [
+            "Holiday Park",
+            "Holliday",
+            "Holliday Park Nature Center"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hot Shot Tot Lot",
+          "tier": "krillion",
+          "aliases": [
+            "Hotshot Tot Lot"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hudnut Commons",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "The Idle",
+          "tier": "deepcut",
+          "aliases": [
+            "Idle"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Indianapolis World Sports Park",
+          "tier": "rare",
+          "aliases": [
+            "World Sports Park",
+            "Indianapolis World Sports"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Indianola Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Indianola"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Indy Urban Acres",
+          "tier": "deepcut",
+          "aliases": [
+            "Urban Acres"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Iron Gate Conservation Area",
+          "tier": "deepcut",
+          "aliases": [
+            "Iron Gate"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Irving Circle Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Irving Circle"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "J. T. V. Hill Park",
+          "tier": "deepcut",
+          "aliases": [
+            "JTV Hill Park",
+            "JTV Hill",
+            "J.T.V. Hill Park",
+            "J. T. V. Hill"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jackson Bells Run Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bells Run Park",
+            "Jackson Bells Run"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jake Greene Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Jake Greene"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "James Foster \"Bruiser\" Gaines Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Bruiser Gaines Park",
+            "Gaines Park",
+            "James Foster Gaines Park",
+            "James Foster \"Bruiser\" Gaines"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "James Irving Holcomb Botanical Gardens",
+          "tier": "schooler",
+          "aliases": [
+            "Holcomb Gardens",
+            "Holcomb Botanical Gardens"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "John Ed Park",
+          "tier": "deepcut",
+          "aliases": [
+            "John Ed"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Juan Solomon Park",
+          "tier": "rare",
+          "aliases": [
+            "Solomon Park",
+            "Juan Solomon"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kelly Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Kelly"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kin Hubbard Memorial Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Kin Hubbard Park",
+            "Kin Hubbard Memorial"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kitley & Troy Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Kitley & Troy",
+            "Kitley and Troy Park",
+            "Kitley and Troy"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kitley Woods",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Krannert Park",
+          "tier": "rare",
+          "aliases": [
+            "Krannert"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lappin Way Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Lappin Way"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lentz Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Lentz"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lieutenant Junior Grade Graham Edward Martin Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Graham Martin Park",
+            "Graham Edward Martin Park",
+            "Lt. Jg. Graham Edward Martin Park",
+            "Martin Park",
+            "Lieutenant Junior Grade Graham Edward Martin"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Little Valley Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Little Valley"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Mari Evans Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Mari Evans"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Marott Woods Nature Preserve",
+          "tier": "schooler",
+          "aliases": [
+            "Marott Park",
+            "Marott",
+            "Marott Woods",
+            "Marrott Park",
+            "Marott Park Woods Nature Preserve"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "The Matthew R. Gutwein Commonground",
+          "tier": "deepcut",
+          "aliases": [
+            "Commonground",
+            "Gutwein Commonground",
+            "Eskenazi Commonground",
+            "Common Ground"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "McCarty Triangle Park",
+          "tier": "deepcut",
+          "aliases": [
+            "McCarty Triangle"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "McCord Park",
+          "tier": "deepcut",
+          "aliases": [
+            "McCord"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Military Park",
+          "tier": "schooler",
+          "aliases": [
+            "Military"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Moreland Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Moreland"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Morris Bicentennial Plaza",
+          "tier": "deepcut",
+          "aliases": [
+            "Bicentennial Plaza"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Municipal Gardens",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Nina Mason Pulliam EcoLab",
+          "tier": "deepcut",
+          "aliases": [
+            "EcoLab",
+            "Marian EcoLab",
+            "Marian University EcoLab",
+            "Pulliam EcoLab"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "North Broad Ripple Park",
+          "tier": "deepcut",
+          "aliases": [
+            "North Broad Ripple"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Northwestway Park",
+          "tier": "rare",
+          "aliases": [
+            "Northwestway"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Olin Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Olin"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Orange Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Orange"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Oscar Charleston Park",
+          "tier": "rare",
+          "aliases": [
+            "Charleston Park",
+            "Oscar Charleston"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Pathways to Peace Garden",
+          "tier": "deepcut",
+          "aliases": [
+            "Pathways to Peace"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Patricia Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Patricia"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Paul Ruster Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ruster Park",
+            "Paul Ruster"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Perry Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Perry"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Pleasant Run Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "Pleasant Run Golf",
+            "Pleasant Run"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Pogue's Run Art & Nature Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Pogues Run Art and Nature Park",
+            "Pogues Run Park",
+            "Pogue's Run",
+            "Pogues Run",
+            "Pogue's Run Art & Nature",
+            "Pogue's Run Art and Nature Park",
+            "Pogue's Run Art and Nature"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Porter Playfield",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Presidential Place Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Presidential Place"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Pride Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Pride"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ransom Place Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ransom Place"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ravenswood Overlook Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ravenswood Overlook"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Raymond Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Raymond"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Red Maple Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Red Maple"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Retherford Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Retherford"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Rev. Charles R. Williams Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Charles Williams Park",
+            "Reverend Charles Williams Park",
+            "Charles R. Williams Park",
+            "Rev. Charles R. Williams"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Rev. Mozel Sanders Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Mozel Sanders Park",
+            "Reverend Mozel Sanders Park",
+            "Sanders Park",
+            "Rev. Mozel Sanders"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Rhodius Park",
+          "tier": "rare",
+          "aliases": [
+            "Rhodius"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Richard G. Lugar Plaza",
+          "tier": "rare",
+          "aliases": [
+            "Lugar Plaza",
+            "Richard Lugar Plaza"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ridenour Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ridenour"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ringgold Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Ringgold"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Riverside Regional Park",
+          "tier": "schooler",
+          "aliases": [
+            "Riverside Park",
+            "Riverside",
+            "Riverside Regional"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Riverwood Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Riverwood"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Robey Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Robey"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Roselawn Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Roselawn"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ross Claypool Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Claypool Park",
+            "Ross Claypool"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sahm Park",
+          "tier": "rare",
+          "aliases": [
+            "Sahm"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sandorf Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Sandorf"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sarah Shank Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "Sarah Shank",
+            "Sarah Shank Golf",
+            "Shank Golf Course"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sargent Road Nature Preserve",
+          "tier": "deepcut",
+          "aliases": [
+            "Sargent Road Preserve",
+            "Sargent Road"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Seerley Creek Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Seerley Creek"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sexson Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Sexson"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Skiles Test Nature Park",
+          "tier": "rare",
+          "aliases": [
+            "Skiles Test",
+            "Skiles Test Park",
+            "Skiles Test Nature"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Smock Golf Course and Dog Park",
+          "tier": "rare",
+          "aliases": [
+            "Smock Golf Course",
+            "Smock",
+            "Smock Dog Park",
+            "Smock Golf",
+            "Smock Golf Course and Dog"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Southeastway Park",
+          "tier": "rare",
+          "aliases": [
+            "Southeastway"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Southside Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Southside"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "South Street Square Park",
+          "tier": "deepcut",
+          "aliases": [
+            "South Street Square"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Southwestway Park",
+          "tier": "rare",
+          "aliases": [
+            "Southwestway"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Spades Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Spades"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stable Chase Nature Sanctuary",
+          "tier": "deepcut",
+          "aliases": [
+            "Stable Chase"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stacy Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Stacy"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stamm Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Stamm"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stanley Strader Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Strader Park",
+            "Stanley Strader"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stout Field Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Stout Field"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stringtown Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Stringtown"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Tarkington Park",
+          "tier": "schooler",
+          "aliases": [
+            "Tark Park",
+            "Tarkington"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Thatcher Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "A. J. Thatcher Golf Course",
+            "A.J. Thatcher Golf Course",
+            "AJ Thatcher Golf Course",
+            "Thatcher Golf"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Thatcher Park",
+          "tier": "deepcut",
+          "aliases": [
+            "A. J. Thatcher Park",
+            "A.J. Thatcher Park",
+            "AJ Thatcher Park"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Thompson Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Thompson"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Tolin-Akeman Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Tolin Akeman Park",
+            "Tolin-Akeman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Town Run Trail Park",
+          "tier": "rare",
+          "aliases": [
+            "Town Run",
+            "Town Run Trail"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "University Park",
+          "tier": "rare",
+          "aliases": [
+            "University"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Upper Fall Creek Loop Trail",
+          "tier": "deepcut",
+          "aliases": [
+            "Upper Fall Creek Loop",
+            "Upper Fall Creek Trail"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Virginia B. Fairbanks Art & Nature Park",
+          "tier": "schooler",
+          "aliases": [
+            "100 Acres",
+            "Art and Nature Park",
+            "Art & Nature Park",
+            "Fairbanks Park",
+            "Fairbanks Art and Nature Park",
+            "Virginia B. Fairbanks Art and Nature Park",
+            "One Hundred Acres",
+            "Newfields Park",
+            "Virginia B. Fairbanks Art & Nature",
+            "Virginia B. Fairbanks Art and Nature"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Virginia Lee O'Brien Park",
+          "tier": "deepcut",
+          "aliases": [
+            "O'Brien Park",
+            "OBrien Park",
+            "Virginia Lee OBrien Park",
+            "Virginia Lee O'Brien"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Wallace F. Holladay Preserve at Ameriplex",
+          "tier": "deepcut",
+          "aliases": [
+            "Holladay Preserve",
+            "Wallace Holladay Preserve",
+            "Holladay Preserve at Ameriplex"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Washington Park",
+          "tier": "rare",
+          "aliases": [
+            "Washington"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Watkins Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Watkins"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Watson Road Bird Preserve",
+          "tier": "deepcut",
+          "aliases": [
+            "Watson Road Preserve",
+            "Watson Bird Preserve"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Wes Montgomery Park",
+          "tier": "rare",
+          "aliases": [
+            "Montgomery Park",
+            "Wes Montgomery"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Whispering Hills Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "Whispering Hills",
+            "Whispering Hills Golf"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "White River State Park",
+          "tier": "schooler",
+          "aliases": [
+            "WRSP"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Wildwood Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Wildwood"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Willard Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Willard"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Windsor Village Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Windsor Village"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "WISH Park",
+          "tier": "deepcut",
+          "aliases": [
+            "WISH"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Wolf Run Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Wolf Run"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Woollen's Garden of Birds and Botany",
+          "tier": "deepcut",
+          "aliases": [
+            "Woollen's Gardens",
+            "Woollens Gardens",
+            "Woollens Garden",
+            "Woollen's Garden",
+            "Woollens Garden of Birds and Botany"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Wright's Fields",
+          "tier": "deepcut",
+          "aliases": [
+            "Wrights Fields",
+            "Wright's Field",
+            "Wrights Field"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Scope: every current entry in the main table of the Wikipedia \"List of parks in Indianapolis\" as retrieved 2026-12-10 (the page was read in two overlapping parts). That table includes Indy Parks properties, the two state parks in the county, several privately managed green spaces (ArtsPark, Holcomb Gardens, the Art & Nature Park at Newfields, the Marian EcoLab) and five golf courses listed as their own rows; all count. The demolished Bloch Cancer Survivors Park is excluded. Suburban parks outside Marion County (Carmel's Central Park, Coxhall Gardens, Flat Fork Creek) are not on the list and are not answers. Park names minus the word \"Park\" are accepted where unambiguous. Watch-outs for the grader: Holliday Park (plankton, common misspelling \"Holiday Park\") vs Wallace F. Holladay Preserve at Ameriplex (deepcut); Broad Ripple Park vs North Broad Ripple Park; Thatcher Golf Course vs Thatcher Park (bare \"Thatcher\" is not an alias); Riverside Regional Park vs Riverwood Park; Kitley & Troy Park vs Kitley Woods; Grassy Creek Regional Park vs Grassy Creek Wood Conservation Area. The page lists Marott Park as \"Marott Woods Nature Preserve\". Reviewer check 2026-12-10: all 195 names matched the table one for one."
+    },
+    {
+      "key": "indianapolis-area-malls",
+      "category": "Campus & Student Life",
+      "text": "Name a shopping mall in the Indianapolis area, open or closed.",
+      "type": "business",
+      "answers": [
+        {
+          "answer": "The Fashion Mall at Keystone",
+          "tier": "plankton",
+          "aliases": [
+            "Fashion Mall",
+            "Keystone",
+            "Keystone Fashion Mall",
+            "Keystone Mall",
+            "Fashion Mall at Keystone",
+            "The Fashion Mall"
+          ],
+          "sourceIds": [
+            "s7",
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Castleton Square",
+          "tier": "plankton",
+          "aliases": [
+            "Castleton",
+            "Castleton Mall",
+            "Castleton Square Mall"
+          ],
+          "sourceIds": [
+            "s7",
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Clay Terrace",
+          "tier": "plankton",
+          "aliases": [
+            "Clay Terrace Mall",
+            "Clay Terrance"
+          ],
+          "sourceIds": [
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Glendale Town Center",
+          "tier": "schooler",
+          "aliases": [
+            "Glendale",
+            "Glendale Mall"
+          ],
+          "sourceIds": [
+            "s7",
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Circle Centre Mall",
+          "tier": "schooler",
+          "aliases": [
+            "Circle Centre",
+            "Circle Center",
+            "Circle Center Mall",
+            "Downtown Mall"
+          ],
+          "sourceIds": [
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Hamilton Town Center",
+          "tier": "schooler",
+          "aliases": [
+            "Hamilton Town Centre",
+            "Hamilton Town Center Mall"
+          ],
+          "sourceIds": [
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Greenwood Park Mall",
+          "tier": "schooler",
+          "aliases": [
+            "Greenwood Mall",
+            "Greenwood Park",
+            "Greenwood"
+          ],
+          "sourceIds": [
+            "s7",
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Washington Square Mall",
+          "tier": "rare",
+          "aliases": [
+            "Washington Square",
+            "Washington Sq"
+          ],
+          "sourceIds": [
+            "s7",
+            "s10",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Lafayette Square Mall",
+          "tier": "rare",
+          "aliases": [
+            "Lafayette Square",
+            "Lafayette Sq",
+            "Laf Square"
+          ],
+          "sourceIds": [
+            "s10",
+            "s16",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Eastgate Consumer Mall",
+          "tier": "krillion",
+          "aliases": [
+            "Eastgate",
+            "Eastgate Mall"
+          ],
+          "sourceIds": [
+            "s10",
+            "s16"
+          ]
+        }
+      ],
+      "notes": "Closed set by rule: the seven centres in the \"Indianapolis area\" row of Wikipedia's \"Shopping malls in Indiana\" navigation box (Castleton Square, Clay Terrace, Fashion Mall at Keystone, Glendale Town Center, Greenwood Park Mall, Hamilton Town Center, Washington Square) plus the three Indianapolis malls in its \"Defunct\" row that have their own article in Category:Shopping malls in Indiana: Circle Centre Mall (closed 31 December 2025, being redeveloped as Traction Yards), Lafayette Square Mall (closed 29 August 2022) and Eastgate Consumer Mall. Checked 2026-12-10. Other defunct names on the navigation box (Keystone Square Mall, Maple Lane Mall, Market Square Mall) have no article in the category and their location was not confirmed, so they are left out. Outlet and strip centres (Edinburgh outlets, Nora Plaza, Carmel City Center) are excluded. Bare \"Keystone\" resolves to the Fashion Mall."
+    },
+    {
+      "key": "indianapolis-area-venues",
+      "category": "Campus & Student Life",
+      "text": "Name a stadium, arena, theater or concert venue in the Indianapolis area.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Gainbridge Fieldhouse",
+          "tier": "plankton",
+          "aliases": [
+            "Gainbridge",
+            "Bankers Life Fieldhouse",
+            "Bankers Life",
+            "Conseco Fieldhouse",
+            "Conseco",
+            "The Fieldhouse",
+            "Pacers arena"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lucas Oil Stadium",
+          "tier": "plankton",
+          "aliases": [
+            "Lucas Oil",
+            "LOS",
+            "Colts stadium"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Motor Speedway",
+          "tier": "plankton",
+          "aliases": [
+            "IMS",
+            "Motor Speedway",
+            "The Speedway",
+            "Brickyard",
+            "The Brickyard",
+            "Indy Motor Speedway"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ruoff Music Center",
+          "tier": "plankton",
+          "aliases": [
+            "Ruoff",
+            "Deer Creek",
+            "Deer Creek Music Center",
+            "Klipsch",
+            "Klipsch Music Center",
+            "Verizon Wireless Music Center",
+            "Ruoff Home Mortgage Music Center",
+            "Rouff",
+            "Rouff Music Center"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Victory Field",
+          "tier": "schooler",
+          "aliases": [
+            "Indians stadium",
+            "Victory Feild"
+          ],
+          "sourceIds": [
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "answer": "Hinkle Fieldhouse",
+          "tier": "schooler",
+          "aliases": [
+            "Hinkle",
+            "Butler Fieldhouse",
+            "Hinkle Field House"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Old National Centre",
+          "tier": "schooler",
+          "aliases": [
+            "Old National",
+            "Murat",
+            "Murat Theatre",
+            "Murat Theater",
+            "The Murat",
+            "Egyptian Room",
+            "Old National Center",
+            "Murat Centre"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Clowes Memorial Hall",
+          "tier": "schooler",
+          "aliases": [
+            "Clowes",
+            "Clowes Hall",
+            "Clowes Memorial"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Everwise Amphitheater",
+          "tier": "schooler",
+          "aliases": [
+            "Everwise",
+            "TCU Amphitheater",
+            "The Lawn",
+            "Farm Bureau Insurance Lawn",
+            "Lawn at White River",
+            "White River Amphitheater",
+            "Everwise Amphitheater at White River State Park"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Fishers Event Center",
+          "tier": "schooler",
+          "aliases": [
+            "Fishers Event Centre",
+            "Fishers Arena",
+            "Fishers Events Center",
+            "Indy Fuel arena"
+          ],
+          "sourceIds": [
+            "s19"
+          ]
+        },
+        {
+          "answer": "The Palladium",
+          "tier": "schooler",
+          "aliases": [
+            "Palladium",
+            "Palladium at the Center for the Performing Arts",
+            "The Palladium at the Center for the Performing Arts",
+            "Center for the Performing Arts",
+            "Carmel Palladium",
+            "Paladium"
+          ],
+          "sourceIds": [
+            "s20"
+          ]
+        },
+        {
+          "answer": "Corteva Coliseum",
+          "tier": "rare",
+          "aliases": [
+            "Coliseum",
+            "Fairgrounds Coliseum",
+            "Indiana Farmers Coliseum",
+            "Pepsi Coliseum",
+            "State Fair Coliseum",
+            "Corteva"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Hilbert Circle Theatre",
+          "tier": "rare",
+          "aliases": [
+            "Hilbert",
+            "Circle Theatre",
+            "Circle Theater",
+            "Hilbert Circle Theater"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana Repertory Theatre",
+          "tier": "rare",
+          "aliases": [
+            "IRT",
+            "Indiana Rep",
+            "Indiana Theatre",
+            "Indiana Theater",
+            "Indiana Repertory Theater"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Beef & Boards Dinner Theatre",
+          "tier": "rare",
+          "aliases": [
+            "Beef and Boards",
+            "Beef & Boards",
+            "Beef and Boards Dinner Theatre",
+            "Beef n Boards"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "The Emerson Theater",
+          "tier": "rare",
+          "aliases": [
+            "Emerson Theater",
+            "Emerson",
+            "Emerson Theatre"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Jazz Kitchen",
+          "tier": "rare",
+          "aliases": [
+            "The Jazz Kitchen"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Michael A. Carroll Stadium",
+          "tier": "rare",
+          "aliases": [
+            "Carroll Stadium",
+            "Michael Carroll Stadium"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana University Natatorium",
+          "tier": "rare",
+          "aliases": [
+            "Natatorium",
+            "IU Natatorium",
+            "The Nat",
+            "IUPUI Natatorium"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lucas Oil Indianapolis Raceway Park",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Raceway Park",
+            "IRP",
+            "Raceway Park",
+            "Lucas Oil Raceway",
+            "Lucas Oil Raceway Park"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana Convention Center",
+          "tier": "schooler",
+          "aliases": [
+            "Convention Center",
+            "ICC"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Phoenix Theatre",
+          "tier": "deepcut",
+          "aliases": [
+            "Phoenix",
+            "Phoenix Theater",
+            "The Phoenix"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "The Cabaret",
+          "tier": "deepcut",
+          "aliases": [
+            "Cabaret"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Fountain Square Theatre",
+          "tier": "deepcut",
+          "aliases": [
+            "Fountain Square Theater",
+            "Fountain Square Theatre Building"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Melody Inn",
+          "tier": "deepcut",
+          "aliases": [
+            "The Melody Inn"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Madam Walker Legacy Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Walker Theatre",
+            "Walker Theater",
+            "Madame Walker Theatre",
+            "Madam Walker Theatre",
+            "Walker Legacy Center",
+            "Madame Walker Legacy Center"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Athenæum (Das Deutsche Haus)",
+          "tier": "deepcut",
+          "aliases": [
+            "Athenaeum",
+            "Athenæum",
+            "The Athenaeum",
+            "Das Deutsche Haus",
+            "Atheneum"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Major Taylor Velodrome",
+          "tier": "deepcut",
+          "aliases": [
+            "Velodrome",
+            "Major Taylor"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Speedrome",
+          "tier": "deepcut",
+          "aliases": [
+            "Speedrome",
+            "Indy Speedrome"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis World Sports Park",
+          "tier": "deepcut",
+          "aliases": [
+            "World Sports Park"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana Cross Country Arena",
+          "tier": "deepcut",
+          "aliases": [
+            "Cross Country Arena"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Kuntz Memorial Soccer Stadium",
+          "tier": "krillion",
+          "aliases": [
+            "Kuntz Stadium",
+            "Kuntz",
+            "Kuntz Soccer Stadium"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Not a closed set. Scope: venues named on Wikipedia's list of attractions and events in Indianapolis (which covers Speedway and Brownsburg entries), plus Everwise Amphitheater and the Indiana Cross Country Arena from the White River State Park page, Ruoff Music Center in Noblesville, the Fishers Event Center (opened November 2024) and the Palladium in Carmel from their own Wikipedia pages; all re-read 2026-12-10. \"Indiana Theatre\" resolves to Indiana Repertory Theatre, its resident company. \"Lucas Oil\" alone resolves to the stadium; the Brownsburg drag strip needs \"Raceway\". \"The Fieldhouse\" resolves to Gainbridge; Hinkle needs \"Hinkle\" or \"Butler\". Grand Park in Westfield is left out because no page for it could be retrieved. Park Tudor's own facilities and other school gyms are out of scope."
+    },
+    {
+      "key": "indianapolis-annual-events",
+      "category": "Campus & Student Life",
+      "text": "Name an annual event or festival held in the Indianapolis area.",
+      "type": "event",
+      "answers": [
+        {
+          "answer": "Indianapolis 500",
+          "tier": "plankton",
+          "aliases": [
+            "Indy 500",
+            "The 500",
+            "500",
+            "Indy Five Hundred",
+            "The Race"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana State Fair",
+          "tier": "plankton",
+          "aliases": [
+            "State Fair",
+            "The Fair",
+            "The State Fair"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "500 Festival Mini-Marathon",
+          "tier": "schooler",
+          "aliases": [
+            "Mini-Marathon",
+            "Mini Marathon",
+            "The Mini",
+            "Indy Mini",
+            "Mini",
+            "OneAmerica 500 Festival Mini-Marathon",
+            "500 Festival Mini Marathon"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Penrod Art Fair",
+          "tier": "schooler",
+          "aliases": [
+            "Penrod",
+            "Penrod Arts Fair"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Gen Con",
+          "tier": "schooler",
+          "aliases": [
+            "GenCon",
+            "Gencon Indy"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Brickyard 400",
+          "tier": "schooler",
+          "aliases": [
+            "Brickyard",
+            "The Brickyard 400"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "500 Festival Parade",
+          "tier": "schooler",
+          "aliases": [
+            "500 Parade",
+            "Indy 500 Parade",
+            "The 500 Parade",
+            "AES 500 Festival Parade"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Circle of Lights",
+          "tier": "schooler",
+          "aliases": [
+            "Circle of Lights Festival",
+            "Monument Circle lighting"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Winterlights",
+          "tier": "schooler",
+          "aliases": [
+            "Winter Lights",
+            "Winterlights at Newfields",
+            "Newfields Winterlights"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Broad Ripple Art Fair",
+          "tier": "schooler",
+          "aliases": [
+            "Broad Ripple Arts Fair",
+            "BRAF"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "NFL Scouting Combine",
+          "tier": "schooler",
+          "aliases": [
+            "NFL Combine",
+            "Combine",
+            "The Combine",
+            "Scouting Combine"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Pride Festival",
+          "tier": "rare",
+          "aliases": [
+            "Indy Pride",
+            "Pride",
+            "Pride Festival",
+            "Pride Parade"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana Black Expo Summer Celebration",
+          "tier": "rare",
+          "aliases": [
+            "Black Expo",
+            "Indiana Black Expo",
+            "Summer Celebration"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Circle City Classic",
+          "tier": "rare",
+          "aliases": [
+            "The Classic"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Monumental Marathon",
+          "tier": "rare",
+          "aliases": [
+            "Monumental Marathon",
+            "Monumental",
+            "Indy Monumental",
+            "Indy Monumental Marathon"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Irish Festival",
+          "tier": "rare",
+          "aliases": [
+            "Irish Fest",
+            "Indy Irish Fest",
+            "Irish Festival"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Italian Street Festival",
+          "tier": "rare",
+          "aliases": [
+            "Italian Fest",
+            "Italian Festival",
+            "Italian Street Fest"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "St. Patrick's Day Parade",
+          "tier": "rare",
+          "aliases": [
+            "St Patricks Day Parade",
+            "Saint Patricks Day Parade",
+            "St. Paddy's Day Parade",
+            "St Pattys Day Parade"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Heartland International Film Festival",
+          "tier": "rare",
+          "aliases": [
+            "Heartland",
+            "Heartland Film Festival",
+            "Heartland Film Fest",
+            "Heartland Film"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Harvest Nights",
+          "tier": "rare",
+          "aliases": [
+            "Harvest Nights at Newfields",
+            "Harvest"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Grand Prix of Indianapolis",
+          "tier": "rare",
+          "aliases": [
+            "Indy Grand Prix",
+            "Indianapolis Grand Prix",
+            "GMR Grand Prix",
+            "Sonsio Grand Prix",
+            "Grand Prix"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Jazz Fest",
+          "tier": "rare",
+          "aliases": [
+            "Jazz Fest",
+            "Indy Jazz Festival",
+            "Jazz Festival"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Historic Irvington Halloween Festival",
+          "tier": "rare",
+          "aliases": [
+            "Irvington Halloween Festival",
+            "Irvington Halloween",
+            "Irvington Halloween Fest"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Drum Corps International World Class Championship",
+          "tier": "rare",
+          "aliases": [
+            "DCI",
+            "DCI Finals",
+            "DCI World Championships",
+            "Drum Corps International",
+            "DCI Championships"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana High School Boys Basketball Tournament",
+          "tier": "rare",
+          "aliases": [
+            "IHSAA state finals",
+            "State finals",
+            "Hoosier Hysteria",
+            "IHSAA boys basketball tournament",
+            "Boys basketball state finals",
+            "IHSAA tournament"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Marion County Fair",
+          "tier": "deepcut",
+          "aliases": [
+            "County Fair"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "NHRA U.S. Nationals",
+          "tier": "deepcut",
+          "aliases": [
+            "U.S. Nationals",
+            "US Nationals",
+            "NHRA US Nationals",
+            "NHRA Nationals"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Film Fest",
+          "tier": "deepcut",
+          "aliases": [
+            "Indy Film Festival"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Theatre Fringe Festival",
+          "tier": "deepcut",
+          "aliases": [
+            "IndyFringe",
+            "Indy Fringe",
+            "Fringe Festival",
+            "Fringe",
+            "Indy Fringe Festival"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "PopCon Indy",
+          "tier": "deepcut",
+          "aliases": [
+            "PopCon",
+            "Pop Con",
+            "Indy PopCon"
+          ],
+          "sourceIds": [
+            "s7",
+            "s24"
+          ]
+        },
+        {
+          "answer": "Starbase Indy",
+          "tier": "deepcut",
+          "aliases": [
+            "Starbase"
+          ],
+          "sourceIds": [
+            "s7",
+            "s25"
+          ]
+        },
+        {
+          "answer": "FDIC International",
+          "tier": "deepcut",
+          "aliases": [
+            "FDIC",
+            "Fire Department Instructors Conference"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Butter Fine Art Fair",
+          "tier": "deepcut",
+          "aliases": [
+            "Butter",
+            "BUTTER",
+            "Butter Art Fair"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indy Classic",
+          "tier": "deepcut",
+          "aliases": [
+            "Indy Classic basketball"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Pennzoil 250",
+          "tier": "deepcut",
+          "aliases": [
+            "Pennzoil 250 at the Brickyard",
+            "Xfinity race at Indy"
+          ],
+          "sourceIds": [
+            "s7",
+            "s22"
+          ]
+        },
+        {
+          "answer": "IMSA Battle on the Bricks",
+          "tier": "deepcut",
+          "aliases": [
+            "Battle on the Bricks",
+            "IMSA"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis 8 Hour",
+          "tier": "krillion",
+          "aliases": [
+            "Indy 8 Hour",
+            "8 Hour",
+            "Indianapolis 8 Hours",
+            "Indy 8 Hours"
+          ],
+          "sourceIds": [
+            "s7",
+            "s23"
+          ]
+        }
+      ],
+      "notes": "Not a closed set. Scope: recurring events named on Wikipedia's list of attractions and events in Indianapolis, re-read 2026-12-10, including those the page places in Speedway or Brownsburg. Left out: the International Violin Competition of Indianapolis (every four years), \"Month of May\" (an umbrella label) and performing organisations such as the symphony and opera. Removed on review: the Indy Legends Charity Pro-Am race (its article records no running since 2019) and the Indianapolis Jewish Film Festival (its article records only the 2014 and 2015 editions). The lesser-known motorsport and convention entries were checked on their own pages: Pennzoil 250 and Indianapolis 8 Hour both ran in 2026, PopCon Indy and Starbase Indy are listed as active. The other entries rest on the list page alone, which does not state a latest edition. Bare \"500\" resolves to the race; \"Brickyard\" alone resolves to the Brickyard 400; \"The Classic\" resolves to the Circle City Classic and the basketball event needs \"Indy Classic\". Park Tudor's own events are out of scope."
+    },
+    {
+      "key": "indianapolis-monuments-memorials",
+      "category": "Campus & Student Life",
+      "text": "Name a monument or memorial in Indianapolis.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Soldiers' and Sailors' Monument",
+          "tier": "plankton",
+          "aliases": [
+            "Soldiers and Sailors Monument",
+            "Soldiers and Sailors",
+            "Monument Circle",
+            "The Monument",
+            "The Circle",
+            "Soldiers & Sailors Monument",
+            "Circle Monument"
+          ],
+          "sourceIds": [
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Indiana War Memorial & Museum",
+          "tier": "schooler",
+          "aliases": [
+            "Indiana War Memorial",
+            "War Memorial",
+            "Indiana World War Memorial",
+            "World War Memorial"
+          ],
+          "sourceIds": [
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "answer": "USS Indianapolis National Memorial",
+          "tier": "rare",
+          "aliases": [
+            "USS Indianapolis Memorial",
+            "USS Indianapolis",
+            "USS Indy Memorial",
+            "USS Indianapolis CA-35 Memorial"
+          ],
+          "sourceIds": [
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Medal of Honor Memorial",
+          "tier": "rare",
+          "aliases": [
+            "Medal of Honor",
+            "Congressional Medal of Honor Memorial"
+          ],
+          "sourceIds": [
+            "s7",
+            "s9",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Indiana 9/11 Memorial",
+          "tier": "rare",
+          "aliases": [
+            "9/11 Memorial",
+            "911 Memorial",
+            "9-11 Memorial",
+            "September 11 Memorial",
+            "Indiana 911 Memorial"
+          ],
+          "sourceIds": [
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Landmark for Peace Memorial",
+          "tier": "rare",
+          "aliases": [
+            "Landmark for Peace",
+            "Kennedy King Memorial",
+            "Kennedy-King Memorial",
+            "MLK RFK Memorial",
+            "RFK MLK Memorial"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Depew Memorial Fountain",
+          "tier": "deepcut",
+          "aliases": [
+            "Depew Fountain",
+            "Depew",
+            "University Park fountain"
+          ],
+          "sourceIds": [
+            "s7",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Veterans Memorial Plaza",
+          "tier": "rare",
+          "aliases": [
+            "Obelisk Square",
+            "Obelisk",
+            "The Obelisk",
+            "Veterans Memorial Plaza Obelisk",
+            "Veterans Plaza"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Indiana World War II Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "World War II Memorial",
+            "WWII Memorial",
+            "World War 2 Memorial",
+            "WW2 Memorial",
+            "World War Two Memorial"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Vietnam and Korean Wars Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "Vietnam Memorial",
+            "Vietnam War Memorial",
+            "Korean War Memorial",
+            "Korean Memorial",
+            "Vietnam and Korean War Memorial",
+            "Vietnam and Korea Memorial"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Cenotaph Square",
+          "tier": "deepcut",
+          "aliases": [
+            "Cenotaph",
+            "The Cenotaph",
+            "American Legion Cenotaph"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Gold Star Families Memorial Monument",
+          "tier": "deepcut",
+          "aliases": [
+            "Gold Star Families Memorial",
+            "Gold Star Memorial",
+            "Gold Star Family Memorial",
+            "Gold Star Monument"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Colfax Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "Schuyler Colfax Memorial",
+            "Colfax statue",
+            "Schuyler Colfax statue",
+            "Colfax"
+          ],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Indiana AIDS Memorial",
+          "tier": "krillion",
+          "aliases": [
+            "AIDS Memorial"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Not a closed set. Scope: the eight entries on Wikipedia's list of attractions and events in Indianapolis whose own names mark them as a monument, memorial or memorial fountain, plus six named memorials described as components of the Indiana World War Memorial Plaza on its Wikipedia page (Veterans Memorial Plaza with its obelisk, the World War II Memorial, the Vietnam and Korean Wars Memorial, Cenotaph Square, the Gold Star Families Memorial Monument, the Colfax Memorial); all read 2026-12-10. \"World War Memorial\" (no numeral) resolves to the Indiana War Memorial building; \"World War II Memorial\" and \"WWII Memorial\" resolve to the separate 1998 monument on American Legion Mall, so a fuzzy matcher must not merge the two. Portrait statues (Benjamin Harrison, Lincoln), the sculpture Pro Patria, American Legion Mall as a whole, Crown Hill Cemetery and the Scottish Rite Cathedral are excluded."
+    },
+    {
+      "key": "indianapolis-trails-greenways",
+      "category": "Campus & Student Life",
+      "text": "Name a trail or greenway in Indianapolis.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Monon Trail",
+          "tier": "plankton",
+          "aliases": [
+            "Monon",
+            "The Monon",
+            "Monon Greenway",
+            "Monan Trail",
+            "Monon Rail Trail"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indianapolis Cultural Trail",
+          "tier": "schooler",
+          "aliases": [
+            "Cultural Trail",
+            "The Cultural Trail",
+            "Indy Cultural Trail"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "answer": "Fall Creek Greenway",
+          "tier": "schooler",
+          "aliases": [
+            "Fall Creek Trail",
+            "Fall Creek",
+            "Fall Creek Parkway Trail"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Nickel Plate Trail",
+          "tier": "schooler",
+          "aliases": [
+            "Nickel Plate",
+            "Nickle Plate Trail",
+            "Nickel Plate Greenway"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Town Run Trail Park",
+          "tier": "rare",
+          "aliases": [
+            "Town Run",
+            "Town Run Trail",
+            "Town Run Mountain Bike Trail"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Pleasant Run Greenway",
+          "tier": "rare",
+          "aliases": [
+            "Pleasant Run Trail",
+            "Pleasant Run",
+            "Pleasant Run Parkway Trail"
+          ],
+          "sourceIds": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Pennsy Trail",
+          "tier": "rare",
+          "aliases": [
+            "Pennsy",
+            "Pennsy Greenway"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Pogue's Run Greenway",
+          "tier": "deepcut",
+          "aliases": [
+            "Pogues Run Greenway",
+            "Pogues Run Trail",
+            "Pogue's Run Trail",
+            "Pogues Run",
+            "Pogue's Run"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Urban Wilderness Trail",
+          "tier": "deepcut",
+          "aliases": [
+            "Urban Wilderness"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "River Promenade",
+          "tier": "deepcut",
+          "aliases": [
+            "White River Promenade",
+            "The Promenade",
+            "Promenade"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Upper Fall Creek Loop Trail",
+          "tier": "deepcut",
+          "aliases": [
+            "Upper Fall Creek Loop",
+            "Upper Fall Creek Trail",
+            "Upper Fall Creek"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Blickman Educational Trail Park",
+          "tier": "krillion",
+          "aliases": [
+            "Blickman Trail",
+            "Blickman Educational Trail",
+            "Blickman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Not a closed set. Scope: the seven trails in the \"Trails\" row of the Indianapolis parks navigation box on Wikipedia (Cultural Trail, Fall Creek Greenway, Monon, Nickel Plate, Pennsy, Pleasant Run Greenway, Pogue's Run Greenway), three trail-named rows of the parks table (Town Run Trail Park, Upper Fall Creek Loop Trail, Blickman Educational Trail Park) and two trails listed on the White River State Park page; all re-read 2026-12-10. \"Fall Creek Trail\" resolves to the Fall Creek Greenway, so the separate parks row \"Fall Creek Trail at Geist Dam\" is left out to avoid a clash. The Central Canal Towpath, White River Greenway, Eagle Creek Greenway and B&O Trail had no retrieved source and are not answers. Hamilton County continuations (Monon Greenway in Carmel, Midland Trace) are out of scope."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 562,
+    "answersRemoved": 2,
+    "answersAdded": 9,
+    "method": "Skeptic pass. Every question was compared against a fresh read of its Wikipedia source on 2026-12-10. Closed sets (townships, municipalities, state parks, highways, cultural districts, MSA counties, 99 neighborhood areas, 195 parks, 42 museum rows, 10 malls) were diffed name by name against the page, by script for the two largest. Open sets (venues, events, monuments, trails, White River State Park sites) had every answer matched to a list entry; doubtful events were then checked on their own articles, which removed two lapsed ones. Aliases were normalised and tested for collisions inside each question (none found) and each question has at most one krillion. Three sources that were not re-read were dropped and the affected answers re-sourced. Limits: pages were read through a summarising fetch tool, Wikipedia is the only source family, and for open sets the list page shows membership but not whether a venue, museum or event is still operating."
+  }
+}

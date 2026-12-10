@@ -1,0 +1,270 @@
+{
+  "pack": "pt-faculty",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf",
+      "title": "Park Tudor 2026-2027 College Profile (PDF, dated 07-15-26)"
+    },
+    {
+      "id": "s2",
+      "url": "https://resources.finalsite.net/images/v1752158810/parktudor/d9kzjafii6xhm6tubliw/PrivateStudy_202526.pdf",
+      "title": "Park Tudor Private Music Study 2026-2027 / Private Dance Study brochure (PDF)"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.parktudor.org/news/posts/~board/school-news/post/welcome-new-and-returning-employees-for-2026-2027",
+      "title": "Welcome New and Returning Employees for 2026-2027 (Aug 6 2026)"
+    },
+    {
+      "id": "s25",
+      "url": "https://myemail.constantcontact.com/Park-Tudor-Times-5-1-25.html?soid=1011102847358&aid=Ic-7zf0QODw",
+      "title": "Park Tudor Times 5/1/25 (school newsletter)"
+    },
+    {
+      "id": "bank",
+      "url": "src/ParkTudorQuestions.mjs",
+      "title": "Existing PTillion bank file (repo path, not a web page); these names were not independently re-verified by the research phase"
+    }
+  ],
+  "questions": [
+    {
+      "key": "director-in-job-title",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Director\" in their job title.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Sarah Webster",
+          "tier": "plankton",
+          "aliases": [
+            "Sarah K. Webster"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Joseph Fumusa",
+          "tier": "plankton",
+          "aliases": [
+            "Joseph K. Fumusa"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lamonte Kuskye",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Carrie Poehlein",
+          "tier": "schooler",
+          "aliases": [
+            "Carrie A. Poehlein"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Heather Teets",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s2",
+            "s25"
+          ]
+        },
+        {
+          "answer": "José Valencia",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s25"
+          ]
+        },
+        {
+          "answer": "Shari Sutton",
+          "tier": "rare",
+          "aliases": [
+            "Shari M. Sutton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Chris Cowie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Emma DePrez",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ],
+      "notes": "Membership rule: the verified 2026-27 title contains the word Director (Director of the Upper School, Director / Senior Associate Director / Associate Director of College Counseling, Director of Fine Arts, Director of Orchestra, Vocal Music Director, Assistant Director of Communications). Open set: other directors exist (Middle School, Lower School, Athletics, Enrollment) but were not skeptic-verified and are left out until checked."
+    },
+    {
+      "key": "last-name-starts-with-g",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name starts with G.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Laura Gellin",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "T.J. Gee",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "William Griffiths",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Melissa Garcia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Emily Groves",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Jennifer Gulino",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "bank"
+          ]
+        },
+        {
+          "answer": "Stephen Greiner",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Mariel Greenlee",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Built mechanically: every name in the bank's faculty questions (plus skeptic-verified faculty) that satisfies the letter rule. Names sourced only to \"bank\" were not independently re-verified by the research phase."
+    },
+    {
+      "key": "last-name-ends-with-k",
+      "category": "Last Names",
+      "text": "Name a Park Tudor faculty member whose last name ends with K.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Liz Odmark",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Eric Petenbrink",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Madilyn Wincek",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Allison Flook",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Bill Langley-Bostick",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Emily Schick",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "John Frederick",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        },
+        {
+          "answer": "Kelin Mark",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bank"
+          ]
+        }
+      ],
+      "notes": "Built mechanically: every name in the bank's faculty questions (plus skeptic-verified faculty) that satisfies the letter rule. Names sourced only to \"bank\" were not independently re-verified by the research phase."
+    }
+  ]
+}

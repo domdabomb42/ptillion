@@ -1,0 +1,23 @@
+{
+ "_source": "parktudor.org read 2026-12-10 through the owner's browser; text saved in research/site/school-pages.txt and research/site/faculty-directory.txt.",
+ "_pt-23": "Checked against /athletics/teams-schedules (13 sports over three seasons) and /athletics/athletics-staff (Crew, Cheerleading). All 15 were already staged, with XC, Track, Swim, Lax, Cheer and Rowing as aliases from 25-coaches-sports.json. This patch only adds aliases: bare Volleyball used to grade as ambiguous and Vball was corrected to Basketball, so both now point to Girls Volleyball, the fall team with more levels.",
+ "_pt-24": "Checked against the nine fall head coaches on /athletics/athletics-staff (Steve Lebovits, Hector Clavijo, Shelby Denny, Andrew Kiernan, Abbie Markey, Kirsten Edwards, Spencer Summerville, Andre Kleijn, Jessie Sondhi) and the coaches named in directory titles (Autumn Brown, Kirsten Edwards, Lizzie Muller, Eddy Wagner). All 12 were already in the staged list, so nothing is added. The site names no winter or spring head coach other than Wagner and Muller, and it contradicts nobody on the list, so nobody is removed. The directory spells Max Johnson as Maxwell Johnson; the engine already accepts both.",
+ "pt-23": {
+  "aliases": {
+   "Girls Volleyball": [
+    "Volleyball",
+    "Vball",
+    "VB",
+    "Girls Vball",
+    "Girls VB"
+   ],
+   "Boys Volleyball": [
+    "Boys Vball",
+    "Boys VB"
+   ],
+   "Cheerleading": [
+    "Cheerleaders"
+   ]
+  }
+ }
+}

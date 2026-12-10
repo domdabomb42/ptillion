@@ -1,0 +1,38 @@
+{
+ "_note": "Restaurant status check slice 2 of 3 (alphabetical index mod 3 = 1), retrieved 2026-12-10. Evidence per restaurant in research/restaurants-status-2.json. No restaurant in this slice was positively found closed or out of range, so nothing is removed here. Chalet is in this slice but was already confirmed closed and removed by 60-local.json. Aliases are short or long names seen on the retrieved pages.",
+ "pt-74": {
+  "remove": [],
+  "aliases": {
+   "Aristocrat Pub": [
+    "Aristocrat Pub & Restaurant",
+    "The Aristocrat"
+   ],
+   "Blind Owl Brewery": [
+    "Blind Owl"
+   ],
+   "BRU Burger Bar": [
+    "BRU Burger",
+    "BRU Burger Bar Keystone"
+   ],
+   "Canal Bistro": [
+    "Canal Bistro Mediterranean Grille"
+   ],
+   "Corridor": [
+    "Nicole-Taylor's"
+   ],
+   "Doc B's Restaurant": [
+    "Doc B's"
+   ],
+   "Mousetrap": [
+    "The Mousetrap"
+   ],
+   "Shalimar Indian Restaurant": [
+    "Shalimar",
+    "Shalimar Restaurant"
+   ],
+   "The Cheesecake Factory": [
+    "Cheesecake Factory"
+   ]
+  }
+ }
+}

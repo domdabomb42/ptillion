@@ -1,0 +1,47 @@
+{
+ "pt-23": {
+  "type": "sport",
+  "aliases": {
+   "Basketball": [
+    "Hoops",
+    "Bball"
+   ],
+   "Cheerleading": [
+    "Cheer"
+   ],
+   "Crew": [
+    "Rowing"
+   ],
+   "Cross Country": [
+    "XC"
+   ],
+   "Lacrosse": [
+    "Lax"
+   ],
+   "Swimming & Diving": [
+    "Swimming",
+    "Swim",
+    "Diving",
+    "Swim and Dive",
+    "Swim Team"
+   ],
+   "Track & Field": [
+    "Track",
+    "T&F"
+   ]
+  }
+ },
+ "pt-24": {
+  "type": "person",
+  "rename": {
+   "M. O'Malley": "Mark O'Malley"
+  },
+  "add": [
+   {
+    "answer": "Brooke McNary",
+    "tier": "rare",
+    "aliases": []
+   }
+  ]
+ }
+}

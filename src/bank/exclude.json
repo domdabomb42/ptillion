@@ -1,0 +1,28 @@
+{
+ "_comment": "Left out of the build. \"packs\": pack files that are not read at all; pt-rosters.json holds current students' names and stays out until the owner decides to serve the roster questions. \"questions\": single questions that stay in their files but are not served, each with the reason; this list is written by research/rarity/scripts/set-tiers.mjs. See README.md.",
+ "packs": [
+  "pt-rosters.json"
+ ],
+ "questions": [
+  {
+   "id": "pt-pt2-alumni-alumni-books",
+   "reason": "No answer is commonly known: the best one, \"Saint George and the Dragon\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt2-alumni-ferrell-bluiett-minor-and-overseas-clubs",
+   "reason": "No answer is commonly known: the best one, \"Panathinaikos\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt3-faculty-admissions-and-development-staff",
+   "reason": "No answer is commonly known: the best one, \"Janine Huber\", scores 2.39 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt3-maxpreps-assistant-coaches",
+   "reason": "No answer is commonly known: the best one, \"Max Johnson\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt3-student-life-janet-flanner-visiting-artists",
+   "reason": "No answer is commonly known: the best one, \"Anila Quayyum Agha\", scores 2.00 out of 5, below the 3.2 an answer needs to be a schooler."
+  }
+ ]
+}

@@ -1,0 +1,5890 @@
+{
+  "pack": "pt2-programs-numbers",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf",
+      "title": "Park Tudor School 2026-2027 College Profile (PDF dated 07-15-26)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Big_Ten_Conference",
+      "title": "Big Ten Conference - Wikipedia (current members)"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Atlantic_Coast_Conference",
+      "title": "Atlantic Coast Conference - Wikipedia (current members)"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Southeastern_Conference",
+      "title": "Southeastern Conference - Wikipedia (current members)"
+    },
+    {
+      "id": "w1",
+      "url": "https://en.wikipedia.org/wiki/Ball_State_University",
+      "title": "Ball State University - Wikipedia (short description: Public university in Muncie, Indiana, US)"
+    },
+    {
+      "id": "w2",
+      "url": "https://en.wikipedia.org/wiki/Butler_University",
+      "title": "Butler University - Wikipedia (short description: Private university in Indianapolis, Indiana, US)"
+    },
+    {
+      "id": "w3",
+      "url": "https://en.wikipedia.org/wiki/DePauw_University",
+      "title": "DePauw University - Wikipedia (short description: Private liberal arts college in Greencastle, Indiana, US)"
+    },
+    {
+      "id": "w4",
+      "url": "https://en.wikipedia.org/wiki/Franklin_College_(Indiana)",
+      "title": "Franklin College (Indiana) - Wikipedia (short description: Private college in Franklin, Indiana, US)"
+    },
+    {
+      "id": "w5",
+      "url": "https://en.wikipedia.org/wiki/Goshen_College",
+      "title": "Goshen College - Wikipedia (short description: Private college in Goshen, Indiana, US)"
+    },
+    {
+      "id": "w6",
+      "url": "https://en.wikipedia.org/wiki/Holy_Cross_College_(Indiana)",
+      "title": "Holy Cross College (Indiana) - Wikipedia (short description: Private Catholic college in Notre Dame, Indiana, U.S.)"
+    },
+    {
+      "id": "w7",
+      "url": "https://en.wikipedia.org/wiki/Indiana_State_University",
+      "title": "Indiana State University - Wikipedia (short description: Public university in Terre Haute, Indiana, US)"
+    },
+    {
+      "id": "w8",
+      "url": "https://en.wikipedia.org/wiki/Indiana_University_Bloomington",
+      "title": "Indiana University Bloomington - Wikipedia (short description: Public research university in Bloomington, Indiana, U.S.)"
+    },
+    {
+      "id": "w9",
+      "url": "https://en.wikipedia.org/wiki/Indiana_University_Indianapolis",
+      "title": "Indiana University Indianapolis - Wikipedia (short description: Public research university in Indianapolis, Indiana, US)"
+    },
+    {
+      "id": "w10",
+      "url": "https://en.wikipedia.org/wiki/Indiana_University_Kokomo",
+      "title": "Indiana University Kokomo - Wikipedia (short description: Public university in Kokomo, Indiana, U.S.)"
+    },
+    {
+      "id": "w11",
+      "url": "https://en.wikipedia.org/wiki/Indiana_University_Southeast",
+      "title": "Indiana University Southeast - Wikipedia (short description: Public university in New Albany, Indiana, U.S.)"
+    },
+    {
+      "id": "w12",
+      "url": "https://en.wikipedia.org/wiki/Marian_University_(Indiana)",
+      "title": "Marian University (Indiana) - Wikipedia (short description: Catholic university in Indianapolis, Indiana, US)"
+    },
+    {
+      "id": "w13",
+      "url": "https://en.wikipedia.org/wiki/Purdue_University",
+      "title": "Purdue University - Wikipedia (short description: Public university in Indiana, US)"
+    },
+    {
+      "id": "w14",
+      "url": "https://en.wikipedia.org/wiki/Purdue_University_Fort_Wayne",
+      "title": "Purdue University Fort Wayne - Wikipedia (short description: Public university in Fort Wayne, Indiana, US)"
+    },
+    {
+      "id": "w15",
+      "url": "https://en.wikipedia.org/wiki/Rose%E2%80%93Hulman_Institute_of_Technology",
+      "title": "Rose–Hulman Institute of Technology - Wikipedia (short description: Private university in Terre Haute, Indiana, US)"
+    },
+    {
+      "id": "w16",
+      "url": "https://en.wikipedia.org/wiki/Taylor_University",
+      "title": "Taylor University - Wikipedia (short description: Private Christian university in Upland, Indiana, U.S.)"
+    },
+    {
+      "id": "w17",
+      "url": "https://en.wikipedia.org/wiki/Trine_University",
+      "title": "Trine University - Wikipedia (short description: Private university in Angola, Indiana, U.S.)"
+    },
+    {
+      "id": "w18",
+      "url": "https://en.wikipedia.org/wiki/University_of_Evansville",
+      "title": "University of Evansville - Wikipedia (short description: Liberal arts university in Evansville, Indiana, US)"
+    },
+    {
+      "id": "w19",
+      "url": "https://en.wikipedia.org/wiki/University_of_Indianapolis",
+      "title": "University of Indianapolis - Wikipedia (short description: Private university in Indianapolis, Indiana, US)"
+    },
+    {
+      "id": "w20",
+      "url": "https://en.wikipedia.org/wiki/University_of_Notre_Dame",
+      "title": "University of Notre Dame - Wikipedia (short description: Catholic university in Notre Dame, Indiana, U.S.)"
+    },
+    {
+      "id": "w21",
+      "url": "https://en.wikipedia.org/wiki/University_of_Southern_Indiana",
+      "title": "University of Southern Indiana - Wikipedia (short description: Public university in Evansville, Indiana, U.S.)"
+    },
+    {
+      "id": "w22",
+      "url": "https://en.wikipedia.org/wiki/Valparaiso_University",
+      "title": "Valparaiso University - Wikipedia (short description: Lutheran university in Valparaiso, Indiana, US)"
+    },
+    {
+      "id": "w23",
+      "url": "https://en.wikipedia.org/wiki/Wabash_College",
+      "title": "Wabash College - Wikipedia (short description: Men's college in Crawfordsville, Indiana, US)"
+    },
+    {
+      "id": "w24",
+      "url": "https://en.wikipedia.org/wiki/Bluffton_University",
+      "title": "Bluffton University - Wikipedia (short description: Mennonite university in Bluffton, Ohio, US)"
+    },
+    {
+      "id": "w25",
+      "url": "https://en.wikipedia.org/wiki/Case_Western_Reserve_University",
+      "title": "Case Western Reserve University - Wikipedia (short description: Private university in Cleveland, Ohio, US)"
+    },
+    {
+      "id": "w26",
+      "url": "https://en.wikipedia.org/wiki/Denison_University",
+      "title": "Denison University - Wikipedia (short description: Private college in Granville, Ohio, United States)"
+    },
+    {
+      "id": "w27",
+      "url": "https://en.wikipedia.org/wiki/Lourdes_University",
+      "title": "Lourdes University - Wikipedia (short description: Franciscan university in Sylvania, Ohio, US)"
+    },
+    {
+      "id": "w28",
+      "url": "https://en.wikipedia.org/wiki/Aurora_University",
+      "title": "Aurora University - Wikipedia (short description: Private university in Aurora, Illinois, U.S.)"
+    },
+    {
+      "id": "w29",
+      "url": "https://en.wikipedia.org/wiki/Bradley_University",
+      "title": "Bradley University - Wikipedia (short description: Private university in Peoria, Illinois, U.S.)"
+    },
+    {
+      "id": "w30",
+      "url": "https://en.wikipedia.org/wiki/Judson_University",
+      "title": "Judson University - Wikipedia (short description: Private university in Elgin, Illinois, US)"
+    },
+    {
+      "id": "w31",
+      "url": "https://en.wikipedia.org/wiki/Lake_Forest_College",
+      "title": "Lake Forest College - Wikipedia (short description: Private college in Lake Forest, Illinois, US)"
+    },
+    {
+      "id": "w32",
+      "url": "https://en.wikipedia.org/wiki/California_Institute_of_Technology",
+      "title": "California Institute of Technology - Wikipedia (short description: Private university in Pasadena, California)"
+    },
+    {
+      "id": "w33",
+      "url": "https://en.wikipedia.org/wiki/California_Polytechnic_State_University,_San_Luis_Obispo",
+      "title": "California Polytechnic State University, San Luis Obispo - Wikipedia (short description: Public university in San Luis Obispo, California)"
+    },
+    {
+      "id": "w34",
+      "url": "https://en.wikipedia.org/wiki/Chapman_University",
+      "title": "Chapman University - Wikipedia (short description: Private university in Orange, California, US)"
+    },
+    {
+      "id": "w35",
+      "url": "https://en.wikipedia.org/wiki/Claremont_McKenna_College",
+      "title": "Claremont McKenna College - Wikipedia (short description: Private liberal arts college in California)"
+    },
+    {
+      "id": "w36",
+      "url": "https://en.wikipedia.org/wiki/Columbia_University",
+      "title": "Columbia University - Wikipedia (short description: Private university in New York City, New York, US)"
+    },
+    {
+      "id": "w37",
+      "url": "https://en.wikipedia.org/wiki/Cornell_University",
+      "title": "Cornell University - Wikipedia (short description: Private university in Ithaca, New York, US)"
+    },
+    {
+      "id": "w38",
+      "url": "https://en.wikipedia.org/wiki/New_York_University",
+      "title": "New York University - Wikipedia (short description: Private university in New York City, New York)"
+    },
+    {
+      "id": "w39",
+      "url": "https://en.wikipedia.org/wiki/Niagara_University",
+      "title": "Niagara University - Wikipedia (short description: Catholic university in Lewiston, New York, US)"
+    },
+    {
+      "id": "w40",
+      "url": "https://en.wikipedia.org/wiki/Hillsdale_College",
+      "title": "Hillsdale College - Wikipedia (short description: Christian college in Hillsdale, Michigan, US)"
+    },
+    {
+      "id": "w41",
+      "url": "https://en.wikipedia.org/wiki/University_of_Michigan",
+      "title": "University of Michigan - Wikipedia (short description: Public university in Ann Arbor, Michigan, U.S.)"
+    },
+    {
+      "id": "w42",
+      "url": "https://en.wikipedia.org/wiki/Western_Michigan_University",
+      "title": "Western Michigan University - Wikipedia (short description: Public university in Kalamazoo, Michigan, US)"
+    },
+    {
+      "id": "w43",
+      "url": "https://en.wikipedia.org/wiki/Amherst_College",
+      "title": "Amherst College - Wikipedia (short description: Private college in Amherst, Massachusetts, US)"
+    },
+    {
+      "id": "w44",
+      "url": "https://en.wikipedia.org/wiki/Anna_Maria_College",
+      "title": "Anna Maria College - Wikipedia (short description: Catholic college in Paxton, Massachusetts, US)"
+    },
+    {
+      "id": "w45",
+      "url": "https://en.wikipedia.org/wiki/Berklee_College_of_Music",
+      "title": "Berklee College of Music - Wikipedia (short description: Private music college in Boston, Massachusetts, US)"
+    },
+    {
+      "id": "w46",
+      "url": "https://en.wikipedia.org/wiki/Boston_College",
+      "title": "Boston College - Wikipedia (short description: Catholic university in Massachusetts, US)"
+    },
+    {
+      "id": "w47",
+      "url": "https://en.wikipedia.org/wiki/Florida_Gulf_Coast_University",
+      "title": "Florida Gulf Coast University - Wikipedia (short description: Public university in Fort Myers, Florida, US)"
+    },
+    {
+      "id": "w48",
+      "url": "https://en.wikipedia.org/wiki/Nova_Southeastern_University",
+      "title": "Nova Southeastern University - Wikipedia (short description: Private university in Fort Lauderdale-Davie, Florida, U.S.)"
+    },
+    {
+      "id": "w49",
+      "url": "https://en.wikipedia.org/wiki/Rollins_College",
+      "title": "Rollins College - Wikipedia (short description: Private college in Winter Park, Florida, US)"
+    },
+    {
+      "id": "w50",
+      "url": "https://en.wikipedia.org/wiki/University_of_Florida",
+      "title": "University of Florida - Wikipedia (short description: Public university in Gainesville, Florida, US)"
+    },
+    {
+      "id": "w51",
+      "url": "https://en.wikipedia.org/wiki/Baylor_University",
+      "title": "Baylor University - Wikipedia (short description: Baptist university in Waco, Texas, US)"
+    },
+    {
+      "id": "w52",
+      "url": "https://en.wikipedia.org/wiki/Prairie_View_A%26M_University",
+      "title": "Prairie View A&M University - Wikipedia (short description: Historically black university in Prairie View, Texas, US)"
+    },
+    {
+      "id": "w53",
+      "url": "https://en.wikipedia.org/wiki/Southern_Methodist_University",
+      "title": "Southern Methodist University - Wikipedia (short description: Private research university in University Park, Texas, US)"
+    },
+    {
+      "id": "w54",
+      "url": "https://en.wikipedia.org/wiki/Texas_Christian_University",
+      "title": "Texas Christian University - Wikipedia (short description: Private research university in Fort Worth, Texas, US)"
+    },
+    {
+      "id": "w55",
+      "url": "https://en.wikipedia.org/wiki/Belmont_University",
+      "title": "Belmont University - Wikipedia (short description: Christian university in Nashville, Tennessee, US)"
+    },
+    {
+      "id": "w56",
+      "url": "https://en.wikipedia.org/wiki/University_of_Tennessee",
+      "title": "University of Tennessee - Wikipedia (short description: Public university in Knoxville, Tennessee, U.S.)"
+    },
+    {
+      "id": "w57",
+      "url": "https://en.wikipedia.org/wiki/Vanderbilt_University",
+      "title": "Vanderbilt University - Wikipedia (short description: Private university in Nashville, Tennessee, US)"
+    },
+    {
+      "id": "w58",
+      "url": "https://en.wikipedia.org/wiki/Duke_University",
+      "title": "Duke University - Wikipedia (short description: Private university in Durham, North Carolina, U.S.)"
+    },
+    {
+      "id": "w59",
+      "url": "https://en.wikipedia.org/wiki/Elon_University",
+      "title": "Elon University - Wikipedia (short description: Private university in Elon, North Carolina, US)"
+    },
+    {
+      "id": "w60",
+      "url": "https://en.wikipedia.org/wiki/High_Point_University",
+      "title": "High Point University - Wikipedia (short description: Private university in High Point, North Carolina, US)"
+    },
+    {
+      "id": "w61",
+      "url": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill",
+      "title": "University of North Carolina at Chapel Hill - Wikipedia (short description: Public university in North Carolina, US)"
+    },
+    {
+      "id": "w62",
+      "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+      "title": "Carnegie Mellon University - Wikipedia (short description: University in Pittsburgh, Pennsylvania, US)"
+    },
+    {
+      "id": "w63",
+      "url": "https://en.wikipedia.org/wiki/Drexel_University",
+      "title": "Drexel University - Wikipedia (short description: Private university in Philadelphia, Pennsylvania, US)"
+    },
+    {
+      "id": "w64",
+      "url": "https://en.wikipedia.org/wiki/Haverford_College",
+      "title": "Haverford College - Wikipedia (short description: Private college in Haverford, Pennsylvania, US)"
+    },
+    {
+      "id": "w65",
+      "url": "https://en.wikipedia.org/wiki/Lehigh_University",
+      "title": "Lehigh University - Wikipedia (short description: Private university in Bethlehem, Pennsylvania, US)"
+    },
+    {
+      "id": "w66",
+      "url": "https://en.wikipedia.org/wiki/Centre_College",
+      "title": "Centre College - Wikipedia (short description: Private college in Kentucky, US)"
+    },
+    {
+      "id": "w67",
+      "url": "https://en.wikipedia.org/wiki/Thomas_More_University",
+      "title": "Thomas More University - Wikipedia (short description: Catholic university in Crestview Hills, Kentucky, US)"
+    },
+    {
+      "id": "w68",
+      "url": "https://en.wikipedia.org/wiki/University_of_Kentucky",
+      "title": "University of Kentucky - Wikipedia (short description: Public university in Lexington, Kentucky, U.S.)"
+    },
+    {
+      "id": "w69",
+      "url": "https://en.wikipedia.org/wiki/University_of_Louisville",
+      "title": "University of Louisville - Wikipedia (short description: Public university in Louisville, Kentucky, US)"
+    },
+    {
+      "id": "w70",
+      "url": "https://en.wikipedia.org/wiki/Georgia_Tech",
+      "title": "Georgia Tech - Wikipedia (short description: Public university in Atlanta, Georgia, US)"
+    },
+    {
+      "id": "w71",
+      "url": "https://en.wikipedia.org/wiki/Morehouse_College",
+      "title": "Morehouse College - Wikipedia (short description: Historically Black college in Atlanta, Georgia, U.S.)"
+    },
+    {
+      "id": "w72",
+      "url": "https://en.wikipedia.org/wiki/Savannah_College_of_Art_and_Design",
+      "title": "Savannah College of Art and Design - Wikipedia (short description: Private art school in Georgia, U.S.)"
+    },
+    {
+      "id": "w73",
+      "url": "https://en.wikipedia.org/wiki/University_of_Georgia",
+      "title": "University of Georgia - Wikipedia (short description: Public university in Athens, Georgia, US)"
+    },
+    {
+      "id": "w74",
+      "url": "https://en.wikipedia.org/wiki/Hampton_University",
+      "title": "Hampton University - Wikipedia (short description: Historically Black university in Hampton, Virginia, US)"
+    },
+    {
+      "id": "w75",
+      "url": "https://en.wikipedia.org/wiki/Hollins_University",
+      "title": "Hollins University - Wikipedia (short description: Private women's university in Hollins, Virginia, US)"
+    },
+    {
+      "id": "w76",
+      "url": "https://en.wikipedia.org/wiki/University_of_Richmond",
+      "title": "University of Richmond - Wikipedia (short description: Private college in Richmond, Virginia, US)"
+    },
+    {
+      "id": "w77",
+      "url": "https://en.wikipedia.org/wiki/University_of_Virginia",
+      "title": "University of Virginia - Wikipedia (short description: Public university in Charlottesville, Virginia, US)"
+    },
+    {
+      "id": "w78",
+      "url": "https://en.wikipedia.org/wiki/Colorado_State_University",
+      "title": "Colorado State University - Wikipedia (short description: Public university in Fort Collins, Colorado, US)"
+    },
+    {
+      "id": "w79",
+      "url": "https://en.wikipedia.org/wiki/University_of_Colorado_Boulder",
+      "title": "University of Colorado Boulder - Wikipedia (short description: American public research university)"
+    },
+    {
+      "id": "w80",
+      "url": "https://en.wikipedia.org/wiki/University_of_Denver",
+      "title": "University of Denver - Wikipedia (short description: Private university in Denver, Colorado, US)"
+    },
+    {
+      "id": "w81",
+      "url": "https://en.wikipedia.org/wiki/University_of_Wisconsin%E2%80%93Madison",
+      "title": "University of Wisconsin–Madison - Wikipedia (short description: Public university in Madison, Wisconsin, US)"
+    },
+    {
+      "id": "w82",
+      "url": "https://en.wikipedia.org/wiki/Clemson_University",
+      "title": "Clemson University - Wikipedia (short description: Public university in Clemson, South Carolina, US)"
+    },
+    {
+      "id": "w83",
+      "url": "https://en.wikipedia.org/wiki/College_of_Charleston",
+      "title": "College of Charleston - Wikipedia (short description: Public college in Charleston, South Carolina, US)"
+    },
+    {
+      "id": "w84",
+      "url": "https://en.wikipedia.org/wiki/Furman_University",
+      "title": "Furman University - Wikipedia (short description: Private university in Greenville, South Carolina, US)"
+    },
+    {
+      "id": "w85",
+      "url": "https://en.wikipedia.org/wiki/University_of_South_Carolina",
+      "title": "University of South Carolina - Wikipedia (short description: University in Columbia, South Carolina)"
+    },
+    {
+      "id": "w86",
+      "url": "https://en.wikipedia.org/wiki/Yale_University",
+      "title": "Yale University - Wikipedia (short description: Private university in New Haven, Connecticut, US)"
+    },
+    {
+      "id": "w87",
+      "url": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+      "title": "Washington University in St. Louis - Wikipedia (short description: Private research university in Missouri, US)"
+    },
+    {
+      "id": "w88",
+      "url": "https://en.wikipedia.org/wiki/Princeton_University",
+      "title": "Princeton University - Wikipedia (short description: Private university in Princeton, New Jersey, US)"
+    },
+    {
+      "id": "w89",
+      "url": "https://en.wikipedia.org/wiki/Johns_Hopkins_University",
+      "title": "Johns Hopkins University - Wikipedia (short description: Private university in Baltimore, Maryland, U.S.)"
+    },
+    {
+      "id": "w90",
+      "url": "https://en.wikipedia.org/wiki/United_States_Naval_Academy",
+      "title": "United States Naval Academy - Wikipedia (short description: Service academy in Annapolis, Maryland, US)"
+    },
+    {
+      "id": "w91",
+      "url": "https://en.wikipedia.org/wiki/University_of_Maryland,_College_Park",
+      "title": "University of Maryland, College Park - Wikipedia (short description: Public university in College Park, Maryland, US)"
+    },
+    {
+      "id": "w92",
+      "url": "https://en.wikipedia.org/wiki/American_University",
+      "title": "American University - Wikipedia (short description: Private university in Washington, D.C.)"
+    },
+    {
+      "id": "w93",
+      "url": "https://en.wikipedia.org/wiki/George_Washington_University",
+      "title": "George Washington University - Wikipedia (short description: Private university in Washington, D.C., US)"
+    },
+    {
+      "id": "w94",
+      "url": "https://en.wikipedia.org/wiki/Georgetown_University",
+      "title": "Georgetown University - Wikipedia (short description: Private Jesuit university in Washington, D.C.)"
+    },
+    {
+      "id": "w95",
+      "url": "https://en.wikipedia.org/wiki/Howard_University",
+      "title": "Howard University - Wikipedia (short description: Private historically black university in Washington, D.C., US)"
+    },
+    {
+      "id": "w96",
+      "url": "https://en.wikipedia.org/wiki/University_of_Alabama",
+      "title": "University of Alabama - Wikipedia (short description: Public university in Tuscaloosa, Alabama, US)"
+    },
+    {
+      "id": "w97",
+      "url": "https://en.wikipedia.org/wiki/Louisiana_State_University",
+      "title": "Louisiana State University - Wikipedia (short description: Public university in Baton Rouge, Louisiana, US)"
+    },
+    {
+      "id": "w98",
+      "url": "https://en.wikipedia.org/wiki/Tulane_University",
+      "title": "Tulane University - Wikipedia (short description: Private university in New Orleans, Louisiana, US)"
+    },
+    {
+      "id": "w99",
+      "url": "https://en.wikipedia.org/wiki/University_of_Arizona",
+      "title": "University of Arizona - Wikipedia (short description: Public university in Tucson, Arizona, US)"
+    },
+    {
+      "id": "w100",
+      "url": "https://en.wikipedia.org/wiki/Brown_University",
+      "title": "Brown University - Wikipedia (short description: Private university in Providence, Rhode Island, US)"
+    },
+    {
+      "id": "w101",
+      "url": "https://en.wikipedia.org/wiki/University_of_Washington",
+      "title": "University of Washington - Wikipedia (short description: Public university in Seattle, Washington, US)"
+    },
+    {
+      "id": "w102",
+      "url": "https://en.wikipedia.org/wiki/University_of_Oregon",
+      "title": "University of Oregon - Wikipedia (short description: Public university in Eugene, Oregon, US)"
+    },
+    {
+      "id": "w103",
+      "url": "https://en.wikipedia.org/wiki/St._Olaf_College",
+      "title": "St. Olaf College - Wikipedia (short description: Private college in Northfield, Minnesota, US)"
+    },
+    {
+      "id": "w104",
+      "url": "https://en.wikipedia.org/wiki/Bates_College",
+      "title": "Bates College - Wikipedia (short description: Private liberal arts college in Lewiston, Maine, U.S.)"
+    },
+    {
+      "id": "w105",
+      "url": "https://en.wikipedia.org/wiki/Bowdoin_College",
+      "title": "Bowdoin College - Wikipedia (short description: Private college in Brunswick, Maine, US)"
+    },
+    {
+      "id": "w106",
+      "url": "https://en.wikipedia.org/wiki/West_Virginia_University",
+      "title": "West Virginia University - Wikipedia (short description: Public university in Morgantown, West Virginia, US)"
+    },
+    {
+      "id": "w107",
+      "url": "https://en.wikipedia.org/wiki/Middlebury_College",
+      "title": "Middlebury College - Wikipedia (short description: Private college in Middlebury, Vermont, US)"
+    },
+    {
+      "id": "w108",
+      "url": "https://en.wikipedia.org/wiki/University_of_Hawai%CA%BBi_at_M%C4%81noa",
+      "title": "University of Hawaiʻi at Mānoa - Wikipedia (short description: Public university in Honolulu, Hawaii, US)"
+    },
+    {
+      "id": "w109",
+      "url": "https://en.wikipedia.org/wiki/Miami_University",
+      "title": "Miami University - Wikipedia (short description: Public university in Oxford, Ohio, US)"
+    },
+    {
+      "id": "w110",
+      "url": "https://en.wikipedia.org/wiki/College_of_Wooster",
+      "title": "College of Wooster - Wikipedia (short description: Private liberal arts college in Wooster, Ohio, US)"
+    },
+    {
+      "id": "w111",
+      "url": "https://en.wikipedia.org/wiki/Ohio_State_University",
+      "title": "Ohio State University - Wikipedia (short description: Public university in Columbus, Ohio, US)"
+    },
+    {
+      "id": "w112",
+      "url": "https://en.wikipedia.org/wiki/University_of_Cincinnati",
+      "title": "University of Cincinnati - Wikipedia (short description: Public university in Cincinnati, Ohio, U.S.)"
+    },
+    {
+      "id": "w113",
+      "url": "https://en.wikipedia.org/wiki/University_of_Dayton",
+      "title": "University of Dayton - Wikipedia (short description: Private university in Dayton, Ohio, US)"
+    },
+    {
+      "id": "w114",
+      "url": "https://en.wikipedia.org/wiki/Wilmington_College_(Ohio)",
+      "title": "Wilmington College (Ohio) - Wikipedia (short description: Private college in Wilmington, Ohio, US)"
+    },
+    {
+      "id": "w115",
+      "url": "https://en.wikipedia.org/wiki/Xavier_University",
+      "title": "Xavier University - Wikipedia (short description: Jesuit university in Cincinnati, Ohio, US)"
+    },
+    {
+      "id": "w116",
+      "url": "https://en.wikipedia.org/wiki/Youngstown_State_University",
+      "title": "Youngstown State University - Wikipedia (short description: Public university in Youngstown, Ohio, US)"
+    },
+    {
+      "id": "w117",
+      "url": "https://en.wikipedia.org/wiki/College_of_the_Holy_Cross",
+      "title": "College of the Holy Cross - Wikipedia (short description: Private college in Worcester, Massachusetts, US)"
+    },
+    {
+      "id": "w118",
+      "url": "https://en.wikipedia.org/wiki/Harvard_University",
+      "title": "Harvard University - Wikipedia (short description: Private university in Cambridge, Massachusetts, US)"
+    },
+    {
+      "id": "w119",
+      "url": "https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology",
+      "title": "Massachusetts Institute of Technology - Wikipedia (short description: Private research university in Cambridge, Massachusetts, United States)"
+    },
+    {
+      "id": "w120",
+      "url": "https://en.wikipedia.org/wiki/Northeastern_University",
+      "title": "Northeastern University - Wikipedia (short description: Private university primarily in Boston, Massachusetts, US)"
+    },
+    {
+      "id": "w121",
+      "url": "https://en.wikipedia.org/wiki/Smith_College",
+      "title": "Smith College - Wikipedia (short description: Women's liberal arts college in Northampton, Massachusetts)"
+    },
+    {
+      "id": "w122",
+      "url": "https://en.wikipedia.org/wiki/San_Diego_State_University",
+      "title": "San Diego State University - Wikipedia (short description: Public research university in California, US)"
+    },
+    {
+      "id": "w123",
+      "url": "https://en.wikipedia.org/wiki/Stanford_University",
+      "title": "Stanford University - Wikipedia (short description: Private university in California, US)"
+    },
+    {
+      "id": "w124",
+      "url": "https://en.wikipedia.org/wiki/University_of_California,_Los_Angeles",
+      "title": "University of California, Los Angeles - Wikipedia (short description: American public research university)"
+    },
+    {
+      "id": "w125",
+      "url": "https://en.wikipedia.org/wiki/University_of_California,_Santa_Barbara",
+      "title": "University of California, Santa Barbara - Wikipedia (short description: Public university in California, US)"
+    },
+    {
+      "id": "w126",
+      "url": "https://en.wikipedia.org/wiki/University_of_Southern_California",
+      "title": "University of Southern California - Wikipedia (short description: Private university in Los Angeles, California, US)"
+    },
+    {
+      "id": "w127",
+      "url": "https://en.wikipedia.org/wiki/Rochester_Institute_of_Technology",
+      "title": "Rochester Institute of Technology - Wikipedia (short description: Private university in Rochester, New York, US)"
+    },
+    {
+      "id": "w128",
+      "url": "https://en.wikipedia.org/wiki/Syracuse_University",
+      "title": "Syracuse University - Wikipedia (short description: Private university in Syracuse, New York, US)"
+    },
+    {
+      "id": "w129",
+      "url": "https://en.wikipedia.org/wiki/The_New_School",
+      "title": "The New School - Wikipedia (short description: Private university in New York City)"
+    },
+    {
+      "id": "w130",
+      "url": "https://en.wikipedia.org/wiki/University_of_Rochester",
+      "title": "University of Rochester - Wikipedia (short description: Private university in New York, US)"
+    },
+    {
+      "id": "w131",
+      "url": "https://en.wikipedia.org/wiki/Northwestern_University",
+      "title": "Northwestern University - Wikipedia (short description: University in Evanston, Illinois, US)"
+    },
+    {
+      "id": "w132",
+      "url": "https://en.wikipedia.org/wiki/School_of_the_Art_Institute_of_Chicago",
+      "title": "School of the Art Institute of Chicago - Wikipedia (short description: Private art school in Chicago, Illinois)"
+    },
+    {
+      "id": "w133",
+      "url": "https://en.wikipedia.org/wiki/Southwestern_Illinois_College",
+      "title": "Southwestern Illinois College - Wikipedia (short description: Public community college in Illinois, US)"
+    },
+    {
+      "id": "w134",
+      "url": "https://en.wikipedia.org/wiki/University_of_Chicago",
+      "title": "University of Chicago - Wikipedia (short description: Private university in Chicago, Illinois, US)"
+    },
+    {
+      "id": "w135",
+      "url": "https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign",
+      "title": "University of Illinois Urbana-Champaign - Wikipedia (short description: Public university in Champaign County, Illinois, US)"
+    },
+    {
+      "id": "w136",
+      "url": "https://en.wikipedia.org/wiki/Wheaton_College_(Illinois)",
+      "title": "Wheaton College (Illinois) - Wikipedia (short description: Christian private college in Wheaton, Illinois, U.S.)"
+    },
+    {
+      "id": "w137",
+      "url": "https://en.wikipedia.org/wiki/American_Musical_and_Dramatic_Academy",
+      "title": "American Musical and Dramatic Academy - Wikipedia (private conservatory for the performing arts in New York City, New York, and Los Angeles, California)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "colleges-east-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the East region of its 2022-2026 matriculation list.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "American Musical and Dramatic Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "amda"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "American University",
+          "tier": "schooler",
+          "aliases": [
+            "american",
+            "au"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Amherst College",
+          "tier": "schooler",
+          "aliases": [
+            "amherst"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Anna Maria College",
+          "tier": "krillion",
+          "aliases": [
+            "anna maria"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bates College",
+          "tier": "rare",
+          "aliases": [
+            "bates"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Berklee College of Music",
+          "tier": "rare",
+          "aliases": [
+            "berklee",
+            "berklee school of music"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Boston College",
+          "tier": "schooler",
+          "aliases": [
+            "bc"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bowdoin College",
+          "tier": "rare",
+          "aliases": [
+            "bowdoin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Brown University",
+          "tier": "schooler",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Carnegie Mellon University",
+          "tier": "schooler",
+          "aliases": [
+            "carnegie mellon",
+            "cmu",
+            "carnegie"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "College of the Holy Cross",
+          "tier": "rare",
+          "aliases": [
+            "holy cross massachusetts",
+            "holy cross ma",
+            "college of holy cross"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "cornell"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Drexel University",
+          "tier": "rare",
+          "aliases": [
+            "drexel"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "George Washington University",
+          "tier": "rare",
+          "aliases": [
+            "george washington",
+            "gw",
+            "gwu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Georgetown University",
+          "tier": "schooler",
+          "aliases": [
+            "georgetown"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Haverford College",
+          "tier": "rare",
+          "aliases": [
+            "haverford"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Howard University",
+          "tier": "rare",
+          "aliases": [
+            "howard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Johns Hopkins University",
+          "tier": "schooler",
+          "aliases": [
+            "johns hopkins",
+            "john hopkins",
+            "jhu",
+            "hopkins"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lehigh University",
+          "tier": "rare",
+          "aliases": [
+            "lehigh"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Massachusetts Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "mit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Middlebury College",
+          "tier": "rare",
+          "aliases": [
+            "middlebury"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "schooler",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Niagara University",
+          "tier": "deepcut",
+          "aliases": [
+            "niagara"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Northeastern University",
+          "tier": "rare",
+          "aliases": [
+            "northeastern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Penn State University",
+          "tier": "rare",
+          "aliases": [
+            "penn state",
+            "psu",
+            "pennsylvania state university"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Princeton University",
+          "tier": "schooler",
+          "aliases": [
+            "princeton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Rochester Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "rit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Smith College",
+          "tier": "rare",
+          "aliases": [
+            "smith"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Syracuse University",
+          "tier": "rare",
+          "aliases": [
+            "syracuse",
+            "cuse"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The New School",
+          "tier": "deepcut",
+          "aliases": [
+            "new school",
+            "parsons"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "United States Naval Academy",
+          "tier": "rare",
+          "aliases": [
+            "naval academy",
+            "navy",
+            "usna",
+            "annapolis",
+            "us naval academy"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Maryland",
+          "tier": "rare",
+          "aliases": [
+            "maryland",
+            "umd"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "schooler",
+          "aliases": [
+            "penn",
+            "upenn",
+            "wharton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Rochester",
+          "tier": "rare",
+          "aliases": [
+            "rochester",
+            "u of r"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Villanova University",
+          "tier": "rare",
+          "aliases": [
+            "villanova"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Yale University",
+          "tier": "schooler",
+          "aliases": [
+            "yale"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every college printed under the heading EAST; the region is the profile's own grouping, read from the column positions in the PDF. Complete set. The profile puts Washington, D.C., Maryland and Pennsylvania schools in the East; West Virginia University and the Virginia schools are in the South. Shares its answers with pt-college-matriculation-2022-2026, so do not schedule the two close together. Wikipedia now describes Anna Maria College in the past tense; it stays an answer because the profile still prints it."
+    },
+    {
+      "key": "colleges-midwest-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the Midwest region of its 2022-2026 matriculation list.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Aurora University",
+          "tier": "deepcut",
+          "aliases": [
+            "aurora"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bluffton University",
+          "tier": "deepcut",
+          "aliases": [
+            "bluffton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bradley University",
+          "tier": "rare",
+          "aliases": [
+            "bradley"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "schooler",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Centre College",
+          "tier": "rare",
+          "aliases": [
+            "centre",
+            "center college"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Denison University",
+          "tier": "schooler",
+          "aliases": [
+            "denison",
+            "dennison"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "plankton",
+          "aliases": [
+            "depauw",
+            "depaw"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Franklin College",
+          "tier": "rare",
+          "aliases": [
+            "franklin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Goshen College",
+          "tier": "deepcut",
+          "aliases": [
+            "goshen"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Hillsdale College",
+          "tier": "rare",
+          "aliases": [
+            "hillsdale"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Holy Cross College",
+          "tier": "rare",
+          "aliases": [
+            "holy cross indiana",
+            "holy cross college notre dame"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana State University",
+          "tier": "rare",
+          "aliases": [
+            "indiana state",
+            "isu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Kokomo",
+          "tier": "rare",
+          "aliases": [
+            "iu kokomo",
+            "iuk"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Southeast",
+          "tier": "deepcut",
+          "aliases": [
+            "iu southeast",
+            "ius"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Judson University",
+          "tier": "deepcut",
+          "aliases": [
+            "judson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lake Forest College",
+          "tier": "rare",
+          "aliases": [
+            "lake forest"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lourdes University",
+          "tier": "krillion",
+          "aliases": [
+            "lourdes"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "rare",
+          "aliases": [
+            "marian"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Miami University",
+          "tier": "schooler",
+          "aliases": [
+            "miami of ohio",
+            "miami ohio",
+            "miami university ohio",
+            "miami oh",
+            "miami university of ohio"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Purdue University Fort Wayne",
+          "tier": "deepcut",
+          "aliases": [
+            "purdue fort wayne",
+            "pfw",
+            "ipfw"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose",
+            "rhit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "School of the Art Institute of Chicago",
+          "tier": "rare",
+          "aliases": [
+            "saic",
+            "art institute of chicago"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "St. Olaf College",
+          "tier": "rare",
+          "aliases": [
+            "st olaf",
+            "saint olaf"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southwestern Illinois College",
+          "tier": "deepcut",
+          "aliases": [
+            "swic",
+            "southwestern illinois"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Taylor University",
+          "tier": "rare",
+          "aliases": [
+            "taylor"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The College of Wooster",
+          "tier": "rare",
+          "aliases": [
+            "wooster",
+            "college of wooster"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The Ohio State University",
+          "tier": "schooler",
+          "aliases": [
+            "ohio state",
+            "osu",
+            "ohio state university"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Thomas More University",
+          "tier": "deepcut",
+          "aliases": [
+            "thomas more"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Trine University",
+          "tier": "rare",
+          "aliases": [
+            "trine"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "schooler",
+          "aliases": [
+            "uchicago",
+            "chicago"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Cincinnati",
+          "tier": "schooler",
+          "aliases": [
+            "cincinnati",
+            "cincy",
+            "uc cincinnati"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Dayton",
+          "tier": "rare",
+          "aliases": [
+            "dayton",
+            "ud"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Evansville",
+          "tier": "rare",
+          "aliases": [
+            "evansville"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Illinois",
+          "tier": "rare",
+          "aliases": [
+            "illinois",
+            "uiuc",
+            "u of i",
+            "illinois urbana-champaign"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "rare",
+          "aliases": [
+            "uindy",
+            "u of indianapolis"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Kentucky",
+          "tier": "rare",
+          "aliases": [
+            "kentucky",
+            "uk"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Louisville",
+          "tier": "rare",
+          "aliases": [
+            "louisville",
+            "uofl"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "plankton",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern Indiana",
+          "tier": "rare",
+          "aliases": [
+            "usi",
+            "southern indiana"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "university of wisconsin-madison"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Valparaiso University",
+          "tier": "rare",
+          "aliases": [
+            "valparaiso",
+            "valpo"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Washington University in St. Louis",
+          "tier": "schooler",
+          "aliases": [
+            "washu",
+            "wustl",
+            "washington university",
+            "washington university in saint louis",
+            "washington university st louis"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Western Michigan University",
+          "tier": "rare",
+          "aliases": [
+            "western michigan",
+            "wmu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wheaton College (IL)",
+          "tier": "rare",
+          "aliases": [
+            "wheaton",
+            "wheaton college"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wilmington College",
+          "tier": "deepcut",
+          "aliases": [
+            "wilmington"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "rare",
+          "aliases": [
+            "xavier"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Youngstown State University",
+          "tier": "deepcut",
+          "aliases": [
+            "youngstown state",
+            "ysu",
+            "youngstown"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every college printed under the heading MIDWEST; the region is the profile's own grouping, read from the column positions in the PDF. Complete set. The profile puts the Kentucky schools (Centre College, Thomas More University, University of Kentucky, University of Louisville) and Washington University in St. Louis in the Midwest. Shares its answers with pt-college-matriculation-2022-2026, so do not schedule the two close together. Lourdes University closed at the end of the 2025-26 school year per Wikipedia and stays an answer because the profile still prints it."
+    },
+    {
+      "key": "colleges-south-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the South region of its 2022-2026 matriculation list.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Baylor University",
+          "tier": "rare",
+          "aliases": [
+            "baylor"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Belmont University",
+          "tier": "schooler",
+          "aliases": [
+            "belmont"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "schooler",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "College of Charleston",
+          "tier": "rare",
+          "aliases": [
+            "charleston",
+            "cofc"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "schooler",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Elon University",
+          "tier": "schooler",
+          "aliases": [
+            "elon"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Embry-Riddle Aeronautical University",
+          "tier": "rare",
+          "aliases": [
+            "embry-riddle",
+            "erau"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Florida Gulf Coast University",
+          "tier": "deepcut",
+          "aliases": [
+            "florida gulf coast",
+            "fgcu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Furman University",
+          "tier": "rare",
+          "aliases": [
+            "furman"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Georgia Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "georgia tech",
+            "gt",
+            "gatech"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Hampton University",
+          "tier": "rare",
+          "aliases": [
+            "hampton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "High Point University",
+          "tier": "rare",
+          "aliases": [
+            "high point",
+            "hpu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Hollins University",
+          "tier": "deepcut",
+          "aliases": [
+            "hollins"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Louisiana State University",
+          "tier": "rare",
+          "aliases": [
+            "lsu",
+            "louisiana state"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Morehouse College",
+          "tier": "rare",
+          "aliases": [
+            "morehouse"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Nova Southeastern University",
+          "tier": "deepcut",
+          "aliases": [
+            "nova southeastern",
+            "nsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Prairie View A&M University",
+          "tier": "deepcut",
+          "aliases": [
+            "prairie view",
+            "prairie view a&m",
+            "pvamu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Rollins College",
+          "tier": "rare",
+          "aliases": [
+            "rollins"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Savannah College of Art and Design",
+          "tier": "schooler",
+          "aliases": [
+            "scad"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "schooler",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Texas Christian University",
+          "tier": "schooler",
+          "aliases": [
+            "tcu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The University of Alabama",
+          "tier": "rare",
+          "aliases": [
+            "alabama",
+            "bama",
+            "university of alabama"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Tulane University",
+          "tier": "schooler",
+          "aliases": [
+            "tulane",
+            "tulane university of louisiana"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Florida",
+          "tier": "rare",
+          "aliases": [
+            "florida",
+            "uf"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Georgia",
+          "tier": "rare",
+          "aliases": [
+            "georgia",
+            "uga"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "schooler",
+          "aliases": [
+            "umiami",
+            "miami florida",
+            "miami fl",
+            "the u"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Chapel Hill",
+          "tier": "schooler",
+          "aliases": [
+            "unc",
+            "north carolina",
+            "unc chapel hill",
+            "chapel hill",
+            "university of north carolina"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Charlotte",
+          "tier": "deepcut",
+          "aliases": [
+            "unc charlotte",
+            "uncc",
+            "charlotte"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina School of the Arts",
+          "tier": "deepcut",
+          "aliases": [
+            "uncsa",
+            "unc school of the arts",
+            "north carolina school of the arts"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Richmond",
+          "tier": "rare",
+          "aliases": [
+            "richmond"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of South Carolina",
+          "tier": "rare",
+          "aliases": [
+            "south carolina",
+            "u of sc",
+            "usc columbia"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of South Carolina Beaufort",
+          "tier": "krillion",
+          "aliases": [
+            "usc beaufort",
+            "uscb",
+            "south carolina beaufort"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Tennessee",
+          "tier": "rare",
+          "aliases": [
+            "tennessee",
+            "utk",
+            "ut knoxville"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Texas",
+          "tier": "rare",
+          "aliases": [
+            "texas",
+            "ut austin",
+            "university of texas at austin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Virginia",
+          "tier": "schooler",
+          "aliases": [
+            "uva",
+            "virginia"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of West Georgia",
+          "tier": "deepcut",
+          "aliases": [
+            "west georgia",
+            "uwg"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "plankton",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "schooler",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Washington and Lee University",
+          "tier": "rare",
+          "aliases": [
+            "washington and lee",
+            "w&l",
+            "wlu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "West Virginia University",
+          "tier": "rare",
+          "aliases": [
+            "west virginia",
+            "wvu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "William & Mary",
+          "tier": "rare",
+          "aliases": [
+            "w&m",
+            "college of william and mary"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every college printed under the heading SOUTH; the region is the profile's own grouping, read from the column positions in the PDF. Complete set. The profile puts the Texas schools, West Virginia University and the Virginia schools in the South; Kentucky schools are in the Midwest. Shares its answers with pt-college-matriculation-2022-2026, so do not schedule the two close together."
+    },
+    {
+      "key": "colleges-west-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the West region of its 2022-2026 matriculation list.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "California Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "caltech"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "California Polytechnic State University (SLO)",
+          "tier": "rare",
+          "aliases": [
+            "cal poly",
+            "cal poly slo",
+            "california polytechnic state university",
+            "cal poly san luis obispo"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Chapman University",
+          "tier": "rare",
+          "aliases": [
+            "chapman"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Claremont McKenna College",
+          "tier": "rare",
+          "aliases": [
+            "claremont mckenna",
+            "cmc",
+            "claremont"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Colorado State University",
+          "tier": "rare",
+          "aliases": [
+            "colorado state",
+            "csu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "San Diego State University",
+          "tier": "rare",
+          "aliases": [
+            "san diego state",
+            "sdsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "schooler",
+          "aliases": [
+            "stanford"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Arizona",
+          "tier": "rare",
+          "aliases": [
+            "arizona",
+            "u of a"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of California (Los Angeles)",
+          "tier": "schooler",
+          "aliases": [
+            "ucla"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of California (Santa Barbara)",
+          "tier": "rare",
+          "aliases": [
+            "ucsb",
+            "uc santa barbara"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Colorado Boulder",
+          "tier": "schooler",
+          "aliases": [
+            "colorado",
+            "cu boulder",
+            "boulder",
+            "cu",
+            "university of colorado"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Denver",
+          "tier": "rare",
+          "aliases": [
+            "denver",
+            "du"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Hawaii, Manoa",
+          "tier": "krillion",
+          "aliases": [
+            "hawaii",
+            "university of hawaii",
+            "uh manoa",
+            "university of hawaii at manoa"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Oregon",
+          "tier": "rare",
+          "aliases": [
+            "oregon",
+            "uo"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Washington",
+          "tier": "rare",
+          "aliases": [
+            "uw",
+            "udub",
+            "washington"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every college printed under the heading WEST; the region is the profile's own grouping, read from the column positions in the PDF. Complete set. Sixteen schools, from Colorado westward plus Arizona and Hawaii. The three colleges printed under INTERNATIONAL (The American University of Paris, University College Dublin, University of Oxford) are not answers. Shares its answers with pt-college-matriculation-2022-2026, so do not schedule the two close together."
+    },
+    {
+      "key": "colleges-class-of-2026",
+      "category": "Academics",
+      "text": "Name a college that a Park Tudor graduate from the Class of 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Amherst College",
+          "tier": "schooler",
+          "aliases": [
+            "amherst"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Carnegie Mellon University",
+          "tier": "schooler",
+          "aliases": [
+            "carnegie mellon",
+            "cmu",
+            "carnegie"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Massachusetts Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "mit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Middlebury College",
+          "tier": "rare",
+          "aliases": [
+            "middlebury"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "schooler",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Rochester Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "rit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Maryland",
+          "tier": "rare",
+          "aliases": [
+            "maryland",
+            "umd"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "schooler",
+          "aliases": [
+            "penn",
+            "upenn",
+            "wharton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bradley University",
+          "tier": "rare",
+          "aliases": [
+            "bradley"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "schooler",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "plankton",
+          "aliases": [
+            "depauw",
+            "depaw"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Goshen College",
+          "tier": "deepcut",
+          "aliases": [
+            "goshen"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Kokomo",
+          "tier": "rare",
+          "aliases": [
+            "iu kokomo",
+            "iuk"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lake Forest College",
+          "tier": "rare",
+          "aliases": [
+            "lake forest"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Miami University",
+          "tier": "schooler",
+          "aliases": [
+            "miami of ohio",
+            "miami ohio",
+            "miami university ohio",
+            "miami oh",
+            "miami university of ohio"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose",
+            "rhit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "St. Olaf College",
+          "tier": "rare",
+          "aliases": [
+            "st olaf",
+            "saint olaf"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The College of Wooster",
+          "tier": "rare",
+          "aliases": [
+            "wooster",
+            "college of wooster"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "schooler",
+          "aliases": [
+            "uchicago",
+            "chicago"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Cincinnati",
+          "tier": "schooler",
+          "aliases": [
+            "cincinnati",
+            "cincy",
+            "uc cincinnati"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Dayton",
+          "tier": "rare",
+          "aliases": [
+            "dayton",
+            "ud"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Louisville",
+          "tier": "rare",
+          "aliases": [
+            "louisville",
+            "uofl"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "plankton",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "university of wisconsin-madison"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Washington University in St. Louis",
+          "tier": "schooler",
+          "aliases": [
+            "washu",
+            "wustl",
+            "washington university",
+            "washington university in saint louis",
+            "washington university st louis"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "rare",
+          "aliases": [
+            "xavier"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Belmont University",
+          "tier": "schooler",
+          "aliases": [
+            "belmont"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "schooler",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "schooler",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Elon University",
+          "tier": "schooler",
+          "aliases": [
+            "elon"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Nova Southeastern University",
+          "tier": "deepcut",
+          "aliases": [
+            "nova southeastern",
+            "nsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Prairie View A&M University",
+          "tier": "krillion",
+          "aliases": [
+            "prairie view",
+            "prairie view a&m",
+            "pvamu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Savannah College of Art and Design",
+          "tier": "schooler",
+          "aliases": [
+            "scad"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "schooler",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Georgia",
+          "tier": "rare",
+          "aliases": [
+            "georgia",
+            "uga"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "schooler",
+          "aliases": [
+            "umiami",
+            "miami florida",
+            "miami fl",
+            "the u"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Charlotte",
+          "tier": "deepcut",
+          "aliases": [
+            "unc charlotte",
+            "uncc",
+            "charlotte"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Richmond",
+          "tier": "rare",
+          "aliases": [
+            "richmond"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Tennessee",
+          "tier": "rare",
+          "aliases": [
+            "tennessee",
+            "utk",
+            "ut knoxville"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Texas",
+          "tier": "rare",
+          "aliases": [
+            "texas",
+            "ut austin",
+            "university of texas at austin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "plankton",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "schooler",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "William & Mary",
+          "tier": "rare",
+          "aliases": [
+            "w&m",
+            "college of william and mary"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "schooler",
+          "aliases": [
+            "stanford"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Colorado Boulder",
+          "tier": "schooler",
+          "aliases": [
+            "colorado",
+            "cu boulder",
+            "boulder",
+            "cu",
+            "university of colorado"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Oxford",
+          "tier": "rare",
+          "aliases": [
+            "oxford",
+            "oxford university"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the colleges printed in bold in that list (\"Choices for the Class of 2026 (112 students) are listed in bold\"). Bold was read from the font data of the PDF (KievitOT-ExtraBold against KievitOT-Book), which an earlier text-only extraction could not see. 57 bold names were found; the profile's headline says the class is \"attending 58 schools\", so one Class of 2026 school is either not printed in bold or not identifiable from the PDF and is missing here. Cut-off: Class of 2026 as published 07-15-26."
+    },
+    {
+      "key": "colleges-two-or-more-class-of-2026",
+      "category": "Academics",
+      "text": "Name a college that two or more Park Tudor graduates from the Class of 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Harvard University",
+          "tier": "rare",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "rare",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "schooler",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "krillion",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "schooler",
+          "aliases": [
+            "depauw",
+            "depaw"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "schooler",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "schooler",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "rare",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "university of wisconsin-madison"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "rare",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Washington University in St. Louis",
+          "tier": "rare",
+          "aliases": [
+            "washu",
+            "wustl",
+            "washington university",
+            "washington university in saint louis",
+            "washington university st louis"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "rare",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "rare",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "deepcut",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "rare",
+          "aliases": [
+            "umiami",
+            "miami florida",
+            "miami fl",
+            "the u",
+            "miami"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "schooler",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "rare",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "rare",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the 21 colleges marked with a plus sign, which the profile defines as \"Two or more students attending from the Class of 2026\". Complete and closed. Miami University (Ohio) is on the wider list without a plus sign, so bare \"miami\" resolves to University of Miami in this question only."
+    },
+    {
+      "key": "colleges-in-indiana-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name an Indiana college that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s1",
+            "w1"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s1",
+            "w2"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "schooler",
+          "aliases": [
+            "depauw",
+            "depaw"
+          ],
+          "sourceIds": [
+            "s1",
+            "w3"
+          ]
+        },
+        {
+          "answer": "Franklin College",
+          "tier": "rare",
+          "aliases": [
+            "franklin"
+          ],
+          "sourceIds": [
+            "s1",
+            "w4"
+          ]
+        },
+        {
+          "answer": "Goshen College",
+          "tier": "deepcut",
+          "aliases": [
+            "goshen"
+          ],
+          "sourceIds": [
+            "s1",
+            "w5"
+          ]
+        },
+        {
+          "answer": "Holy Cross College",
+          "tier": "deepcut",
+          "aliases": [
+            "holy cross indiana",
+            "holy cross college notre dame",
+            "holy cross"
+          ],
+          "sourceIds": [
+            "s1",
+            "w6"
+          ]
+        },
+        {
+          "answer": "Indiana State University",
+          "tier": "rare",
+          "aliases": [
+            "indiana state",
+            "isu"
+          ],
+          "sourceIds": [
+            "s1",
+            "w7"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s1",
+            "w8"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s1",
+            "w9"
+          ]
+        },
+        {
+          "answer": "Indiana University Kokomo",
+          "tier": "deepcut",
+          "aliases": [
+            "iu kokomo",
+            "iuk"
+          ],
+          "sourceIds": [
+            "s1",
+            "w10"
+          ]
+        },
+        {
+          "answer": "Indiana University Southeast",
+          "tier": "krillion",
+          "aliases": [
+            "iu southeast",
+            "ius"
+          ],
+          "sourceIds": [
+            "s1",
+            "w11"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "schooler",
+          "aliases": [
+            "marian"
+          ],
+          "sourceIds": [
+            "s1",
+            "w12"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s1",
+            "w13"
+          ]
+        },
+        {
+          "answer": "Purdue University Fort Wayne",
+          "tier": "deepcut",
+          "aliases": [
+            "purdue fort wayne",
+            "pfw",
+            "ipfw"
+          ],
+          "sourceIds": [
+            "s1",
+            "w14"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose",
+            "rhit"
+          ],
+          "sourceIds": [
+            "s1",
+            "w15"
+          ]
+        },
+        {
+          "answer": "Taylor University",
+          "tier": "rare",
+          "aliases": [
+            "taylor"
+          ],
+          "sourceIds": [
+            "s1",
+            "w16"
+          ]
+        },
+        {
+          "answer": "Trine University",
+          "tier": "deepcut",
+          "aliases": [
+            "trine"
+          ],
+          "sourceIds": [
+            "s1",
+            "w17"
+          ]
+        },
+        {
+          "answer": "University of Evansville",
+          "tier": "rare",
+          "aliases": [
+            "evansville"
+          ],
+          "sourceIds": [
+            "s1",
+            "w18"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "uindy",
+            "u of indianapolis"
+          ],
+          "sourceIds": [
+            "s1",
+            "w19"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s1",
+            "w20"
+          ]
+        },
+        {
+          "answer": "University of Southern Indiana",
+          "tier": "rare",
+          "aliases": [
+            "usi",
+            "southern indiana"
+          ],
+          "sourceIds": [
+            "s1",
+            "w21"
+          ]
+        },
+        {
+          "answer": "Valparaiso University",
+          "tier": "rare",
+          "aliases": [
+            "valparaiso",
+            "valpo"
+          ],
+          "sourceIds": [
+            "s1",
+            "w22"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s1",
+            "w23"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in Indiana (23). \"Marian University\" is printed without a state under MIDWEST and is taken to be Marian University in Indianapolis, the only Marian University in Indiana; a Marian University also exists in Wisconsin, so this one answer rests on that reading. \"Holy Cross College\" under MIDWEST is the college at Notre Dame, Indiana; College of the Holy Cross (Massachusetts) is not an answer, so bare \"holy cross\" resolves to the Indiana college here."
+    },
+    {
+      "key": "states-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a U.S. state, or the federal district, with a college that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Indiana",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w1",
+            "w2",
+            "w3",
+            "w4"
+          ]
+        },
+        {
+          "answer": "Ohio",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w24",
+            "w25",
+            "w26",
+            "w27"
+          ]
+        },
+        {
+          "answer": "Illinois",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w28",
+            "w29",
+            "w30",
+            "w31"
+          ]
+        },
+        {
+          "answer": "California",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w32",
+            "w33",
+            "w34",
+            "w35"
+          ]
+        },
+        {
+          "answer": "New York",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w36",
+            "w37",
+            "w38",
+            "w39"
+          ]
+        },
+        {
+          "answer": "Michigan",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w40",
+            "w41",
+            "w42"
+          ]
+        },
+        {
+          "answer": "Massachusetts",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w43",
+            "w44",
+            "w45",
+            "w46"
+          ]
+        },
+        {
+          "answer": "Florida",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w47",
+            "w48",
+            "w49",
+            "w50"
+          ]
+        },
+        {
+          "answer": "Texas",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w51",
+            "w52",
+            "w53",
+            "w54"
+          ]
+        },
+        {
+          "answer": "Tennessee",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w55",
+            "w56",
+            "w57"
+          ]
+        },
+        {
+          "answer": "North Carolina",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w58",
+            "w59",
+            "w60",
+            "w61"
+          ]
+        },
+        {
+          "answer": "Pennsylvania",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w62",
+            "w63",
+            "w64",
+            "w65"
+          ]
+        },
+        {
+          "answer": "Kentucky",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w66",
+            "w67",
+            "w68",
+            "w69"
+          ]
+        },
+        {
+          "answer": "Georgia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w70",
+            "w71",
+            "w72",
+            "w73"
+          ]
+        },
+        {
+          "answer": "Virginia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w74",
+            "w75",
+            "w76",
+            "w77"
+          ]
+        },
+        {
+          "answer": "Colorado",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w78",
+            "w79",
+            "w80"
+          ]
+        },
+        {
+          "answer": "Wisconsin",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w81"
+          ]
+        },
+        {
+          "answer": "South Carolina",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w82",
+            "w83",
+            "w84",
+            "w85"
+          ]
+        },
+        {
+          "answer": "Connecticut",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w86"
+          ]
+        },
+        {
+          "answer": "Missouri",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w87"
+          ]
+        },
+        {
+          "answer": "New Jersey",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w88"
+          ]
+        },
+        {
+          "answer": "Maryland",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w89",
+            "w90",
+            "w91"
+          ]
+        },
+        {
+          "answer": "District of Columbia",
+          "tier": "rare",
+          "aliases": [
+            "DC",
+            "Washington DC"
+          ],
+          "sourceIds": [
+            "s1",
+            "w92",
+            "w93",
+            "w94",
+            "w95"
+          ]
+        },
+        {
+          "answer": "Alabama",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w96"
+          ]
+        },
+        {
+          "answer": "Louisiana",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w97",
+            "w98"
+          ]
+        },
+        {
+          "answer": "Arizona",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w99"
+          ]
+        },
+        {
+          "answer": "Rhode Island",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w100"
+          ]
+        },
+        {
+          "answer": "Washington",
+          "tier": "deepcut",
+          "aliases": [
+            "Washington State",
+            "State of Washington"
+          ],
+          "sourceIds": [
+            "s1",
+            "w101"
+          ]
+        },
+        {
+          "answer": "Oregon",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w102"
+          ]
+        },
+        {
+          "answer": "Minnesota",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w103"
+          ]
+        },
+        {
+          "answer": "Maine",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w104",
+            "w105"
+          ]
+        },
+        {
+          "answer": "West Virginia",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w106"
+          ]
+        },
+        {
+          "answer": "Vermont",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w107"
+          ]
+        },
+        {
+          "answer": "Hawaii",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "w108"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: each state that holds at least one of the 150 U.S. colleges on the list, located by the Wikipedia short description of the college (up to four supporting colleges are cited per state). 33 states plus the District of Columbia (American, George Washington, Georgetown and Howard). The answer \"Washington\" is the state (University of Washington, Seattle); the district is \"District of Columbia\". American Musical and Dramatic Academy and Embry-Riddle Aeronautical University have campuses in more than one state and were not used to support any state. The profile prints \"University of Wisconsin\", \"University of Texas\", \"University of Illinois\", \"University of Tennessee\" and \"University of Maryland\" without a campus; any campus of those systems is in the same state. Common wrong answers: Iowa, Nebraska, New Hampshire (Dartmouth is not on the list), Delaware, Mississippi, Oklahoma, Utah."
+    },
+    {
+      "key": "big-ten-on-matriculation-list",
+      "category": "Athletics",
+      "text": "Name a Big Ten school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Penn State University",
+          "tier": "rare",
+          "aliases": [
+            "penn state",
+            "psu",
+            "pennsylvania state university"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Maryland",
+          "tier": "rare",
+          "aliases": [
+            "maryland",
+            "umd"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "The Ohio State University",
+          "tier": "schooler",
+          "aliases": [
+            "ohio state",
+            "osu",
+            "ohio state university"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Illinois",
+          "tier": "schooler",
+          "aliases": [
+            "illinois",
+            "uiuc",
+            "u of i",
+            "illinois urbana-champaign"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "schooler",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "university of wisconsin-madison"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of California (Los Angeles)",
+          "tier": "rare",
+          "aliases": [
+            "ucla"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Oregon",
+          "tier": "krillion",
+          "aliases": [
+            "oregon",
+            "uo"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "rare",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Washington",
+          "tier": "deepcut",
+          "aliases": [
+            "udub",
+            "washington"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: listed colleges that are full members of the Big Ten Conference as of the 2026-27 school year (18 members per Wikipedia; 13 are on the list). Not on the list: Iowa, Michigan State, Minnesota, Nebraska, Rutgers. The profile prints some schools without a campus (\"University of Wisconsin\", \"University of Illinois\", \"University of Maryland\", \"University of Texas\", \"University of Tennessee\"); the flagship campus that plays in the conference is assumed.  Skeptic check 2026-12-10: bare \"uw\" removed from University of Washington in this question because University of Wisconsin is also an answer. Membership re-read from the Big Ten members table (18 full members)."
+    },
+    {
+      "key": "acc-on-matriculation-list",
+      "category": "Athletics",
+      "text": "Name an Atlantic Coast Conference (ACC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Boston College",
+          "tier": "rare",
+          "aliases": [
+            "bc"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Syracuse University",
+          "tier": "deepcut",
+          "aliases": [
+            "syracuse",
+            "cuse"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Louisville",
+          "tier": "schooler",
+          "aliases": [
+            "louisville",
+            "uofl"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "schooler",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "plankton",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Georgia Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "georgia tech",
+            "gt",
+            "gatech"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "krillion",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "schooler",
+          "aliases": [
+            "umiami",
+            "miami florida",
+            "miami fl",
+            "the u",
+            "miami"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Chapel Hill",
+          "tier": "schooler",
+          "aliases": [
+            "unc",
+            "north carolina",
+            "unc chapel hill",
+            "chapel hill",
+            "university of north carolina"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Virginia",
+          "tier": "rare",
+          "aliases": [
+            "uva",
+            "virginia"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "rare",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "rare",
+          "aliases": [
+            "stanford"
+          ],
+          "sourceIds": [
+            "s1",
+            "s3"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: listed colleges that are current members of the Atlantic Coast Conference (18 members per Wikipedia; 13 are on the list). Notre Dame counts: it is an ACC member in every sport except football. Not on the list: California, Florida State, NC State, Pittsburgh, Virginia Tech. Miami University (Ohio) is not an ACC school, so bare \"miami\" resolves to University of Miami in this question. Skeptic check 2026-12-10: membership re-read from the ACC members table (18 members)."
+    },
+    {
+      "key": "sec-on-matriculation-list",
+      "category": "Athletics",
+      "text": "Name a Southeastern Conference (SEC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "University of Kentucky",
+          "tier": "schooler",
+          "aliases": [
+            "kentucky",
+            "uk"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Louisiana State University",
+          "tier": "rare",
+          "aliases": [
+            "lsu",
+            "louisiana state"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "The University of Alabama",
+          "tier": "schooler",
+          "aliases": [
+            "alabama",
+            "bama",
+            "university of alabama"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Florida",
+          "tier": "rare",
+          "aliases": [
+            "florida",
+            "uf"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Georgia",
+          "tier": "rare",
+          "aliases": [
+            "georgia",
+            "uga"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of South Carolina",
+          "tier": "krillion",
+          "aliases": [
+            "south carolina",
+            "u of sc",
+            "usc columbia"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Tennessee",
+          "tier": "rare",
+          "aliases": [
+            "tennessee",
+            "utk",
+            "ut knoxville"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Texas",
+          "tier": "rare",
+          "aliases": [
+            "texas",
+            "ut austin",
+            "university of texas at austin"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "schooler",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: listed colleges that are current members of the Southeastern Conference (16 members per Wikipedia; 9 are on the list). Complete. Not on the list: Arkansas, Auburn, Ole Miss, Mississippi State, Missouri, Oklahoma, Texas A&M. The profile prints some schools without a campus (\"University of Wisconsin\", \"University of Illinois\", \"University of Maryland\", \"University of Texas\", \"University of Tennessee\"); the flagship campus that plays in the conference is assumed. Bare \"ut\" stays ambiguous between Texas and Tennessee and is an alias of neither. Skeptic check 2026-12-10: the SEC members table still lists all 16, LSU included; the Wikipedia article carried an unconfirmed line about a vote on LSU membership, so re-check LSU before scheduling."
+    },
+    {
+      "key": "colleges-in-ohio-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a college in Ohio that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Bluffton University",
+          "tier": "deepcut",
+          "aliases": [
+            "bluffton"
+          ],
+          "sourceIds": [
+            "s1",
+            "w24"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "rare",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s1",
+            "w25"
+          ]
+        },
+        {
+          "answer": "Denison University",
+          "tier": "rare",
+          "aliases": [
+            "denison",
+            "dennison"
+          ],
+          "sourceIds": [
+            "s1",
+            "w26"
+          ]
+        },
+        {
+          "answer": "Lourdes University",
+          "tier": "krillion",
+          "aliases": [
+            "lourdes"
+          ],
+          "sourceIds": [
+            "s1",
+            "w27"
+          ]
+        },
+        {
+          "answer": "Miami University",
+          "tier": "schooler",
+          "aliases": [
+            "miami of ohio",
+            "miami ohio",
+            "miami university ohio",
+            "miami oh",
+            "miami university of ohio",
+            "miami"
+          ],
+          "sourceIds": [
+            "s1",
+            "w109"
+          ]
+        },
+        {
+          "answer": "The College of Wooster",
+          "tier": "deepcut",
+          "aliases": [
+            "wooster",
+            "college of wooster"
+          ],
+          "sourceIds": [
+            "s1",
+            "w110"
+          ]
+        },
+        {
+          "answer": "The Ohio State University",
+          "tier": "plankton",
+          "aliases": [
+            "ohio state",
+            "osu",
+            "ohio state university"
+          ],
+          "sourceIds": [
+            "s1",
+            "w111"
+          ]
+        },
+        {
+          "answer": "University of Cincinnati",
+          "tier": "schooler",
+          "aliases": [
+            "cincinnati",
+            "cincy",
+            "uc cincinnati"
+          ],
+          "sourceIds": [
+            "s1",
+            "w112"
+          ]
+        },
+        {
+          "answer": "University of Dayton",
+          "tier": "schooler",
+          "aliases": [
+            "dayton",
+            "ud"
+          ],
+          "sourceIds": [
+            "s1",
+            "w113"
+          ]
+        },
+        {
+          "answer": "Wilmington College",
+          "tier": "deepcut",
+          "aliases": [
+            "wilmington"
+          ],
+          "sourceIds": [
+            "s1",
+            "w114"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "rare",
+          "aliases": [
+            "xavier"
+          ],
+          "sourceIds": [
+            "s1",
+            "w115"
+          ]
+        },
+        {
+          "answer": "Youngstown State University",
+          "tier": "deepcut",
+          "aliases": [
+            "youngstown state",
+            "ysu",
+            "youngstown"
+          ],
+          "sourceIds": [
+            "s1",
+            "w116"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in Ohio. Complete for the list. \"Wilmington College\" is printed under MIDWEST and is the college in Wilmington, Ohio. \"Xavier University\" under MIDWEST is the Cincinnati university. University of Miami (Florida) is not an answer, so bare \"miami\" resolves to Miami University here. Skeptic check 2026-12-10: Lourdes University (Sylvania, Ohio) closed at the end of the 2025-26 school year per Wikipedia; it stays an answer because graduates enrolled there in the 2022-2026 window."
+    },
+    {
+      "key": "colleges-in-massachusetts-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a college in Massachusetts that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Amherst College",
+          "tier": "rare",
+          "aliases": [
+            "amherst"
+          ],
+          "sourceIds": [
+            "s1",
+            "w43"
+          ]
+        },
+        {
+          "answer": "Anna Maria College",
+          "tier": "krillion",
+          "aliases": [
+            "anna maria"
+          ],
+          "sourceIds": [
+            "s1",
+            "w44"
+          ]
+        },
+        {
+          "answer": "Berklee College of Music",
+          "tier": "rare",
+          "aliases": [
+            "berklee",
+            "berklee school of music"
+          ],
+          "sourceIds": [
+            "s1",
+            "w45"
+          ]
+        },
+        {
+          "answer": "Boston College",
+          "tier": "schooler",
+          "aliases": [
+            "bc"
+          ],
+          "sourceIds": [
+            "s1",
+            "w46"
+          ]
+        },
+        {
+          "answer": "College of the Holy Cross",
+          "tier": "deepcut",
+          "aliases": [
+            "holy cross massachusetts",
+            "holy cross ma",
+            "college of holy cross",
+            "holy cross"
+          ],
+          "sourceIds": [
+            "s1",
+            "w117"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s1",
+            "w118"
+          ]
+        },
+        {
+          "answer": "Massachusetts Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "mit"
+          ],
+          "sourceIds": [
+            "s1",
+            "w119"
+          ]
+        },
+        {
+          "answer": "Northeastern University",
+          "tier": "rare",
+          "aliases": [
+            "northeastern"
+          ],
+          "sourceIds": [
+            "s1",
+            "w120"
+          ]
+        },
+        {
+          "answer": "Smith College",
+          "tier": "deepcut",
+          "aliases": [
+            "smith"
+          ],
+          "sourceIds": [
+            "s1",
+            "w121"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in Massachusetts. Complete for the list. Nine colleges. Holy Cross College (Indiana) is not an answer, so bare \"holy cross\" resolves to College of the Holy Cross here. Common wrong answers: Boston University, Tufts, Williams, Wellesley (none are on the list). Skeptic check 2026-12-10: Wikipedia now describes Anna Maria College (Paxton, Massachusetts) in the past tense; it stays an answer because the profile prints it for 2022-2026."
+    },
+    {
+      "key": "colleges-in-california-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a college in California that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "California Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "caltech"
+          ],
+          "sourceIds": [
+            "s1",
+            "w32"
+          ]
+        },
+        {
+          "answer": "California Polytechnic State University (SLO)",
+          "tier": "rare",
+          "aliases": [
+            "cal poly",
+            "cal poly slo",
+            "california polytechnic state university",
+            "cal poly san luis obispo"
+          ],
+          "sourceIds": [
+            "s1",
+            "w33"
+          ]
+        },
+        {
+          "answer": "Chapman University",
+          "tier": "deepcut",
+          "aliases": [
+            "chapman"
+          ],
+          "sourceIds": [
+            "s1",
+            "w34"
+          ]
+        },
+        {
+          "answer": "Claremont McKenna College",
+          "tier": "krillion",
+          "aliases": [
+            "claremont mckenna",
+            "cmc",
+            "claremont"
+          ],
+          "sourceIds": [
+            "s1",
+            "w35"
+          ]
+        },
+        {
+          "answer": "San Diego State University",
+          "tier": "rare",
+          "aliases": [
+            "san diego state",
+            "sdsu"
+          ],
+          "sourceIds": [
+            "s1",
+            "w122"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "schooler",
+          "aliases": [
+            "stanford"
+          ],
+          "sourceIds": [
+            "s1",
+            "w123"
+          ]
+        },
+        {
+          "answer": "University of California (Los Angeles)",
+          "tier": "schooler",
+          "aliases": [
+            "ucla"
+          ],
+          "sourceIds": [
+            "s1",
+            "w124"
+          ]
+        },
+        {
+          "answer": "University of California (Santa Barbara)",
+          "tier": "rare",
+          "aliases": [
+            "ucsb",
+            "uc santa barbara"
+          ],
+          "sourceIds": [
+            "s1",
+            "w125"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1",
+            "w126"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in California. Complete for the list. Nine colleges. American Musical and Dramatic Academy has a Los Angeles campus as well as a New York one and is left out because the profile lists it under EAST. Common wrong answers: UC Berkeley, UC San Diego, Pepperdine, Pomona (none are on the list)."
+    },
+    {
+      "key": "colleges-in-new-york-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a college in New York that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s1",
+            "w36"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "cornell"
+          ],
+          "sourceIds": [
+            "s1",
+            "w37"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "schooler",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s1",
+            "w38"
+          ]
+        },
+        {
+          "answer": "Niagara University",
+          "tier": "krillion",
+          "aliases": [
+            "niagara"
+          ],
+          "sourceIds": [
+            "s1",
+            "w39"
+          ]
+        },
+        {
+          "answer": "Rochester Institute of Technology",
+          "tier": "deepcut",
+          "aliases": [
+            "rit"
+          ],
+          "sourceIds": [
+            "s1",
+            "w127"
+          ]
+        },
+        {
+          "answer": "Syracuse University",
+          "tier": "rare",
+          "aliases": [
+            "syracuse",
+            "cuse"
+          ],
+          "sourceIds": [
+            "s1",
+            "w128"
+          ]
+        },
+        {
+          "answer": "The New School",
+          "tier": "deepcut",
+          "aliases": [
+            "new school",
+            "parsons"
+          ],
+          "sourceIds": [
+            "s1",
+            "w129"
+          ]
+        },
+        {
+          "answer": "University of Rochester",
+          "tier": "rare",
+          "aliases": [
+            "rochester",
+            "u of r"
+          ],
+          "sourceIds": [
+            "s1",
+            "w130"
+          ]
+        },
+        {
+          "answer": "American Musical and Dramatic Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "amda"
+          ],
+          "sourceIds": [
+            "s1",
+            "w137"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in New York. Complete for the list. Nine colleges. American Musical and Dramatic Academy has campuses in New York City and Los Angeles; the profile prints it under EAST, so it is counted here through its New York City campus and is not an answer to the California question. Common wrong answers: Fordham, Colgate, Hamilton, Vassar (none are on the list)."
+    },
+    {
+      "key": "colleges-in-illinois-on-matriculation-list",
+      "category": "Academics",
+      "text": "Name a college in Illinois that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Aurora University",
+          "tier": "deepcut",
+          "aliases": [
+            "aurora"
+          ],
+          "sourceIds": [
+            "s1",
+            "w28"
+          ]
+        },
+        {
+          "answer": "Bradley University",
+          "tier": "rare",
+          "aliases": [
+            "bradley"
+          ],
+          "sourceIds": [
+            "s1",
+            "w29"
+          ]
+        },
+        {
+          "answer": "Judson University",
+          "tier": "deepcut",
+          "aliases": [
+            "judson"
+          ],
+          "sourceIds": [
+            "s1",
+            "w30"
+          ]
+        },
+        {
+          "answer": "Lake Forest College",
+          "tier": "rare",
+          "aliases": [
+            "lake forest"
+          ],
+          "sourceIds": [
+            "s1",
+            "w31"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern"
+          ],
+          "sourceIds": [
+            "s1",
+            "w131"
+          ]
+        },
+        {
+          "answer": "School of the Art Institute of Chicago",
+          "tier": "rare",
+          "aliases": [
+            "saic",
+            "art institute of chicago"
+          ],
+          "sourceIds": [
+            "s1",
+            "w132"
+          ]
+        },
+        {
+          "answer": "Southwestern Illinois College",
+          "tier": "krillion",
+          "aliases": [
+            "swic",
+            "southwestern illinois"
+          ],
+          "sourceIds": [
+            "s1",
+            "w133"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "schooler",
+          "aliases": [
+            "uchicago",
+            "chicago"
+          ],
+          "sourceIds": [
+            "s1",
+            "w134"
+          ]
+        },
+        {
+          "answer": "University of Illinois",
+          "tier": "schooler",
+          "aliases": [
+            "illinois",
+            "uiuc",
+            "u of i",
+            "illinois urbana-champaign"
+          ],
+          "sourceIds": [
+            "s1",
+            "w135"
+          ]
+        },
+        {
+          "answer": "Wheaton College (IL)",
+          "tier": "rare",
+          "aliases": [
+            "wheaton",
+            "wheaton college"
+          ],
+          "sourceIds": [
+            "s1",
+            "w136"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: the listed colleges whose Wikipedia short description places them in Illinois. Complete for the list. Ten colleges. Common wrong answers: DePaul, Loyola Chicago, Illinois State, Illinois Wesleyan (none are on the list)."
+    },
+    {
+      "key": "colleges-with-state-in-name",
+      "category": "Academics",
+      "text": "Name a college with the word \"State\" in its name that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Penn State University",
+          "tier": "schooler",
+          "aliases": [
+            "penn state",
+            "psu",
+            "pennsylvania state university"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana State University",
+          "tier": "schooler",
+          "aliases": [
+            "indiana state",
+            "isu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "The Ohio State University",
+          "tier": "schooler",
+          "aliases": [
+            "ohio state",
+            "osu",
+            "ohio state university"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Youngstown State University",
+          "tier": "deepcut",
+          "aliases": [
+            "youngstown state",
+            "ysu",
+            "youngstown"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Louisiana State University",
+          "tier": "rare",
+          "aliases": [
+            "lsu",
+            "louisiana state"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "California Polytechnic State University (SLO)",
+          "tier": "krillion",
+          "aliases": [
+            "cal poly",
+            "cal poly slo",
+            "california polytechnic state university",
+            "cal poly san luis obispo"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Colorado State University",
+          "tier": "rare",
+          "aliases": [
+            "colorado state",
+            "csu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "San Diego State University",
+          "tier": "rare",
+          "aliases": [
+            "san diego state",
+            "sdsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every listed college whose printed name contains the word \"State\" (9). United States Naval Academy does not count (\"States\"). Cal Poly counts through its full printed name, \"California Polytechnic State University (SLO)\". Common wrong answers: Michigan State, Florida State, Arizona State, Iowa State, Kent State (none are on the list)."
+    },
+    {
+      "key": "colleges-with-compass-direction-in-name",
+      "category": "Academics",
+      "text": "Name a college with north, south, east or west in its name that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Northeastern University",
+          "tier": "rare",
+          "aliases": [
+            "northeastern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "rare",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Indiana University Southeast",
+          "tier": "deepcut",
+          "aliases": [
+            "iu southeast",
+            "ius"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southwestern Illinois College",
+          "tier": "deepcut",
+          "aliases": [
+            "swic",
+            "southwestern illinois"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern Indiana",
+          "tier": "rare",
+          "aliases": [
+            "usi",
+            "southern indiana"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Western Michigan University",
+          "tier": "rare",
+          "aliases": [
+            "western michigan",
+            "wmu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Nova Southeastern University",
+          "tier": "deepcut",
+          "aliases": [
+            "nova southeastern",
+            "nsu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "rare",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Chapel Hill",
+          "tier": "schooler",
+          "aliases": [
+            "unc",
+            "north carolina",
+            "unc chapel hill",
+            "chapel hill",
+            "university of north carolina"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Charlotte",
+          "tier": "deepcut",
+          "aliases": [
+            "unc charlotte",
+            "uncc",
+            "charlotte"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of North Carolina School of the Arts",
+          "tier": "deepcut",
+          "aliases": [
+            "uncsa",
+            "unc school of the arts",
+            "north carolina school of the arts"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of South Carolina",
+          "tier": "rare",
+          "aliases": [
+            "south carolina",
+            "uofsc",
+            "usc columbia"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of South Carolina Beaufort",
+          "tier": "deepcut",
+          "aliases": [
+            "usc beaufort",
+            "uscb",
+            "south carolina beaufort"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of West Georgia",
+          "tier": "krillion",
+          "aliases": [
+            "west georgia",
+            "uwg"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "West Virginia University",
+          "tier": "rare",
+          "aliases": [
+            "west virginia",
+            "wvu"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Base list: the 153 colleges printed under \"College Matriculation by Region\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26) (\"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission\"). Names are verbatim from the profile and aliases follow the reviewed pack question pt-college-matriculation-2022-2026. Membership: every listed college whose printed name contains the letters north, south, east or west, including inside a longer word such as Northwestern, Southern, Southeast or Western (17). Abbreviations do not create membership: SMU counts because its full name is Southern Methodist University."
+    },
+    {
+      "key": "graduation-required-courses",
+      "category": "Academics",
+      "text": "Name a course that Park Tudor names in its minimum graduation requirements.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "English I",
+          "tier": "plankton",
+          "aliases": [
+            "Freshman English"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Biology",
+          "tier": "plankton",
+          "aliases": [
+            "Bio"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. History",
+          "tier": "schooler",
+          "aliases": [
+            "American History",
+            "United States History"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "English II",
+          "tier": "schooler",
+          "aliases": [
+            "Sophomore English"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "English III",
+          "tier": "schooler",
+          "aliases": [
+            "Junior English"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "English IV",
+          "tier": "schooler",
+          "aliases": [
+            "Senior English"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "schooler",
+          "aliases": [
+            "Chem"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "World Civilizations I",
+          "tier": "schooler",
+          "aliases": [
+            "World Civ I",
+            "World Civ 1"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "World Civilizations II",
+          "tier": "rare",
+          "aliases": [
+            "World Civ II",
+            "World Civ 2"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Physics",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Source: the \"Graduation Requirements\" box of Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26): \"English: Four full years (I, II, III, and IV)... Science: Biology, either Chemistry or Physics, and one other science... Social Studies: World Civilizations I, II, and U.S. History\". Membership: the ten courses named there. Chemistry and Physics are alternatives (a student needs one of them) but both are named, so both are answers. Mathematics (four full years) and World Languages (two years of one language) name no specific course and contribute no answers. Bare \"English\" and bare \"World Civilizations\" are ambiguous and are not aliases. The requirement block sits in the 2026-27 profile; the course block beside it is headed 2025-2026."
+    },
+    {
+      "key": "ap-exams-by-independent-study-2026",
+      "category": "Academics",
+      "text": "Name an AP exam that Park Tudor students took in 2026 by independent study, with no AP class for it at school.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Psychology",
+          "tier": "schooler",
+          "aliases": [
+            "ap psych",
+            "psych",
+            "ap psychology"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Environmental Science",
+          "tier": "schooler",
+          "aliases": [
+            "apes",
+            "ap environmental science",
+            "ap enviro",
+            "enviro"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "U.S. Government",
+          "tier": "schooler",
+          "aliases": [
+            "ap gov",
+            "us gov",
+            "ap us government",
+            "ap us gov",
+            "government",
+            "ap government",
+            "united states government and politics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Macroeconomics",
+          "tier": "rare",
+          "aliases": [
+            "macro",
+            "ap macro",
+            "ap macroeconomics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Microeconomics",
+          "tier": "rare",
+          "aliases": [
+            "micro",
+            "ap micro",
+            "ap microeconomics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "European History",
+          "tier": "rare",
+          "aliases": [
+            "ap euro",
+            "euro",
+            "ap european history"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Physics 1",
+          "tier": "deepcut",
+          "aliases": [
+            "ap physics 1",
+            "physics one",
+            "ap physics i"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Chinese Language",
+          "tier": "deepcut",
+          "aliases": [
+            "ap chinese",
+            "chinese",
+            "ap chinese language",
+            "mandarin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "German",
+          "tier": "krillion",
+          "aliases": [
+            "ap german",
+            "german language",
+            "ap german language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Source: the \"Advanced Placement\" box of Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26), which lists 18 exam subjects and then nine more under \"By independent study\". Membership: those nine, complete and closed. Names are verbatim (the profile omits the \"AP\" prefix); aliases follow the reviewed question pt-ap-exams-2026. Cut-off: May 2026 exams. Common wrong answers: Human Geography, Physics 2, Spanish Literature, Comparative Government (not on the list) and any of the 18 class-backed subjects such as Biology or Statistics."
+    },
+    {
+      "key": "gpa-scale-values",
+      "category": "Academics",
+      "text": "Name a grade-point value on the GPA scale Park Tudor prints for letter grades A through D.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "4.0",
+          "tier": "plankton",
+          "aliases": [
+            "4.00"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "3.0",
+          "tier": "schooler",
+          "aliases": [
+            "3.00"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "2.0",
+          "tier": "schooler",
+          "aliases": [
+            "2.00"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "1.0",
+          "tier": "rare",
+          "aliases": [
+            "1.00"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "3.667",
+          "tier": "rare",
+          "aliases": [
+            "3.67",
+            "3.7"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "3.333",
+          "tier": "rare",
+          "aliases": [
+            "3.33",
+            "3.3"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "2.667",
+          "tier": "deepcut",
+          "aliases": [
+            "2.67",
+            "2.7"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "2.333",
+          "tier": "krillion",
+          "aliases": [
+            "2.33",
+            "2.3"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Source: the \"GPA Scale\" table of Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26): A 4.0, A- 3.667, B+ 3.333, B 3.0, B- 2.667, C+ 2.333, C 2.0, D 1.0. Eight values, complete; the scale prints no C-, D+ or D- and no value for F. Two-decimal and one-decimal roundings are aliases. Common wrong answers: 3.5, 2.5, 1.5, 1.667, 0."
+    },
+    {
+      "key": "profile-honors-and-recognitions",
+      "category": "Academics",
+      "text": "Name an academic honor or recognition level that Park Tudor counts or describes in its 2026-27 College Profile.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "National Merit Finalist",
+          "tier": "plankton",
+          "aliases": [
+            "Merit Finalist",
+            "NMF"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "National Merit Semifinalist",
+          "tier": "schooler",
+          "aliases": [
+            "Merit Semifinalist",
+            "NMSF"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Scholar",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Cum Laude Society",
+          "tier": "schooler",
+          "aliases": [
+            "Cum Laude"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "National Merit Commended Student",
+          "tier": "rare",
+          "aliases": [
+            "Commended Student",
+            "Commended Scholar",
+            "National Merit Commended",
+            "Commended"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "National Merit Scholar",
+          "tier": "rare",
+          "aliases": [
+            "Merit Scholar",
+            "National Merit Scholarship winner"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Scholar with Honor",
+          "tier": "rare",
+          "aliases": [
+            "AP Scholar with Honors",
+            "Scholar with Honor"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Scholar with Distinction",
+          "tier": "rare",
+          "aliases": [
+            "Scholar with Distinction"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Presidential Scholar Candidate",
+          "tier": "deepcut",
+          "aliases": [
+            "Presidential Scholars Candidate",
+            "U.S. Presidential Scholar Candidate"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Presidential Scholar Semifinalist",
+          "tier": "krillion",
+          "aliases": [
+            "Presidential Scholars Semifinalist",
+            "U.S. Presidential Scholar Semifinalist"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Source: Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26). It counts National Merit Semifinalists, Finalists, Commended students and Scholars for 2022-2026, Presidential Scholars Program Candidates and Semifinalists for 2022-2026, AP Scholars, AP Scholars with Honor and AP Scholars with Distinction for 2026, and describes membership of the Cum Laude Society (up to 20% of the senior class may be inducted). Ten answers, complete for the profile. Bare \"National Merit\" and bare \"Presidential Scholar\" are ambiguous between levels and are not aliases. The profile names no valedictorian, salutatorian or honor roll (the school does not rank students), so those are wrong answers."
+    },
+    {
+      "key": "theatre-and-speech-classes",
+      "category": "Academics",
+      "text": "Name a class under the Theatre & Speech heading of Park Tudor's Upper School curriculum.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Speech",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Technical Theatre I",
+          "tier": "schooler",
+          "aliases": [
+            "Tech Theatre I",
+            "Tech Theater I",
+            "Tech I"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Repertory Theatre",
+          "tier": "schooler",
+          "aliases": [
+            "Rep Theatre",
+            "Rep Theater"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Acting: Text in Performance",
+          "tier": "schooler",
+          "aliases": [
+            "Acting",
+            "Text in Performance"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Technical Theatre II",
+          "tier": "rare",
+          "aliases": [
+            "Tech Theatre II",
+            "Tech Theater II",
+            "Tech II"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Contemporary Theatre Practice",
+          "tier": "rare",
+          "aliases": [
+            "Contemporary Theatre"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Technical Theatre III",
+          "tier": "deepcut",
+          "aliases": [
+            "Tech Theatre III",
+            "Tech Theater III",
+            "Tech III"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Technical Theatre IV",
+          "tier": "krillion",
+          "aliases": [
+            "Tech Theatre IV",
+            "Tech Theater IV",
+            "Tech IV"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Source: the \"Upper School Curriculum 2025-2026\" block of Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26), heading THEATRE & SPEECH: Speech, Acting: Text in Performance, Contemporary Theatre Practice, Repertory Theatre, Technical Theatre I, II, III, IV. The four Technical Theatre levels are separate answers, so bare \"Technical Theatre\" is not an alias. Complete for that heading; the block is one school year behind 2026-27. Overlaps the fine arts class question pt-17, so do not schedule the two close together."
+    }
+  ]
+}

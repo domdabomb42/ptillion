@@ -1,0 +1,1064 @@
+{
+  "pack": "pt3-athletics",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "site",
+      "url": "https://www.parktudor.org/athletics/athletics-staff",
+      "title": "Park Tudor athletics staff page (administrators, fall head coaches, team doctor, athletic trainer)"
+    },
+    {
+      "id": "site-teams",
+      "url": "https://www.parktudor.org/athletics/teams-schedules",
+      "title": "Park Tudor teams and schedules page (sports by season)"
+    },
+    {
+      "id": "site-team-pages",
+      "url": "https://www.parktudor.org/fs/pages/2728",
+      "title": "Park Tudor team pages, /fs/pages/2728 through 2740 (team levels offered in each sport)"
+    },
+    {
+      "id": "site-directory",
+      "url": "https://www.parktudor.org/about/faculty-directory",
+      "title": "Park Tudor faculty and staff directory (199 people with titles)"
+    },
+    {
+      "id": "site-booster",
+      "url": "https://www.parktudor.org/athletics/booster-club",
+      "title": "Park Tudor Booster Club page (Crown Awards, Coach of the Year)"
+    },
+    {
+      "id": "site-fast-facts",
+      "url": "https://www.parktudor.org/about/fast-facts",
+      "title": "Park Tudor fast facts (21 varsity athletic teams)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "fall-sports",
+      "category": "Athletics",
+      "text": "Name a sport Park Tudor students compete in during the fall season.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Football",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Girls Volleyball",
+          "tier": "schooler",
+          "aliases": [
+            "Volleyball",
+            "Vball",
+            "VB"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Cross Country",
+          "tier": "schooler",
+          "aliases": [
+            "XC"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Tennis",
+          "tier": "schooler",
+          "aliases": [
+            "Boys Tennis"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Golf",
+          "tier": "rare",
+          "aliases": [
+            "Girls Golf"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Cheerleading",
+          "tier": "rare",
+          "aliases": [
+            "Cheer",
+            "Cheerleaders"
+          ],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Crew",
+          "tier": "krillion",
+          "aliases": [
+            "Rowing"
+          ],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Eight answers. Six are the fall list on the teams and schedules page (Cross Country, Football, Golf, Soccer, Tennis, Girls Volleyball). Crew and Cheerleading are not on that page; they count because the athletics staff page lists their head coaches with the fall coaches. In the fall, golf is the girls team and tennis is the boys team; boys golf, girls tennis and boys volleyball play in the spring and are not separate answers here. Read 2026-12-10."
+    },
+    {
+      "key": "winter-spring-sports",
+      "category": "Athletics",
+      "text": "Name a sport Park Tudor plays in the winter or spring season.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Hoops",
+            "Bball"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Lacrosse",
+          "tier": "schooler",
+          "aliases": [
+            "Lax"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Track & Field",
+          "tier": "schooler",
+          "aliases": [
+            "Track",
+            "T&F"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Swimming & Diving",
+          "tier": "schooler",
+          "aliases": [
+            "Swimming",
+            "Swim",
+            "Diving",
+            "Swim and Dive",
+            "Swim Team"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Tennis",
+          "tier": "rare",
+          "aliases": [
+            "Girls Tennis"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Softball",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Golf",
+          "tier": "deepcut",
+          "aliases": [
+            "Boys Golf"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Boys Volleyball",
+          "tier": "krillion",
+          "aliases": [
+            "Volleyball",
+            "Boys Vball",
+            "Boys VB"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        }
+      ],
+      "notes": "Nine answers from the teams and schedules page. Winter: Basketball, Swimming & Diving. Spring: Baseball, Golf, Lacrosse, Softball, Tennis, Track & Field, Boys Volleyball. Golf and tennis are also fall sports because the girls golf and boys tennis teams play in the fall; the spring teams are boys golf and girls tennis. Football, soccer, cross country, girls volleyball, crew and cheerleading are fall only on the site. Read 2026-12-10."
+    },
+    {
+      "key": "athletics-department-staff",
+      "category": "Athletics",
+      "text": "Name a Park Tudor athletic director or assistant athletic director, the team doctor, the athletic trainer or the strength and conditioning teacher.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Courtney Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Toby Rogers",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Dylan Brown",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Mitch Poetter",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Ann Kizer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Brian Clarke",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Jeff Edwards",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Michael Bender",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "Eight adults, head coaches left out on purpose (they have their own question). From the athletics staff page: Courtney Whitehead (Director of Athletics), Ann Kizer (Assistant Director of Athletics - Operations), Mitch Poetter (Assistant Athletic Director), Toby Rogers (Assistant Athletics Director, Sports Information), Dr. Michael Bender (Team Doctor, Forté Sports Medicine and Orthopedics) and Dylan Brown (Athletic Trainer, Franciscan Health Sports Medicine). From the directory only: Jeff Edwards (Middle School Athletic Director, Wellness Building Coordinator) and Brian Clarke (Assistant Director of Wellness Programs and Facilities, Teacher - Strength and Conditioning). Booster Club parent officers are excluded. Read 2026-12-10."
+    },
+    {
+      "key": "fall-head-coaches",
+      "category": "Athletics",
+      "text": "Name the head coach of a Park Tudor fall sport in 2026.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Kirsten Edwards",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site",
+            "site-directory"
+          ]
+        },
+        {
+          "answer": "Andrew Kiernan",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Abbie Markey",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Hector Clavijo",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Shelby Denny",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Steve Lebovits",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Jessie Sondhi",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        },
+        {
+          "answer": "Andre Kleijn",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site"
+          ]
+        }
+      ],
+      "notes": "The nine fall head coaches on the athletics staff page as read 2026-12-10: Girls Golf Steve Lebovits, Boys Tennis Hector Clavijo, Girls/Boys Cross Country Shelby Denny, Boys Soccer Andrew Kiernan, Girls Soccer Abbie Markey, Volleyball Kirsten Edwards, Football Spencer Summerville, Crew Andre Kleijn, Cheerleading Jessie Sondhi. The page lists no winter or spring head coaches, so Eddy Wagner (boys basketball) and Lizzie Muller (softball) are not answers. Autumn Brown has the directory title Volleyball Coach but the staff page names Kirsten Edwards as the volleyball head coach, so Brown is not an answer."
+    },
+    {
+      "key": "teams-with-jv",
+      "category": "Athletics",
+      "text": "Name a Park Tudor team that also has a JV squad, such as boys soccer.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Boys Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Hoops",
+            "Boys Bball"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Football",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Boys Soccer",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Girls Volleyball",
+          "tier": "schooler",
+          "aliases": [
+            "Volleyball",
+            "Vball",
+            "VB"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Girls Basketball",
+          "tier": "schooler",
+          "aliases": [
+            "Girls Hoops",
+            "Girls Bball"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Girls Soccer",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Boys Golf",
+          "tier": "krillion",
+          "aliases": [
+            "Golf"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        }
+      ],
+      "notes": "Eight teams whose team page lists a JV level: Football (Varsity, JV), Golf (JV Boys only), Soccer (JV Boys and JV Girls), Girls Volleyball (JV and JV White), Basketball (JV and JV White Boys, JV Girls) and Baseball (Varsity, JV). No JV level is listed for cross country, tennis, swimming and diving, lacrosse, softball, track and field, boys volleyball or girls golf. Bare Soccer and Basketball are not aliases because each has a boys and a girls answer; bare Volleyball and Golf point to the only team of that sport with a JV. Read 2026-12-10."
+    },
+    {
+      "key": "middle-school-sports",
+      "category": "Athletics",
+      "text": "Name a sport with a Park Tudor Middle School team.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Hoops",
+            "Bball"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Football",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Girls Volleyball",
+          "tier": "schooler",
+          "aliases": [
+            "Volleyball",
+            "Vball",
+            "VB",
+            "Girls Vball",
+            "Girls VB"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Lacrosse",
+          "tier": "schooler",
+          "aliases": [
+            "Lax"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Tennis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Cross Country",
+          "tier": "rare",
+          "aliases": [
+            "XC"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Track & Field",
+          "tier": "rare",
+          "aliases": [
+            "Track",
+            "T&F"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Swimming & Diving",
+          "tier": "rare",
+          "aliases": [
+            "Swimming",
+            "Swim",
+            "Diving",
+            "Swim and Dive",
+            "Swim Team"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Softball",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Boys Volleyball",
+          "tier": "deepcut",
+          "aliases": [
+            "Boys Vball",
+            "Boys VB"
+          ],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        },
+        {
+          "answer": "Golf",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages"
+          ]
+        }
+      ],
+      "notes": "All 13 sports with team pages list a Middle School level (MS, 7th/8th or 6th Grade): Cross Country MS Coed, Football 7th/8th, Golf MS Coed, Soccer 7th/8th Coed and 6th Grade Coed, Tennis MS Boys and MS Girls, Girls Volleyball 7th/8th and 6th Grade, Basketball 7th/8th and 6th Grade for boys and girls, Swimming & Diving MS Coed, Baseball 7th/8th and 6th Grade, Lacrosse 7th/8th Boys, 7th/8th Girls and 6th Grade Girls, Softball Middle School, Track & Field MS Coed, Boys Volleyball Middle School. Crew and Cheerleading have no team page, so they are not answers. Read 2026-12-10. Integration 2026-12-10: pt-pt3-student-life-sports-with-middle-school-team was dropped as a duplicate of this question and 0 of its aliases were merged in."
+    },
+    {
+      "key": "coach-of-the-year",
+      "category": "Athletics",
+      "text": "Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Courtney Whitehead",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Andrew Kiernan",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Ryan Ritz",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Tami Roth",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Mark O'Malley",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Ed Schilling",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Leslie Sherman",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Patrick McCue",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "John Simmonds",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Josh Adams",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Andrea Calvert Sanders",
+          "tier": "rare",
+          "aliases": [
+            "Andrea Sanders",
+            "Andrea Calvert"
+          ],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Lisa Trimpe",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Steve Curry",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Patrick Carlson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Jelani Williams",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Jonathan McDowell",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Kevin Gill",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Erin Nixon",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Rana Hoffbauer",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Casey LeFevre",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Dave Heffern",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Mike Pennington",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Michael Hasch",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Steve Math",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        },
+        {
+          "answer": "Candi Parry",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site-booster"
+          ]
+        }
+      ],
+      "notes": "The 26 people named under Crown Awards, Coach of the Year on the Booster Club page, which runs from 2004 to 2023: 2023 Leslie Sherman and Tami Roth; 2022 Andrew Kiernan and Patrick McCue; 2021 Spencer Summerville; 2020 John Simmonds; 2019 Andrea Calvert Sanders and Josh Adams; 2018 Patrick Carlson and Jelani Williams; 2017 Jonathan McDowell, Mark O'Malley and Steve Curry; 2016 Kevin Gill and Erin Nixon; 2015 Steve Curry; 2014 Rana Hoffbauer and Lisa Trimpe; 2013 Casey LeFevre; 2012 Courtney Whitehead; 2011 Ed Schilling; 2010 Dave Heffern; 2009 Ryan Ritz; 2008 Mike Pennington; 2007 Michael Hasch; 2006 Steve Math; 2005 Candi Parry; 2004 Lisa Trimpe. Steve Curry and Lisa Trimpe each won twice. The page shows no winner after 2023. Booster Club parent officers are not used. Read 2026-12-10."
+    },
+    {
+      "key": "varsity-teams",
+      "category": "Athletics",
+      "text": "Name one of Park Tudor's 21 varsity teams, such as boys tennis.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Boys Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Hoops",
+            "Boys Bball"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Football",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Basketball",
+          "tier": "schooler",
+          "aliases": [
+            "Girls Hoops",
+            "Girls Bball"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Volleyball",
+          "tier": "schooler",
+          "aliases": [
+            "Girls Vball",
+            "Girls VB"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Tennis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Tennis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Lacrosse",
+          "tier": "schooler",
+          "aliases": [
+            "Boys Lax"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Lacrosse",
+          "tier": "schooler",
+          "aliases": [
+            "Girls Lax"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Softball",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Cross Country",
+          "tier": "rare",
+          "aliases": [
+            "Boys XC"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Cross Country",
+          "tier": "rare",
+          "aliases": [
+            "Girls XC"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Track & Field",
+          "tier": "rare",
+          "aliases": [
+            "Boys Track"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Track & Field",
+          "tier": "rare",
+          "aliases": [
+            "Girls Track"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Golf",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Golf",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Swimming & Diving",
+          "tier": "deepcut",
+          "aliases": [
+            "Boys Swimming",
+            "Boys Swim",
+            "Boys Diving",
+            "Boys Swim and Dive"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Girls Swimming & Diving",
+          "tier": "deepcut",
+          "aliases": [
+            "Girls Swimming",
+            "Girls Swim",
+            "Girls Diving",
+            "Girls Swim and Dive"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "Boys Volleyball",
+          "tier": "krillion",
+          "aliases": [
+            "Boys Vball",
+            "Boys VB"
+          ],
+          "sourceIds": [
+            "site-team-pages",
+            "site-fast-facts"
+          ]
+        }
+      ],
+      "notes": "The Fast Facts page says 21 varsity athletic teams without listing them. This list is derived from the varsity levels on the 13 team pages. Those pages name 18 varsity entries: Cross Country Varsity Coed, Football, Golf Varsity Girls and Varsity Boys, Soccer Varsity Boys and Varsity Girls, Tennis Varsity Boys and Varsity Girls, Girls Volleyball, Basketball Varsity Boys and Varsity Girls, Swimming & Diving Varsity Coed, Baseball, Lacrosse Varsity Boys and Varsity Girls, Softball, Track & Field Varsity Coed, Boys Volleyball. Counting each of the three coed programs (cross country, swimming and diving, track and field) as a boys team and a girls team gives 18 + 3 = 21, which matches the Fast Facts number; the staff page also writes Girls/Boys Cross Country. The site does not confirm this is how the school counts, so the split is an inference. Crew and Cheerleading have no team page and are left out. A bare sport name with both a boys and a girls answer is not an alias. Read 2026-12-10."
+    }
+  ]
+}

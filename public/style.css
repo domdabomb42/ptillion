@@ -1,7 +1,7 @@
 @font-face{font-family:VT323;font-style:normal;font-weight:400;font-display:swap;src:url('/assets/vt323-latin-400-normal.woff2') format('woff2')}
 :root{--ink:#050a14;--foam:#e8f1ff;--muted:#7d93b8;--cyan:#4de3ff;--pink:#ff5d8f;--gold:#ffd166;--tier:#4de3ff;--urgency:0;--time:1;--vh:100dvh;color-scheme:dark;font-family:VT323,ui-monospace,monospace;font-size:20px;background:var(--ink);color:var(--foam)}
 *{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.45}a{color:inherit;text-underline-offset:4px}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}button{color:inherit}button svg{width:20px;height:20px}button img{pointer-events:none}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-#game{position:fixed;inset:0;height:var(--vh);overflow:hidden;isolation:isolate;background:#050a14}#ocean{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}.depth-ruler{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}.crt{position:absolute;inset:0;z-index:30;pointer-events:none;opacity:.45;background:repeating-linear-gradient(0deg,#0000002e 0 1px,transparent 1px 3px)}.vignette{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 50%,#02040a66 100%)}.danger-glow{position:absolute;inset:0;pointer-events:none;z-index:25;box-shadow:inset 0 0 90px 18px #ff5d8f99;opacity:var(--urgency)}.flash{position:absolute;inset:0;z-index:24;pointer-events:none;opacity:0;background:var(--gold)}.flash.on{animation:flash .6s ease-out}@keyframes flash{0%{opacity:.5}100%{opacity:0}}.shake{animation:shake .35s steps(4,end)}@keyframes shake{20%{translate:-4px 2px}40%{translate:4px -2px}60%{translate:-3px 0}80%{translate:2px 1px}}
+#game{position:fixed;inset:0;height:var(--vh);overflow:hidden;overflow:clip;isolation:isolate;background:#050a14}#ocean{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}.depth-ruler{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}.crt{position:absolute;inset:0;z-index:30;pointer-events:none;opacity:.45;background:repeating-linear-gradient(0deg,#0000002e 0 1px,transparent 1px 3px)}.vignette{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 50%,#02040a66 100%)}.danger-glow{position:absolute;inset:0;pointer-events:none;z-index:25;box-shadow:inset 0 0 90px 18px #ff5d8f99;opacity:var(--urgency)}.flash{position:absolute;inset:0;z-index:24;pointer-events:none;opacity:0;background:var(--gold)}.flash.on{animation:flash .6s ease-out}@keyframes flash{0%{opacity:.5}100%{opacity:0}}.shake{animation:shake .35s steps(4,end)}@keyframes shake{20%{translate:-4px 2px}40%{translate:4px -2px}60%{translate:-3px 0}80%{translate:2px 1px}}
 .square{padding:2px;background:#102239c7;border:2px solid #061729;color:var(--muted);height:30px;width:38px;font-size:26px;line-height:20px;box-shadow:inset 0 0 0 1px #8194a33d;display:grid;place-items:center}.square:hover{color:var(--cyan);background:#142e48}.square svg{width:20px;height:20px}.menu-btn{position:absolute;top:15px;left:max(16px,calc(50% - 410px));z-index:35}.utility{position:absolute;right:max(16px,calc(50% - 410px));top:82px;z-index:20;display:flex;flex-direction:column;gap:2px}.utility .square{height:30px}body:not([data-phase="intro"]):not([data-phase="done"]) .menu-btn{top:82px}body:not([data-phase="intro"]):not([data-phase="done"]) #settings-btn,body:not([data-phase="intro"]):not([data-phase="done"]) #wardrobe-btn{display:none}
 .hero{position:absolute;z-index:3;top:17.8%;left:12px;right:12px;text-align:center;pointer-events:none}.hero h1{margin:0;font-weight:400;line-height:.88}.open-label{display:block;color:#3c92ae;font-size:12px;letter-spacing:.45em;margin-bottom:12px;opacity:.7}.hero-word{display:block;font-size:clamp(42px,10vw,124px);letter-spacing:.02em;text-shadow:-4px 3px #ff5d8f,4px -3px #4de3ffd9,0 0 30px #4de3ff59;animation:glitch 7s steps(1) infinite}.tagline{font-size:clamp(19px,2.4vw,28px);letter-spacing:.35em;color:#32bfd8;margin:34px 0 20px;text-shadow:1px 2px #1c587c44}.subline{font-size:clamp(15px,1.8vw,20px);letter-spacing:.08em;color:var(--muted);margin:22px auto 0;max-width:95%;line-height:1.5}@keyframes glitch{0%,94%,98%,100%{transform:none}95%{transform:translateX(1px)}96%{text-shadow:-6px 2px #ff5d8f,4px -3px #4de3ff}97%{transform:translateX(-1px)}}
 .intro{position:absolute;z-index:10;bottom:11.6%;left:20px;right:20px;max-width:600px;margin:auto;display:flex;flex-direction:column;gap:10px}.how-to{font-size:14px;color:var(--muted);letter-spacing:.18em}.how-to summary{cursor:pointer;list-style:none;font-size:13px;line-height:1.6}.how-to summary:before{content:'▸ ';font-size:13px}.how-to[open] summary:before{content:'▾ '}.how-to ul{margin:8px 0 10px;padding:0 0 0 16px;line-height:1.5;letter-spacing:.02em;font-size:17px;background:#050a14c7}.intro-links{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px}.intro-links a{margin-right:20px}.text-button{background:none;border:0;padding:0;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}.text-button:hover{color:var(--cyan)}.begin-btn,.next-btn{background:#101d33;border:0;color:var(--foam);font-size:clamp(22px,5.5vw,28px);letter-spacing:.14em;padding:20px 28px 18px;box-shadow:0 0 0 3px #050a14,0 0 0 6px #4de3ff,0 6px 0 6px #123048,0 0 26px #4de3ff4d;animation:button-bob 1.9s ease-in-out infinite}.begin-btn:hover,.next-btn:hover{box-shadow:0 0 0 3px #050a14,0 0 0 6px #ff5d8f,0 6px 0 6px #123048,0 0 34px #ff5d8f8c}.begin-btn:active,.next-btn:active{translate:0 3px}@keyframes button-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}.intro-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px;color:var(--muted);font-size:12px;letter-spacing:.16em}.intro-meta nav{display:flex;gap:8px}.intro-meta button{background:#0b14244d;border:1px solid #203755;padding:7px 11px;color:var(--muted);font-size:12px;letter-spacing:.14em}.intro-meta button:hover{border-color:var(--cyan);color:var(--cyan)}.sample-note{margin:8px 0 0;color:var(--muted);font-size:12px;letter-spacing:.05em;text-align:center}.error{color:var(--pink);line-height:1.5}
@@ -112,7 +112,7 @@ body[data-tier="plankton"][data-phase="plunge"] .mascot img{animation:buddy-sad 
 @keyframes buddy-sad{50%{transform:translateY(5px) rotate(-12deg)}}
 body[data-tier="tooclever"][data-phase="plunge"] .mascot img{animation:buddy-faint 2.3s ease-out forwards}
 @keyframes buddy-faint{to{transform:rotate(150deg);opacity:.4}}
-.results{inset:0 var(--stage-rail) var(--stage-bottom);padding:24px max(20px,calc((100vw - var(--stage-rail)*2 - 448px)/2)) 60px;background:linear-gradient(#050a14db,#050a14b8 30%,#050a14c7);scrollbar-width:thin}
+.results{inset:0 var(--stage-rail) var(--stage-bottom);padding:24px max(20px,calc((100vw - var(--stage-rail)*2 - 448px)/2)) 60px;background:linear-gradient(#050a14f7,#050a14f5 30%,#050a14f5);scrollbar-width:thin}
 .result-header{font-size:13px;line-height:1.5;letter-spacing:.14em;text-transform:uppercase}
 .result-brand{font-size:27px;line-height:1;letter-spacing:.06em;color:var(--foam);text-shadow:-2px 2px #ff5d8f,2px -2px #4de3ffd9,0 0 14px #4de3ff4d}
 .result-score{margin:16px 0 0;gap:16px}
@@ -125,7 +125,7 @@ body[data-tier="tooclever"][data-phase="plunge"] .mascot img{animation:buddy-fai
 .rule:after{height:0;border-top:1px dashed #7d93b833;background:none}
 .dive-chart{height:240px;display:block;border:0;background:none;margin:12px 0 54px;padding:0;position:relative}
 .chart-grid{position:absolute;left:24px;right:0;border-top:1px dashed #7d93b833}
-.chart-grid>span{position:absolute;left:-24px;top:0;transform:translateY(-50%);font-size:10px;color:#7d93b899}
+.chart-grid>span{position:absolute;left:-24px;top:0;transform:translateY(-50%);font-size:10px;color:var(--muted)}
 .dive-columns{position:absolute;inset:0 0 0 32px;display:grid;grid-template-columns:repeat(7,1fr)}
 .dive-column{height:100%;position:relative;min-width:0}
 .dive-stem{position:absolute;left:50%;width:1px;height:var(--drop);background:linear-gradient(transparent,var(--dot-color));opacity:.45}
@@ -219,3 +219,32 @@ body[data-phase="done"] .mascot{z-index:15}
 /* Keep the running panther level while the two sprite frames alternate. */
 body[data-phase="plunge"] .mascot[data-running="true"] img{animation:panther-level-bob .34s steps(2,end) infinite}
 @keyframes panther-level-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-2px) rotate(0)}}
+
+/* Rendering cost. Each rule below keeps the same picture with less work per frame. */
+/* The time bar shrinks with a compositor transform; animating width forced layout on every frame. */
+.time-bar{width:100%;transform:scaleX(var(--time));transform-origin:left center;transition:transform .1s linear}
+/* The glow sits on the animated sprite itself, so the swim animation no longer re-filters its parent every frame. */
+.mascot{filter:none}
+.mascot img,.mascot span{filter:drop-shadow(0 0 10px #ff5d8f55)}
+/* The answer chip is moved with translate from script. */
+.falling-answer{will-change:transform}
+/* The title is transparent away from the start screen; its letters stop animating until it returns. */
+body:not([data-phase="intro"]) .hero-word,
+body:not([data-phase="intro"]) .hero-word>span{animation-play-state:paused}
+/* A dialog or the guide covers the stage: freeze it so the blurred backdrop is rendered once. */
+body.stage-covered #game *,
+body.stage-covered #game *::before,
+body.stage-covered #game *::after{animation-play-state:paused!important}
+
+/* Results screen chrome. The fixed controls and the companion stay off the scrolling sheet. */
+/* With side rails the companion stands in the right rail; without them the script parks it. */
+.mascot[data-parked="true"]{display:none}
+/* Wide screens keep the controls in the sheet's empty side gutters. Phones have no gutter, so the controls
+   move into a bar above the sheet. The bar is the sheet's top border, which lies outside its scrolling area. */
+@media(max-width:699px){
+ :root{--results-bar:54px}
+ .results{border-top:var(--results-bar) solid #050a14}
+ body[data-phase="done"] .menu-btn{top:12px}
+ body[data-phase="done"] .utility{top:12px;flex-direction:row;gap:8px}
+ .result-header{padding-left:0}
+}
