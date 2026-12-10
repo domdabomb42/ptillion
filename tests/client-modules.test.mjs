@@ -74,3 +74,21 @@ test('the copy states the points per scene that the game uses', () => {
   assert.doesNotMatch(app, /one scene per \d+ points/);
   assert.ok(app.includes('one scene per ${SCENE_STEP} points'));
 });
+
+test('the dive log describes every round in its label and sets no hover tooltip', async () => {
+  const { diveChart } = await import('../public/presentation.mjs');
+  const html = diveChart([{ answer: 'A & B', tier: 'rare', score: 60 }, { answer: null, tier: null, score: 0 }], text => text.replace('&', '&amp;'));
+  assert.ok(!html.includes('title='), 'a title attribute pops up as a native tooltip');
+  assert.match(html, /role="img" aria-label="Dive log\. Round 1: A &amp; B, 60 points\. Round 2: miss, 0 points\."/);
+});
+
+test('scene shading is limited to a short band at the top and bottom, and the top band follows the HUD', async () => {
+  const { showsHudShade } = await import('../public/ocean.mjs');
+  for (const phase of ['preview', 'answering', 'plunge', 'landed']) assert.equal(showsHudShade(phase), true, phase);
+  for (const phase of ['intro', 'done']) assert.equal(showsHudShade(phase), false, phase);
+  const ocean = readFileSync(new URL('ocean.mjs', publicDir), 'utf8');
+  const height = name => Number(ocean.match(new RegExp(`const ${name} = (\\d+);`))[1]);
+  assert.ok(height('HUD_SHADE_HEIGHT') <= 120 && height('FOOT_SHADE_HEIGHT') <= 80, 'the bands stay short');
+  assert.ok(!/fillRect\(0, 0, w, h\);\s*if \(showsScenePlate/.test(ocean), 'no full-canvas veil is painted over the scene');
+  assert.ok(!/#07111b[0-9a-f]{2}'\);\s*shade/.test(ocean));
+});

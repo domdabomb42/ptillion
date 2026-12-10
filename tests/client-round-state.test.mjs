@@ -299,20 +299,15 @@ test('the HUD names the round whose prompt or result is on screen', () => {
   assert.ok(app.includes("setText($('round-label'),roundLabel({game,phase"), 'the HUD label is written from roundLabel');
 });
 
-test('on the results screen the companion stands in the side rail, or is hidden when there is no rail', () => {
+test('the results sheet covers the whole stage, so the companion is hidden there at every size', () => {
   const css = source('public/style.css');
-  // The rail is declared in the stylesheet; the script places the companion with the same numbers.
+  // The rail still insets the stage controls during play; the script reads the same numbers.
   assert.ok(css.includes(`@media(min-width:${STAGE_RAIL_MIN_WIDTH}px){:root{--stage-rail:${STAGE_RAIL_PX}px}}`));
-  for (const [width, height] of [[1440, 900], [1440, 1000], [1200, 700], [1920, 1080]]) {
-    const spot = companionSpot({ phase: 'done', width, height, score: 250, size: 140 });
-    assert.equal(spot.shown, true, `${width}x${height}`);
-    // The sheet ends where the rail begins; the whole sprite stays inside the rail.
-    assert.ok(spot.x - 70 >= width - STAGE_RAIL_PX, `${width}x${height}: left edge ${spot.x - 70}`);
-    assert.ok(spot.x + 70 <= width, `${width}x${height}: right edge`);
-    assert.ok(spot.y > 0 && spot.y < height);
-  }
-  for (const [width, height] of [[390, 844], [375, 667], [768, 1024], [1199, 800]]) {
-    assert.equal(companionSpot({ phase: 'done', width, height, score: 250, size: 115 }).shown, false, `${width}x${height}`);
+  const chrome = css.slice(css.lastIndexOf('/* Results screen chrome.'));
+  assert.match(chrome, /(?:^|[}\s])\.results\{inset:0;/, 'no strip of the scene is left beside or below the sheet');
+  assert.match(chrome, /\.mascot\[data-parked="true"\]\{display:none\}/);
+  for (const [width, height] of [[1288, 682], [1440, 900], [1920, 1080], [390, 844], [375, 667], [768, 1024]]) {
+    for (const size of [115, 140]) assert.equal(companionSpot({ phase: 'done', width, height, score: 250, size }).shown, false, `${width}x${height}`);
   }
   // During play nothing changes: the companion crosses the stage with the score and is always shown.
   for (const phase of ['intro', 'preview', 'answering', 'plunge', 'landed']) {
@@ -337,7 +332,7 @@ test('the stage cannot be scrolled by the browser bringing the answer box into v
   for (const call of app.match(/\$\('answer'\)\.focus\([^)]*\)/g)) assert.equal(call, "$('answer').focus({preventScroll:true})");
 });
 
-test('on phones the results screen keeps its controls in a bar above the scrolling sheet', () => {
+test('the results screen keeps its controls in a bar above the scrolling sheet, phones included', () => {
   const css = source('public/style.css');
   const phone = css.slice(css.lastIndexOf('/* Results screen chrome.'));
   assert.ok(phone.length > 0 && css.includes('/* Results screen chrome.'));
