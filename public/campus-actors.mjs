@@ -59,7 +59,7 @@ export function drawActors(c,scene,t){
       box(c,x+Math.round(Math.sin(t*5+i)*2),y-4,5,2,'#d6a07b');box(c,x+7,y-3,2,2,'#f0df9d');
     }
     nameplate(c,'Dr. McGrath',42,94,'#f8e4b7');
-    nameplate(c,'Dr. PetenGOAT',113,91,'#f8e4b7');
+    nameplate(c,'Mr. PetenGOAT',113,91,'#f8e4b7');
   }else if(scene===5){
     for(const [x,y,i] of [[51,102,0],[194,126,1],[241,117,2],[325,102,3]]){
       speech(c,x+4,y,t,i,i===2?'#f6d28c':'#d2e7db');

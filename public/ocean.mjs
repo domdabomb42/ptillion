@@ -107,8 +107,9 @@ export class Ocean {
     const pantherY=this.phase==='intro'?h*.67:this.phase==='done'?h*.17:this.phase==='landed'?h*.77:h*.69;
     const follow=1-Math.exp(-3.5*(this.dt||.016));this.mx=mix(this.mx*w,pantherX,follow)/w;this.my=mix(this.my*h,pantherY,follow)/h;
     const isPanther=['panther','evil'].includes(this.mascot.dataset.buddy);
+    const running=isPanther&&!this.reduced&&this.phase==='plunge'&&this.target>this.cameraDepth+1;
+    this.mascot.dataset.running=String(running);
     if(isPanther){
-      const running=!this.reduced&&this.phase==='plunge'&&this.target>this.cameraDepth+1;
       const frame=running?`panther-run-${1+Math.floor(this.time*7)%2}.png`:'panther-sit.png';
       const img=this.mascot.querySelector('img');
       if(img.dataset.frame!==frame){img.dataset.frame=frame;img.src='/assets/'+frame}

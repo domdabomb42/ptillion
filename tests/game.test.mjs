@@ -6,7 +6,7 @@ import worker, { validateReference } from '../src/worker.mjs';
 import { DEMO } from '../src/demo.mjs';
 import { SITE } from '../src/config.mjs';
 import { documents, aiLinks } from '../src/docs.mjs';
-import { etDate, resetAt, normalize, matchAnswer, TIERS } from '../public/rules.mjs';
+import { etDate, resetAt, normalize, matchAnswer, shareText, TIERS } from '../public/rules.mjs';
 import { homePage } from '../src/html.mjs';
 import { parkTudorPuzzle, PARK_CATEGORIES } from '../src/park-tudor.mjs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
@@ -72,17 +72,18 @@ test('Park Tudor daily chooses one question per category and keeps normal practi
   assert.notEqual(daily.runId,practice.runId);
   s.env.DB.close();
 });
-test('campus route advances at each 70-point boundary and stops at the lounge',()=>{
+test('campus route advances at each 85-point boundary and stops at the lounge',()=>{
   assert.equal(SCENE_NAMES.length,6);
   assert.equal(sceneForScore(0),0);
-  assert.equal(sceneForScore(69),0);
-  assert.equal(sceneForScore(70),1);
+  assert.equal(sceneForScore(84),0);
   assert.equal(sceneForScore(85),1);
-  assert.equal(sceneForScore(140),2);
-  assert.equal(sceneForScore(210),3);
-  assert.equal(sceneForScore(280),4);
-  assert.equal(sceneForScore(350),5);
+  assert.equal(sceneForScore(169),1);
+  assert.equal(sceneForScore(170),2);
+  assert.equal(sceneForScore(255),3);
+  assert.equal(sceneForScore(340),4);
+  assert.equal(sceneForScore(425),5);
   assert.equal(sceneForScore(700),5);
+  assert.match(shareText(1,[{score:85,tier:'deepcut'}]),/85\/700 · scene 2\/6/);
 });
 test('Park Tudor names require a surname and classes reject ambiguous subjects',()=>{
   const faculty=[{answer:'Sarah Bigler',tier:'plankton'},{answer:'Sarah Freehauf',tier:'rare'}];

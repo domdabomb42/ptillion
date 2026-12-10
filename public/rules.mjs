@@ -6,6 +6,7 @@ export const TIERS = {
   deepcut: { name: 'Panther Pull', score: 85, emoji: '🏮', color: '#9d7bff', blurb: 'True obscurity. Few go this deep.' },
   krillion: { name: 'One in a PTillion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'The designated gem. Trench floor.' },
 };
+export const SCENE_STEP = TIERS.deepcut.score;
 export const BANDS = [
   { min: 0, max: 150, tier: 'plankton', name: 'Brebeuf Brave Level', text: 'The campus route has just begun.' },
   { min: 151, max: 250, tier: 'schooler', name: 'Panther', text: 'Moving through campus.' },
@@ -62,5 +63,5 @@ export function matchAnswer(input, answers, category = '') {
 }
 export function shareText(day, results, link = 'http://localhost:3051') {
   const score = results.reduce((s, r) => s + r.score, 0);
-  return `PTillion #${day} 🐈‍⬛\n${score}/700 · scene ${Math.min(6,Math.floor(score/70)+1)}/6\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${link}`;
+  return `PTillion #${day} 🐈‍⬛\n${score}/700 · scene ${Math.min(6,Math.floor(score/SCENE_STEP)+1)}/6\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${link}`;
 }
