@@ -1,16 +1,16 @@
 {
- "_note": "Written by research/rarity/scripts/set-tiers.mjs from the three raters' scores and the owner's workbook tiers. Do not edit by hand: change the ratings or the rules in method.mjs and run the script again. This is the only overlay that sets tiers. Every answer of every question is listed, keyed by the name it has before 96-renames.json. Method and results: research/rarity/report.md.",
+ "_note": "Written by research/rarity/scripts/set-tiers.mjs from the three raters' scores, the owner's workbook tiers and the divisions in src/bank/data/faculty-roles.json. Do not edit by hand: change the ratings or the rules in method.mjs and run the script again. This is the only overlay that sets tiers. Every answer of every question is listed, keyed by the name it has before 96-renames.json. Method and results: research/rarity/report.md.",
  "pt-1": {
   "tiers": {
    "Alexandra Nahmias": "deepcut",
    "Emily DeLaney": "deepcut",
    "Jane Sidey": "plankton",
    "Katrina Dawson": "schooler",
-   "Laura Gellin": "schooler",
-   "Liz Odmark": "rare",
+   "Laura Gellin": "plankton",
+   "Liz Odmark": "deepcut",
    "Maxwell Johnson": "plankton",
    "Sarah Bigler": "schooler",
-   "Sarah Freehauf": "rare",
+   "Sarah Freehauf": "schooler",
    "Tiffany Venturi": "krillion",
    "Tyra Seldon": "schooler"
   }
@@ -18,14 +18,14 @@
  "pt-2": {
   "tiers": {
    "Bethanie Cosman": "krillion",
-   "Drew Bogan": "rare",
+   "Drew Bogan": "deepcut",
    "Eric Petenbrink": "schooler",
    "Gary Bender": "schooler",
    "Joseph Fumusa": "plankton",
    "Matthew McGrath": "plankton",
    "Peter Smith": "schooler",
    "Rachel Couch": "schooler",
-   "Sven Dubie": "schooler",
+   "Sven Dubie": "plankton",
    "T.J. Gee": "deepcut"
   }
  },
@@ -54,11 +54,11 @@
    "Chuck Flowers": "plankton",
    "Colin Oakley": "deepcut",
    "David Ackerman": "deepcut",
-   "Jennifer Hufford": "krillion",
-   "Jennifer Nie": "rare",
+   "Jennifer Hufford": "deepcut",
+   "Jennifer Nie": "deepcut",
    "Jessica Spiars": "deepcut",
    "José Valencia": "schooler",
-   "Julie Scull": "deepcut",
+   "Julie Scull": "krillion",
    "Lamonte Kuskye": "schooler",
    "Melissa Garcia": "deepcut",
    "Nathan Uhl": "schooler",
@@ -69,16 +69,16 @@
   "tiers": {
    "Autumn Brown": "plankton",
    "Dario Untama": "schooler",
-   "Fred Pinch": "schooler",
-   "Jacob Kowal": "deepcut",
+   "Fred Pinch": "plankton",
+   "Jacob Kowal": "krillion",
    "Kirsten Edwards": "schooler",
    "Lina Kesner": "deepcut",
    "Lizzie Muller": "schooler",
-   "Madilyn Wincek": "rare",
+   "Madilyn Wincek": "schooler",
    "Scott McDougall": "schooler",
-   "Wendy Sibbitt": "krillion",
-   "Les McSparrin": "deepcut",
-   "Nisha Padhye": "deepcut"
+   "Wendy Sibbitt": "deepcut",
+   "Les McSparrin": "rare",
+   "Nisha Padhye": "rare"
   }
  },
  "pt-6": {
@@ -603,9 +603,9 @@
    "Andrew Trachtman": "deepcut",
    "Autumn Brown": "plankton",
    "Brenna Pawelkowski": "deepcut",
-   "Charlie Stewart": "deepcut",
+   "Charlie Stewart": "krillion",
    "Courtney Whitehead": "plankton",
-   "Drew Bogan": "rare",
+   "Drew Bogan": "deepcut",
    "Dwayne Cobb": "deepcut",
    "Eddy Wagner": "plankton",
    "Hector Clavijo": "rare",
@@ -623,10 +623,10 @@
    "Spencer Summerville": "plankton",
    "Steve Lebovits": "rare",
    "TJ Whiteman": "deepcut",
-   "Inga Kahre": "rare",
+   "Inga Kahre": "schooler",
    "Joshua Kelly": "rare",
    "Julio Sanchez": "deepcut",
-   "Brooke McNary": "krillion"
+   "Brooke McNary": "deepcut"
   }
  },
  "pt-25": {
@@ -1353,9 +1353,9 @@
  },
  "pt-28": {
   "tiers": {
-   "Ahrod Lloyd": "rare",
+   "Ahrod Lloyd": "deepcut",
    "Andrea Untama": "deepcut",
-   "Autumn Brown": "schooler",
+   "Autumn Brown": "plankton",
    "Cathy Chapelle": "krillion",
    "Charlie Stewart": "deepcut",
    "Chloe English": "deepcut",
@@ -1370,18 +1370,18 @@
  "pt-29": {
   "tiers": {
    "A.J. McIntosh": "plankton",
-   "Abby Diaz": "rare",
+   "Abby Diaz": "deepcut",
    "Abby Ford": "deepcut",
    "Abby Stewart": "deepcut",
-   "Ahrod Lloyd": "rare",
+   "Ahrod Lloyd": "deepcut",
    "Alexandra Nahmias": "deepcut",
-   "Allison Flook": "deepcut",
+   "Allison Flook": "krillion",
    "Amber Chance": "deepcut",
    "Amy Schmidt": "rare",
    "Andrea Untama": "deepcut",
    "Ann Kizer": "schooler",
    "Annie Crafton": "deepcut",
-   "April Thomas": "krillion",
+   "April Thomas": "deepcut",
    "Ariana Wiggins": "deepcut",
    "Ariel Baker-Alfeld": "deepcut",
    "Ashley Bennett": "deepcut",
@@ -1391,7 +1391,7 @@
  },
  "pt-30": {
   "tiers": {
-   "Barb Laughner": "rare",
+   "Barb Laughner": "deepcut",
    "Barbara Skelton": "schooler",
    "Becky Nelson": "deepcut",
    "Beth Whitehead": "krillion",
@@ -1409,13 +1409,13 @@
    "Carmen Taylor": "schooler",
    "Carolyn Schilling": "deepcut",
    "Carrie Blankenbaker": "deepcut",
-   "Carrie Bragg": "krillion",
-   "Carrie Poehlein": "schooler",
-   "Cassie Nelson Craig": "schooler",
+   "Carrie Bragg": "deepcut",
+   "Carrie Poehlein": "plankton",
+   "Cassie Nelson Craig": "plankton",
    "Cathy Chapelle": "deepcut",
-   "Charlie Stewart": "rare",
+   "Charlie Stewart": "deepcut",
    "Chia-Chee Chiu": "rare",
-   "Chloe English": "deepcut",
+   "Chloe English": "krillion",
    "Chris Arney": "deepcut",
    "Chris Cowie": "plankton",
    "Chris Front": "plankton",
@@ -1431,15 +1431,15 @@
    "Eli Salatich": "deepcut",
    "Elizabeth Recio-Wentz": "deepcut",
    "Emily Brosius": "deepcut",
-   "Emily Butler": "rare",
+   "Emily Butler": "deepcut",
    "Emily DeLaney": "deepcut",
    "Emily Groves": "deepcut",
-   "Emily Hoff": "schooler",
+   "Emily Hoff": "plankton",
    "Emily Schick": "deepcut",
    "Emily Wilhelm": "deepcut",
-   "Emma DePrez": "rare",
+   "Emma DePrez": "schooler",
    "Emma Kirby": "krillion",
-   "Eric Petenbrink": "schooler",
+   "Eric Petenbrink": "plankton",
    "Eva-Maria Lemon": "deepcut"
   }
  },
@@ -1447,7 +1447,7 @@
   "tiers": {
    "Jackie Doyle": "deepcut",
    "Jacob Kowal": "deepcut",
-   "Jacqueline Fish": "deepcut",
+   "Jacqueline Fish": "krillion",
    "Jamey Everett": "deepcut",
    "Jamie Elkins": "rare",
    "Jamie Napier": "schooler",
@@ -1455,7 +1455,7 @@
    "Jane Sidey": "plankton",
    "Janice Vote": "schooler",
    "Janine Huber": "deepcut",
-   "Jeff Edwards": "rare",
+   "Jeff Edwards": "deepcut",
    "Jennifer Davison": "deepcut",
    "Jennifer Gulino": "rare",
    "Jennifer Hufford": "deepcut",
@@ -1466,7 +1466,7 @@
    "Joseph Fumusa": "plankton",
    "José Valencia": "schooler",
    "Julie Scull": "deepcut",
-   "Jacqueline Rosen": "krillion"
+   "Jacqueline Rosen": "deepcut"
   }
  },
  "pt-34": {
@@ -1475,11 +1475,11 @@
    "Kate Broadbent": "deepcut",
    "Kate Fallon": "rare",
    "Kathryn Lerch": "deepcut",
-   "Kathy Knisely": "deepcut",
+   "Kathy Knisely": "krillion",
    "Katie Berline": "deepcut",
-   "Katrina Dawson": "schooler",
-   "Katy Gentry McCord": "krillion",
-   "Kelin Mark": "schooler",
+   "Katrina Dawson": "plankton",
+   "Katy Gentry McCord": "deepcut",
+   "Kelin Mark": "rare",
    "Kelly Johnson": "plankton",
    "Kelly Norton": "deepcut",
    "Kelly Rees": "deepcut",
@@ -1492,8 +1492,8 @@
   "tiers": {
    "Lamonte Kuskye": "schooler",
    "Lane Waters": "deepcut",
-   "Lara Daniel": "deepcut",
-   "Laura Gellin": "schooler",
+   "Lara Daniel": "krillion",
+   "Laura Gellin": "plankton",
    "Laura Isaacson": "deepcut",
    "Laura Murphy": "deepcut",
    "Les McSparrin": "plankton",
@@ -1504,11 +1504,11 @@
    "Lina Kesner": "deepcut",
    "Lindsey Lawrence": "deepcut",
    "Lisa Picha": "deepcut",
-   "Liz Odmark": "rare",
+   "Liz Odmark": "deepcut",
    "Lizzie Muller": "schooler",
-   "Lori Colcord": "krillion",
+   "Lori Colcord": "deepcut",
    "Lori Morales": "deepcut",
-   "Loïc André": "rare"
+   "Loïc André": "deepcut"
   }
  },
  "pt-36": {
@@ -1517,7 +1517,7 @@
    "Madison Quinnette": "deepcut",
    "Makenzie Cerny": "krillion",
    "Mallory Jurkash": "deepcut",
-   "Marshay Allen": "rare",
+   "Marshay Allen": "deepcut",
    "Martha Zetzl": "deepcut",
    "Marty Mehringer": "deepcut",
    "Mary McGonagle": "rare",
@@ -1541,7 +1541,7 @@
    "Sara Rogers": "deepcut",
    "Sara South": "krillion",
    "Sarah Bigler": "schooler",
-   "Sarah Freehauf": "rare",
+   "Sarah Freehauf": "schooler",
    "Sarah Webster": "plankton",
    "Scott McDougall": "schooler",
    "Seth Risinger": "plankton",
@@ -1557,7 +1557,7 @@
  },
  "pt-38": {
   "tiers": {
-   "T.J. Gee": "rare",
+   "T.J. Gee": "deepcut",
    "Tami Hunt": "deepcut",
    "Tami Roth": "deepcut",
    "Tiffany Venturi": "deepcut",
@@ -1565,7 +1565,7 @@
    "Tom McTamney": "krillion",
    "Tracey Petrov": "deepcut",
    "Tracy Borel": "deepcut",
-   "Tyra Seldon": "schooler",
+   "Tyra Seldon": "plankton",
    "Tomi Hsiao": "deepcut"
   }
  },
@@ -1576,15 +1576,15 @@
    "Autumn Brown": "plankton",
    "Carrie Blankenbaker": "deepcut",
    "Carrie Bragg": "deepcut",
-   "Drew Bogan": "rare",
+   "Drew Bogan": "deepcut",
    "Emily Brosius": "deepcut",
    "Emily Butler": "deepcut",
-   "Gary Bender": "schooler",
+   "Gary Bender": "plankton",
    "Kate Broadbent": "krillion",
    "Katie Berline": "deepcut",
    "Missy Berny": "rare",
    "Nolan Brokamp": "rare",
-   "Rebecca Belu-Henss": "rare",
+   "Rebecca Belu-Henss": "schooler",
    "Sarah Bigler": "schooler",
    "Sheila Bilimoria": "deepcut",
    "Stephanie Behringer": "deepcut",
@@ -1593,17 +1593,17 @@
  },
  "pt-40": {
   "tiers": {
-   "Amber Chance": "deepcut",
+   "Amber Chance": "krillion",
    "Annie Crafton": "deepcut",
    "Bethanie Cosman": "deepcut",
    "Brian Clarke": "plankton",
-   "Cassie Nelson Craig": "schooler",
+   "Cassie Nelson Craig": "plankton",
    "Cathy Chapelle": "deepcut",
    "Chia-Chee Chiu": "rare",
    "Chris Cowie": "plankton",
    "Heather Carmody": "deepcut",
    "Lori Colcord": "deepcut",
-   "Makenzie Cerny": "krillion",
+   "Makenzie Cerny": "deepcut",
    "Rachel Couch": "schooler",
    "Shannon Chapman": "deepcut",
    "Ying-Sin Chen": "schooler"
@@ -1616,7 +1616,7 @@
    "Emma DePrez": "schooler",
    "Jackie Doyle": "deepcut",
    "Jennifer Davison": "deepcut",
-   "Katrina Dawson": "schooler",
+   "Katrina Dawson": "plankton",
    "Lara Daniel": "deepcut",
    "Rachel Dabertin": "krillion",
    "Sven Dubie": "plankton"
@@ -1643,7 +1643,7 @@
    "Ann Kizer": "schooler",
    "Emma Kirby": "krillion",
    "Hope Kerber": "deepcut",
-   "Inga Kahre": "schooler",
+   "Inga Kahre": "plankton",
    "Jacob Kowal": "deepcut",
    "Kathy Knisely": "deepcut",
    "Lamonte Kuskye": "schooler",
@@ -1657,19 +1657,19 @@
    "Audra McAllister": "deepcut",
    "Dede Moore": "plankton",
    "Jennifer Mehringer": "deepcut",
-   "Katy Gentry McCord": "krillion",
-   "Kelin Mark": "schooler",
+   "Katy Gentry McCord": "deepcut",
+   "Kelin Mark": "rare",
    "Laura Murphy": "deepcut",
    "Les McSparrin": "plankton",
    "Lizzie Muller": "schooler",
    "Lori Morales": "deepcut",
    "Marty Mehringer": "deepcut",
-   "Mary McGonagle": "rare",
+   "Mary McGonagle": "deepcut",
    "Matthew McGrath": "plankton",
    "Molly Murphy": "deepcut",
    "Ryan Mossakowski": "schooler",
-   "Scott McDougall": "rare",
-   "Tom McTamney": "deepcut"
+   "Scott McDougall": "schooler",
+   "Tom McTamney": "krillion"
   }
  },
  "pt-45": {
@@ -1677,12 +1677,12 @@
    "Carrie Poehlein": "plankton",
    "David Pritchard": "schooler",
    "Eric Petenbrink": "schooler",
-   "Fred Pinch": "schooler",
-   "Grace Perry": "krillion",
+   "Fred Pinch": "plankton",
+   "Grace Perry": "deepcut",
    "Lisa Picha": "deepcut",
    "Mitch Poetter": "plankton",
    "Nisha Padhye": "schooler",
-   "Tracey Petrov": "deepcut"
+   "Tracey Petrov": "krillion"
   }
  },
  "pt-46": {
@@ -1690,20 +1690,20 @@
    "Blair Richards": "deepcut",
    "Elizabeth Recio-Wentz": "deepcut",
    "Ivone Razzino": "deepcut",
-   "Kelly Rees": "deepcut",
-   "Ryan Ritz": "schooler",
-   "Sara Rogers": "rare",
+   "Kelly Rees": "krillion",
+   "Ryan Ritz": "plankton",
+   "Sara Rogers": "deepcut",
    "Seth Risinger": "plankton",
    "Tami Roth": "deepcut",
    "Toby Rogers": "plankton",
-   "Jacqueline Rosen": "krillion"
+   "Jacqueline Rosen": "deepcut"
   }
  },
  "pt-47": {
   "tiers": {
    "Abby Stewart": "deepcut",
    "Amy Schmidt": "rare",
-   "Barbara Skelton": "rare",
+   "Barbara Skelton": "schooler",
    "Carolyn Schilling": "deepcut",
    "Charlie Stewart": "deepcut",
    "Douglas Stotts": "deepcut",
@@ -1711,18 +1711,18 @@
    "Emily Schick": "deepcut",
    "Jamie Salatich": "deepcut",
    "Jane Sidey": "plankton",
-   "Jessica Siebert": "rare",
-   "Jessica Spiars": "krillion",
+   "Jessica Siebert": "schooler",
+   "Jessica Spiars": "deepcut",
    "Julie Scull": "deepcut",
    "Michael Saridakis": "schooler",
-   "Neelum Shah": "deepcut",
-   "Peter Smith": "schooler",
+   "Neelum Shah": "rare",
+   "Peter Smith": "plankton",
    "Sara South": "deepcut",
    "Shari Sutton": "plankton",
    "Spencer Summerville": "plankton",
-   "Tyra Seldon": "rare",
+   "Tyra Seldon": "schooler",
    "Wendy Sibbitt": "deepcut",
-   "Winda Setyaweni": "deepcut"
+   "Winda Setyaweni": "krillion"
   }
  },
  "pt-48": {
@@ -1739,7 +1739,7 @@
    "Holly Wood": "deepcut",
    "Lane Waters": "deepcut",
    "LiAnn Wolfe": "rare",
-   "Madilyn Wincek": "rare",
+   "Madilyn Wincek": "schooler",
    "Michael Webster": "deepcut",
    "Rachael Wendling": "deepcut",
    "Sarah Webster": "plankton",
@@ -1750,19 +1750,19 @@
   "tiers": {
    "Alexandra Nahmias": "deepcut",
    "Andrea Untama": "deepcut",
-   "Ariana Wiggins": "krillion",
+   "Ariana Wiggins": "deepcut",
    "Audra McAllister": "deepcut",
    "Barbara Skelton": "schooler",
-   "Emma DePrez": "schooler",
+   "Emma DePrez": "plankton",
    "Emma Kirby": "deepcut",
    "Eva-Maria Lemon": "deepcut",
    "Inga Kahre": "plankton",
    "Jessica Siebert": "schooler",
    "Jessica Spiars": "deepcut",
-   "Katrina Dawson": "schooler",
+   "Katrina Dawson": "plankton",
    "Krista Fox": "deepcut",
    "Lara Daniel": "deepcut",
-   "Laura Gellin": "schooler",
+   "Laura Gellin": "plankton",
    "Laura Isaacson": "deepcut",
    "Laura Murphy": "deepcut",
    "Lina Kesner": "deepcut",
@@ -1770,13 +1770,13 @@
    "Martha Zetzl": "deepcut",
    "Melissa Garcia": "deepcut",
    "Monica Untama": "deepcut",
-   "Nisha Padhye": "rare",
-   "Rebecca Belu-Henss": "rare",
+   "Nisha Padhye": "schooler",
+   "Rebecca Belu-Henss": "schooler",
    "Sara Rogers": "deepcut",
    "Sara South": "deepcut",
    "Sheila Bilimoria": "deepcut",
    "Tyra Seldon": "schooler",
-   "Winda Setyaweni": "deepcut"
+   "Winda Setyaweni": "krillion"
   }
  },
  "pt-50": {
@@ -1785,9 +1785,9 @@
    "Bethanie Cosman": "deepcut",
    "Camille T. Wiggins": "rare",
    "Carrie Blankenbaker": "deepcut",
-   "Carrie Bragg": "deepcut",
+   "Carrie Bragg": "krillion",
    "Carrie Poehlein": "plankton",
-   "Cassie Nelson Craig": "schooler",
+   "Cassie Nelson Craig": "plankton",
    "Charlie Stewart": "deepcut",
    "Chia-Chee Chiu": "rare",
    "Chloe English": "deepcut",
@@ -1798,7 +1798,7 @@
    "Jackie Doyle": "deepcut",
    "Jacqueline Fish": "deepcut",
    "Jamie Elkins": "rare",
-   "Jamie Napier": "rare",
+   "Jamie Napier": "schooler",
    "Jamie Salatich": "deepcut",
    "Jane Sidey": "plankton",
    "Janice Vote": "schooler",
@@ -1809,11 +1809,11 @@
    "Katie Berline": "deepcut",
    "Lamonte Kuskye": "schooler",
    "Lane Waters": "deepcut",
-   "Leslie Trtan": "krillion",
-   "Lizzie Muller": "rare",
+   "Leslie Trtan": "deepcut",
+   "Lizzie Muller": "schooler",
    "Makenzie Cerny": "deepcut",
    "Michelle VanderPlaats": "schooler",
-   "Nicole Tremblay": "rare",
+   "Nicole Tremblay": "schooler",
    "Shelle Wright": "deepcut",
    "Stephanie Behringer": "deepcut",
    "Jacqueline Rosen": "deepcut",
@@ -1824,8 +1824,8 @@
   "tiers": {
    "Beth Whitehead": "deepcut",
    "Elizabeth Recio-Wentz": "deepcut",
-   "Hannah Herman": "deepcut",
-   "Hannah Wright": "krillion",
+   "Hannah Herman": "krillion",
+   "Hannah Wright": "deepcut",
    "Joseph Fumusa": "plankton",
    "Mitch Poetter": "plankton",
    "Sarah Bigler": "schooler",
@@ -1839,8 +1839,8 @@
    "Brandi Williams": "deepcut",
    "Eli Salatich": "deepcut",
    "Kali Flores": "rare",
-   "Lili Helmuth": "deepcut",
-   "Lori Colcord": "krillion",
+   "Lili Helmuth": "krillion",
+   "Lori Colcord": "deepcut",
    "Lori Morales": "deepcut",
    "Sandi Johnson": "plankton",
    "Shari Sutton": "plankton",
@@ -1855,38 +1855,38 @@
    "Ariel Baker-Alfeld": "deepcut",
    "Bill Langley-Bostick": "schooler",
    "Maxwell Johnson": "plankton",
-   "Michael Saridakis": "schooler",
+   "Michael Saridakis": "plankton",
    "Michael Webster": "deepcut",
    "Phil Lashley": "deepcut",
    "Rachael Wendling": "deepcut",
-   "Rachel Couch": "schooler",
+   "Rachel Couch": "plankton",
    "Rachel Dabertin": "deepcut"
   }
  },
  "pt-54": {
   "tiers": {
-   "Allison Flook": "krillion",
+   "Allison Flook": "deepcut",
    "Ann Kizer": "rare",
    "Autumn Brown": "plankton",
    "Brian Clarke": "plankton",
-   "Carmen Taylor": "rare",
+   "Carmen Taylor": "schooler",
    "Carolyn Schilling": "deepcut",
    "Colin Oakley": "deepcut",
-   "Kathryn Lerch": "deepcut",
-   "Kelin Mark": "schooler",
+   "Kathryn Lerch": "krillion",
+   "Kelin Mark": "rare",
    "Kirsten Edwards": "rare",
    "LiAnn Wolfe": "rare",
-   "Madilyn Wincek": "rare",
+   "Madilyn Wincek": "schooler",
    "Madison Quinnette": "deepcut",
    "Morgan Johnson": "deepcut",
-   "Nathan Uhl": "rare",
+   "Nathan Uhl": "schooler",
    "Nolan Brokamp": "rare",
-   "Ryan Mossakowski": "schooler",
-   "Ryan Ritz": "schooler",
+   "Ryan Mossakowski": "plankton",
+   "Ryan Ritz": "plankton",
    "Shannon Chapman": "deepcut",
    "Stephen Greiner": "deepcut",
-   "Sven Dubie": "schooler",
-   "Ying-Sin Chen": "rare"
+   "Sven Dubie": "plankton",
+   "Ying-Sin Chen": "schooler"
   }
  },
  "pt-55": {
@@ -1901,7 +1901,7 @@
    "Jennifer Hufford": "deepcut",
    "Jennifer Mehringer": "deepcut",
    "Jennifer Nie": "deepcut",
-   "Peter Smith": "schooler",
+   "Peter Smith": "plankton",
    "Spencer Summerville": "plankton"
   }
  },
@@ -1924,7 +1924,7 @@
    "Emily Hoff": "schooler",
    "Emily Schick": "deepcut",
    "Emily Wilhelm": "deepcut",
-   "Gary Bender": "schooler",
+   "Gary Bender": "plankton",
    "Holly Wood": "deepcut",
    "Jamey Everett": "deepcut",
    "Kathy Knisely": "deepcut",
@@ -1936,9 +1936,9 @@
    "Lily Forrestal": "deepcut",
    "Lindsey Lawrence": "deepcut",
    "Mallory Jurkash": "deepcut",
-   "Marshay Allen": "rare",
+   "Marshay Allen": "deepcut",
    "Marty Mehringer": "deepcut",
-   "Mary McGonagle": "rare",
+   "Mary McGonagle": "deepcut",
    "Melody Finchum": "deepcut",
    "Missy Berny": "rare",
    "Molly Murphy": "deepcut",
@@ -1952,21 +1952,21 @@
  "pt-57": {
   "tiers": {
    "Abby Ford": "deepcut",
-   "Ahrod Lloyd": "rare",
+   "Ahrod Lloyd": "deepcut",
    "Ariel Baker-Alfeld": "deepcut",
    "Beth Whitehead": "deepcut",
-   "Brent England": "rare",
+   "Brent England": "deepcut",
    "Courtney Whitehead": "plankton",
-   "David Pritchard": "schooler",
-   "Holly Wood": "deepcut",
-   "Jennifer Hufford": "krillion",
+   "David Pritchard": "plankton",
+   "Holly Wood": "krillion",
+   "Jennifer Hufford": "deepcut",
    "Katy Gentry McCord": "deepcut",
    "Lori Colcord": "deepcut"
   }
  },
  "pt-58": {
   "tiers": {
-   "Amber Chance": "krillion",
+   "Amber Chance": "deepcut",
    "Brian Clarke": "plankton",
    "Cathy Chapelle": "deepcut",
    "Chris Cowie": "plankton",
@@ -1980,13 +1980,13 @@
    "Lamonte Kuskye": "rare",
    "LiAnn Wolfe": "rare",
    "Lindsey Lawrence": "deepcut",
-   "Loïc André": "rare",
-   "Madison Quinnette": "deepcut",
-   "Mary McGonagle": "rare",
-   "Nisha Padhye": "rare",
+   "Loïc André": "deepcut",
+   "Madison Quinnette": "krillion",
+   "Mary McGonagle": "deepcut",
+   "Nisha Padhye": "schooler",
    "Spencer Summerville": "plankton",
-   "Sven Dubie": "schooler",
-   "T.J. Gee": "rare"
+   "Sven Dubie": "plankton",
+   "T.J. Gee": "deepcut"
   }
  },
  "pt-59": {
@@ -2003,7 +2003,7 @@
    "Mallory Jurkash": "deepcut",
    "Matthew McGrath": "plankton",
    "Neelum Shah": "rare",
-   "Peter Smith": "schooler",
+   "Peter Smith": "plankton",
    "Rachel Couch": "schooler",
    "Sara South": "deepcut",
    "Tami Roth": "deepcut"
@@ -2016,37 +2016,37 @@
    "Barbara Skelton": "schooler",
    "Becky Nelson": "deepcut",
    "Bethanie Cosman": "deepcut",
-   "Carrie Poehlein": "schooler",
+   "Carrie Poehlein": "plankton",
    "David Ackerman": "deepcut",
-   "Drew Bogan": "rare",
+   "Drew Bogan": "deepcut",
    "Eva-Maria Lemon": "deepcut",
    "Hannah Herman": "deepcut",
    "Jennifer Davison": "deepcut",
    "Kate Fallon": "deepcut",
    "Katrina Dawson": "schooler",
    "Kelly Johnson": "plankton",
-   "Kelly Norton": "krillion",
+   "Kelly Norton": "deepcut",
    "Laura Gellin": "schooler",
    "Laura Isaacson": "deepcut",
    "Les McSparrin": "plankton",
    "Leslie Trtan": "deepcut",
-   "Marshay Allen": "rare",
+   "Marshay Allen": "deepcut",
    "Maxwell Johnson": "plankton",
    "Morgan Johnson": "deepcut",
    "Rachel Dabertin": "deepcut",
    "Sandi Johnson": "schooler",
    "Shannon Chapman": "deepcut",
-   "Shari Sutton": "schooler",
+   "Shari Sutton": "plankton",
    "Tyra Seldon": "schooler",
-   "Ying-Sin Chen": "rare",
-   "Jacqueline Rosen": "deepcut"
+   "Ying-Sin Chen": "schooler",
+   "Jacqueline Rosen": "krillion"
   }
  },
  "pt-61": {
   "tiers": {
    "Ann Kizer": "rare",
    "Audra McAllister": "deepcut",
-   "Barb Laughner": "rare",
+   "Barb Laughner": "deepcut",
    "Carmen Taylor": "schooler",
    "Carrie Blankenbaker": "deepcut",
    "Eddy Wagner": "plankton",
@@ -2072,9 +2072,9 @@
  "pt-62": {
   "tiers": {
    "Alexandra Nahmias": "deepcut",
-   "April Thomas": "deepcut",
+   "April Thomas": "krillion",
    "Ariana Wiggins": "deepcut",
-   "Blair Richards": "krillion",
+   "Blair Richards": "deepcut",
    "Brandi Williams": "deepcut",
    "Camille T. Wiggins": "rare",
    "Chuck Flowers": "schooler",
@@ -2083,7 +2083,7 @@
    "Emily Groves": "deepcut",
    "Heather Teets": "plankton",
    "Jamie Elkins": "rare",
-   "Jeff Edwards": "rare",
+   "Jeff Edwards": "deepcut",
    "Jessica Spiars": "deepcut",
    "Kali Flores": "deepcut",
    "Kelly Rees": "deepcut",
@@ -2092,7 +2092,7 @@
    "Lori Morales": "deepcut",
    "Michael Saridakis": "schooler",
    "Michelle VanderPlaats": "schooler",
-   "Rebecca Belu-Henss": "rare",
+   "Rebecca Belu-Henss": "schooler",
    "Sara Rogers": "deepcut",
    "Toby Rogers": "plankton",
    "William Griffiths": "schooler"
@@ -2102,13 +2102,13 @@
   "tiers": {
    "Abby Stewart": "deepcut",
    "Amy Schmidt": "rare",
-   "Ashley Bennett": "rare",
-   "Charlie Stewart": "rare",
+   "Ashley Bennett": "deepcut",
+   "Charlie Stewart": "deepcut",
    "Chris Front": "plankton",
    "Hannah Wright": "deepcut",
    "Heather Hohlt": "krillion",
    "Jamey Everett": "deepcut",
-   "Jessica Siebert": "schooler",
+   "Jessica Siebert": "plankton",
    "Kate Broadbent": "deepcut",
    "Shelle Wright": "deepcut",
    "Tami Hunt": "deepcut",
@@ -2117,17 +2117,17 @@
  },
  "pt-64": {
   "tiers": {
-   "Chris Arney": "rare",
+   "Chris Arney": "deepcut",
    "Colin Oakley": "deepcut",
    "Emily DeLaney": "deepcut",
    "Emma Kirby": "deepcut",
-   "Grace Perry": "rare",
+   "Grace Perry": "deepcut",
    "Heather Carmody": "deepcut",
    "Jane Sidey": "plankton",
    "Kathy Knisely": "krillion",
    "Laura Murphy": "deepcut",
    "Makenzie Cerny": "deepcut",
-   "Missy Berny": "schooler",
+   "Missy Berny": "rare",
    "Molly Murphy": "deepcut",
    "Nicole Tremblay": "schooler",
    "Phil Lashley": "deepcut",
@@ -2516,35 +2516,35 @@
    "Ahrod Lloyd": "schooler",
    "Barb Laughner": "rare",
    "Bill Langley-Bostick": "plankton",
-   "Eva-Maria Lemon": "deepcut",
+   "Eva-Maria Lemon": "krillion",
    "Kathryn Lerch": "deepcut",
    "Kristy Lynch": "deepcut",
-   "Lindsey Lawrence": "rare",
-   "Phil Lashley": "krillion"
+   "Lindsey Lawrence": "deepcut",
+   "Phil Lashley": "deepcut"
   }
  },
  "pt-78": {
   "tiers": {
    "Andrea Untama": "deepcut",
-   "Dario Untama": "schooler",
+   "Dario Untama": "plankton",
    "Joseph Fumusa": "plankton",
    "José Valencia": "schooler",
    "Lisa Picha": "deepcut",
-   "Melissa Garcia": "rare",
+   "Melissa Garcia": "deepcut",
    "Monica Untama": "deepcut",
    "Sheila Bilimoria": "krillion"
   }
  },
  "pt-79": {
   "tiers": {
-   "Jacob Kowal": "rare",
+   "Jacob Kowal": "deepcut",
    "Julie Scull": "deepcut",
-   "Lara Daniel": "deepcut",
-   "Lily Forrestal": "rare",
-   "Martha Zetzl": "krillion",
+   "Lara Daniel": "krillion",
+   "Lily Forrestal": "deepcut",
+   "Martha Zetzl": "deepcut",
    "Nathan Uhl": "plankton",
-   "Scott McDougall": "schooler",
-   "Tracy Borel": "rare"
+   "Scott McDougall": "plankton",
+   "Tracy Borel": "deepcut"
   }
  },
  "pt-colleges-and-academics-ap-courses": {
@@ -2580,7 +2580,7 @@
    "AP Chinese Language and Culture": "deepcut",
    "AP German Language and Culture": "deepcut",
    "AP Spanish Literature and Culture": "deepcut",
-   "AP Comparative Government and Politics": "krillion",
+   "AP Comparative Government and Politics": "deepcut",
    "AP Seminar": "deepcut",
    "AP Research": "deepcut",
    "AP Drawing": "deepcut",
@@ -2601,7 +2601,7 @@
    "Chinese": "schooler",
    "German": "rare",
    "Japanese": "deepcut",
-   "Italian": "krillion"
+   "Italian": "deepcut"
   }
  },
  "pt-colleges-and-academics-branches-of-natural-science": {
@@ -2624,7 +2624,7 @@
    "Organic chemistry": "rare",
    "Virology": "deepcut",
    "Immunology": "deepcut",
-   "Mycology": "krillion",
+   "Mycology": "deepcut",
    "Genetics": "rare",
    "Molecular biology": "deepcut",
    "Cell biology": "deepcut",
@@ -2697,7 +2697,7 @@
    "Calumet College of St. Joseph": "deepcut",
    "Christian Theological Seminary": "deepcut",
    "Saint Meinrad Seminary and School of Theology": "deepcut",
-   "American College of Education": "krillion",
+   "American College of Education": "deepcut",
    "Lincoln Tech": "deepcut",
    "Chamberlain University Indiana": "deepcut",
    "Fortis College": "deepcut",
@@ -2732,7 +2732,7 @@
    "International Business College-Indianapolis": "deepcut",
    "Indiana Bible College": "deepcut",
    "College of Biblical Studies": "deepcut",
-   "Bishop Simon Bruté College Seminary": "krillion",
+   "Bishop Simon Bruté College Seminary": "deepcut",
    "Ivy Tech Community College of Indiana": "schooler",
    "Purdue University in Indianapolis": "rare"
   }
@@ -2748,7 +2748,7 @@
    "Trigonometry": "rare",
    "Pre-Algebra": "rare",
    "Integrated mathematics": "deepcut",
-   "Multivariable calculus": "krillion",
+   "Multivariable calculus": "deepcut",
    "Business math": "deepcut"
   }
  },
@@ -2761,7 +2761,7 @@
    "Brown University": "rare",
    "Cornell University": "rare",
    "University of Pennsylvania": "deepcut",
-   "Dartmouth College": "krillion"
+   "Dartmouth College": "deepcut"
   }
  },
  "pt-colleges-and-academics-nobel-prize-categories": {
@@ -2771,7 +2771,7 @@
    "Chemistry": "schooler",
    "Literature": "schooler",
    "Physiology or Medicine": "rare",
-   "Economic Sciences": "krillion"
+   "Economic Sciences": "deepcut"
   }
  },
  "pt-colleges-and-academics-pt-ap-exams-2026": {
@@ -3033,7 +3033,7 @@
    "Doug Jones": "deepcut",
    "Marc Summers": "deepcut",
    "Katy O'Brian": "deepcut",
-   "Abraham Benrubi": "krillion",
+   "Abraham Benrubi": "deepcut",
    "Connie Booth": "deepcut",
    "Clifton Webb": "deepcut",
    "Marjorie Main": "deepcut",
@@ -3083,7 +3083,7 @@
    "Frank McKinney": "deepcut",
    "Maicel Malone-Wallace": "deepcut",
    "Johnny Weaver": "deepcut",
-   "Alan Henderson": "krillion",
+   "Alan Henderson": "deepcut",
    "Rodney Carney": "deepcut",
    "Mathias Kiwanuka": "deepcut",
    "Randy Wittman": "deepcut",
@@ -3119,7 +3119,7 @@
    "Monarch Beverage": "deepcut",
    "Paige's Music": "deepcut",
    "Midcontinent Independent System Operator": "deepcut",
-   "Applied Instruments": "krillion"
+   "Applied Instruments": "deepcut"
   }
  },
  "pt-indiana-history-people-counties-bordering-marion-county": {
@@ -3130,7 +3130,7 @@
    "Johnson County": "rare",
    "Hancock County": "rare",
    "Morgan County": "deepcut",
-   "Shelby County": "krillion"
+   "Shelby County": "deepcut"
   }
  },
  "pt-indiana-history-people-indiana-governors-since-1970": {
@@ -3144,7 +3144,7 @@
    "Joe Kernan": "deepcut",
    "Otis Bowen": "deepcut",
    "Robert D. Orr": "deepcut",
-   "Edgar Whitcomb": "krillion"
+   "Edgar Whitcomb": "deepcut"
   }
  },
  "pt-indiana-history-people-indiana-state-symbols": {
@@ -3163,7 +3163,7 @@
    "Seal of Indiana": "deepcut",
    "Republic P-47 Thunderbolt": "deepcut",
    "English": "deepcut",
-   "American Sign Language": "krillion",
+   "American Sign Language": "deepcut",
    "Indiana, the state poem": "deepcut",
    "Grouseland Rifle": "deepcut"
   }
@@ -3214,7 +3214,7 @@
    "Christ Church Cathedral": "deepcut",
    "Indianapolis Hebrew Congregation": "deepcut",
    "Congregation Beth-El Zedeck": "deepcut",
-   "Bethel A.M.E. Church": "krillion",
+   "Bethel A.M.E. Church": "deepcut",
    "Tabernacle Presbyterian Church": "deepcut",
    "Flanner House": "deepcut",
    "Jewish Federation of Greater Indianapolis": "deepcut",
@@ -3233,7 +3233,7 @@
    "Stephen Goldsmith": "deepcut",
    "John J. Barton": "deepcut",
    "Charles H. Boswell": "deepcut",
-   "Albert H. Losche": "krillion"
+   "Albert H. Losche": "deepcut"
   }
  },
  "pt-indiana-history-people-indianapolis-sister-cities": {
@@ -3244,7 +3244,7 @@
    "Le Mans, France": "deepcut",
    "Hangzhou, China": "deepcut",
    "Hyderabad, India": "deepcut",
-   "Campinas, Brazil": "krillion",
+   "Campinas, Brazil": "deepcut",
    "Querétaro City, Mexico": "deepcut",
    "Northamptonshire, England": "deepcut",
    "Onitsha, Nigeria": "deepcut",
@@ -3263,7 +3263,7 @@
    "Sidney Taurel": "deepcut",
    "Randall L. Tobias": "deepcut",
    "Richard Donald Wood": "deepcut",
-   "Eugene N. Beesley": "krillion",
+   "Eugene N. Beesley": "deepcut",
    "Josiah K. Lilly III": "deepcut",
    "Vaughn Bryson": "deepcut"
   }
@@ -3279,7 +3279,7 @@
    "Crows Nest": "deepcut",
    "Rocky Ripple": "deepcut",
    "Cumberland": "deepcut",
-   "Clermont": "krillion",
+   "Clermont": "deepcut",
    "Homecroft": "deepcut",
    "Warren Park": "deepcut",
    "Wynnedale": "deepcut",
@@ -3296,7 +3296,7 @@
    "AES Indiana headquarters": "deepcut",
    "Circle Tower": "deepcut",
    "Victory": "rare",
-   "Statue of George Rogers Clark": "krillion",
+   "Statue of George Rogers Clark": "deepcut",
    "Statue of William Henry Harrison": "deepcut",
    "Statue of Oliver P. Morton": "deepcut",
    "War and Peace sculpture groups": "deepcut",
@@ -3318,7 +3318,7 @@
    "Carl Broemel": "deepcut",
    "Noble Sissle": "deepcut",
    "Scrapper Blackwell": "deepcut",
-   "Albert Von Tilzer": "krillion",
+   "Albert Von Tilzer": "deepcut",
    "Josh Kaufman": "deepcut",
    "Tiara Thomas": "deepcut",
    "Plumb": "deepcut",
@@ -3344,7 +3344,7 @@
    "Abraham Lincoln": "schooler",
    "Dan Quayle": "rare",
    "William Henry Harrison": "rare",
-   "Thomas R. Marshall": "krillion",
+   "Thomas R. Marshall": "deepcut",
    "Thomas A. Hendricks": "deepcut",
    "Charles W. Fairbanks": "deepcut",
    "Schuyler Colfax": "deepcut"
@@ -3368,7 +3368,7 @@
    "Pro Patria": "deepcut",
    "Statue of Benjamin Harrison": "deepcut",
    "Statue of Abraham Lincoln": "deepcut",
-   "Colfax Memorial": "krillion",
+   "Colfax Memorial": "deepcut",
    "Pan": "deepcut",
    "Syrinx": "deepcut"
   }
@@ -3388,7 +3388,7 @@
    "Allan Bloom": "deepcut",
    "Roy Blount Jr.": "deepcut",
    "Myrta Pulliam": "deepcut",
-   "Alice Wong": "krillion",
+   "Alice Wong": "deepcut",
    "Louis McHenry Howe": "deepcut",
    "Mari Evans": "deepcut",
    "Phillip Hoose": "deepcut",
@@ -3414,7 +3414,7 @@
    "Seton Catholic High School": "deepcut",
    "Our Lady of Providence Junior-Senior High School": "deepcut",
    "Oldenburg Academy of the Immaculate Conception": "deepcut",
-   "Father Michael Shawe Memorial High School": "krillion"
+   "Father Michael Shawe Memorial High School": "deepcut"
   }
  },
  "pt-indiana-hs-sports-ihsaa-2a-boys-basketball-champions": {
@@ -3427,7 +3427,7 @@
    "Fort Wayne Bishop Luers": "deepcut",
    "Fort Wayne Blackhawk Christian": "deepcut",
    "Frankton": "deepcut",
-   "Alexandria": "krillion",
+   "Alexandria": "deepcut",
    "Parke Heritage": "deepcut",
    "Clarksville Providence": "deepcut",
    "Westview": "deepcut",
@@ -3461,7 +3461,7 @@
    "Marion": "deepcut",
    "Jeffersonville": "deepcut",
    "Gary West Side": "deepcut",
-   "East Chicago Central": "krillion"
+   "East Chicago Central": "deepcut"
   }
  },
  "pt-indiana-hs-sports-ihsaa-sanctioned-sports": {
@@ -3478,7 +3478,7 @@
    "Softball": "rare",
    "Swimming & Diving": "rare",
    "Wrestling": "rare",
-   "Gymnastics": "krillion",
+   "Gymnastics": "deepcut",
    "Unified Track & Field": "deepcut",
    "Unified Flag Football": "deepcut"
   }
@@ -3499,7 +3499,7 @@
    "Bittinger Stadium": "deepcut",
    "Worthen Arena": "deepcut",
    "Community Health Network Events Center": "deepcut",
-   "Battle Ground Golf Club": "krillion"
+   "Battle Ground Golf Club": "deepcut"
   }
  },
  "pt-indiana-hs-sports-indiana-crossroads-conference-mascots": {
@@ -3515,7 +3515,7 @@
    "Cougars": "deepcut",
    "Bulldogs": "deepcut",
    "Tigers": "deepcut",
-   "Cadets": "krillion"
+   "Cadets": "deepcut"
   }
  },
  "pt-indiana-hs-sports-indiana-crossroads-conference-members": {
@@ -3529,7 +3529,7 @@
    "Speedway": "schooler",
    "Beech Grove": "rare",
    "Greenwood Christian": "deepcut",
-   "Lapel": "krillion",
+   "Lapel": "deepcut",
    "Monrovia": "deepcut",
    "Triton Central": "deepcut",
    "Cascade": "deepcut"
@@ -3554,7 +3554,7 @@
    "Patricia Babcock": "deepcut",
    "Jennifer Jacoby": "deepcut",
    "Marla Inman": "deepcut",
-   "Abby Conklin": "krillion",
+   "Abby Conklin": "deepcut",
    "Tiffany Gooden": "deepcut",
    "Stephanie White": "schooler",
    "Lisa Winter": "deepcut",
@@ -3659,7 +3659,7 @@
    "Chris Thomas": "deepcut",
    "Sean May": "deepcut",
    "Justin Cage": "deepcut",
-   "A.J. Ratliff": "krillion",
+   "A.J. Ratliff": "deepcut",
    "Luke Zeller": "deepcut",
    "Greg Oden": "plankton",
    "Eric Gordon": "plankton",
@@ -3727,7 +3727,7 @@
    "Calvary Christian School": "deepcut",
    "Horizon Christian School": "deepcut",
    "Rooted School": "deepcut",
-   "BELIEVE Circle City High School": "krillion"
+   "BELIEVE Circle City High School": "deepcut"
   }
  },
  "pt-indiana-hs-sports-mic-mascots": {
@@ -3739,7 +3739,7 @@
    "Warriors": "rare",
    "Trojans": "rare",
    "Bears": "deepcut",
-   "Red Devils": "krillion"
+   "Red Devils": "deepcut"
   }
  },
  "pt-indiana-hs-sports-mic-members": {
@@ -3752,7 +3752,7 @@
    "Lawrence Central": "rare",
    "Pike": "rare",
    "Center Grove": "rare",
-   "Terre Haute South": "krillion",
+   "Terre Haute South": "deepcut",
    "Terre Haute North": "deepcut"
   }
  },
@@ -3802,7 +3802,7 @@
    "Richmond": "deepcut",
    "Madison": "deepcut",
    "Gary Roosevelt": "deepcut",
-   "Connersville": "krillion",
+   "Connersville": "deepcut",
    "Peru": "deepcut",
    "DeKalb": "deepcut",
    "Floyd Central": "deepcut",
@@ -3822,7 +3822,7 @@
    "Trailblazers": "plankton",
    "Gryphons": "rare",
    "Blue Devils": "rare",
-   "Achaeans": "krillion",
+   "Achaeans": "deepcut",
    "Patriots": "rare",
    "Jets": "deepcut",
    "Owls": "deepcut",
@@ -3836,7 +3836,7 @@
    "Fishers": "plankton",
    "Noblesville": "schooler",
    "Westfield": "schooler",
-   "Cicero": "krillion",
+   "Cicero": "deepcut",
    "Sheridan": "deepcut",
    "Arcadia": "deepcut",
    "Atlanta": "deepcut"
@@ -3852,7 +3852,7 @@
    "Wayne Township": "deepcut",
    "White River Township": "deepcut",
    "Jackson Township": "deepcut",
-   "Adams Township": "krillion"
+   "Adams Township": "deepcut"
   }
  },
  "pt-indy-places-indiana-state-parks": {
@@ -3875,7 +3875,7 @@
    "Lincoln State Park": "deepcut",
    "Versailles State Park": "deepcut",
    "Summit Lake State Park": "deepcut",
-   "Charlestown State Park": "krillion",
+   "Charlestown State Park": "deepcut",
    "Harmonie State Park": "deepcut",
    "O'Bannon Woods State Park": "deepcut",
    "Ouabache State Park": "deepcut",
@@ -3918,7 +3918,7 @@
    "PopCon Indy": "deepcut",
    "Starbase Indy": "deepcut",
    "FDIC International": "deepcut",
-   "Butter Fine Art Fair": "krillion",
+   "Butter Fine Art Fair": "deepcut",
    "Indy Classic": "deepcut",
    "Pennzoil 250": "deepcut",
    "IMSA Battle on the Bricks": "deepcut",
@@ -3935,7 +3935,7 @@
    "Hamilton Town Center": "rare",
    "Greenwood Park Mall": "rare",
    "Washington Square Mall": "deepcut",
-   "Lafayette Square Mall": "krillion",
+   "Lafayette Square Mall": "deepcut",
    "Eastgate Consumer Mall": "deepcut"
   }
  },
@@ -3982,7 +3982,7 @@
    "Hamilton County Museum of History": "deepcut",
    "SullivanMunce Cultural Center": "deepcut",
    "Westfield Washington Historical Museum": "deepcut",
-   "Antique Fan Museum": "krillion"
+   "Antique Fan Museum": "deepcut"
   }
  },
  "pt-indy-places-indianapolis-area-venues": {
@@ -4013,7 +4013,7 @@
    "Fountain Square Theatre": "deepcut",
    "Melody Inn": "deepcut",
    "Madam Walker Legacy Center": "deepcut",
-   "Athenæum": "krillion",
+   "Athenæum": "deepcut",
    "Major Taylor Velodrome": "deepcut",
    "Indianapolis Speedrome": "deepcut",
    "Indianapolis World Sports Park": "deepcut",
@@ -4038,7 +4038,7 @@
    "Riverside": "deepcut",
    "Cottage Home": "deepcut",
    "Franklin Township": "deepcut",
-   "10 East Arts": "krillion",
+   "10 East Arts": "deepcut",
    "Little Flower": "deepcut",
    "East 38th Street Corridor": "deepcut",
    "Community Heights": "deepcut"
@@ -4054,7 +4054,7 @@
    "Hancock County": "deepcut",
    "Madison County": "deepcut",
    "Morgan County": "deepcut",
-   "Shelby County": "krillion",
+   "Shelby County": "deepcut",
    "Brown County": "deepcut",
    "Tipton County": "deepcut"
   }
@@ -4071,7 +4071,7 @@
    "Veterans Memorial Plaza": "deepcut",
    "Indiana World War II Memorial": "rare",
    "Vietnam and Korean Wars Memorial": "deepcut",
-   "Cenotaph Square": "krillion",
+   "Cenotaph Square": "deepcut",
    "Gold Star Families Memorial Monument": "deepcut",
    "Colfax Memorial": "deepcut",
    "Indiana AIDS Memorial": "deepcut"
@@ -4140,7 +4140,7 @@
    "West Indianapolis": "deepcut",
    "University Heights": "deepcut",
    "Wanamaker": "deepcut",
-   "Acton": "krillion",
+   "Acton": "deepcut",
    "Snacks / Guion Creek": "deepcut",
    "Forest Manor": "deepcut",
    "Arlington Woods": "deepcut",
@@ -4265,7 +4265,7 @@
    "Hanover North Park": "deepcut",
    "Haughville Park": "deepcut",
    "Hawthorne Park": "deepcut",
-   "\"The Heart\" of Cummins Green": "krillion",
+   "\"The Heart\" of Cummins Green": "deepcut",
    "Hendricks Park": "deepcut",
    "Highland Park": "deepcut",
    "Highway Parcel #15 Park": "deepcut",
@@ -4392,7 +4392,7 @@
    "Urban Wilderness Trail": "deepcut",
    "River Promenade": "deepcut",
    "Upper Fall Creek Loop Trail": "deepcut",
-   "Blickman Educational Trail Park": "krillion"
+   "Blickman Educational Trail Park": "deepcut"
   }
  },
  "pt-indy-places-marion-county-major-highways": {
@@ -4409,7 +4409,7 @@
    "U.S. Route 421": "deepcut",
    "State Road 135": "deepcut",
    "State Road 67": "deepcut",
-   "State Road 134": "krillion",
+   "State Road 134": "deepcut",
    "U.S. Route 136": "deepcut"
   }
  },
@@ -4423,7 +4423,7 @@
    "Wayne Township": "rare",
    "Perry Township": "deepcut",
    "Franklin Township": "deepcut",
-   "Decatur Township": "krillion"
+   "Decatur Township": "deepcut"
   }
  },
  "pt-indy-places-white-river-state-park-sites": {
@@ -4442,7 +4442,7 @@
    "West Washington Street Pumping Station": "deepcut",
    "Old Washington Street Bridge": "deepcut",
    "Urban Wilderness Trail": "deepcut",
-   "Indiana Cross Country Arena": "krillion",
+   "Indiana Cross Country Arena": "deepcut",
    "NFHS Headquarters": "deepcut",
    "River Promenade": "deepcut",
    "McCormick Cabin Site": "deepcut"
@@ -4467,7 +4467,7 @@
    "UCLA": "rare",
    "Maryland": "deepcut",
    "Washington": "deepcut",
-   "Rutgers": "krillion"
+   "Rutgers": "deepcut"
   }
  },
  "pt-indy-pro-college-sports-butler-iu-purdue-nba-draft-2008-2024": {
@@ -4491,7 +4491,7 @@
    "Jalen Hood-Schifino": "deepcut",
    "Noah Vonleh": "deepcut",
    "Vincent Edwards": "deepcut",
-   "AJ Hammons": "krillion",
+   "AJ Hammons": "deepcut",
    "JaJuan Johnson": "deepcut",
    "D. J. White": "deepcut"
   }
@@ -4511,7 +4511,7 @@
    "Kwity Paye": "deepcut",
    "Ryan Kelly": "deepcut",
    "Joseph Addai": "deepcut",
-   "Anthony Castonzo": "krillion",
+   "Anthony Castonzo": "deepcut",
    "Malik Hooker": "deepcut",
    "Phillip Dorsett": "deepcut",
    "Jerry Hughes": "deepcut",
@@ -4535,7 +4535,7 @@
    "Lindy Infante": "deepcut",
    "Ron Meyer": "deepcut",
    "Rod Dowhower": "deepcut",
-   "Frank Kush": "krillion",
+   "Frank Kush": "deepcut",
    "Rick Venturi": "deepcut",
    "Hal Hunter": "deepcut"
   }
@@ -4560,7 +4560,7 @@
    "Tarik Glenn": "deepcut",
    "Robert Irsay": "deepcut",
    "Ted Marchibroda": "deepcut",
-   "Bill Brooks": "krillion",
+   "Bill Brooks": "deepcut",
    "The 12th Man": "deepcut",
    "Chris Hinton": "deepcut"
   }
@@ -4618,7 +4618,7 @@
    "West Weeks": "deepcut",
    "Johnathan Edwards": "deepcut",
    "Kapena Gushiken": "deepcut",
-   "A. J. Haulcy": "krillion",
+   "A. J. Haulcy": "deepcut",
    "Jonathan Owens": "deepcut",
    "Justin Walley": "deepcut",
    "Hunter Wohler": "deepcut",
@@ -4650,7 +4650,7 @@
    "Curtis Painter": "deepcut",
    "Dan Orlovsky": "deepcut",
    "Kerry Collins": "deepcut",
-   "Brian Hoyer": "krillion",
+   "Brian Hoyer": "deepcut",
    "Scott Tolzien": "deepcut",
    "Josh Freeman": "deepcut"
   }
@@ -4665,7 +4665,7 @@
    "Carlos Knox": "deepcut",
    "Brian Winters": "deepcut",
    "Nell Fortner": "deepcut",
-   "Anne Donovan": "krillion"
+   "Anne Donovan": "deepcut"
   }
  },
  "pt-indy-pro-college-sports-fever-roster-2026": {
@@ -4681,7 +4681,7 @@
    "Damiris Dantas": "deepcut",
    "Makayla Timpson": "deepcut",
    "Tyasha Harris": "deepcut",
-   "Bree Hall": "krillion",
+   "Bree Hall": "deepcut",
    "Mercedes Russell": "deepcut",
    "Grace VanSlooten": "deepcut",
    "Ugonne Onyiah": "deepcut"
@@ -4697,7 +4697,7 @@
    "Indiana State": "rare",
    "IU Indy": "rare",
    "Valparaiso": "deepcut",
-   "Evansville": "krillion",
+   "Evansville": "deepcut",
    "Purdue Fort Wayne": "deepcut",
    "Southern Indiana": "deepcut"
   }
@@ -4723,7 +4723,7 @@
    "Eagle Creek Park": "deepcut",
    "Indianapolis Tennis Center": "deepcut",
    "Indianapolis World Sports Park": "deepcut",
-   "Brickyard Crossing": "krillion",
+   "Brickyard Crossing": "deepcut",
    "Reuben F. Glick Little League Center": "deepcut"
   }
  },
@@ -4746,7 +4746,7 @@
    "Dan Wheldon": "deepcut",
    "Sam Hornish Jr.": "deepcut",
    "Gil de Ferran": "deepcut",
-   "Buddy Rice": "krillion"
+   "Buddy Rice": "deepcut"
   }
  },
  "pt-indy-pro-college-sports-pacers-fever-colts-retired-numbers": {
@@ -4762,7 +4762,7 @@
    "Raymond Berry": "deepcut",
    "Lenny Moore": "deepcut",
    "Gino Marchetti": "deepcut",
-   "Art Donovan": "krillion",
+   "Art Donovan": "deepcut",
    "Jim Parker": "deepcut",
    "Buddy Young": "deepcut"
   }
@@ -4778,7 +4778,7 @@
    "Bobby Leonard": "deepcut",
    "Jim O'Brien": "deepcut",
    "Larry Brown": "deepcut",
-   "Bob Hill": "krillion",
+   "Bob Hill": "deepcut",
    "Dick Versace": "deepcut",
    "Mel Daniels": "deepcut",
    "Jack Ramsay": "deepcut",
@@ -4805,7 +4805,7 @@
    "Larry Nance Jr.": "deepcut",
    "Quenton Jackson": "deepcut",
    "Kobe Brown": "deepcut",
-   "Jalen Slawson": "krillion"
+   "Jalen Slawson": "deepcut"
   }
  },
  "pt-indy-pro-college-sports-pacers-top-20-scorers": {
@@ -4829,7 +4829,7 @@
    "Herb Williams": "deepcut",
    "Freddie Lewis": "deepcut",
    "Bob Netolicky": "deepcut",
-   "Billy Keller": "krillion"
+   "Billy Keller": "deepcut"
   }
  },
  "pt-indy-pro-college-sports-pro-teams-in-indiana": {
@@ -4847,7 +4847,7 @@
    "South Bend Cubs": "deepcut",
    "Fort Wayne Komets": "deepcut",
    "Indianapolis AlleyCats": "deepcut",
-   "Evansville Otters": "krillion",
+   "Evansville Otters": "deepcut",
    "Gary SouthShore RailCats": "deepcut",
    "Evansville Thunderbolts": "deepcut",
    "Fort Wayne FC": "deepcut",
@@ -4896,7 +4896,7 @@
  "pt-park-tudor-deep-cuts-named-administrators-2026-27": {
   "tiers": {
    "Chris Front": "plankton",
-   "Sarah K. Webster": "schooler",
+   "Sarah K. Webster": "plankton",
    "Carrie A. Poehlein": "schooler",
    "Joseph K. Fumusa": "schooler",
    "Shari M. Sutton": "rare",
@@ -5120,7 +5120,7 @@
    "Los Angeles Dodgers": "deepcut",
    "Atlanta Braves": "deepcut",
    "Westchester Knicks": "deepcut",
-   "Salt Lake City Stars": "krillion"
+   "Salt Lake City Stars": "deepcut"
   }
  },
  "pt-pt-athletics-pt-former-head-coaches": {
@@ -5139,19 +5139,19 @@
  "pt-pt-faculty-director-in-job-title": {
   "tiers": {
    "Sarah Webster": "plankton",
-   "Joseph Fumusa": "schooler",
+   "Joseph Fumusa": "plankton",
    "Lamonte Kuskye": "schooler",
    "Carrie Poehlein": "schooler",
    "Heather Teets": "rare",
    "José Valencia": "schooler",
-   "Shari Sutton": "rare",
-   "Chris Cowie": "rare",
+   "Shari Sutton": "schooler",
+   "Chris Cowie": "schooler",
    "Emma DePrez": "rare",
-   "Carrie Bragg": "deepcut",
+   "Carrie Bragg": "krillion",
    "Nolan Brokamp": "deepcut",
    "Cathy Chapelle": "deepcut",
    "Brian Clarke": "deepcut",
-   "Rachel Dabertin": "krillion",
+   "Rachel Dabertin": "deepcut",
    "Jeff Edwards": "deepcut",
    "Brent England": "deepcut",
    "Kali Flores": "deepcut",
@@ -5166,37 +5166,37 @@
    "Toby Rogers": "rare",
    "Eli Salatich": "deepcut",
    "Jamie Salatich": "deepcut",
-   "Jane Sidey": "deepcut",
+   "Jane Sidey": "rare",
    "Douglas Stotts": "deepcut",
    "Spencer Summerville": "rare",
    "April Thomas": "deepcut",
    "Nicole Tremblay": "deepcut",
    "Beth Whitehead": "deepcut",
-   "Courtney Whitehead": "rare",
+   "Courtney Whitehead": "schooler",
    "Camille T. Wiggins": "deepcut",
    "LiAnn Wolfe": "deepcut"
   }
  },
  "pt-pt-faculty-last-name-ends-with-k": {
   "tiers": {
-   "Liz Odmark": "rare",
+   "Liz Odmark": "deepcut",
    "Eric Petenbrink": "plankton",
-   "Madilyn Wincek": "rare",
+   "Madilyn Wincek": "schooler",
    "Allison Flook": "deepcut",
    "Bill Langley-Bostick": "rare",
-   "Emily Schick": "rare",
-   "Kelin Mark": "schooler"
+   "Emily Schick": "krillion",
+   "Kelin Mark": "rare"
   }
  },
  "pt-pt-faculty-last-name-starts-with-g": {
   "tiers": {
    "Laura Gellin": "schooler",
-   "T.J. Gee": "plankton",
-   "William Griffiths": "schooler",
-   "Melissa Garcia": "rare",
-   "Emily Groves": "krillion",
+   "T.J. Gee": "schooler",
+   "William Griffiths": "plankton",
+   "Melissa Garcia": "deepcut",
+   "Emily Groves": "deepcut",
    "Jennifer Gulino": "rare",
-   "Stephen Greiner": "deepcut"
+   "Stephen Greiner": "krillion"
   }
  },
  "pt-pt-history-milestone-years": {
@@ -5251,7 +5251,7 @@
    "Public Greens": "rare",
    "Joella's Hot Chicken": "schooler",
    "Social Cantina": "deepcut",
-   "Root & Bone": "krillion",
+   "Root & Bone": "deepcut",
    "Gallery Pastry Shop": "deepcut",
    "MacKenzie River Pizza Co": "deepcut"
   }
@@ -5266,7 +5266,7 @@
    "Butler-Tarkington": "rare",
    "Glendale": "rare",
    "Allisonville": "deepcut",
-   "Ravenswood": "krillion",
+   "Ravenswood": "deepcut",
    "Mapleton-Fall Creek": "deepcut",
    "Ladywood Estates": "deepcut"
   }
@@ -5366,7 +5366,7 @@
    "Christel House": "deepcut",
    "Eastern Hancock": "deepcut",
    "Monrovia": "deepcut",
-   "Triton Central": "krillion"
+   "Triton Central": "deepcut"
   }
  },
  "pt-pt-opponents-swimming-sectional": {
@@ -5382,7 +5382,7 @@
    "Arsenal Tech": "deepcut",
    "George Washington": "deepcut",
    "Crispus Attucks": "deepcut",
-   "Decatur Central": "krillion",
+   "Decatur Central": "deepcut",
    "Speedway": "deepcut",
    "Tri-West": "deepcut"
   }
@@ -5483,7 +5483,7 @@
    "Vassar College": "deepcut",
    "University of Chicago": "deepcut",
    "Skidmore College": "deepcut",
-   "Davidson College": "krillion",
+   "Davidson College": "deepcut",
    "University of Cambridge": "deepcut",
    "University of Illinois": "deepcut",
    "University of Virginia": "deepcut",
@@ -5505,7 +5505,7 @@
    "DePauw University": "deepcut",
    "Indianapolis Racers": "deepcut",
    "Chicago Symphony Chorus": "deepcut",
-   "Bowen McCauley Dance Company": "krillion",
+   "Bowen McCauley Dance Company": "deepcut",
    "UC Davis School of Medicine": "deepcut",
    "Jacobs School of Medicine and Biomedical Sciences": "deepcut",
    "Oxford College of Emory University": "deepcut",
@@ -5536,7 +5536,7 @@
    "Phi Beta Kappa": "deepcut",
    "National Academy of Sciences": "deepcut",
    "Putnam Fellow": "deepcut",
-   "Alan T. Waterman Award": "krillion",
+   "Alan T. Waterman Award": "deepcut",
    "Morgan Prize": "deepcut",
    "EuroCup Top Scorer": "deepcut",
    "Emmy Award": "deepcut",
@@ -5563,7 +5563,7 @@
    "Dancing Across Borders": "deepcut",
    "Pro Beach Hockey": "deepcut",
    "Triple Crown of Polo": "deepcut",
-   "13 Dead Men": "krillion"
+   "13 Dead Men": "deepcut"
   }
  },
  "pt-pt2-alumni-arts-and-entertainment-alumni": {
@@ -5604,7 +5604,7 @@
    "Xavier University": "rare",
    "University of Notre Dame": "rare",
    "Vanderbilt University": "rare",
-   "Western Michigan University": "krillion",
+   "Western Michigan University": "deepcut",
    "Princeton University": "deepcut",
    "Purdue University Fort Wayne": "deepcut",
    "University of St. Thomas": "deepcut"
@@ -5620,7 +5620,7 @@
    "CFH Racing": "deepcut",
    "Red Bull Cheever Racing": "deepcut",
    "Sinden Racing": "deepcut",
-   "PDM Racing": "krillion"
+   "PDM Racing": "deepcut"
   }
  },
  "pt-pt2-alumni-ferrell-bluiett-minor-and-overseas-clubs": {
@@ -5653,7 +5653,7 @@
    "Kannapolis Intimidators": "deepcut",
    "Rome Braves": "deepcut",
    "Gulf Coast Braves": "deepcut",
-   "Arizona League White Sox": "krillion",
+   "Arizona League White Sox": "deepcut",
    "Great Falls Voyagers": "deepcut"
   }
  },
@@ -5663,7 +5663,7 @@
    "E3": "schooler",
    "Back in Action": "schooler",
    "Summer03": "rare",
-   "Archangel": "krillion",
+   "Archangel": "deepcut",
    "Tally": "deepcut",
    "I Know You Hate Me": "deepcut",
    "Better Luck Next Time.": "rare",
@@ -5683,7 +5683,7 @@
    "Hanover College": "deepcut",
    "Franklin College": "deepcut",
    "Anderson University": "deepcut",
-   "Tufts University": "krillion"
+   "Tufts University": "deepcut"
   }
  },
  "pt-pt2-alumni-scholars-leaders-alumni": {
@@ -5800,7 +5800,7 @@
    "The King and I": "deepcut",
    "A Chorus Line": "deepcut",
    "The Secret Garden": "deepcut",
-   "Urinetown": "krillion",
+   "Urinetown": "deepcut",
    "Ragtime": "deepcut",
    "Pippin": "deepcut",
    "The 25th Annual Putnam County Spelling Bee": "deepcut",
@@ -6095,7 +6095,7 @@
    "Pike": "rare",
    "Cardinal Ritter": "rare",
    "Perry Meridian": "deepcut",
-   "Southport": "krillion",
+   "Southport": "deepcut",
    "Scecina Memorial": "deepcut",
    "Shelbyville": "deepcut"
   }
@@ -6114,7 +6114,7 @@
    "Sorcerer": "rare",
    "Warlock": "rare",
    "Monk": "deepcut",
-   "Artificer": "krillion"
+   "Artificer": "deepcut"
   }
  },
  "pt-pt2-clubs-competitions-indiana-state-speech-debate-events": {
@@ -6135,7 +6135,7 @@
    "International Extemporaneous": "deepcut",
    "Informative": "deepcut",
    "Programmed Oral Interpretation": "deepcut",
-   "Broadcasting": "krillion",
+   "Broadcasting": "deepcut",
    "Discussion": "deepcut",
    "Original Performance": "deepcut"
   }
@@ -6152,7 +6152,7 @@
    "St. Francis High School": "deepcut",
    "Orchard Lake St. Mary's": "deepcut",
    "Stanstead College": "deepcut",
-   "Bishop's College School": "krillion",
+   "Bishop's College School": "deepcut",
    "Edge School": "deepcut",
    "National Sports Academy": "deepcut",
    "Rice Memorial High School": "deepcut",
@@ -6167,7 +6167,7 @@
    "Physics": "plankton",
    "Mathematics": "schooler",
    "Earth and Space Science": "rare",
-   "Energy": "krillion",
+   "Energy": "deepcut",
    "Astronomy": "rare",
    "Earth Science": "rare",
    "Computer Science": "deepcut",
@@ -6211,7 +6211,7 @@
    "Wright Stuff": "deepcut",
    "Mission Possible": "deepcut",
    "Ping Pong Parachute": "deepcut",
-   "Boomilever": "krillion"
+   "Boomilever": "deepcut"
   }
  },
  "pt-pt2-clubs-competitions-un-specialized-agencies": {
@@ -6224,7 +6224,7 @@
    "International Labour Organization": "deepcut",
    "UN Tourism": "deepcut",
    "World Intellectual Property Organization": "deepcut",
-   "International Civil Aviation Organization": "krillion",
+   "International Civil Aviation Organization": "deepcut",
    "World Meteorological Organization": "deepcut",
    "International Maritime Organization": "deepcut",
    "International Telecommunication Union": "deepcut",
@@ -6248,7 +6248,7 @@
    "Mikhail Tal": "deepcut",
    "José Raúl Capablanca": "deepcut",
    "Alexander Alekhine": "deepcut",
-   "Emanuel Lasker": "krillion",
+   "Emanuel Lasker": "deepcut",
    "Mikhail Botvinnik": "deepcut",
    "Tigran Petrosian": "deepcut",
    "Wilhelm Steinitz": "deepcut",
@@ -6268,7 +6268,7 @@
    "Campus Life": "deepcut",
    "Outdoor Indiana": "deepcut",
    "The Classical Outlook": "deepcut",
-   "Britannica Review of Foreign Language Education": "krillion",
+   "Britannica Review of Foreign Language Education": "deepcut",
    "The Stentor": "deepcut"
   }
  },
@@ -6342,7 +6342,7 @@
    "Woodstock Country Club": "deepcut",
    "Contemporary Club of Indianapolis": "deepcut",
    "Fortnightly Literary Club": "deepcut",
-   "Allen Apartments": "krillion",
+   "Allen Apartments": "deepcut",
    "Lumley Apartment Building": "deepcut"
   }
  },
@@ -6920,11 +6920,11 @@
  },
  "pt-pt3-athletics-coach-of-the-year": {
   "tiers": {
-   "Courtney Whitehead": "schooler",
+   "Courtney Whitehead": "plankton",
    "Spencer Summerville": "plankton",
    "Andrew Kiernan": "schooler",
    "Ryan Ritz": "schooler",
-   "Tami Roth": "rare",
+   "Tami Roth": "deepcut",
    "Mark O'Malley": "rare",
    "Ed Schilling": "rare",
    "Leslie Sherman": "deepcut",
@@ -7057,23 +7057,23 @@
  "pt-pt3-faculty-art-theatre-dance-staff": {
   "tiers": {
    "Rebecca Belu-Henss": "schooler",
-   "Missy Berny": "rare",
+   "Missy Berny": "deepcut",
    "Nolan Brokamp": "rare",
-   "Emily Brosius": "rare",
-   "Tracey Petrov": "krillion",
+   "Emily Brosius": "krillion",
+   "Tracey Petrov": "deepcut",
    "David Pritchard": "schooler",
    "Heather Teets": "plankton",
-   "Nicole Tremblay": "rare"
+   "Nicole Tremblay": "schooler"
   }
  },
  "pt-pt3-faculty-assistant-and-associate-directors": {
   "tiers": {
    "Chia-Chee Chiu": "schooler",
    "Brian Clarke": "schooler",
-   "Chris Cowie": "schooler",
-   "Emma DePrez": "deepcut",
+   "Chris Cowie": "plankton",
+   "Emma DePrez": "rare",
    "Jamie Elkins": "deepcut",
-   "Joseph Fumusa": "schooler",
+   "Joseph Fumusa": "plankton",
    "Janine Huber": "deepcut",
    "Ann Kizer": "deepcut",
    "Mitch Poetter": "rare",
@@ -7088,13 +7088,13 @@
  "pt-pt3-faculty-coordinators-and-managers": {
   "tiers": {
    "Chris Arney": "deepcut",
-   "Abby Diaz": "rare",
+   "Abby Diaz": "deepcut",
    "Jeff Edwards": "rare",
-   "Melody Finchum": "rare",
+   "Melody Finchum": "deepcut",
    "Jennifer Gulino": "plankton",
-   "Barb Laughner": "rare",
+   "Barb Laughner": "deepcut",
    "Lindsey Lawrence": "deepcut",
-   "Kathryn Lerch": "rare",
+   "Kathryn Lerch": "deepcut",
    "Tom McTamney": "deepcut",
    "Heather Teets": "schooler",
    "April Thomas": "deepcut",
@@ -7103,15 +7103,15 @@
  },
  "pt-pt3-faculty-counselors-and-psychologists": {
   "tiers": {
-   "Marshay Allen": "rare",
-   "Lori Colcord": "deepcut",
-   "Chris Cowie": "schooler",
-   "Joseph Fumusa": "schooler",
-   "Cassie Nelson Craig": "schooler",
-   "Lisa Picha": "krillion",
+   "Marshay Allen": "deepcut",
+   "Lori Colcord": "krillion",
+   "Chris Cowie": "plankton",
+   "Joseph Fumusa": "plankton",
+   "Cassie Nelson Craig": "plankton",
+   "Lisa Picha": "deepcut",
    "Carrie Poehlein": "plankton",
    "Neelum Shah": "rare",
-   "Shari Sutton": "schooler",
+   "Shari Sutton": "plankton",
    "Jennifer Gulino": "deepcut"
   }
  },
@@ -7120,8 +7120,8 @@
    "Francisco Hidalgo": "schooler",
    "Maxwell Johnson": "schooler",
    "Kelin Mark": "rare",
-   "Mary McGonagle": "rare",
-   "Matthew McGrath": "schooler",
+   "Mary McGonagle": "krillion",
+   "Matthew McGrath": "plankton",
    "Les McSparrin": "schooler",
    "Seth Risinger": "schooler",
    "Michelle VanderPlaats": "rare",
@@ -7130,14 +7130,14 @@
  },
  "pt-pt3-faculty-emily-or-jennifer": {
   "tiers": {
-   "Emily Brosius": "rare",
+   "Emily Brosius": "deepcut",
    "Emily Butler": "rare",
-   "Jennifer Davison": "rare",
-   "Emily DeLaney": "rare",
-   "Emily Groves": "krillion",
+   "Jennifer Davison": "deepcut",
+   "Emily DeLaney": "deepcut",
+   "Emily Groves": "deepcut",
    "Jennifer Gulino": "schooler",
    "Emily Hoff": "plankton",
-   "Jennifer Hufford": "deepcut",
+   "Jennifer Hufford": "krillion",
    "Jennifer Mehringer": "deepcut",
    "Jennifer Nie": "deepcut",
    "Emily Schick": "deepcut",
@@ -7150,15 +7150,15 @@
    "Kirsten Edwards": "rare",
    "Lizzie Muller": "rare",
    "Eddy Wagner": "plankton",
-   "Spencer Summerville": "schooler",
+   "Spencer Summerville": "plankton",
    "Tami Roth": "krillion",
    "Ryan Ritz": "schooler",
-   "Courtney Whitehead": "schooler"
+   "Courtney Whitehead": "plankton"
   }
  },
  "pt-pt3-faculty-first-name-double-letter": {
   "tiers": {
-   "Rebecca Belu-Henss": "rare",
+   "Rebecca Belu-Henss": "schooler",
    "Missy Berny": "deepcut",
    "Carrie Blankenbaker": "deepcut",
    "Carrie Bragg": "deepcut",
@@ -7166,7 +7166,7 @@
    "Chia-Chee Chiu": "rare",
    "Annie Crafton": "deepcut",
    "Jennifer Davison": "deepcut",
-   "Emma DePrez": "deepcut",
+   "Emma DePrez": "rare",
    "Abby Diaz": "deepcut",
    "Jeff Edwards": "deepcut",
    "Allison Flook": "deepcut",
@@ -7177,23 +7177,23 @@
    "Hannah Herman": "deepcut",
    "Jennifer Hufford": "deepcut",
    "Kelly Johnson": "rare",
-   "Maxwell Johnson": "schooler",
+   "Maxwell Johnson": "plankton",
    "Mallory Jurkash": "deepcut",
-   "William Kelleher": "rare",
+   "William Kelleher": "schooler",
    "Emma Kirby": "deepcut",
    "Ann Kizer": "deepcut",
-   "Bill Langley-Bostick": "rare",
-   "Scott McDougall": "rare",
+   "Bill Langley-Bostick": "schooler",
+   "Scott McDougall": "schooler",
    "Matthew McGrath": "plankton",
    "Jennifer Mehringer": "deepcut",
    "Lizzie Muller": "rare",
    "Molly Murphy": "deepcut",
-   "Cassie Nelson Craig": "rare",
+   "Cassie Nelson Craig": "schooler",
    "Jennifer Nie": "deepcut",
    "Kelly Norton": "deepcut",
    "Carrie Poehlein": "schooler",
    "Kelly Rees": "deepcut",
-   "Neelum Shah": "deepcut",
+   "Neelum Shah": "rare",
    "Jessica Siebert": "schooler",
    "Jessica Spiars": "deepcut",
    "Abby Stewart": "deepcut",
@@ -7212,7 +7212,7 @@
    "Stephanie Behringer": "deepcut",
    "Makenzie Cerny": "deepcut",
    "Chia-Chee Chiu": "rare",
-   "Bethanie Cosman": "rare",
+   "Bethanie Cosman": "deepcut",
    "Jennifer Davison": "deepcut",
    "Jacqueline Fish": "deepcut",
    "Jennifer Gulino": "rare",
@@ -7220,7 +7220,7 @@
    "Jennifer Hufford": "deepcut",
    "Eva-Maria Lemon": "krillion",
    "Jennifer Mehringer": "deepcut",
-   "Alexandra Nahmias": "rare",
+   "Alexandra Nahmias": "deepcut",
    "Jennifer Nie": "deepcut",
    "Elizabeth Recio-Wentz": "deepcut",
    "Jacqueline Rosen": "deepcut",
@@ -7230,13 +7230,13 @@
  },
  "pt-pt3-faculty-first-name-three-letters-or-fewer": {
   "tiers": {
-   "T.J. Gee": "schooler",
+   "T.J. Gee": "rare",
    "Ann Kizer": "rare",
    "A.J. McIntosh": "schooler",
    "Les McSparrin": "plankton",
-   "Tom McTamney": "krillion",
-   "Liz Odmark": "rare",
-   "Eli Salatich": "deepcut",
+   "Tom McTamney": "deepcut",
+   "Liz Odmark": "deepcut",
+   "Eli Salatich": "krillion",
    "Amy Schmidt": "rare"
   }
  },
@@ -7249,13 +7249,13 @@
    "Emily DeLaney": "schooler",
    "Kirsten Edwards": "plankton",
    "Jamey Everett": "deepcut",
-   "Lili Helmuth": "krillion",
+   "Lili Helmuth": "deepcut",
    "Hannah Herman": "deepcut",
-   "Audra McAllister": "rare",
+   "Audra McAllister": "deepcut",
    "Lori Morales": "deepcut",
    "Grace Perry": "deepcut",
    "Madison Quinnette": "deepcut",
-   "Kelly Rees": "rare",
+   "Kelly Rees": "deepcut",
    "Lane Waters": "rare",
    "Brandi Williams": "rare"
   }
@@ -7266,9 +7266,9 @@
    "Rebecca Belu-Henss": "plankton",
    "Ying-Sin Chen": "schooler",
    "Chia-Chee Chiu": "schooler",
-   "Katy Gentry McCord": "deepcut",
+   "Katy Gentry McCord": "krillion",
    "Bill Langley-Bostick": "plankton",
-   "Eva-Maria Lemon": "krillion",
+   "Eva-Maria Lemon": "deepcut",
    "Cassie Nelson Craig": "schooler",
    "Elizabeth Recio-Wentz": "deepcut"
   }
@@ -7277,7 +7277,7 @@
   "tiers": {
    "Sheila Bilimoria": "deepcut",
    "Makenzie Cerny": "deepcut",
-   "Shannon Chapman": "krillion",
+   "Shannon Chapman": "deepcut",
    "Jackie Doyle": "deepcut",
    "Jacqueline Fish": "deepcut",
    "Allison Flook": "deepcut",
@@ -7306,29 +7306,29 @@
  "pt-pt3-faculty-kindergarten-teachers": {
   "tiers": {
    "Stephanie Behringer": "deepcut",
-   "Chloe English": "krillion",
+   "Chloe English": "deepcut",
    "Stephen Greiner": "plankton",
    "Lindsey Lawrence": "rare",
-   "Jennifer Mehringer": "rare",
+   "Jennifer Mehringer": "deepcut",
    "Molly Murphy": "schooler",
-   "Emily Schick": "rare",
+   "Emily Schick": "deepcut",
    "Winda Setyaweni": "deepcut"
   }
  },
  "pt-pt3-faculty-last-name-double-letter": {
   "tiers": {
    "Marshay Allen": "deepcut",
-   "Rebecca Belu-Henss": "rare",
+   "Rebecca Belu-Henss": "schooler",
    "Ashley Bennett": "deepcut",
-   "Carrie Bragg": "krillion",
+   "Carrie Bragg": "deepcut",
    "Cathy Chapelle": "deepcut",
    "Jamey Everett": "deepcut",
    "Kate Fallon": "deepcut",
    "Allison Flook": "deepcut",
    "Lily Forrestal": "deepcut",
-   "Sarah Freehauf": "rare",
-   "T.J. Gee": "rare",
-   "Laura Gellin": "rare",
+   "Sarah Freehauf": "schooler",
+   "T.J. Gee": "deepcut",
+   "Laura Gellin": "schooler",
    "Katy Gentry McCord": "deepcut",
    "William Griffiths": "schooler",
    "Emily Hoff": "schooler",
@@ -7338,7 +7338,7 @@
    "Ahrod Lloyd": "deepcut",
    "Audra McAllister": "deepcut",
    "Scott McDougall": "rare",
-   "Les McSparrin": "schooler",
+   "Les McSparrin": "plankton",
    "Dede Moore": "rare",
    "Ryan Mossakowski": "schooler",
    "Lizzie Muller": "rare",
@@ -7355,7 +7355,7 @@
    "Shari Sutton": "schooler",
    "Heather Teets": "schooler",
    "Michelle VanderPlaats": "rare",
-   "Ariana Wiggins": "deepcut",
+   "Ariana Wiggins": "krillion",
    "Camille T. Wiggins": "deepcut",
    "Brandi Williams": "deepcut",
    "Holly Wood": "deepcut"
@@ -7365,56 +7365,56 @@
   "tiers": {
    "Ying-Sin Chen": "schooler",
    "Chia-Chee Chiu": "rare",
-   "Abby Diaz": "rare",
+   "Abby Diaz": "deepcut",
    "Jacqueline Fish": "deepcut",
-   "Abby Ford": "deepcut",
-   "Krista Fox": "krillion",
-   "T.J. Gee": "rare",
-   "Emily Hoff": "schooler",
+   "Abby Ford": "krillion",
+   "Krista Fox": "deepcut",
+   "T.J. Gee": "deepcut",
+   "Emily Hoff": "plankton",
    "Tami Hunt": "deepcut",
-   "Kelin Mark": "schooler",
+   "Kelin Mark": "rare",
    "Jennifer Nie": "deepcut",
    "Kelly Rees": "deepcut",
    "Ryan Ritz": "plankton",
-   "Tami Roth": "rare",
+   "Tami Roth": "deepcut",
    "Neelum Shah": "rare",
-   "Nathan Uhl": "schooler",
-   "Janice Vote": "rare",
+   "Nathan Uhl": "plankton",
+   "Janice Vote": "schooler",
    "Holly Wood": "deepcut"
   }
  },
  "pt-pt3-faculty-last-name-starts-with-h": {
   "tiers": {
-   "Lili Helmuth": "deepcut",
+   "Lili Helmuth": "krillion",
    "Hannah Herman": "deepcut",
    "Francisco Hidalgo": "plankton",
-   "Emily Hoff": "schooler",
+   "Emily Hoff": "plankton",
    "Heather Hohlt": "deepcut",
-   "Tomi Hsiao": "rare",
+   "Tomi Hsiao": "deepcut",
    "Janine Huber": "deepcut",
    "Jennifer Hufford": "deepcut",
-   "Tami Hunt": "krillion"
+   "Tami Hunt": "deepcut"
   }
  },
  "pt-pt3-faculty-last-name-starts-with-vowel": {
   "tiers": {
    "David Ackerman": "deepcut",
-   "Marshay Allen": "rare",
-   "Loïc André": "schooler",
+   "Marshay Allen": "deepcut",
+   "Loïc André": "rare",
    "Chris Arney": "deepcut",
-   "Jeff Edwards": "schooler",
+   "Jeff Edwards": "rare",
    "Kirsten Edwards": "schooler",
    "Jamie Elkins": "deepcut",
    "Brent England": "deepcut",
    "Chloe English": "deepcut",
    "Jamey Everett": "deepcut",
    "Laura Isaacson": "deepcut",
-   "Colin Oakley": "krillion",
+   "Colin Oakley": "deepcut",
    "Liz Odmark": "rare",
-   "Nathan Uhl": "schooler",
+   "Nathan Uhl": "plankton",
    "Andrea Untama": "deepcut",
    "Dario Untama": "plankton",
-   "Monica Untama": "deepcut"
+   "Monica Untama": "krillion"
   }
  },
  "pt-pt3-faculty-last-name-ten-letters-or-more": {
@@ -7422,12 +7422,12 @@
    "Ariel Baker-Alfeld": "deepcut",
    "Carrie Blankenbaker": "krillion",
    "Katy Gentry McCord": "deepcut",
-   "Bill Langley-Bostick": "schooler",
+   "Bill Langley-Bostick": "plankton",
    "Audra McAllister": "deepcut",
    "Ryan Mossakowski": "plankton",
-   "Cassie Nelson Craig": "rare",
-   "Eric Petenbrink": "schooler",
-   "Elizabeth Recio-Wentz": "rare",
+   "Cassie Nelson Craig": "schooler",
+   "Eric Petenbrink": "plankton",
+   "Elizabeth Recio-Wentz": "deepcut",
    "Spencer Summerville": "plankton",
    "Michelle VanderPlaats": "schooler"
   }
@@ -7438,7 +7438,7 @@
    "Lori Colcord": "deepcut",
    "Lara Daniel": "deepcut",
    "Melissa Garcia": "rare",
-   "Mallory Jurkash": "krillion",
+   "Mallory Jurkash": "deepcut",
    "Lindsey Lawrence": "deepcut",
    "Mary McGonagle": "plankton",
    "Jennifer Nie": "deepcut",
@@ -7455,21 +7455,21 @@
    "Marshay Allen": "schooler",
    "Tracy Borel": "rare",
    "Jeff Edwards": "schooler",
-   "Tomi Hsiao": "rare",
+   "Tomi Hsiao": "deepcut",
    "Kelin Mark": "plankton",
    "Dede Moore": "rare",
-   "Sara Rogers": "krillion",
-   "Tami Roth": "rare"
+   "Sara Rogers": "deepcut",
+   "Tami Roth": "deepcut"
   }
  },
  "pt-pt3-faculty-middle-school-teachers": {
   "tiers": {
-   "Loïc André": "schooler",
+   "Loïc André": "rare",
    "Drew Bogan": "plankton",
    "Emily Brosius": "deepcut",
    "Emily Butler": "rare",
    "Heather Carmody": "rare",
-   "Bethanie Cosman": "rare",
+   "Bethanie Cosman": "deepcut",
    "Abby Diaz": "rare",
    "Lily Forrestal": "deepcut",
    "T.J. Gee": "schooler",
@@ -7478,9 +7478,9 @@
    "Lizzie Muller": "schooler",
    "Alexandra Nahmias": "deepcut",
    "Liz Odmark": "rare",
-   "Ivone Razzino": "krillion",
-   "Nicole Tremblay": "rare",
-   "Tiffany Venturi": "rare"
+   "Ivone Razzino": "deepcut",
+   "Nicole Tremblay": "schooler",
+   "Tiffany Venturi": "deepcut"
   }
  },
  "pt-pt3-faculty-private-lesson-faculty": {
@@ -7489,30 +7489,30 @@
    "Missy Berny": "schooler",
    "Jennifer Hufford": "deepcut",
    "Phil Lashley": "deepcut",
-   "Jennifer Nie": "rare",
-   "Colin Oakley": "krillion",
-   "Julie Scull": "rare",
-   "Jessica Spiars": "deepcut",
+   "Jennifer Nie": "deepcut",
+   "Colin Oakley": "deepcut",
+   "Julie Scull": "deepcut",
+   "Jessica Spiars": "krillion",
    "Nathan Uhl": "plankton"
   }
  },
  "pt-pt3-faculty-same-initials": {
   "tiers": {
-   "Cathy Chapelle": "deepcut",
+   "Cathy Chapelle": "krillion",
    "Chia-Chee Chiu": "rare",
-   "Chris Cowie": "rare",
+   "Chris Cowie": "schooler",
    "Hannah Herman": "deepcut",
    "Heather Hohlt": "deepcut",
-   "Kathy Knisely": "krillion",
+   "Kathy Knisely": "deepcut",
    "Lindsey Lawrence": "deepcut",
-   "Mary McGonagle": "schooler",
+   "Mary McGonagle": "rare",
    "Matthew McGrath": "plankton",
    "Marty Mehringer": "deepcut",
    "Molly Murphy": "deepcut",
    "Ryan Ritz": "plankton",
    "Sara South": "deepcut",
    "Spencer Summerville": "plankton",
-   "Shari Sutton": "rare"
+   "Shari Sutton": "schooler"
   }
  },
  "pt-pt3-faculty-school-administration-page": {
@@ -7521,12 +7521,12 @@
    "Marty Mehringer": "deepcut",
    "Chia-Chee Chiu": "rare",
    "Jamie Elkins": "deepcut",
-   "Mary McGonagle": "schooler",
+   "Mary McGonagle": "rare",
    "Kelin Mark": "schooler",
    "Sarah Webster": "plankton",
    "Camille T. Wiggins": "rare",
-   "Abby Ford": "krillion",
-   "Emily Groves": "deepcut"
+   "Abby Ford": "deepcut",
+   "Emily Groves": "krillion"
   }
  },
  "pt-pt3-faculty-shared-surnames": {
@@ -7550,23 +7550,23 @@
    "Katie Berline": "deepcut",
    "Kate Broadbent": "deepcut",
    "Krista Fox": "deepcut",
-   "Morgan Johnson": "krillion",
+   "Morgan Johnson": "deepcut",
    "Kathy Knisely": "deepcut",
    "Ahrod Lloyd": "rare",
    "Kristy Lynch": "deepcut",
    "Marty Mehringer": "schooler",
    "Dede Moore": "plankton",
-   "Kelly Norton": "deepcut"
+   "Kelly Norton": "krillion"
   }
  },
  "pt-pt3-faculty-technology-staff": {
   "tiers": {
    "Sandi Johnson": "schooler",
    "Mallory Jurkash": "krillion",
-   "Barb Laughner": "rare",
+   "Barb Laughner": "deepcut",
    "Ahrod Lloyd": "rare",
    "Ryan Ritz": "plankton",
-   "Sara Rogers": "rare",
+   "Sara Rogers": "deepcut",
    "Douglas Stotts": "rare",
    "Michael Webster": "deepcut"
   }
@@ -7575,7 +7575,7 @@
   "tiers": {
    "Rebecca Belu-Henss": "deepcut",
    "Gary Bender": "schooler",
-   "Sarah Bigler": "rare",
+   "Sarah Bigler": "schooler",
    "Autumn Brown": "schooler",
    "Ying-Sin Chen": "rare",
    "Rachel Couch": "rare",
@@ -7589,7 +7589,7 @@
    "Francisco Hidalgo": "schooler",
    "Emily Hoff": "rare",
    "Maxwell Johnson": "plankton",
-   "Inga Kahre": "rare",
+   "Inga Kahre": "schooler",
    "William Kelleher": "rare",
    "Bill Langley-Bostick": "rare",
    "Scott McDougall": "rare",
@@ -7597,8 +7597,8 @@
    "Les McSparrin": "schooler",
    "Ryan Mossakowski": "schooler",
    "Jamie Napier": "rare",
-   "Nisha Padhye": "deepcut",
-   "Eric Petenbrink": "rare",
+   "Nisha Padhye": "rare",
+   "Eric Petenbrink": "schooler",
    "Fred Pinch": "rare",
    "David Pritchard": "rare",
    "Seth Risinger": "plankton",
@@ -7610,7 +7610,7 @@
    "Peter Smith": "schooler",
    "Spencer Summerville": "plankton",
    "Carmen Taylor": "rare",
-   "Nicole Tremblay": "deepcut",
+   "Nicole Tremblay": "rare",
    "Nathan Uhl": "rare",
    "Dario Untama": "schooler",
    "Janice Vote": "rare",
@@ -7620,7 +7620,7 @@
  "pt-pt3-faculty-wellness-and-athletics-staff": {
   "tiers": {
    "Brian Clarke": "rare",
-   "Jeff Edwards": "rare",
+   "Jeff Edwards": "deepcut",
    "Ann Kizer": "krillion",
    "A.J. McIntosh": "schooler",
    "Mitch Poetter": "rare",
@@ -7633,16 +7633,16 @@
  "pt-pt3-faculty-world-language-teachers": {
   "tiers": {
    "Loïc André": "rare",
-   "Ying-Sin Chen": "rare",
-   "Abby Diaz": "rare",
+   "Ying-Sin Chen": "schooler",
+   "Abby Diaz": "deepcut",
    "Francisco Hidalgo": "plankton",
-   "Emily Hoff": "schooler",
-   "Bill Langley-Bostick": "schooler",
+   "Emily Hoff": "plankton",
+   "Bill Langley-Bostick": "plankton",
    "Ivone Razzino": "deepcut",
    "Elizabeth Recio-Wentz": "deepcut",
-   "Blair Richards": "krillion",
+   "Blair Richards": "deepcut",
    "Michael Saridakis": "schooler",
-   "Charlie Stewart": "deepcut",
+   "Charlie Stewart": "krillion",
    "Janice Vote": "schooler"
   }
  },
@@ -7866,9 +7866,9 @@
  "pt-pt3-maxpreps-assistant-coaches": {
   "tiers": {
    "Max Johnson": "plankton",
-   "Charlie Stewart": "schooler",
+   "Charlie Stewart": "deepcut",
    "Joshua Kelly": "deepcut",
-   "Dwayne Cobb": "rare",
+   "Dwayne Cobb": "schooler",
    "TJ Whiteman": "deepcut",
    "Megan Parcell": "rare",
    "Allison Harvey": "deepcut",

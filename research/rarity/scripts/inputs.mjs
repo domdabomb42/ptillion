@@ -21,6 +21,11 @@ export const RENAMES_OVERLAY_FILE = join(ROOT, 'src/bank/overlays', RENAMES_OVER
 export const HAND_OVERLAY_NAME = '97-hand-tiers.json';
 export const HAND_OVERLAY_FILE = join(ROOT, 'src/bank/overlays', HAND_OVERLAY_NAME);
 export const EXCLUDE_FILE = join(ROOT, 'src/bank/exclude.json');
+// Every person of the faculty directory with division and rarity group; written by src/bank/tools/faculty-roles.mjs.
+export const ROLES_FILE = join(ROOT, 'src/bank/data/faculty-roles.json');
+// Questions taken out by a recorded decision (not Park Tudor specific, Lower or Middle School only);
+// written by research/pt-specific/decide.mjs. The tier script copies them into exclude.json.
+export const EDITORIAL_FILE = join(ROOT, 'src/bank/data/disabled-questions.json');
 export const GENERATED_BANK = join(ROOT, 'src/bank/generated/ParkTudorQuestions.next.mjs');
 export const REPORT_JSON = join(RARITY_DIR, 'report.json');
 export const REPORT_MD = join(RARITY_DIR, 'report.md');
@@ -37,6 +42,21 @@ export function stagedBankWithoutRarity() {
   const derived = [OVERLAY_NAME, RENAMES_OVERLAY_NAME, HAND_OVERLAY_NAME];
   const built = buildBank({ ...inputs, overlays: inputs.overlays.filter(overlay => !derived.includes(overlay.name)), excludedQuestions: [] });
   return built.questions;
+}
+
+/** Map(normalized name -> role row) for the people of the faculty directory. A missing file means nobody is matched. */
+export function facultyRoles() {
+  if (!existsSync(ROLES_FILE)) return new Map();
+  return new Map(readJson(ROLES_FILE).roles.map(role => [normalizeKey(role.name), role]));
+}
+
+/** Map(questionId -> { rule, reason }) for the questions disabled by a recorded decision. */
+export function editorialDisabled() {
+  if (!existsSync(EDITORIAL_FILE)) return new Map();
+  return new Map(readJson(EDITORIAL_FILE).questions.map(entry => {
+    if (!entry.id || !entry.rule || !entry.reason) throw new Error(`${EDITORIAL_FILE}: every entry needs id, rule and reason (${JSON.stringify(entry).slice(0, 80)})`);
+    return [entry.id, { rule: entry.rule, reason: entry.reason }];
+  }));
 }
 
 /** Map(questionId -> Map(staged name -> display name)) from the renames overlay. */

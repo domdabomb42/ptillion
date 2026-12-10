@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { grade } from '../src/grading/index.mjs';
 import { inferType } from '../src/grading/types.mjs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+import { LIVE_AND_RETIRED } from './bank-retired-questions.mjs';
 
 const A = 'accept';
 const C = 'correct';
@@ -380,7 +381,8 @@ const ROWS = [
   ...GENERIC_ROWS,
 ];
 const MIN_ROWS = 150;
-const byId = new Map(PARK_TUDOR_QUESTIONS.map(question => [question.id, question]));
+// Rows may name a question that is built but no longer served (see tests/bank-retired-questions.mjs).
+const byId = new Map(LIVE_AND_RETIRED.map(question => [question.id, question]));
 
 test(`bank table has at least ${MIN_ROWS} rows covering every type and outcome`, () => {
   assert.ok(ROWS.length >= MIN_ROWS, `only ${ROWS.length} rows`);

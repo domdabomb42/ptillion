@@ -1,0 +1,2738 @@
+{
+ "_note": "Written by src/bank/tools/faculty-roles.mjs from research/site/faculty-directory.txt. Do not edit by hand: change the rules in the tool and run it again. \"division\" is the division the title states (the one closest to the Upper School when it names several); \"unknown\" means the title names none. \"basis\" is the part of the title the division rests on. \"rarityGroup\" is the group the rarity pass uses (research/rarity/report.md, step 2).",
+ "source": "https://www.parktudor.org/about/faculty-directory (read 2026-12-10 through the owner's browser; 199 constituents, complete)",
+ "people": 199,
+ "perDivision": {
+  "Lower School / Hilbert Early Education": 60,
+  "Middle School": 25,
+  "Upper School": 49,
+  "all-school academic leadership": 7,
+  "arts all-school": 10,
+  "athletics": 5,
+  "staff and administration": 31,
+  "unknown": 12
+ },
+ "perRarityGroup": {
+  "lower-school": 59,
+  "middle-school": 24,
+  "none": 33,
+  "staff": 29,
+  "upper-school-coach": 2,
+  "upper-school-leadership": 10,
+  "upper-school-teacher": 42
+ },
+ "roles": [
+  {
+   "name": "David Ackerman",
+   "title": "Private Voice Faculty",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Private Voice Faculty",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Marshay Allen",
+   "title": "Middle School Counselor",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School Counselor",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Counselor"
+  },
+  {
+   "name": "Loïc André",
+   "title": "Middle School French Teacher",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "French"
+   ],
+   "teaches": true,
+   "basis": "Middle School French Teacher",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School French Teacher"
+  },
+  {
+   "name": "Chris Arney",
+   "title": "Facilities and Maintenance Coordinator",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Facilities and Maintenance Coordinator",
+   "rarityGroup": "staff",
+   "rarityBasis": "Facilities and Maintenance Coordinator"
+  },
+  {
+   "name": "Ariel Baker-Alfeld",
+   "title": "Math Fellow",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Math Fellow: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Stephanie Behringer",
+   "title": "Teacher - Senior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Senior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Senior Kindergarten"
+  },
+  {
+   "name": "Rebecca Belu-Henss",
+   "title": "Teacher – Upper School Art",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Visual art"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School Art",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School Art"
+  },
+  {
+   "name": "Gary Bender",
+   "title": "Teacher - Upper School History",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School History",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School History"
+  },
+  {
+   "name": "Ashley Bennett",
+   "title": "Teacher - Grade 1",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 1",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 1"
+  },
+  {
+   "name": "Katie Berline",
+   "title": "Admissions Officer",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Admissions Officer",
+   "rarityGroup": "staff",
+   "rarityBasis": "Admissions Officer"
+  },
+  {
+   "name": "Missy Berny",
+   "title": "Fine Arts Administrative Assistant, Park Tudor MS Musical Choreographer, After-School Dance Faculty and Private Dance Faculty",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Dance"
+   ],
+   "teaches": true,
+   "basis": "Park Tudor MS Musical Choreographer",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Park Tudor MS Musical Choreographer"
+  },
+  {
+   "name": "Sarah Bigler",
+   "title": "Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Sheila Bilimoria",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Carrie Blankenbaker",
+   "title": "Teacher - Grade 1",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 1",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 1"
+  },
+  {
+   "name": "Drew Bogan",
+   "title": "Teacher - Middle School History/Humanities",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School History/Humanities",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School History/Humanities"
+  },
+  {
+   "name": "Tracy Borel",
+   "title": "Middle School Administrative Assistant",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School Administrative Assistant",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Administrative Assistant"
+  },
+  {
+   "name": "Carrie Bragg",
+   "title": "Human Resources Director",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Human Resources Director",
+   "rarityGroup": "staff",
+   "rarityBasis": "Human Resources Director"
+  },
+  {
+   "name": "Kate Broadbent",
+   "title": "Alumni Relations Officer",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Alumni Relations Officer",
+   "rarityGroup": "staff",
+   "rarityBasis": "Alumni Relations Officer"
+  },
+  {
+   "name": "Nolan Brokamp",
+   "title": "Technical Theatre Director",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Theatre"
+   ],
+   "teaches": true,
+   "basis": "Technical Theatre Director",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Emily Brosius",
+   "title": "Teacher – Lower School/Middle School Art",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School",
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Visual art"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Lower School/Middle School Art",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Lower School/Middle School Art"
+  },
+  {
+   "name": "Autumn Brown",
+   "title": "Teacher - Upper School Science, Volleyball Coach",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Science"
+  },
+  {
+   "name": "Emily Butler",
+   "title": "Teacher - Middle School Math",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Math",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Math"
+  },
+  {
+   "name": "Heather Carmody",
+   "title": "Teacher - Middle School Math",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Math",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Math"
+  },
+  {
+   "name": "Makenzie Cerny",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Amber Chance",
+   "title": "Controller",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Controller",
+   "rarityGroup": "staff",
+   "rarityBasis": "Controller"
+  },
+  {
+   "name": "Cathy Chapelle",
+   "title": "Director of Strategic Communications",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Strategic Communications",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Strategic Communications"
+  },
+  {
+   "name": "Shannon Chapman",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Ying-Sin Chen",
+   "title": "Teacher – Upper School Chinese",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Chinese"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School Chinese",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School Chinese"
+  },
+  {
+   "name": "Chia-Chee Chiu",
+   "title": "Assistant Head of School for Academics",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Head of School for Academics",
+   "rarityGroup": "none",
+   "rarityBasis": "all-school academic leadership: no adjustment for this role"
+  },
+  {
+   "name": "Brian Clarke",
+   "title": "Assistant Director of Wellness Programs and Facilities, Teacher - Strength and Conditioning",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Health and wellness"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Strength and Conditioning: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Lori Colcord",
+   "title": "Lower School Counselor",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Lower School Counselor",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Counselor"
+  },
+  {
+   "name": "Bethanie Cosman",
+   "title": "Teacher – Middle School History",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Middle School History",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Middle School History"
+  },
+  {
+   "name": "Rachel Couch",
+   "title": "Teacher - Upper School History",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School History",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School History"
+  },
+  {
+   "name": "Chris Cowie",
+   "title": "Associate Director of College Counseling",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Associate Director of College Counseling",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Associate Director of College Counseling"
+  },
+  {
+   "name": "Annie Crafton",
+   "title": "Teacher - Grade 2",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 2",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 2"
+  },
+  {
+   "name": "Rachel Dabertin",
+   "title": "Director of Auxiliary Programming",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Auxiliary Programming",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Auxiliary Programming"
+  },
+  {
+   "name": "Lara Daniel",
+   "title": "Lower School Administrative Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Lower School Administrative Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Administrative Assistant"
+  },
+  {
+   "name": "Jennifer Davison",
+   "title": "Teacher – 5th Grade Math",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher – 5th Grade Math",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher – 5th Grade Math"
+  },
+  {
+   "name": "Katrina Dawson",
+   "title": "Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Emily DeLaney",
+   "title": "Teacher - 5th Grade English",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - 5th Grade English",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - 5th Grade English"
+  },
+  {
+   "name": "Emma DePrez",
+   "title": "Assistant Director of Communications, Upper School Yearbook Teacher",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Yearbook"
+   ],
+   "teaches": true,
+   "basis": "Upper School Yearbook Teacher",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Upper School Yearbook Teacher"
+  },
+  {
+   "name": "Abby Diaz",
+   "title": "Teacher - Middle School Spanish, Middle School Aftercare Manager",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Spanish",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Spanish"
+  },
+  {
+   "name": "Jackie Doyle",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Sven Dubie",
+   "title": "Teacher - Upper School Social Studies",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Social Studies",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Social Studies"
+  },
+  {
+   "name": "Jeff Edwards",
+   "title": "Middle School Athletic Director, Wellness Building Coordinator",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School Athletic Director",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Athletic Director"
+  },
+  {
+   "name": "Kirsten Edwards",
+   "title": "Teacher - 5th Grade Science, Volleyball Coach",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - 5th Grade Science",
+   "rarityGroup": "none",
+   "rarityBasis": "Volleyball Coach: a coach whose level the title does not state, so the Lower School adjustment is not applied"
+  },
+  {
+   "name": "Jamie Elkins",
+   "title": "Assistant Head of School for External Affairs",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Head of School for External Affairs",
+   "rarityGroup": "staff",
+   "rarityBasis": "Assistant Head of School for External Affairs"
+  },
+  {
+   "name": "Brent England",
+   "title": "Director of Facilities",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Facilities",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Facilities"
+  },
+  {
+   "name": "Chloe English",
+   "title": "Teacher - Senior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Senior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Senior Kindergarten"
+  },
+  {
+   "name": "Jamey Everett",
+   "title": "Teacher - Grade 4",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 4",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 4"
+  },
+  {
+   "name": "Kate Fallon",
+   "title": "Math Fellow",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Math Fellow: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Melody Finchum",
+   "title": "Retail & Purchasing Manager",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Retail & Purchasing Manager",
+   "rarityGroup": "staff",
+   "rarityBasis": "Retail & Purchasing Manager"
+  },
+  {
+   "name": "Jacqueline Fish",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Allison Flook",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Kali Flores",
+   "title": "Director of Student Learning Services",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Student Learning Services",
+   "rarityGroup": "none",
+   "rarityBasis": "all-school academic leadership: no adjustment for this role"
+  },
+  {
+   "name": "Chuck Flowers",
+   "title": "Band Director",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Band Director",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Abby Ford",
+   "title": "Director of Development",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Development",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Development"
+  },
+  {
+   "name": "Lily Forrestal",
+   "title": "Teacher - Middle School Math",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Math",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Math"
+  },
+  {
+   "name": "Krista Fox",
+   "title": "Teacher - Math Support Specialist",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Math Support Specialist: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Sarah Freehauf",
+   "title": "Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Chris Front",
+   "title": "Head of School",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Head of School",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Head of School"
+  },
+  {
+   "name": "Joseph Fumusa",
+   "title": "Associate Director of College Counseling, Teacher - Upper School Social Studies",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Social Studies",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Social Studies"
+  },
+  {
+   "name": "Melissa Garcia",
+   "title": "Teacher - Hilbert Center/Lower School Music",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Hilbert Center/Lower School Music",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Hilbert Center/Lower School Music"
+  },
+  {
+   "name": "T.J. Gee",
+   "title": "Teacher – Middle School History",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Middle School History",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Middle School History"
+  },
+  {
+   "name": "Laura Gellin",
+   "title": "Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Katy Gentry McCord",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Stephen Greiner",
+   "title": "Teacher - JK",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher - JK",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - JK"
+  },
+  {
+   "name": "William Griffiths",
+   "title": "Teacher – Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School Math"
+  },
+  {
+   "name": "Emily Groves",
+   "title": "Director of Enrollment Management",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Enrollment Management",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Enrollment Management"
+  },
+  {
+   "name": "Jennifer Gulino",
+   "title": "Registrar, AP Test Coordinator",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Registrar",
+   "rarityGroup": "none",
+   "rarityBasis": "all-school academic leadership: no adjustment for this role"
+  },
+  {
+   "name": "Lili Helmuth",
+   "title": "Teacher - Grade 1",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 1",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 1"
+  },
+  {
+   "name": "Hannah Herman",
+   "title": "Teacher - 3rd Grade",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - 3rd Grade",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - 3rd Grade"
+  },
+  {
+   "name": "Francisco Hidalgo",
+   "title": "Teacher - Upper School Spanish, Interim World Language Department Chair",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Spanish",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Spanish"
+  },
+  {
+   "name": "Emily Hoff",
+   "title": "Teacher – Upper School World Language",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School World Language",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School World Language"
+  },
+  {
+   "name": "Heather Hohlt",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Tomi Hsiao",
+   "title": "Middle School Permanent Sub",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Middle School Permanent Sub",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Permanent Sub"
+  },
+  {
+   "name": "Janine Huber",
+   "title": "Assistant Director of Admissions, Grades 9-12",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Director of Admissions",
+   "rarityGroup": "staff",
+   "rarityBasis": "Assistant Director of Admissions"
+  },
+  {
+   "name": "Jennifer Hufford",
+   "title": "Adjunct Faculty - Piano",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Adjunct Faculty - Piano",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Tami Hunt",
+   "title": "Instructional Assistant",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Instructional Assistant: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Laura Isaacson",
+   "title": "Permanent Substitute",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Permanent Substitute: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Kelly Johnson",
+   "title": "Upper School Administrative Assistant",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Upper School Administrative Assistant",
+   "rarityGroup": "none",
+   "rarityBasis": "Upper School: no adjustment for this role"
+  },
+  {
+   "name": "Maxwell Johnson",
+   "title": "Teacher - Upper School English, English Department Chair",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Morgan Johnson",
+   "title": "Annual Fund Officer",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Annual Fund Officer",
+   "rarityGroup": "staff",
+   "rarityBasis": "Annual Fund Officer"
+  },
+  {
+   "name": "Sandi Johnson",
+   "title": "Upper School Technology Integrator",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Upper School Technology Integrator",
+   "rarityGroup": "none",
+   "rarityBasis": "Upper School: no adjustment for this role"
+  },
+  {
+   "name": "Mallory Jurkash",
+   "title": "Lower School Technology Integrator",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Lower School Technology Integrator",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Technology Integrator"
+  },
+  {
+   "name": "Inga Kahre",
+   "title": "Teacher - Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "William Kelleher",
+   "title": "Teacher - Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "Hope Kerber",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Lina Kesner",
+   "title": "Teacher - Middle School Science - 7th Grade",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Science - 7th Grade",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Science - 7th Grade"
+  },
+  {
+   "name": "Emma Kirby",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Ann Kizer",
+   "title": "Assistant Director of Athletics - Operations",
+   "division": "athletics",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Director of Athletics - Operations",
+   "rarityGroup": "none",
+   "rarityBasis": "athletics: no adjustment for this role"
+  },
+  {
+   "name": "Kathy Knisely",
+   "title": "Accounts Receivable Specialist",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Accounts Receivable Specialist",
+   "rarityGroup": "staff",
+   "rarityBasis": "Accounts Receivable Specialist"
+  },
+  {
+   "name": "Jacob Kowal",
+   "title": "Teacher - Middle School Science",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Science",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School Science"
+  },
+  {
+   "name": "Lamonte Kuskye",
+   "title": "Choral Director",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Choral Director",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Bill Langley-Bostick",
+   "title": "Teacher - Upper School Spanish",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Spanish",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Spanish"
+  },
+  {
+   "name": "Phil Lashley",
+   "title": "Private Guitar/Ukulele Faculty",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Private Guitar/Ukulele Faculty",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Barb Laughner",
+   "title": "Help Desk Coordinator",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Help Desk Coordinator",
+   "rarityGroup": "staff",
+   "rarityBasis": "Help Desk Coordinator"
+  },
+  {
+   "name": "Lindsey Lawrence",
+   "title": "Teacher – Junior Kindergarten, Lower School Aftercare Manager",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Junior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher – Junior Kindergarten"
+  },
+  {
+   "name": "Eva-Maria Lemon",
+   "title": "Accounts Payable",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Accounts Payable",
+   "rarityGroup": "staff",
+   "rarityBasis": "Accounts Payable"
+  },
+  {
+   "name": "Kathryn Lerch",
+   "title": "Legacy Initiative Coordinator, Archives",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Archives",
+   "rarityGroup": "staff",
+   "rarityBasis": "Archives"
+  },
+  {
+   "name": "Ahrod Lloyd",
+   "title": "Systems Support Specialist",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Systems Support Specialist",
+   "rarityGroup": "staff",
+   "rarityBasis": "Systems Support Specialist"
+  },
+  {
+   "name": "Kristy Lynch",
+   "title": "Literacy Support Specialist",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Literacy Support Specialist: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Kelin Mark",
+   "title": "Director of Middle School",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Middle School",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Director of Middle School"
+  },
+  {
+   "name": "Audra McAllister",
+   "title": "Teacher - 4th Grade",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - 4th Grade",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - 4th Grade"
+  },
+  {
+   "name": "Scott McDougall",
+   "title": "Teacher - Upper School Science",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Science"
+  },
+  {
+   "name": "Mary McGonagle",
+   "title": "Director of Lower School",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Lower School",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Director of Lower School"
+  },
+  {
+   "name": "Matthew McGrath",
+   "title": "Teacher – Upper School History, Social Students Department Chair",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School History",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School History"
+  },
+  {
+   "name": "A.J. McIntosh",
+   "title": "Teacher - Health and Wellness",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Health and wellness"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Health and Wellness: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Les McSparrin",
+   "title": "Teacher - Upper School Chemistry, Science Department Chair",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Chemistry",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Chemistry"
+  },
+  {
+   "name": "Tom McTamney",
+   "title": "Prospect Research & Database Manager",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Prospect Research & Database Manager",
+   "rarityGroup": "staff",
+   "rarityBasis": "Prospect Research & Database Manager"
+  },
+  {
+   "name": "Jennifer Mehringer",
+   "title": "Teacher – Junior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Junior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher – Junior Kindergarten"
+  },
+  {
+   "name": "Marty Mehringer",
+   "title": "Chief Financial and Operations Officer",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Chief Financial and Operations Officer",
+   "rarityGroup": "staff",
+   "rarityBasis": "Chief Financial and Operations Officer"
+  },
+  {
+   "name": "Dede Moore",
+   "title": "Middle School/Upper School Student Support Specialist",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School",
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School/Upper School Student Support Specialist",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Middle School/Upper School Student Support Specialist"
+  },
+  {
+   "name": "Lori Morales",
+   "title": "Teacher - Grade 3",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 3",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 3"
+  },
+  {
+   "name": "Ryan Mossakowski",
+   "title": "Teacher - Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "Lizzie Muller",
+   "title": "Teacher - Middle School Science - 8th Grade, Varsity Softball Head Coach",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School Science - 8th Grade",
+   "rarityGroup": "upper-school-coach",
+   "rarityBasis": "Varsity Softball Head Coach"
+  },
+  {
+   "name": "Laura Murphy",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Molly Murphy",
+   "title": "Teacher - Senior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Senior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Senior Kindergarten"
+  },
+  {
+   "name": "Alexandra Nahmias",
+   "title": "Teacher – Middle School English, 6th Grade",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Middle School English, 6th Grade",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Middle School English, 6th Grade"
+  },
+  {
+   "name": "Jamie Napier",
+   "title": "Upper School Math Teacher",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Upper School Math Teacher",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Upper School Math Teacher"
+  },
+  {
+   "name": "Becky Nelson",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Cassie Nelson Craig",
+   "title": "Upper School Counselor",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Upper School Counselor",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Upper School Counselor"
+  },
+  {
+   "name": "Jennifer Nie",
+   "title": "Teacher - Hilbert Center & Lower School Music, Private Voice Faculty",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Hilbert Center & Lower School Music",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Hilbert Center & Lower School Music"
+  },
+  {
+   "name": "Kelly Norton",
+   "title": "Campaign Major Gifts Officer",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Campaign Major Gifts Officer",
+   "rarityGroup": "staff",
+   "rarityBasis": "Campaign Major Gifts Officer"
+  },
+  {
+   "name": "Colin Oakley",
+   "title": "Private Percussion Faculty",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Private Percussion Faculty",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Liz Odmark",
+   "title": "Teacher - Middle School English",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle School English",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher - Middle School English"
+  },
+  {
+   "name": "Nisha Padhye",
+   "title": "Teacher - Upper School Chemistry",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Chemistry",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Chemistry"
+  },
+  {
+   "name": "Grace Perry",
+   "title": "Teacher - Grade 2",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 2",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 2"
+  },
+  {
+   "name": "Eric Petenbrink",
+   "title": "Teacher - Upper School History",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School History",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School History"
+  },
+  {
+   "name": "Tracey Petrov",
+   "title": "Teacher - Lower School Art",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Visual art"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Lower School Art",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Lower School Art"
+  },
+  {
+   "name": "Lisa Picha",
+   "title": "Lower School Psychologist",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Lower School Psychologist",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Psychologist"
+  },
+  {
+   "name": "Fred Pinch",
+   "title": "Teacher - Upper School Science",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Science"
+  },
+  {
+   "name": "Carrie Poehlein",
+   "title": "Director of College Counseling",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of College Counseling",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Director of College Counseling"
+  },
+  {
+   "name": "Mitch Poetter",
+   "title": "Assistant Athletic Director",
+   "division": "athletics",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Athletic Director",
+   "rarityGroup": "none",
+   "rarityBasis": "athletics: no adjustment for this role"
+  },
+  {
+   "name": "David Pritchard",
+   "title": "Upper School Ceramics and Graphic Design Teacher",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Visual art"
+   ],
+   "teaches": true,
+   "basis": "Upper School Ceramics and Graphic Design Teacher",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Upper School Ceramics and Graphic Design Teacher"
+  },
+  {
+   "name": "Madison Quinnette",
+   "title": "Teacher - Grade 2",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 2",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 2"
+  },
+  {
+   "name": "Ivone Razzino",
+   "title": "Teacher – Middle School Spanish",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Middle School Spanish",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Middle School Spanish"
+  },
+  {
+   "name": "Elizabeth Recio-Wentz",
+   "title": "Teacher - Lower School Spanish",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Lower School Spanish",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Lower School Spanish"
+  },
+  {
+   "name": "Kelly Rees",
+   "title": "Teacher - 3rd Grade",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - 3rd Grade",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - 3rd Grade"
+  },
+  {
+   "name": "Blair Richards",
+   "title": "Teacher - French",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "French"
+   ],
+   "teaches": true,
+   "basis": "Teacher - French: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Seth Risinger",
+   "title": "Teacher - Upper School Math, Math Department Chair",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "Ryan Ritz",
+   "title": "Teacher - Upper School Computer Science",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Computer science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Computer Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Computer Science"
+  },
+  {
+   "name": "Sara Rogers",
+   "title": "Middle School Technology Integrator",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School Technology Integrator",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Technology Integrator"
+  },
+  {
+   "name": "Toby Rogers",
+   "title": "Teacher - Health and Wellness, Assistant Athletics Director, Sports Information",
+   "division": "athletics",
+   "divisionsNamed": [],
+   "subjects": [
+    "Health and wellness"
+   ],
+   "teaches": true,
+   "basis": "Assistant Athletics Director",
+   "rarityGroup": "none",
+   "rarityBasis": "athletics: no adjustment for this role"
+  },
+  {
+   "name": "Jacqueline Rosen",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Tami Roth",
+   "title": "Middle School Academic Coach",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle School Academic Coach",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Middle School Academic Coach"
+  },
+  {
+   "name": "Eli Salatich",
+   "title": "Director of Health Horizons and the Discovery Center",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Health Horizons and the Discovery Center",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Health Horizons and the Discovery Center"
+  },
+  {
+   "name": "Jamie Salatich",
+   "title": "Assistant Director of Lower School",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Director of Lower School",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Assistant Director of Lower School"
+  },
+  {
+   "name": "Michael Saridakis",
+   "title": "Teacher – Upper School Latin",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Latin"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School Latin",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School Latin"
+  },
+  {
+   "name": "Emily Schick",
+   "title": "Teacher – Junior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Junior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher – Junior Kindergarten"
+  },
+  {
+   "name": "Carolyn Schilling",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Amy Schmidt",
+   "title": "School Nurse",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "School Nurse",
+   "rarityGroup": "none",
+   "rarityBasis": "staff and administration: no adjustment for this role"
+  },
+  {
+   "name": "Julie Scull",
+   "title": "Music Readiness (HC), Young Strings (LS), Assistant MS Orchestra, Private Strings Faculty",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School",
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Assistant MS Orchestra",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Assistant MS Orchestra"
+  },
+  {
+   "name": "Tyra Seldon",
+   "title": "Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Winda Setyaweni",
+   "title": "Co-Teacher - Junior Kindergarten",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Kindergarten"
+   ],
+   "teaches": true,
+   "basis": "Co-Teacher - Junior Kindergarten",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Co-Teacher - Junior Kindergarten"
+  },
+  {
+   "name": "Neelum Shah",
+   "title": "School Psychologist, Middle and Upper School",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Middle and Upper School",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "School Psychologist, Middle and Upper School"
+  },
+  {
+   "name": "Wendy Sibbitt",
+   "title": "Lower School Science Teacher",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Lower School Science Teacher",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Science Teacher"
+  },
+  {
+   "name": "Jane Sidey",
+   "title": "Global Scholars Program Director, Teacher - Upper School English",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School English",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School English"
+  },
+  {
+   "name": "Jessica Siebert",
+   "title": "Teacher – Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher – Upper School Math"
+  },
+  {
+   "name": "Barbara Skelton",
+   "title": "Upper School Library Assistant",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Upper School Library Assistant",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Upper School Library Assistant"
+  },
+  {
+   "name": "Peter Smith",
+   "title": "Teacher - Upper School Social Studies, Model UN Advisor",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "History and social studies"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Social Studies",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Social Studies"
+  },
+  {
+   "name": "Sara South",
+   "title": "Executive Assistant to the Head of School",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Executive Assistant to the Head of School",
+   "rarityGroup": "staff",
+   "rarityBasis": "Executive Assistant to the Head of School"
+  },
+  {
+   "name": "Jessica Spiars",
+   "title": "Private Piano Faculty",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Private Piano Faculty",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Abby Stewart",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Charlie Stewart",
+   "title": "Teacher – Lower School Spanish",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Lower School Spanish",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher – Lower School Spanish"
+  },
+  {
+   "name": "Douglas Stotts",
+   "title": "Director of Technology",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Technology",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Technology"
+  },
+  {
+   "name": "Spencer Summerville",
+   "title": "Assistant Director of the Upper School, Teacher - Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "Shari Sutton",
+   "title": "Senior Associate Director of College Counseling",
+   "division": "all-school academic leadership",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Senior Associate Director of College Counseling",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Senior Associate Director of College Counseling"
+  },
+  {
+   "name": "Carmen Taylor",
+   "title": "Teacher - Upper School Math",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Math"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Math",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Math"
+  },
+  {
+   "name": "Heather Teets",
+   "title": "Director of Fine Arts, Trips Coordinator",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Fine Arts",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "April Thomas",
+   "title": "Assistant Director of Admissions, Grades 6-8, Financial Aid Manager, Admissions Testing",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Director of Admissions",
+   "rarityGroup": "staff",
+   "rarityBasis": "Assistant Director of Admissions"
+  },
+  {
+   "name": "Nicole Tremblay",
+   "title": "Theatre Director, Teacher - Middle & Upper School Drama",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Theatre"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Middle & Upper School Drama",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Middle & Upper School Drama"
+  },
+  {
+   "name": "Leslie Trtan",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Nathan Uhl",
+   "title": "Upper School Music Teacher, Private Piano Instructor",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Upper School Music Teacher",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Upper School Music Teacher"
+  },
+  {
+   "name": "Andrea Untama",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Dario Untama",
+   "title": "Teacher - Upper School Science",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Science"
+  },
+  {
+   "name": "Monica Untama",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "José Valencia",
+   "title": "Orchestra Director",
+   "division": "arts all-school",
+   "divisionsNamed": [],
+   "subjects": [
+    "Music"
+   ],
+   "teaches": true,
+   "basis": "Orchestra Director",
+   "rarityGroup": "none",
+   "rarityBasis": "arts all-school: no adjustment for this role"
+  },
+  {
+   "name": "Michelle VanderPlaats",
+   "title": "Teacher - Health and Wellness, Interim Health and Wellness Department Chair",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [
+    "Health and wellness"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Health and Wellness: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Tiffany Venturi",
+   "title": "Teacher – Middle School English, 7th Grade",
+   "division": "Middle School",
+   "divisionsNamed": [
+    "Middle School"
+   ],
+   "subjects": [
+    "English"
+   ],
+   "teaches": true,
+   "basis": "Teacher – Middle School English, 7th Grade",
+   "rarityGroup": "middle-school",
+   "rarityBasis": "Teacher – Middle School English, 7th Grade"
+  },
+  {
+   "name": "Janice Vote",
+   "title": "Teacher - US French",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "World language"
+   ],
+   "languages": [
+    "French"
+   ],
+   "teaches": true,
+   "basis": "Teacher - US French",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - US French"
+  },
+  {
+   "name": "Eddy Wagner",
+   "title": "Boys Varsity Basketball Head Coach, Teacher – Health & Wellness",
+   "division": "athletics",
+   "divisionsNamed": [],
+   "subjects": [
+    "Health and wellness"
+   ],
+   "teaches": true,
+   "basis": "Boys Varsity Basketball Head Coach",
+   "rarityGroup": "upper-school-coach",
+   "rarityBasis": "Boys Varsity Basketball Head Coach"
+  },
+  {
+   "name": "Lane Waters",
+   "title": "Teacher - Grade 4",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 4",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 4"
+  },
+  {
+   "name": "Michael Webster",
+   "title": "Systems Operations Manager",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Systems Operations Manager",
+   "rarityGroup": "staff",
+   "rarityBasis": "Systems Operations Manager"
+  },
+  {
+   "name": "Sarah Webster",
+   "title": "Director of Upper School",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Upper School",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Director of Upper School"
+  },
+  {
+   "name": "Rachael Wendling",
+   "title": "Instructional Assistant",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Instructional Assistant: the title names no division",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Cindy White",
+   "title": "",
+   "division": "unknown",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "the directory lists no title",
+   "rarityGroup": "none",
+   "rarityBasis": "no division stated"
+  },
+  {
+   "name": "Beth Whitehead",
+   "title": "Assistant Director of Admissions, Grades JK-5",
+   "division": "staff and administration",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Assistant Director of Admissions",
+   "rarityGroup": "staff",
+   "rarityBasis": "Assistant Director of Admissions"
+  },
+  {
+   "name": "Courtney Whitehead",
+   "title": "Director of Athletics",
+   "division": "athletics",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Athletics",
+   "rarityGroup": "upper-school-leadership",
+   "rarityBasis": "Director of Athletics"
+  },
+  {
+   "name": "Ariana Wiggins",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Camille T. Wiggins",
+   "listedAs": "Camille T. Wiggins, Esq.",
+   "title": "Director of Equity and Inclusion",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Equity and Inclusion",
+   "rarityGroup": "none",
+   "rarityBasis": "staff and administration: no adjustment for this role"
+  },
+  {
+   "name": "Emily Wilhelm",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Brandi Williams",
+   "title": "Teacher - Grade 5",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [
+    "Grades 1-5 classroom"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Grade 5",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Teacher - Grade 5"
+  },
+  {
+   "name": "Madilyn Wincek",
+   "title": "Teacher - Upper School Science",
+   "division": "Upper School",
+   "divisionsNamed": [
+    "Upper School"
+   ],
+   "subjects": [
+    "Science"
+   ],
+   "teaches": true,
+   "basis": "Teacher - Upper School Science",
+   "rarityGroup": "upper-school-teacher",
+   "rarityBasis": "Teacher - Upper School Science"
+  },
+  {
+   "name": "LiAnn Wolfe",
+   "title": "Director of Safety and Security",
+   "division": "staff and administration",
+   "divisionsNamed": [],
+   "subjects": [],
+   "teaches": false,
+   "basis": "Director of Safety and Security",
+   "rarityGroup": "staff",
+   "rarityBasis": "Director of Safety and Security"
+  },
+  {
+   "name": "Holly Wood",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Hannah Wright",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Shelle Wright",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  },
+  {
+   "name": "Martha Zetzl",
+   "title": "Lower School Instructional Assistant",
+   "division": "Lower School / Hilbert Early Education",
+   "divisionsNamed": [
+    "Lower School / Hilbert Early Education"
+   ],
+   "subjects": [],
+   "teaches": true,
+   "basis": "Lower School Instructional Assistant",
+   "rarityGroup": "lower-school",
+   "rarityBasis": "Lower School Instructional Assistant"
+  }
+ ]
+}

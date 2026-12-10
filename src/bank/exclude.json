@@ -1,20 +1,432 @@
 {
- "_comment": "Left out of the build. \"packs\": pack files that are not read at all; pt-rosters.json holds current students' names and stays out until the owner decides to serve the roster questions. \"questions\": single questions that stay in their files but are not served, each with the reason; this list is written by research/rarity/scripts/set-tiers.mjs. See README.md.",
+ "_comment": "Left out of the build. \"packs\": pack files that are not read at all; pt-rosters.json holds current students' names and stays out until the owner decides to serve the roster questions. \"questions\": single questions that stay in their files but are not served, each with the reason; this list is written by research/rarity/scripts/set-tiers.mjs from the scores and from the recorded decisions in src/bank/data/disabled-questions.json, so add a decision there and not here. See README.md.",
  "packs": [
   "pt-rosters.json"
  ],
  "questions": [
   {
+   "id": "pt-colleges-and-academics-ap-courses",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. The College Board catalogue, the same for every school. The list is not Park Tudor's offering, so it cannot be relabelled."
+  },
+  {
+   "id": "pt-colleges-and-academics-ap-world-language-exams",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National AP trivia. The languages Park Tudor teaches (Chinese, French, Latin, Spanish) already sit in the world languages class list."
+  },
+  {
+   "id": "pt-colleges-and-academics-branches-of-natural-science",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Textbook list from Wikipedia, nothing to do with the school."
+  },
+  {
+   "id": "pt-colleges-and-academics-colleges-in-indiana",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Any Indiana student could answer it; never mentions Park Tudor."
+  },
+  {
+   "id": "pt-colleges-and-academics-colleges-in-indianapolis",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia. Only 4 of the 17 answers are on the matriculation list, too few for a rewrite."
+  },
+  {
+   "id": "pt-colleges-and-academics-high-school-math-courses",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. The owner named this one: a national course sequence, when the game should ask for Park Tudor math classes."
+  },
+  {
+   "id": "pt-colleges-and-academics-ivy-league-schools",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National trivia. Seven of the eight (all but Dartmouth) are on the 2022-2026 matriculation list, so a filtered rewrite is supported, though seven answers make a thin question."
+  },
+  {
+   "id": "pt-colleges-and-academics-nobel-prize-categories",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. General knowledge, no school link and nothing in the bank to tie it to one."
+  },
+  {
+   "id": "pt-colleges-and-academics-sat-act-sections",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National test trivia, the same for any high schooler."
+  },
+  {
+   "id": "pt-indiana-history-people-actors-and-entertainers-from-indianapolis",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City celebrity trivia. The Park Tudor version is the alumni question."
+  },
+  {
+   "id": "pt-indiana-history-people-athletes-from-indianapolis",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City sports trivia. The Park Tudor version is the alumni question."
+  },
+  {
+   "id": "pt-indiana-history-people-companies-headquartered-indianapolis-area",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Business trivia about the metro area."
+  },
+  {
+   "id": "pt-indiana-history-people-counties-bordering-marion-county",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Geography that works for any Indianapolis school."
+  },
+  {
+   "id": "pt-indiana-history-people-indiana-governors-since-1970",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State civics trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-indiana-state-symbols",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-indianapolis-institutions-founded-before-1950",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City history trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-indianapolis-mayors-since-1960",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City civics trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-indianapolis-sister-cities",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-lilly-family-and-company-leaders",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. The owner named this one. The Lillys who matter to Park Tudor (the orchard, Foster Hall, Ruth Lilly) are already asked about in the school history questions."
+  },
+  {
+   "id": "pt-indiana-history-people-marion-county-cities-and-towns",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County geography; the base question about towns near campus is the Park Tudor version."
+  },
+  {
+   "id": "pt-indiana-history-people-monument-circle-landmarks",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Downtown landmark trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-musicians-from-indianapolis",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City celebrity trivia. The Park Tudor version is the alumni question."
+  },
+  {
+   "id": "pt-indiana-history-people-presidents-and-vice-presidents-indiana",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State and national history trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-war-memorial-plaza-landmarks",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Downtown landmark trivia."
+  },
+  {
+   "id": "pt-indiana-history-people-writers-and-journalists-from-indianapolis",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City celebrity trivia. The Park Tudor version is the alumni question."
+  },
+  {
+   "id": "pt-indiana-hs-sports-archdiocese-indianapolis-catholic-high-schools",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Works the same for any Indianapolis school. About 7 of the 11 also appear in the base opponent lists (pt-6 to pt-15, pt-68 to pt-73), so a filtered rewrite is supported."
+  },
+  {
+   "id": "pt-indiana-hs-sports-ihsaa-2a-boys-basketball-champions",
+   "reason": "Not about Park Tudor: 2 of 3 judges labelled it generic. Statewide IHSAA list that never mentions Park Tudor, although Park Tudor is an answer. The pack notes record that Park Tudor won its four titles in this class, so the prompt can carry the link without new data."
+  },
+  {
+   "id": "pt-indiana-hs-sports-ihsaa-4a-boys-basketball-champions",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Park Tudor has never played in Class 4A; statewide trivia."
+  },
+  {
+   "id": "pt-indiana-hs-sports-ihsaa-sanctioned-sports",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide list. The Park Tudor version is the sports the school actually fields."
+  },
+  {
+   "id": "pt-indiana-hs-sports-ihsaa-state-finals-venues",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide venue trivia."
+  },
+  {
+   "id": "pt-indiana-hs-sports-indiana-crossroads-conference-mascots",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, generic, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-indiana-hs-sports-indiana-crossroads-conference-members",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, generic, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (13), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-indiana-hs-sports-indiana-miss-basketball-winners",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide basketball history."
+  },
+  {
+   "id": "pt-indiana-hs-sports-indiana-mr-basketball-winners",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide basketball history."
+  },
+  {
+   "id": "pt-indiana-hs-sports-marion-county-high-schools",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County list that works for any school. About 30 of the 42 also appear in the base opponent lists, so a filtered rewrite is supported, but the per-sport opponent questions already do this job."
+  },
+  {
+   "id": "pt-indiana-hs-sports-mic-mascots",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. A conference Park Tudor is not in."
+  },
+  {
+   "id": "pt-indiana-hs-sports-mic-members",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. A conference Park Tudor is not in. Eight of the ten members appear in the base opponent lists, so a filtered rewrite is supported."
+  },
+  {
+   "id": "pt-indiana-hs-sports-mr-basketball-high-schools",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide basketball history; Park Tudor is not an answer."
+  },
+  {
+   "id": "pt-indiana-hs-sports-paac-mascots",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (10), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-indy-places-hamilton-county-cities-towns",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County geography; the base question about towns near campus is the Park Tudor version."
+  },
+  {
+   "id": "pt-indy-places-hamilton-county-townships",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County government trivia for a county the school is not in."
+  },
+  {
+   "id": "pt-indy-places-indiana-state-parks",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-annual-events",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-area-malls",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia; the pack holds no distance from campus to anchor it to the school."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-area-museums",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-area-venues",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-cultural-districts",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-metro-counties",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Regional geography."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-monuments-memorials",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-neighborhood-areas",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Citywide list of 99 areas; the north side neighborhoods question is the local version."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-parks",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Citywide list of 195 parks; the parks near campus question is the Park Tudor version."
+  },
+  {
+   "id": "pt-indy-places-indianapolis-trails-greenways",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City trivia."
+  },
+  {
+   "id": "pt-indy-places-marion-county-major-highways",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County road trivia; the base question about streets near campus is the local version."
+  },
+  {
+   "id": "pt-indy-places-marion-county-townships",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. County government trivia."
+  },
+  {
+   "id": "pt-indy-places-white-river-state-park-sites",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Downtown attraction trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-big-ten-schools",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. College sports trivia. The Park Tudor version already exists."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-butler-iu-purdue-nba-draft-2008-2024",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. College and pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-colts-first-round-picks-1998-2026",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro football trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-colts-head-coaches-indianapolis-era",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro football trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-colts-ring-of-honor",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro football trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-colts-roster-2026",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro football trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-colts-starting-quarterbacks-2000-2025",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro football trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-fever-head-coaches",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-fever-roster-2026",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-indiana-division-i-colleges",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. College sports trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-indianapolis-sports-venues",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. City sports trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-indy-500-winners-since-2000",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Racing trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-pacers-fever-colts-retired-numbers",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro sports trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-pacers-head-coaches",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-pacers-roster-2026-27",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-pacers-top-20-scorers",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Pro basketball trivia."
+  },
+  {
+   "id": "pt-indy-pro-college-sports-pro-teams-in-indiana",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State sports trivia. The Park Tudor version is the teams its alumni have played for."
+  },
+  {
+   "id": "pt-pt-athletics-pt-alumni-pro-teams",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (13), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-local-north-side-closed-restaurants",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from ibj.com (10), visitindiana.in.gov (1), wrtv.com (1), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-local-north-side-neighborhoods",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-opponents-football-sectional",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (9), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-opponents-swimming-sectional",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (14), not from a Park Tudor source."
+  },
+  {
    "id": "pt-pt2-alumni-alumni-books",
    "reason": "No answer is commonly known: the best one, \"Saint George and the Dragon\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt2-alumni-alumni-colleges",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (25), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-alumni-led-organizations",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (20), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-alumni-major-honors",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (23), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-alumni-screen-credits",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (18), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-division-i-colleges",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (9), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-ed-carpenter-racing-teams",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (9), not from a Park Tudor source."
   },
   {
    "id": "pt-pt2-alumni-ferrell-bluiett-minor-and-overseas-clubs",
    "reason": "No answer is commonly known: the best one, \"Panathinaikos\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
   },
   {
+   "id": "pt-pt2-alumni-micah-johnson-teams",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (14), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-midwxst-releases",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (10), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-alumni-ruth-lilly-colleges",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-arts-publications-summer-stock-stage-shows",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the answers come from summerstockstage.com (24), townepost.com (21), tomalvarez.studio (3), broadwayworld.com (1), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
+   "reason": "Not about Park Tudor: 2 of 3 judges labelled it generic. Prompt never mentions Park Tudor, though Park Tudor is an answer and the bank already records Brain Game as a Park Tudor title. The link can be written in without new data."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-dnd-fifth-edition-classes",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Game trivia with no mention of the school; the Park Tudor angle is the club itself."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-indiana-state-speech-debate-events",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Statewide event list with no mention of the school; the Park Tudor angle is the club itself."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-midwest-prep-hockey-league-schools",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (16), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-national-science-bowl-categories",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-un-specialized-agencies",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. World affairs trivia with no mention of the school; the Park Tudor angle is Model UN as a club."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-world-chess-champions",
+   "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. Chess trivia with no mention of the school."
+  },
+  {
+   "id": "pt-pt2-history-deep-catapult-contest-media",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-history-deep-fredonia-allen-institutions",
+   "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from indyencyclopedia.org (11), not from a Park Tudor source."
+  },
+  {
    "id": "pt-pt3-faculty-admissions-and-development-staff",
-   "reason": "No answer is commonly known: the best one, \"Janine Huber\", scores 2.39 out of 5, below the 3.2 an answer needs to be a schooler."
+   "reason": "No answer is commonly known: the best one, \"Janine Huber\", scores 1.94 out of 5, below the 3.2 an answer needs to be a schooler."
+  },
+  {
+   "id": "pt-pt3-faculty-grades-1-5-classroom-teachers",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
+  },
+  {
+   "id": "pt-pt3-faculty-instructional-assistants",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
+  },
+  {
+   "id": "pt-pt3-faculty-kindergarten-teachers",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
+  },
+  {
+   "id": "pt-pt3-faculty-lower-school-staff-not-assistants",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
+  },
+  {
+   "id": "pt-pt3-faculty-middle-school-staff-not-teachers",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
+  },
+  {
+   "id": "pt-pt3-faculty-middle-school-teachers",
+   "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
   },
   {
    "id": "pt-pt3-maxpreps-assistant-coaches",

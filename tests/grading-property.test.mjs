@@ -4,7 +4,9 @@ import { grade } from '../src/grading/index.mjs';
 import { expandAnswer, STRENGTH } from '../src/grading/aliases.mjs';
 import { inferType } from '../src/grading/types.mjs';
 import { squash } from '../src/grading/normalize.mjs';
-import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+// Every scan below covers the served questions and the ones that are built but no longer served
+// (tests/bank-retired-questions.mjs), the same 320 questions these lists were written against.
+import { LIVE_AND_RETIRED as PARK_TUDOR_QUESTIONS } from './bank-retired-questions.mjs';
 
 // True duplicates in the bank: two answers in one question that are the same
 // person or couple written two ways, so each one's canonical spelling is also

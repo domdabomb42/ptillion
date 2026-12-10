@@ -3,8 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
 import { grade } from '../src/grading/index.mjs';
+import { LIVE_AND_RETIRED, RETIRED_QUESTIONS } from './bank-retired-questions.mjs';
 
-const question = id => PARK_TUDOR_QUESTIONS.find(candidate => candidate.id === id);
+// A question the bank no longer serves (src/bank/data/disabled-questions.json) keeps its aliases and is still checked.
+const question = id => LIVE_AND_RETIRED.find(candidate => candidate.id === id);
 const OVERLAY = JSON.parse(readFileSync(new URL('../src/bank/overlays/98-alias-gaps.json', import.meta.url), 'utf8'));
 const patches = Object.entries(OVERLAY).filter(([id]) => !id.startsWith('_'));
 
@@ -67,10 +69,10 @@ test('98-alias-gaps.json adds aliases and nothing else', () => {
   }
 });
 
-test('every alias in 98-alias-gaps.json is served and scores as its own answer', () => {
+test('every alias in 98-alias-gaps.json is in the bank, served or retired, and scores as its own answer', () => {
   for (const [id, patch] of patches) {
     const served = question(id);
-    assert.ok(served, `${id} is not served`);
+    assert.ok(served, `${id} is neither served nor retired`);
     for (const [answer, aliases] of Object.entries(patch.aliases)) {
       const entry = served.answers.find(candidate => candidate.answer === answer);
       assert.ok(entry, `${id}: no answer ${answer}`);
@@ -86,6 +88,10 @@ test('every alias in 98-alias-gaps.json is served and scores as its own answer',
 
 test('the alias pass changed no tier and no answer list', () => {
   // Pinned with the promote in tests/game.test.mjs; repeated here so an alias overlay can never move them.
-  assert.equal(PARK_TUDOR_QUESTIONS.length, 320);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 6771);
+  assert.equal(PARK_TUDOR_QUESTIONS.length, 217);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 4523);
+  // The 320 questions and 6771 answers pinned before the Park Tudor-specific pass are all still built: 217 served, 103 retired.
+  assert.equal(LIVE_AND_RETIRED.length, 320);
+  assert.equal(RETIRED_QUESTIONS.length, 103);
+  assert.equal(LIVE_AND_RETIRED.reduce((sum, entry) => sum + entry.answers.length, 0), 6771);
 });
