@@ -1,0 +1,2224 @@
+{
+  "pack": "pt2-athletics-history",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "bten",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Boys%20Tennis%20Records%20Book_0.pdf",
+      "title": "IHSAA Boys Tennis State Championship Records Book (last update October 24, 2026)"
+    },
+    {
+      "id": "gten",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Girls%20Tennis%20Records%20Book_2.pdf",
+      "title": "IHSAA Girls Tennis State Championship Records Book (last update July 23, 2026; results through the 2026 finals)"
+    },
+    {
+      "id": "maa",
+      "url": "https://ihsaa.org/sites/default/files/documents/Mental%20Attitude%20Award%20History.pdf",
+      "title": "IHSAA Mental Attitude Award History (last update July 14, 2026)"
+    },
+    {
+      "id": "hist",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/State%20Championship%20History.pdf",
+      "title": "IHSAA State Championship History (last update July 8, 2026)"
+    },
+    {
+      "id": "base",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Baseball%20Records%20Book.pdf",
+      "title": "IHSAA Baseball State Championship Records Book"
+    },
+    {
+      "id": "bsoc",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Boys%20Soccer%20Records%20Book_0.pdf",
+      "title": "IHSAA Boys Soccer State Championship Records Book (last update October 30, 2026)"
+    },
+    {
+      "id": "gsoc",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Girls%20Soccer%20Records%20Book_0.pdf",
+      "title": "IHSAA Girls Soccer State Championship Records Book (last update October 25, 2026)"
+    },
+    {
+      "id": "gtrack",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Girls%20Track%20Records%20Book_2.pdf",
+      "title": "IHSAA Girls Track and Field State Championship Records Book (last update August 3, 2026)"
+    },
+    {
+      "id": "bbb10",
+      "url": "https://ihsaa.org/sites/default/files/documents/0910BBBMediaInformation.pdf",
+      "title": "IHSAA 2009-10 Boys Basketball State Finals media information"
+    },
+    {
+      "id": "bbb12",
+      "url": "https://ihsaa.org/sites/default/files/documents/1112BBBMediaInformation.pdf",
+      "title": "IHSAA 2011-12 Boys Basketball State Finals media information"
+    },
+    {
+      "id": "bbb14",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201314BBBMediaInformation.pdf",
+      "title": "IHSAA 2013-14 Boys Basketball State Finals media information"
+    },
+    {
+      "id": "bbb15",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201415BBBMediaInformation.pdf",
+      "title": "IHSAA 2014-15 Boys Basketball State Finals media information"
+    },
+    {
+      "id": "sec-bbb",
+      "url": "https://www.ihsaa.org/boys-basketball-all-time-sectional-championships",
+      "title": "IHSAA Boys Basketball All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-gbb",
+      "url": "https://www.ihsaa.org/girls-basketball-all-time-sectional-championships",
+      "title": "IHSAA Girls Basketball All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-bsoc",
+      "url": "https://www.ihsaa.org/boys-soccer-all-time-sectional-championships",
+      "title": "IHSAA Boys Soccer All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-gsoc",
+      "url": "https://www.ihsaa.org/girls-soccer-all-time-sectional-championships",
+      "title": "IHSAA Girls Soccer All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-base",
+      "url": "https://www.ihsaa.org/boys-baseball-all-time-sectional-championships",
+      "title": "IHSAA Baseball All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-vb",
+      "url": "https://www.ihsaa.org/girls-volleyball-all-time-sectional-championships",
+      "title": "IHSAA Girls Volleyball All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-fb",
+      "url": "https://www.ihsaa.org/football-all-time-sectional-championships",
+      "title": "IHSAA Football All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-bten",
+      "url": "https://www.ihsaa.org/boys-tennis-all-time-sectional-championships",
+      "title": "IHSAA Boys Tennis All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-gten",
+      "url": "https://www.ihsaa.org/girls-tennis-all-time-sectional-championships",
+      "title": "IHSAA Girls Tennis All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-bgolf",
+      "url": "https://www.ihsaa.org/boys-golf-all-time-sectional-championships",
+      "title": "IHSAA Boys Golf All-Time Sectional Championships"
+    },
+    {
+      "id": "sec-ggolf",
+      "url": "https://www.ihsaa.org/girls-golf-all-time-sectional-championships",
+      "title": "IHSAA Girls Golf All-Time Sectional Championships"
+    },
+    {
+      "id": "ferrell",
+      "url": "https://en.wikipedia.org/wiki/Yogi_Ferrell",
+      "title": "Wikipedia: Yogi Ferrell"
+    },
+    {
+      "id": "bluiett",
+      "url": "https://en.wikipedia.org/wiki/Trevon_Bluiett",
+      "title": "Wikipedia: Trevon Bluiett"
+    },
+    {
+      "id": "gatorade",
+      "url": "https://playeroftheyear.gatorade.com/winner/Courtney-Clency/22123",
+      "title": "Gatorade Player of the Year: Courtney Clency, Indiana football 2000-01"
+    },
+    {
+      "id": "mp-soc",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/staff/",
+      "title": "MaxPreps: Park Tudor boys soccer staff"
+    },
+    {
+      "id": "bs22",
+      "url": "https://ihsaa.org/2022-23-class-1a-boys-soccer-state-finals-recap",
+      "title": "IHSAA 2022-23 Class 1A boys soccer state finals recap"
+    },
+    {
+      "id": "bt09",
+      "url": "https://ihsaa.org/media/news/park-tudor-tops-bloomington-south-boys-tennis-state-championship",
+      "title": "IHSAA news: Park Tudor tops Bloomington South for boys tennis state championship (2009)"
+    },
+    {
+      "id": "bb11",
+      "url": "https://ihsaa.org/media/news/park-tudor-ends-bishop-nolls-unbeaten-year-class-2a",
+      "title": "IHSAA news: Park Tudor ends Bishop Noll's unbeaten year in Class 2A (2011)"
+    },
+    {
+      "id": "bbbrec",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/Boys%20Basketball%20Records%20Book_0.pdf",
+      "title": "IHSAA Boys Basketball State Championship Records Book (last update March 20, 2023)"
+    },
+    {
+      "id": "sec-sb",
+      "url": "https://www.ihsaa.org/girls-softball-all-time-sectional-championships",
+      "title": "IHSAA girls softball all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-btf",
+      "url": "https://www.ihsaa.org/boys-track-field-all-time-sectional-championships",
+      "title": "IHSAA boys track field all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-gtf",
+      "url": "https://www.ihsaa.org/girls-track-field-all-time-sectional-championships",
+      "title": "IHSAA girls track field all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-bsw",
+      "url": "https://www.ihsaa.org/boys-swimming-diving-all-time-sectional-championships",
+      "title": "IHSAA boys swimming diving all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-gsw",
+      "url": "https://www.ihsaa.org/girls-swimming-diving-all-time-sectional-championships",
+      "title": "IHSAA girls swimming diving all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-bxc",
+      "url": "https://www.ihsaa.org/boys-cross-country-all-time-sectional-championships",
+      "title": "IHSAA boys cross country all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-gxc",
+      "url": "https://www.ihsaa.org/girls-cross-country-all-time-sectional-championships",
+      "title": "IHSAA girls cross country all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-wr",
+      "url": "https://www.ihsaa.org/boys-wrestling-all-time-sectional-championships",
+      "title": "IHSAA boys wrestling all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-gwr",
+      "url": "https://www.ihsaa.org/girls-wrestling-all-time-sectional-championships",
+      "title": "IHSAA girls wrestling all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-gym",
+      "url": "https://www.ihsaa.org/girls-gymnastics-all-time-sectional-championships",
+      "title": "IHSAA girls gymnastics all-time sectional championships (Park Tudor not listed)"
+    },
+    {
+      "id": "sec-bvb",
+      "url": "https://www.ihsaa.org/boys-volleyball-all-time-sectional-championships",
+      "title": "IHSAA boys volleyball all-time sectional championships (Park Tudor not listed)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "sectional-title-teams",
+      "category": "Athletics",
+      "text": "Name a Park Tudor team, such as boys tennis, that has won an IHSAA sectional title.",
+      "type": "sport",
+      "answers": [
+        {
+          "answer": "Boys Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Hoops",
+            "Boys Bball"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "Girls Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "Boys Soccer",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "Boys Tennis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bten"
+          ]
+        },
+        {
+          "answer": "Girls Tennis",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gten"
+          ]
+        },
+        {
+          "answer": "Football",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-fb"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "sec-base"
+          ]
+        },
+        {
+          "answer": "Girls Volleyball",
+          "tier": "rare",
+          "aliases": [
+            "Volleyball"
+          ],
+          "sourceIds": [
+            "sec-vb"
+          ]
+        },
+        {
+          "answer": "Boys Golf",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "Girls Basketball",
+          "tier": "deepcut",
+          "aliases": [
+            "Girls Hoops",
+            "Girls Bball"
+          ],
+          "sourceIds": [
+            "sec-gbb"
+          ]
+        },
+        {
+          "answer": "Girls Golf",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "sec-ggolf"
+          ]
+        }
+      ],
+      "notes": "Closed set of eleven teams, read from the IHSAA all-time sectional championship pages on 2026-12-10. Title counts on those pages: boys tennis 28 (1981 to 2023), girls tennis 25 (1996 to 2026), boys soccer 11, boys basketball 10, girls soccer 9, boys golf 8, baseball 7, girls volleyball 4 (2008, 2009, 2011, 2022), football 4 (2002, 2005, 2022, 2023), girls golf 4 (1987, 1988, 1989, 2022), girls basketball 3 (1998-99, 2001-02, 2011-12). Park Tudor does not appear on the sectional pages for softball, boys or girls track and field, boys or girls swimming and diving, boys or girls cross country, boys or girls wrestling, gymnastics or boys volleyball (all re-checked 2026-12-10). The soccer and volleyball pages list seasons through fall 2025; the others run through 2025-26 or fall 2026. Because basketball, soccer, tennis and golf each have a boys and a girls answer, the bare sport name is not an alias for those; bare Volleyball points to the girls team, the only volleyball team with a title."
+    },
+    {
+      "key": "boys-basketball-sectional-years",
+      "category": "Athletics",
+      "text": "Name a year the Park Tudor boys basketball team won an IHSAA sectional title.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2024",
+          "tier": "plankton",
+          "aliases": [
+            "2023-24"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2023",
+          "tier": "plankton",
+          "aliases": [
+            "2022-23"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2015",
+          "tier": "schooler",
+          "aliases": [
+            "2014-15"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "schooler",
+          "aliases": [
+            "2013-14"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2016",
+          "tier": "rare",
+          "aliases": [
+            "2015-16"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2012",
+          "tier": "rare",
+          "aliases": [
+            "2011-12"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2011",
+          "tier": "rare",
+          "aliases": [
+            "2010-11"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2010",
+          "tier": "deepcut",
+          "aliases": [
+            "2009-10"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2007",
+          "tier": "deepcut",
+          "aliases": [
+            "2006-07"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        },
+        {
+          "answer": "2001",
+          "tier": "krillion",
+          "aliases": [
+            "2000-01"
+          ],
+          "sourceIds": [
+            "sec-bbb"
+          ]
+        }
+      ],
+      "notes": "Closed set of 10 from the IHSAA all-time sectional page, which lists seasons through 2025-26: 2000-01 (1A), 2006-07, 2009-10, 2010-11, 2011-12, 2013-14, 2014-15 (all 2A), 2015-16 (3A), 2022-23 and 2023-24 (2A). The answer is the calendar year the sectional was played, the second year of the season; the season form is an alias. The same team won regionals in 2001, 2010, 2011, 2012, 2014, 2015 and 2024 and semi-states in 2010, 2011, 2012, 2014 and 2015."
+    },
+    {
+      "key": "boys-tennis-state-finals-years",
+      "category": "Athletics",
+      "text": "Name a year the Park Tudor boys tennis team played in the IHSAA team state finals.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2018",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2017",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2016",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2015",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2013",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2012",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2011",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2009",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2006",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "2002",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "1998",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "1997",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "1996",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "1990",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        }
+      ],
+      "notes": "Closed set of 15 from the 'State Finals Appearances by Team' table in the IHSAA boys tennis records book, updated after the fall 2026 finals. Park Tudor won the title in 1990, 1996, 1997, 1998, 2002, 2006 and 2009, lost the final to North Central in 2013 and 2015, and reached the finals every year from 2011 to 2018. Boys tennis is a fall sport, so the year is the calendar year."
+    },
+    {
+      "key": "girls-tennis-state-finals-years",
+      "category": "Athletics",
+      "text": "Name a year the Park Tudor girls tennis team played in the IHSAA team state finals.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2021",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2019",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2013",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2008",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2007",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2006",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2005",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "2000",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "1998",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "1981",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "1980",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        }
+      ],
+      "notes": "Closed set of 12 from the 'State Finals Appearances by Team' table in the IHSAA girls tennis records book updated July 23, 2026, which covers the 2026 finals: 1980, 1981, 1998, 2000, 2005, 2006, 2007, 2008, 2013, 2014, 2019 and 2021. Girls tennis is a spring sport, so the year is the calendar year of the finals. Titles came in 1998, 2000, 2005, 2006, 2007 and 2008; the 2019 team lost the final 3-2 to Indianapolis Cathedral. No appearance from 2022 through 2026."
+    },
+    {
+      "key": "boys-soccer-sectional-years",
+      "category": "Athletics",
+      "text": "Name a year through 2025 in which the Park Tudor boys soccer team won an IHSAA sectional title.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2024",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2023",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2022",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2021",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2019",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2010",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2009",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2008",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "2006",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "1999",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        },
+        {
+          "answer": "1994",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bsoc"
+          ]
+        }
+      ],
+      "notes": "Closed set of 11 from the IHSAA all-time sectional page read on 2026-12-10, which lists seasons through fall 2025 (the fall 2026 tournament is not on it yet, hence the cut-off): 1994, 1999, 2006, 2008, 2009, 2010, then 2019, 2021, 2022 and 2023 in Class 1A and 2024 in Class 2A. Soccer is a fall sport, so these are calendar years. The 2022 team went on to win the Class 1A state title 9-0 over Greenwood Christian."
+    },
+    {
+      "key": "girls-soccer-sectional-years",
+      "category": "Athletics",
+      "text": "Name a year through 2025 in which the Park Tudor girls soccer team won an IHSAA sectional title.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2025",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2023",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2022",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2020",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2019",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2018",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2013",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        },
+        {
+          "answer": "2012",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "sec-gsoc"
+          ]
+        }
+      ],
+      "notes": "Closed set of 9 from the IHSAA all-time sectional page read on 2026-12-10, which lists seasons through fall 2025 (the fall 2026 tournament is not on it yet, hence the cut-off): 2012, 2013, 2014, 2018, 2019, 2020, 2022 and 2023 in Class 1A and 2025 in Class 2A. Calendar years, since soccer is played in the fall. State titles followed in 2019, 2022 and 2023, and runner-up finishes in 2020 and 2025 (IHSAA girls soccer records book)."
+    },
+    {
+      "key": "boys-golf-sectional-years",
+      "category": "Athletics",
+      "text": "Name a year the Park Tudor boys golf team won an IHSAA sectional title.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2019",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2018",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2017",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2016",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2013",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2012",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        },
+        {
+          "answer": "2006",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "sec-bgolf"
+          ]
+        }
+      ],
+      "notes": "Closed set of 8 from the IHSAA all-time sectional page read on 2026-12-10: 2006, 2012, 2013, 2014, 2016, 2017, 2018 and 2019. Boys golf is a spring sport and the page prints single calendar years. Park Tudor does not appear on the boys golf regional page."
+    },
+    {
+      "key": "individual-state-champions",
+      "category": "Athletics",
+      "text": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Katie Martzolf",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Danny Rayl",
+          "tier": "schooler",
+          "aliases": [
+            "Dan Rayl"
+          ],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Hannah Farley",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gtrack"
+          ]
+        },
+        {
+          "answer": "Abby Farley",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gtrack"
+          ]
+        },
+        {
+          "answer": "Brandon Gill",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Megan Martzolf",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Will Emhardt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Drew Wiegel",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Sam Geier",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Jamie Knall",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Wade Knall",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Brookley Crews",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Brooke Sagalowsky",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "John Pearson",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        }
+      ],
+      "notes": "Fourteen champions from three IHSAA records books. Girls tennis singles: Katie Martzolf 1998, 1999, 2000 and 2001 (four straight), Megan Martzolf 2005 and 2007. Girls tennis doubles: Brookley Crews and Brooke Sagalowsky 1998. Boys tennis singles: Brandon Gill 2000, Danny Rayl 2013 and 2014. Boys tennis doubles: Jamie Knall and John Pearson 1996, Brandon Gill and Wade Knall 1998, Sam Geier and Danny Rayl 2011, Will Emhardt and Drew Wiegel 2017. Girls track: Hannah Farley, 400 meters 2006, 2007 and 2008; Abby Farley, 800 meters 2009, 2010 and 2011. Complete for boys tennis through fall 2026, girls tennis through spring 2026 (no Park Tudor champion after 2007) and girls track through 2026. Two 2023 girls track champions are left out because they graduated after 2022. Boys track, golf, swimming, cross country and wrestling books were not searched, so the question names the sports it covers. Two answers share the surnames Martzolf, Knall and Farley; no surname is an alias. The doubles table prints Rayl as Dan Rayl."
+    },
+    {
+      "key": "tennis-individual-state-runners-up",
+      "category": "Athletics",
+      "text": "Name a Park Tudor tennis player who finished as IHSAA state runner-up in singles or doubles.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Aidan Harris",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Danny Rayl",
+          "tier": "schooler",
+          "aliases": [
+            "Dan Rayl"
+          ],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Lauren Long",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Brendan Tannenbaum",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Will Emhardt",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Jaren Katz",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Hannah Klapper",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Ali Lebovits",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Elizabeth Emhardt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Heather Rogers",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Ryan Gershman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Jon Lee",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Becky Wallihan",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Cathy Lowe",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        }
+      ],
+      "notes": "Closed set of 14 from the singles and doubles tables of the IHSAA tennis records books (boys through fall 2026, girls through spring 2026). Boys singles: Brendan Tannenbaum 2011, Danny Rayl 2012, Aidan Harris 2018. Boys doubles: Ryan Gershman and Jon Lee 2002, Jaren Katz and Will Emhardt 2016. Girls singles: Cathy Lowe 1980 and 1982, Becky Wallihan 1996, Lauren Long 2021 and 2022. Girls doubles: Elizabeth Emhardt and Heather Rogers 2008, Hannah Klapper and Ali Lebovits 2013. The most recent, Long, was a senior in 2021-22, so everyone here graduated in 2022 or earlier. Rayl and Will Emhardt later won titles and also appear in the champions question."
+    },
+    {
+      "key": "state-final-head-coaches",
+      "category": "Athletics",
+      "text": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Abbie Markey",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "gsoc"
+          ]
+        },
+        {
+          "answer": "Andrew Kiernan",
+          "tier": "plankton",
+          "aliases": [
+            "Andrew Kieman"
+          ],
+          "sourceIds": [
+            "bsoc",
+            "mp-soc",
+            "bs22"
+          ]
+        },
+        {
+          "answer": "John Simmonds",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "gsoc"
+          ]
+        },
+        {
+          "answer": "Ed Schilling",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bbbrec",
+            "bbb12",
+            "bb11"
+          ]
+        },
+        {
+          "answer": "Dave Heffern",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten",
+            "hist",
+            "bt09"
+          ]
+        },
+        {
+          "answer": "Andrea Calvert-Sanders",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Kevin Gill",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Spencer Fields",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Bill Burgman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Bob Hildebrand",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        }
+      ],
+      "notes": "Ten coaches named in the champion and runner-up tables of the IHSAA records books. Boys tennis: Bill Burgman (1990 title), Dave Heffern (1996, 1997, 1998, 2002, 2006 and 2009 titles), Spencer Fields (2013 runner-up), Kevin Gill (2015 runner-up). Girls tennis: Heffern (six titles, 1998 to 2008), Andrea Calvert-Sanders (2019 runner-up). Baseball: Bob Hildebrand (1999 Class A title, 7-3 over Milan). Boys basketball: Ed Schilling (2010 runner-up, 2011 and 2012 titles). Girls soccer: John Simmonds (2019, 2022 and 2023 titles, 2020 runner-up), Abbie Markey (2025 Class 2A runner-up). Boys soccer: Andrew Kiernan (2022 title). The IHSAA prints the boys soccer coach as Andrew Kieman; MaxPreps spells it Kiernan, so the IHSAA spelling is an alias. DELIBERATE OMISSION, owner to confirm: Kyle Cox was the head coach of record for the 2014 and 2015 boys basketball titles and would satisfy the rule, but he was sentenced in federal court in 2016 to 14 years for coercion and enticement of a Park Tudor student (justice.gov/usao-sdin/pr/former-park-tudor-coach-sentenced-sexual-coercion-case), so he is left out of a school community game. Complete through fall 2026 for tennis and soccer; no Park Tudor team in another sport has reached a state final per the IHSAA state championship history and the basketball, baseball and volleyball books."
+    },
+    {
+      "key": "boys-basketball-state-finals-players",
+      "category": "Athletics",
+      "text": "Name a player on a Park Tudor boys basketball roster at the 2010, 2012, 2014 or 2015 state finals.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Jaren Jackson Jr.",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "bbb10",
+            "bbb12",
+            "ferrell"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12",
+            "bbb14",
+            "bluiett"
+          ]
+        },
+        {
+          "answer": "Kobe Webster",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Bryce Moore",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Reggie Nesbit",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Austin Kyker",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Brendan Tannenbaum",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "J.B. Rapp",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "C.J. Harrington",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Christian Englum",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Scott Kincannon",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Paul Bayt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Troy Spears",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Alex Mack",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12",
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Andrew Johnson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Matt Geddie",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Trey Fehsenfeld",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Ryan Hanley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Jack Thygesen",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Kevin Rex",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "David Kroot",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Dwayne Gibson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Evan Frank",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Brandon Tiassum",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Austin Shelton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Sloan Stearman",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Andy Foster",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Nick Beeson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Isaiah Rice",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Brent Brimmage",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Sam Dattilo",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Trace Arbuckle",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Aidan Baker",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Richard Wilson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Angad Sikand",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Zach Hale",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        }
+      ],
+      "notes": "Thirty-seven players from the 'Team Roster & Statistics' tables in four IHSAA state finals media guides: 2009-10 (runner-up to Wheeler, 41-38), 2011-12 (champion over Bowman Academy, 79-57), 2013-14 (champion over Westview, 84-57) and 2014-15 (champion over Frankton). The 2010-11 guide could not be retrieved, which is why 2011 is not in the question; the 2011 title team is largely covered by the 2010 and 2012 rosters. The youngest listed player was a freshman in 2014-15, so everyone here left high school by 2018. The guides list Ferrell as Kevin Ferrell. Jaren Jackson Jr. was a freshman in 2014 and a sophomore in 2015 and finished high school elsewhere. Only names in the roster tables count; a name that appears only in a team photo caption is left out."
+    },
+    {
+      "key": "boys-basketball-state-finals-coaches",
+      "category": "Athletics",
+      "text": "Name an assistant coach, or the 2010 and 2012 head coach, on the Park Tudor boys basketball staff at the 2010, 2012, 2014 or 2015 state finals.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Ed Schilling",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "April McDivitt",
+          "tier": "rare",
+          "aliases": [
+            "April McDivitt-Foster"
+          ],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Jim Melton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12",
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Joey Burton",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "David Dawson",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Mike O'Bryan",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Nolan Bernard",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Lane Waters",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Mike Bennett",
+          "tier": "deepcut",
+          "aliases": [
+            "Michael Bennett"
+          ],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Roy Hairston",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Mike DiBenedetto",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        }
+      ],
+      "notes": "Eleven coaches from the 'Team Facts' panels of four IHSAA state finals media guides. Head coach: Ed Schilling (2010 and 2012). Assistants: April McDivitt-Foster and David Dawson (2010, 2012), Mike DiBenedetto (2012), Jim Melton (2012, 2014, 2015), Joey Burton, Mike O'Bryan, Nolan Bernard and Lane Waters (2014, 2015), Roy Hairston (2014), Mike Bennett (2015). The 2010 guide prints McDivitt-Foster and the 2012 guide prints McDivitt; the 2015 photo caption prints Michael Bennett. The 2010-11 guide was not retrieved. DELIBERATE OMISSION, owner to confirm: Kyle Cox (assistant 2010 and 2012, head coach 2014 and 2015) is in the guides but is left out because of his 2016 federal conviction for coercion and enticement of a Park Tudor student; the question text is worded around the omission."
+    },
+    {
+      "key": "tennis-state-finals-opponents",
+      "category": "Athletics",
+      "text": "Name a school a Park Tudor tennis team, boys or girls, has played in a match at the IHSAA team state finals.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "North Central",
+          "tier": "plankton",
+          "aliases": [
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Cathedral",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Cathedral"
+          ],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Homestead",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Munster",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Jasper",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Penn",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Greenwood",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Columbus North",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Evansville Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "Reitz Memorial"
+          ],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Terre Haute South",
+          "tier": "deepcut",
+          "aliases": [
+            "TH South",
+            "Terre Haute South Vigo"
+          ],
+          "sourceIds": [
+            "bten",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Terre Haute North",
+          "tier": "deepcut",
+          "aliases": [
+            "TH North",
+            "Terre Haute North Vigo"
+          ],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Bloomington South",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Floyd Central",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "South Bend St. Joseph",
+          "tier": "deepcut",
+          "aliases": [
+            "South Bend St. Joseph's",
+            "St. Joseph's",
+            "South Bend Saint Joseph",
+            "SB St. Joe"
+          ],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Castle",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Leo",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Delta",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gten"
+          ]
+        },
+        {
+          "answer": "Valparaiso",
+          "tier": "deepcut",
+          "aliases": [
+            "Valpo"
+          ],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Kokomo",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        },
+        {
+          "answer": "Concord",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bten"
+          ]
+        }
+      ],
+      "notes": "Closed set of 23 from the year-by-year state finals results in the IHSAA tennis records books. Boys (1990 to 2018, complete through fall 2026): Floyd Central, South Bend St. Joseph's, Homestead, Terre Haute South, Valparaiso, Center Grove, Kokomo, Munster, Concord, Bloomington South, Castle, Carmel, Jasper, North Central, Evansville Memorial, Leo, Columbus North. Girls (1998 to 2021; the book updated July 23, 2026 shows no later appearance): Homestead, Evansville Memorial, Delta, Terre Haute South, Zionsville, Terre Haute North, Munster, Jasper, Penn, Greenwood, Carmel, Center Grove, Indianapolis Cathedral. The 1980 and 1981 girls finals were scored on points with no head-to-head team matches, so they add no opponents. Quarterfinals, semifinals and finals all count, wins and losses. North Central beat the boys in six of these finals weekends (2012 to 2016 and 2018)."
+    },
+    {
+      "key": "boys-basketball-tournament-opponents-2010-2015",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team played in the IHSAA state tournament in 2010, 2012, 2014 or 2015.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Heritage Christian",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb12",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina"
+          ],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "schooler",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Cardinal Ritter"
+          ],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12",
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "schooler",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Broad Ripple",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Broad Ripple"
+          ],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Frankton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Bowman Academy",
+          "tier": "rare",
+          "aliases": [
+            "Bowman",
+            "Thea Bowman"
+          ],
+          "sourceIds": [
+            "bbb12",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Wheeler",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10",
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Indianapolis Washington",
+          "tier": "deepcut",
+          "aliases": [
+            "George Washington",
+            "Indpls. Washington"
+          ],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Indianapolis Marshall",
+          "tier": "deepcut",
+          "aliases": [
+            "John Marshall",
+            "Indpls. Marshall"
+          ],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Providence",
+          "tier": "deepcut",
+          "aliases": [
+            "Our Lady of Providence"
+          ],
+          "sourceIds": [
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Linton-Stockton",
+          "tier": "deepcut",
+          "aliases": [
+            "Linton"
+          ],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Clarksville",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb14"
+          ]
+        },
+        {
+          "answer": "Northeastern",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb15"
+          ]
+        },
+        {
+          "answer": "Forest Park",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Winchester",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "South Ripley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Union County",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bbb12"
+          ]
+        }
+      ],
+      "notes": "Closed set of 21 from the season results printed in four IHSAA state finals media guides, plus the final itself. 2010: Indianapolis Washington, Cardinal Ritter, Heritage Christian (sectional), South Ripley, Winchester (regional), Forest Park (semi-state, four overtimes), Wheeler (final, lost 41-38). 2012: Indianapolis Marshall, Heritage Christian, Broad Ripple, Union County, Speedway, Providence, Bowman Academy (final, won 79-57). 2014: Shortridge, Scecina, Crispus Attucks, Speedway, Clarksville, Westview (final, won 84-57). 2015: Shortridge, Heritage Christian, Scecina, Northeastern, Crispus Attucks, Linton-Stockton, Frankton (final). The 2011 title run is not covered because that year's guide was not retrieved. Bare Washington and Marshall are not aliases since other Indiana schools share those names."
+    },
+    {
+      "key": "statewide-honors-through-2022",
+      "category": "Athletics",
+      "text": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA Mental Attitude Award or was named Gatorade Indiana Player of the Year, a McDonald's All-American or a Parade All-American.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "ferrell"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "bluiett"
+          ]
+        },
+        {
+          "answer": "Aidan Harris",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "bten"
+          ]
+        },
+        {
+          "answer": "Austin Kyker",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "bbb12"
+          ]
+        },
+        {
+          "answer": "Reggie Nesbit",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "bbb10"
+          ]
+        },
+        {
+          "answer": "Kishan Shah",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "bten",
+            "bt09"
+          ]
+        },
+        {
+          "answer": "Hannah Farley",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "gtrack"
+          ]
+        },
+        {
+          "answer": "Mary Beth Winingham",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "gten"
+          ]
+        },
+        {
+          "answer": "Courtney Clency",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "gatorade"
+          ]
+        },
+        {
+          "answer": "Ashley Walker",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "maa",
+            "gten"
+          ]
+        }
+      ],
+      "notes": "Ten athletes. IHSAA Mental Attitude Award winners listed under Park Tudor in the award history: Ashley Walker (girls tennis 1997-98), Mary Beth Winingham (girls tennis 2005-06), Hannah Farley (girls track 2008-09), Kishan Shah (boys tennis 2009-10), Reggie Nesbit (boys basketball 2A 2009-10), Austin Kyker (boys basketball 2A 2011-12), Aidan Harris (boys tennis 2018-19). The history lists nine Park Tudor winners; the 2022-23 and 2025-26 girls soccer winners are left out because they graduated after 2022. Courtney Clency was Gatorade Indiana Football Player of the Year for 2000-01. Wikipedia lists Yogi Ferrell as a 2012 McDonald's All-American and Trevon Bluiett as a fourth-team Parade All-American in 2014. Jaren Jackson Jr. earned his All-American honors after leaving Park Tudor and does not count. The Mental Attitude Award part is complete from the IHSAA history. The Gatorade, McDonald's and Parade parts cover only the athletes whose pages were retrieved and may not be exhaustive."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "_note": "Aliases only: ways of typing an answer that the final play-through and src/bank/tools/alias-gaps.mjs found missing. Hand-maintained and applied after the tier overlays; this file never sets a tier, renames or adds an answer. pt-76 holds the two hand entries (a street typed with its direction and no \"Avenue\"); the rest came from the sweep: a name with \"&\" or \"/\" typed without the symbol, and a school typed with the \"Academy\" its own name carries.",
+ "pt-15": {
+  "aliases": {
+   "Traders Point Christian": [
+    "Traders Point Christian Academy"
+   ],
+   "Victory College Prep": [
+    "Victory College Prep Academy"
+   ]
+  }
+ },
+ "pt-22": {
+  "aliases": {
+   "Genders & Sexualities Alliance": [
+    "Genders Sexualities Alliance (GSA)"
+   ]
+  }
+ },
+ "pt-70": {
+  "aliases": {
+   "Traders Point Christian": [
+    "Traders Point Christian Academy"
+   ]
+  }
+ },
+ "pt-73": {
+  "aliases": {
+   "Traders Point Christian": [
+    "Traders Point Christian Academy"
+   ],
+   "Wisdom Builders": [
+    "Wisdom Builders Academy"
+   ]
+  }
+ },
+ "pt-74": {
+  "aliases": {
+   "Aroma": [
+    "Aroma Indian Cuisine Bar"
+   ],
+   "Harry & Izzy's": [
+    "Harry Izzy's Northside"
+   ]
+  }
+ },
+ "pt-76": {
+  "aliases": {
+   "Keystone Avenue": [
+    "N Keystone",
+    "North Keystone"
+   ]
+  }
+ },
+ "pt-9": {
+  "aliases": {
+   "Christel House": [
+    "Christel House Academy"
+   ]
+  }
+ },
+ "pt-indiana-history-people-musicians-from-indianapolis": {
+  "aliases": {
+   "Margot & the Nuclear So and So's": [
+    "Margot the Nuclear So and So's"
+   ]
+  }
+ },
+ "pt-indiana-hs-sports-ihsaa-state-finals-venues": {
+  "aliases": {
+   "North Central High School": [
+    "North Central High School Track Field Complex"
+   ]
+  }
+ },
+ "pt-indy-pro-college-sports-indianapolis-sports-venues": {
+  "aliases": {
+   "Carroll Stadium": [
+    "iu michael a. carroll track soccer stadium"
+   ]
+  }
+ },
+ "pt-pt-opponents-football-sectional": {
+  "aliases": {
+   "Christel House": [
+    "Christel House Academy"
+   ]
+  }
+ },
+ "pt-pt2-arts-publications-arts-events-2022-2026": {
+  "aliases": {
+   "ISSMA Solo & Ensemble": [
+    "ISSMA State Solo Ensemble"
+   ]
+  }
+ },
+ "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026": {
+  "aliases": {
+   "Victory College Prep": [
+    "Victory College Prep Academy"
+   ],
+   "Traders Point Christian": [
+    "Traders Point Christian Academy"
+   ]
+  }
+ },
+ "pt-pt3-student-life-arts-spaces-groups-and-programs": {
+  "aliases": {
+   "Scholastic Art and Writing": [
+    "Scholastic Art Writing Awards"
+   ]
+  }
+ },
+ "_open": "\"911 memorial\" for Indiana 9/11 Memorial is not here: the build treats it as a repeat of the alias \"9/11 memorial\", and the grading engine keeps one digit grouping per key, so it cannot accept both spellings yet. See ENGINE_OPEN in src/bank/tools/alias-gaps.mjs."
+}

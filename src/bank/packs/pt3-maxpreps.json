@@ -1,0 +1,856 @@
+{
+ "pack": "pt3-maxpreps",
+ "retrievedOn": "2026-12-10",
+ "sources": [
+  {
+   "id": "st-bbb",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/staff/",
+   "title": "MaxPreps: Park Tudor varsity boys basketball staff, 2026-27"
+  },
+  {
+   "id": "st-bbb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity boys basketball staff, 2025-26"
+  },
+  {
+   "id": "st-gbb",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/girls/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls basketball staff, 2026-27"
+  },
+  {
+   "id": "st-gbb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/girls/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls basketball staff, 2025-26"
+  },
+  {
+   "id": "st-bs",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/staff/",
+   "title": "MaxPreps: Park Tudor varsity boys soccer staff, 2026"
+  },
+  {
+   "id": "st-bs25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity boys soccer staff, 2025"
+  },
+  {
+   "id": "st-gs",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls soccer staff, 2026"
+  },
+  {
+   "id": "st-gs25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls soccer staff, 2025"
+  },
+  {
+   "id": "st-vb",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls volleyball staff, 2026"
+  },
+  {
+   "id": "st-vb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls volleyball staff, 2025"
+  },
+  {
+   "id": "st-base",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/baseball/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity baseball staff, spring 2026"
+  },
+  {
+   "id": "st-blax",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity boys lacrosse staff, spring 2026"
+  },
+  {
+   "id": "st-glax",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/girls/25-26/staff/",
+   "title": "MaxPreps: Park Tudor varsity girls lacrosse staff, spring 2026"
+  },
+  {
+   "id": "fb26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/schedule/",
+   "title": "MaxPreps: Park Tudor varsity football schedule, 2026"
+  },
+  {
+   "id": "fb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity football schedule, 2025"
+  },
+  {
+   "id": "bs26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/schedule/",
+   "title": "MaxPreps: Park Tudor varsity boys soccer schedule, 2026"
+  },
+  {
+   "id": "bs25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity boys soccer schedule, 2025"
+  },
+  {
+   "id": "gs26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls soccer schedule, 2026"
+  },
+  {
+   "id": "gs25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls soccer schedule, 2025"
+  },
+  {
+   "id": "vb26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls volleyball schedule, 2026"
+  },
+  {
+   "id": "vb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls volleyball schedule, 2025"
+  },
+  {
+   "id": "bbb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity boys basketball schedule, 2025-26"
+  },
+  {
+   "id": "gbb25",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/girls/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls basketball schedule, 2025-26"
+  },
+  {
+   "id": "base26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/baseball/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity baseball schedule, spring 2026"
+  },
+  {
+   "id": "sb26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity softball schedule, spring 2026"
+  },
+  {
+   "id": "blax26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity boys lacrosse schedule, spring 2026"
+  },
+  {
+   "id": "glax26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/girls/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity girls lacrosse schedule, spring 2026"
+  },
+  {
+   "id": "bvb26",
+   "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/boys/25-26/schedule/",
+   "title": "MaxPreps: Park Tudor varsity boys volleyball schedule, spring 2026"
+  }
+ ],
+ "questions": [
+  {
+   "key": "assistant-coaches",
+   "category": "Athletics",
+   "text": "Name an assistant coach listed on a Park Tudor varsity team's MaxPreps staff page.",
+   "type": "person",
+   "answers": [
+    {
+     "answer": "Max Johnson",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "st-glax"
+     ]
+    },
+    {
+     "answer": "Charlie Stewart",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "st-blax"
+     ]
+    },
+    {
+     "answer": "Joshua Kelly",
+     "tier": "schooler",
+     "aliases": [
+      "Josh Kelly"
+     ],
+     "sourceIds": [
+      "st-bbb",
+      "st-bbb25"
+     ]
+    },
+    {
+     "answer": "Dwayne Cobb",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "st-gbb",
+      "st-gbb25"
+     ]
+    },
+    {
+     "answer": "TJ Whiteman",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "st-bs",
+      "st-bs25"
+     ]
+    },
+    {
+     "answer": "Megan Parcell",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "st-vb",
+      "st-vb25"
+     ]
+    },
+    {
+     "answer": "Allison Harvey",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "st-gs",
+      "st-gs25"
+     ]
+    },
+    {
+     "answer": "Brenna Pawelkowski",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "st-gs",
+      "st-gs25"
+     ]
+    },
+    {
+     "answer": "Andrew Trachtman",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "st-blax"
+     ]
+    },
+    {
+     "answer": "Sidney Klinger",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "st-glax"
+     ]
+    },
+    {
+     "answer": "Madison Foster",
+     "tier": "krillion",
+     "aliases": [],
+     "sourceIds": [
+      "st-base"
+     ]
+    }
+   ],
+   "notes": "Membership rule: a person titled Assistant Coach on a Park Tudor varsity staff page on MaxPreps as read on 2026-12-10 (2026-27 pages for fall and winter teams, 2025-26 pages for spring teams). Eight teams list assistants: boys and girls basketball, boys and girls soccer, girls volleyball, baseball, boys and girls lacrosse. Head coaches and statisticians do not count. MaxPreps staff pages are kept by the coaches and can lag behind the school's own list, so re-read them each season."
+  },
+  {
+   "key": "girls-soccer-shutouts-2025-2026",
+   "category": "Athletics",
+   "text": "Name a school the Park Tudor girls soccer team shut out in a win in the 2025 or 2026 season.",
+   "type": "school",
+   "answers": [
+    {
+     "answer": "Shortridge",
+     "tier": "plankton",
+     "aliases": [
+      "Indianapolis Shortridge"
+     ],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "University",
+     "tier": "plankton",
+     "aliases": [
+      "University High School"
+     ],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Herron",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Heritage Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Bishop Chatard",
+     "tier": "schooler",
+     "aliases": [
+      "Chatard",
+      "IBCHS",
+      "Indianapolis Bishop Chatard"
+     ],
+     "sourceIds": [
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Bethesda Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Providence Cristo Rey",
+     "tier": "rare",
+     "aliases": [
+      "Cristo Rey",
+      "PCR"
+     ],
+     "sourceIds": [
+      "gs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Roncalli",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "Lawrence North",
+     "tier": "rare",
+     "aliases": [
+      "LN"
+     ],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "Pike",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Franklin Central",
+     "tier": "rare",
+     "aliases": [
+      "FC"
+     ],
+     "sourceIds": [
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Ben Davis",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "Southport",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "Hamilton Heights",
+     "tier": "deepcut",
+     "aliases": [
+      "Heights"
+     ],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "Oldenburg Academy",
+     "tier": "deepcut",
+     "aliases": [
+      "Oldenburg"
+     ],
+     "sourceIds": [
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Lawrenceburg",
+     "tier": "krillion",
+     "aliases": [],
+     "sourceIds": [
+      "gs25"
+     ]
+    }
+   ],
+   "notes": "Membership rule: a Park Tudor win on the 2025 or 2026 MaxPreps girls soccer schedule in which the opponent scored no goals, regular season or postseason (16 schools, 24 shutout wins). Draws and the 2026 playoff game with Guerin Catholic that is printed as a 0-0 loss do not count. Frozen to two finished seasons."
+  },
+  {
+   "key": "boys-soccer-shutouts-2025-2026",
+   "category": "Athletics",
+   "text": "Name a school the Park Tudor boys soccer team shut out in a win in the 2025 or 2026 season.",
+   "type": "school",
+   "answers": [
+    {
+     "answer": "Shortridge",
+     "tier": "plankton",
+     "aliases": [
+      "Indianapolis Shortridge"
+     ],
+     "sourceIds": [
+      "bs25",
+      "bs26"
+     ]
+    },
+    {
+     "answer": "Herron",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "bs25",
+      "bs26"
+     ]
+    },
+    {
+     "answer": "International School of Indiana",
+     "tier": "plankton",
+     "aliases": [
+      "ISI",
+      "International"
+     ],
+     "sourceIds": [
+      "bs25",
+      "bs26"
+     ]
+    },
+    {
+     "answer": "Heritage Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "bs25"
+     ]
+    },
+    {
+     "answer": "Covenant Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "bs26"
+     ]
+    },
+    {
+     "answer": "Ben Davis",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "bs25"
+     ]
+    },
+    {
+     "answer": "Hamilton Heights",
+     "tier": "rare",
+     "aliases": [
+      "Heights"
+     ],
+     "sourceIds": [
+      "bs25"
+     ]
+    },
+    {
+     "answer": "Tri-West",
+     "tier": "deepcut",
+     "aliases": [
+      "Tri-West Hendricks"
+     ],
+     "sourceIds": [
+      "bs25"
+     ]
+    },
+    {
+     "answer": "Greenfield-Central",
+     "tier": "deepcut",
+     "aliases": [
+      "Greenfield"
+     ],
+     "sourceIds": [
+      "bs25"
+     ]
+    },
+    {
+     "answer": "Kokomo",
+     "tier": "krillion",
+     "aliases": [],
+     "sourceIds": [
+      "bs25"
+     ]
+    }
+   ],
+   "notes": "Membership rule: a Park Tudor win on the 2025 or 2026 MaxPreps boys soccer schedule in which the opponent scored no goals (10 schools, 14 shutout wins; Tri-West Hendricks was shut out twice in 2025, once in the playoffs). Frozen to two finished seasons."
+  },
+  {
+   "key": "girls-volleyball-sweeps-2025-2026",
+   "category": "Athletics",
+   "text": "Name a school the Park Tudor girls volleyball team swept 3-0 in the 2025 or 2026 season.",
+   "type": "school",
+   "answers": [
+    {
+     "answer": "Shortridge",
+     "tier": "plankton",
+     "aliases": [
+      "Indianapolis Shortridge"
+     ],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Herron",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "International School of Indiana",
+     "tier": "plankton",
+     "aliases": [
+      "ISI",
+      "International"
+     ],
+     "sourceIds": [
+      "vb25"
+     ]
+    },
+    {
+     "answer": "Bethesda Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "vb25",
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Arsenal Tech",
+     "tier": "schooler",
+     "aliases": [
+      "IATHS",
+      "Arsenal Technical",
+      "Indianapolis Arsenal Technical",
+      "Tech"
+     ],
+     "sourceIds": [
+      "vb25",
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Anderson Prep Academy",
+     "tier": "rare",
+     "aliases": [
+      "Anderson Prep",
+      "Anderson Preparatory Academy",
+      "APA"
+     ],
+     "sourceIds": [
+      "vb25",
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Providence Cristo Rey",
+     "tier": "rare",
+     "aliases": [
+      "Cristo Rey",
+      "PCR"
+     ],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Riverside",
+     "tier": "rare",
+     "aliases": [
+      "Indianapolis Riverside"
+     ],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Phalen Leadership Academy",
+     "tier": "deepcut",
+     "aliases": [
+      "Phalen",
+      "PLA"
+     ],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Victory College Prep",
+     "tier": "deepcut",
+     "aliases": [
+      "Victory",
+      "VCP"
+     ],
+     "sourceIds": [
+      "vb25"
+     ]
+    },
+    {
+     "answer": "Traders Point Christian",
+     "tier": "deepcut",
+     "aliases": [
+      "Traders Point",
+      "TPCA"
+     ],
+     "sourceIds": [
+      "vb25"
+     ]
+    },
+    {
+     "answer": "Central Christian Academy",
+     "tier": "krillion",
+     "aliases": [
+      "Central Christian",
+      "CCA"
+     ],
+     "sourceIds": [
+      "vb25"
+     ]
+    }
+   ],
+   "notes": "Membership rule: a match printed W 3-0 on the 2025 or 2026 MaxPreps girls volleyball schedule (12 schools). Best-of-three tournament wins by 2-0 and the 2026 forfeit win over Victory College Prep do not count; Victory College Prep is in for the 3-0 win in 2025. Frozen to two finished seasons."
+  },
+  {
+   "key": "basketball-wins-by-20-2025-26",
+   "category": "Athletics",
+   "text": "Name a school a Park Tudor varsity basketball team, boys or girls, beat by 20 or more points in the 2025-26 season.",
+   "type": "school",
+   "answers": [
+    {
+     "answer": "Herron",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "bbb25",
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "International School of Indiana",
+     "tier": "plankton",
+     "aliases": [
+      "ISI",
+      "International"
+     ],
+     "sourceIds": [
+      "bbb25"
+     ]
+    },
+    {
+     "answer": "Bethesda Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "Indianapolis Lutheran",
+     "tier": "rare",
+     "aliases": [
+      "Lutheran"
+     ],
+     "sourceIds": [
+      "bbb25"
+     ]
+    },
+    {
+     "answer": "Arsenal Tech",
+     "tier": "rare",
+     "aliases": [
+      "IATHS",
+      "Arsenal Technical",
+      "Indianapolis Arsenal Technical",
+      "Tech"
+     ],
+     "sourceIds": [
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "Riverside",
+     "tier": "rare",
+     "aliases": [
+      "Indianapolis Riverside"
+     ],
+     "sourceIds": [
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "Anderson Prep Academy",
+     "tier": "deepcut",
+     "aliases": [
+      "Anderson Prep",
+      "Anderson Preparatory Academy",
+      "APA"
+     ],
+     "sourceIds": [
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "Greenwood",
+     "tier": "krillion",
+     "aliases": [],
+     "sourceIds": [
+      "gbb25"
+     ]
+    }
+   ],
+   "notes": "Membership rule: a Park Tudor win by 20 points or more on the 2025-26 MaxPreps varsity boys or girls basketball schedule. Boys: Herron 70-36, Indianapolis Lutheran 60-37, International 80-21. Girls: Herron 77-6, Greenwood 76-53, Bethesda Christian 51-11, Anderson Prep Academy 72-28, Arsenal Tech 75-18, Riverside 73-24. Greenwood is the public high school, not Greenwood Christian Academy, which the girls beat by 15. Frozen to one season."
+  },
+  {
+   "key": "postseason-exits-2025-26-fall-2026",
+   "category": "Athletics",
+   "text": "Name a school that knocked a Park Tudor varsity team out of the postseason in the 2025-26 school year or fall 2026.",
+   "type": "school",
+   "answers": [
+    {
+     "answer": "Cardinal Ritter",
+     "tier": "plankton",
+     "aliases": [
+      "Ritter",
+      "ICRHS",
+      "Indianapolis Cardinal Ritter"
+     ],
+     "sourceIds": [
+      "bbb25",
+      "sb26"
+     ]
+    },
+    {
+     "answer": "University",
+     "tier": "plankton",
+     "aliases": [
+      "University High School"
+     ],
+     "sourceIds": [
+      "base26"
+     ]
+    },
+    {
+     "answer": "Heritage Christian",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "vb26"
+     ]
+    },
+    {
+     "answer": "Guerin Catholic",
+     "tier": "schooler",
+     "aliases": [
+      "Guerin"
+     ],
+     "sourceIds": [
+      "bs25",
+      "gs26"
+     ]
+    },
+    {
+     "answer": "Indianapolis Lutheran",
+     "tier": "rare",
+     "aliases": [
+      "Lutheran"
+     ],
+     "sourceIds": [
+      "fb25",
+      "fb26"
+     ]
+    },
+    {
+     "answer": "Monrovia",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "vb25",
+      "gbb25"
+     ]
+    },
+    {
+     "answer": "North Central",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "bvb26"
+     ]
+    },
+    {
+     "answer": "Carmel",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "glax26"
+     ]
+    },
+    {
+     "answer": "Mishawaka Marian",
+     "tier": "deepcut",
+     "aliases": [
+      "Marian"
+     ],
+     "sourceIds": [
+      "gs25"
+     ]
+    },
+    {
+     "answer": "South Bend Saint Joseph",
+     "tier": "krillion",
+     "aliases": [
+      "Saint Joseph",
+      "St. Joe",
+      "South Bend St. Joe"
+     ],
+     "sourceIds": [
+      "blax26"
+     ]
+    }
+   ],
+   "notes": "Membership rule: the opponent in a Park Tudor loss that carries the playoff marker on a MaxPreps varsity schedule for 2025-26 or fall 2026. Teams: football 2025 and 2026 (Indianapolis Lutheran), boys soccer 2025 and girls soccer 2026 (Guerin Catholic), girls soccer 2025 (Mishawaka Marian), girls volleyball 2025 and girls basketball (Monrovia), girls volleyball 2026 (Heritage Christian), boys basketball and softball (Cardinal Ritter), baseball (University), boys lacrosse (South Bend Saint Joseph), girls lacrosse (Carmel), boys volleyball (North Central of Indianapolis). Tennis, golf, cross country, swimming and track have no results on MaxPreps and are outside the rule. Frozen."
+  }
+ ]
+}

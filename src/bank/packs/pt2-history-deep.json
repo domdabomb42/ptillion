@@ -1,0 +1,1246 @@
+{
+  "pack": "pt2-history-deep",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "w1",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Wikipedia: Park Tudor School (current wikitext, retrieved through the MediaWiki API)"
+    },
+    {
+      "id": "w2",
+      "url": "https://en.wikipedia.org/w/index.php?title=Park_Tudor_School&oldid=765553817",
+      "title": "Wikipedia: Park Tudor School, revision 765553817 of 2017-02-15 (history text and the three lists of heads with years)"
+    },
+    {
+      "id": "w3",
+      "url": "https://en.wikipedia.org/w/index.php?title=Park_Tudor_School&oldid=449830129",
+      "title": "Wikipedia: Park Tudor School, revision 449830129 of 2011-09-11 (Lilly Orchard donors, 16th and Central, Carl Fisher estate)"
+    },
+    {
+      "id": "e1",
+      "url": "https://indyencyclopedia.org/park-tudor-school/",
+      "title": "Encyclopedia of Indianapolis: Park Tudor School (Nugent 1994, revised 2021)"
+    },
+    {
+      "id": "e2",
+      "url": "https://indyencyclopedia.org/fredonia-allen/",
+      "title": "Encyclopedia of Indianapolis: Fredonia Allen (Verderame 2025)"
+    },
+    {
+      "id": "e3",
+      "url": "https://indyencyclopedia.org/knickerbacker-hall/",
+      "title": "Encyclopedia of Indianapolis: Knickerbacker Hall (Fischer 2024, revised 2025)"
+    },
+    {
+      "id": "e4",
+      "url": "https://indyencyclopedia.org/marian-college-mansions/",
+      "title": "Encyclopedia of Indianapolis: Marian University Mansions (Rollins 1994)"
+    },
+    {
+      "id": "e5",
+      "url": "https://indyencyclopedia.org/h-roll-mclaughlin/",
+      "title": "Encyclopedia of Indianapolis: H. Roll McLaughlin"
+    },
+    {
+      "id": "e6",
+      "url": "https://indyencyclopedia.org/allen-whitehill-clowes/",
+      "title": "Encyclopedia of Indianapolis: Allen Whitehill Clowes"
+    },
+    {
+      "id": "e7",
+      "url": "https://indyencyclopedia.org/edith-whitehill-hinkel-clowes/",
+      "title": "Encyclopedia of Indianapolis: Edith Whitehill Hinkel Clowes"
+    },
+    {
+      "id": "e8",
+      "url": "https://indyencyclopedia.org/josiah-kirby-j-k-lilly-sr/",
+      "title": "Encyclopedia of Indianapolis: Josiah Kirby (J. K.) Lilly Sr."
+    },
+    {
+      "id": "e10",
+      "url": "https://indyencyclopedia.org/eli-lilly/",
+      "title": "Encyclopedia of Indianapolis: Eli Lilly"
+    },
+    {
+      "id": "e11",
+      "url": "https://indyencyclopedia.org/henry-hallam-hornbrook/",
+      "title": "Encyclopedia of Indianapolis: Henry Hallam Hornbrook"
+    },
+    {
+      "id": "e12",
+      "url": "https://indyencyclopedia.org/otto-nicholas-frenzel-ii/",
+      "title": "Encyclopedia of Indianapolis: Otto Nicholas Frenzel II"
+    },
+    {
+      "id": "e13",
+      "url": "https://indyencyclopedia.org/ruth-page/",
+      "title": "Encyclopedia of Indianapolis: Ruth Page"
+    },
+    {
+      "id": "e14",
+      "url": "https://indyencyclopedia.org/janet-tyler-flanner-genet/",
+      "title": "Encyclopedia of Indianapolis: Janet Tyler Flanner (Genêt)"
+    },
+    {
+      "id": "e15",
+      "url": "https://indyencyclopedia.org/ruth-lilly/",
+      "title": "Encyclopedia of Indianapolis: Ruth Lilly"
+    },
+    {
+      "id": "e16",
+      "url": "https://indyencyclopedia.org/kurt-vonnegut/",
+      "title": "Encyclopedia of Indianapolis: Kurt Vonnegut"
+    },
+    {
+      "id": "e17",
+      "url": "https://indyencyclopedia.org/thomas-w-tom-binford/",
+      "title": "Encyclopedia of Indianapolis: Thomas W. Binford"
+    },
+    {
+      "id": "e18",
+      "url": "https://indyencyclopedia.org/paul-h-buchanan-jr/",
+      "title": "Encyclopedia of Indianapolis: Paul H. Buchanan Jr."
+    },
+    {
+      "id": "e19",
+      "url": "https://indyencyclopedia.org/richard-m-fairbanks/",
+      "title": "Encyclopedia of Indianapolis: Richard M. Fairbanks"
+    },
+    {
+      "id": "e20",
+      "url": "https://indyencyclopedia.org/the-portfolio-club/",
+      "title": "Encyclopedia of Indianapolis: The Portfolio Club (Tudor Hall at 1530 N. Meridian Street)"
+    },
+    {
+      "id": "n1",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/05001364_text",
+      "title": "National Register of Historic Places registration form: Foster Hall, Marion County, Indiana (Susan Fletcher, Historic Landmarks Foundation of Indiana, 2005)"
+    },
+    {
+      "id": "w4",
+      "url": "https://en.wikipedia.org/wiki/Foster_Hall_(Indianapolis,_Indiana)",
+      "title": "Wikipedia: Foster Hall (Indianapolis, Indiana)"
+    },
+    {
+      "id": "w5",
+      "url": "https://en.wikipedia.org/wiki/National_Catapult_Contest",
+      "title": "Wikipedia: National Catapult Contest"
+    },
+    {
+      "id": "w6",
+      "url": "https://en.wikipedia.org/wiki/Brain_Game_(1972_game_show)",
+      "title": "Wikipedia: Brain Game (1972 game show), table of champions and runners-up 1988 to 2015"
+    },
+    {
+      "id": "w7",
+      "url": "https://en.wikipedia.org/wiki/Carl_G._Fisher",
+      "title": "Wikipedia: Carl G. Fisher"
+    },
+    {
+      "id": "w8",
+      "url": "https://en.wikipedia.org/wiki/Kurt_Vonnegut_Sr.",
+      "title": "Wikipedia: Kurt Vonnegut Sr."
+    },
+    {
+      "id": "w9",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Vonnegut",
+      "title": "Wikipedia: Bernard Vonnegut"
+    },
+    {
+      "id": "w10",
+      "url": "https://en.wikipedia.org/wiki/Katharine_F._Pantzer",
+      "title": "Wikipedia: Katharine F. Pantzer"
+    },
+    {
+      "id": "w11",
+      "url": "https://en.wikipedia.org/wiki/Gertrude_Sawyer",
+      "title": "Wikipedia: Gertrude Sawyer"
+    },
+    {
+      "id": "w12",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Hillis",
+      "title": "Wikipedia: Margaret Hillis"
+    },
+    {
+      "id": "w13",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Hodges",
+      "title": "Wikipedia: Margaret Hodges"
+    },
+    {
+      "id": "w14",
+      "url": "https://en.wikipedia.org/wiki/Bertina_Foltz",
+      "title": "Wikipedia: Bertina Foltz"
+    },
+    {
+      "id": "w15",
+      "url": "https://en.wikipedia.org/wiki/Anne_Hendricks_Bass",
+      "title": "Wikipedia: Anne Hendricks Bass"
+    },
+    {
+      "id": "w16",
+      "url": "https://en.wikipedia.org/wiki/Ruth_Lilly",
+      "title": "Wikipedia: Ruth Lilly"
+    },
+    {
+      "id": "w17",
+      "url": "https://en.wikipedia.org/wiki/Janet_Flanner",
+      "title": "Wikipedia: Janet Flanner"
+    },
+    {
+      "id": "w18",
+      "url": "https://en.wikipedia.org/wiki/John_C._Ruckelshaus",
+      "title": "Wikipedia: John C. Ruckelshaus"
+    },
+    {
+      "id": "w19",
+      "url": "https://en.wikipedia.org/wiki/David_L._Cornwell",
+      "title": "Wikipedia: David L. Cornwell"
+    },
+    {
+      "id": "w20",
+      "url": "https://en.wikipedia.org/wiki/Chuck_DeVoe",
+      "title": "Wikipedia: Chuck DeVoe"
+    },
+    {
+      "id": "w21",
+      "url": "https://en.wikipedia.org/wiki/Bruz_Fletcher",
+      "title": "Wikipedia: Bruz Fletcher"
+    },
+    {
+      "id": "w22",
+      "url": "https://en.wikipedia.org/wiki/Charles_E._Golden",
+      "title": "Wikipedia: Charles E. Golden"
+    },
+    {
+      "id": "w23",
+      "url": "https://en.wikipedia.org/wiki/Carlie_Irsay-Gordon",
+      "title": "Wikipedia: Carlie Irsay-Gordon"
+    },
+    {
+      "id": "w24",
+      "url": "https://en.wikipedia.org/wiki/Eli_Lilly_(industrialist,_born_1885)",
+      "title": "Wikipedia: Eli Lilly (industrialist, born 1885)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "former-campus-sites",
+      "category": "History & Legacy",
+      "text": "Name a street, estate or building where Park Tudor or one of its predecessor schools has been located.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "College Avenue",
+          "tier": "plankton",
+          "aliases": [
+            "North College Avenue",
+            "7200 North College Avenue",
+            "College Ave"
+          ],
+          "sourceIds": [
+            "e1",
+            "w1",
+            "n1"
+          ]
+        },
+        {
+          "answer": "71st Street",
+          "tier": "schooler",
+          "aliases": [
+            "71st and College"
+          ],
+          "sourceIds": [
+            "e2",
+            "e8",
+            "n1"
+          ]
+        },
+        {
+          "answer": "Lilly Orchard",
+          "tier": "schooler",
+          "aliases": [
+            "Lilly Orchards",
+            "Orchard Gardens",
+            "Lilly apple orchard"
+          ],
+          "sourceIds": [
+            "w2",
+            "w3",
+            "w5",
+            "n1"
+          ]
+        },
+        {
+          "answer": "Meridian Street",
+          "tier": "rare",
+          "aliases": [
+            "North Meridian Street",
+            "3171 North Meridian Street",
+            "1530 North Meridian Street"
+          ],
+          "sourceIds": [
+            "e1",
+            "w1",
+            "e20"
+          ]
+        },
+        {
+          "answer": "Cold Spring Road",
+          "tier": "rare",
+          "aliases": [
+            "Cold Springs Road",
+            "3050 Cold Spring Road",
+            "3650 Cold Spring Road"
+          ],
+          "sourceIds": [
+            "e1",
+            "w1",
+            "e3"
+          ]
+        },
+        {
+          "answer": "16th Street",
+          "tier": "deepcut",
+          "aliases": [
+            "16th and Meridian",
+            "16th and Central"
+          ],
+          "sourceIds": [
+            "w1",
+            "w2",
+            "e2"
+          ]
+        },
+        {
+          "answer": "32nd Street",
+          "tier": "deepcut",
+          "aliases": [
+            "32nd and Meridian"
+          ],
+          "sourceIds": [
+            "w1",
+            "e1"
+          ]
+        },
+        {
+          "answer": "Central Avenue",
+          "tier": "deepcut",
+          "aliases": [
+            "1535 Central Avenue"
+          ],
+          "sourceIds": [
+            "e1",
+            "e3",
+            "w2"
+          ]
+        },
+        {
+          "answer": "Knickerbacker Hall",
+          "tier": "deepcut",
+          "aliases": [
+            "Knickerbacker Lodge"
+          ],
+          "sourceIds": [
+            "e3"
+          ]
+        },
+        {
+          "answer": "Sommers estate",
+          "tier": "deepcut",
+          "aliases": [
+            "Charles B. Sommers estate",
+            "Charles Sommers estate"
+          ],
+          "sourceIds": [
+            "w1",
+            "w2"
+          ]
+        },
+        {
+          "answer": "Blossom Heath",
+          "tier": "krillion",
+          "aliases": [
+            "Carl Fisher estate",
+            "Fisher estate",
+            "Carl G. Fisher estate",
+            "Fisher mansion"
+          ],
+          "sourceIds": [
+            "e4",
+            "w7",
+            "w2"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a street, named estate or named building that a retrieved source gives as a site of Tudor Hall, Brooks School for Boys, Boys Preparatory School, Park School or Park Tudor. Tudor Hall: 16th and Meridian (Wikipedia; the Encyclopedia prints 1530 N. Meridian Street in its Portfolio Club entry), then 32nd and Meridian (3171 N. Meridian), then the Charles B. Sommers estate at 3650 Cold Spring Road from 1959 or 1960. Brooks School opened in 1914 in the old Knickerbacker Hall building at 1535 to 1545 Central Avenue, which older Wikipedia text gives as 16th Street and Central Avenue. Park School used the former Carl Fisher estate, Blossom Heath, at 3050 Cold Spring Road from 1928 or 1929, then the Lilly orchard at 71st Street and College Avenue from the mid-1960s. The set is every site the sources name; it is not proven complete. Marian University (which bought the Fisher property in 1965) is left out because the school never operated under that name. Street answers carry their intersections and street numbers as aliases so each alias points at exactly one answer: \"16th and Meridian\" resolves to 16th Street and \"32nd and Meridian\" to 32nd Street, so bare cross-street pairs never point at Meridian Street."
+    },
+    {
+      "key": "foster-hall-and-orchard-people",
+      "category": "History & Legacy",
+      "text": "Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Stephen Foster",
+          "tier": "plankton",
+          "aliases": [
+            "Stephen Collins Foster"
+          ],
+          "sourceIds": [
+            "n1",
+            "w4",
+            "w1",
+            "e1"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Sr.",
+          "tier": "schooler",
+          "aliases": [
+            "J.K. Lilly Sr.",
+            "J.K. Lilly",
+            "Josiah Kirby Lilly Sr.",
+            "Josiah Kirby Lilly"
+          ],
+          "sourceIds": [
+            "n1",
+            "w4",
+            "e1",
+            "e8"
+          ]
+        },
+        {
+          "answer": "Eli Lilly",
+          "tier": "schooler",
+          "aliases": [
+            "Eli Lilly Jr."
+          ],
+          "sourceIds": [
+            "n1",
+            "w2",
+            "e10"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Jr.",
+          "tier": "rare",
+          "aliases": [
+            "J.K. Lilly Jr.",
+            "Josiah Kirby Lilly Jr."
+          ],
+          "sourceIds": [
+            "n1",
+            "w2",
+            "w3"
+          ]
+        },
+        {
+          "answer": "Robert Frost Daggett",
+          "tier": "rare",
+          "aliases": [
+            "Robert Daggett"
+          ],
+          "sourceIds": [
+            "n1",
+            "w4"
+          ]
+        },
+        {
+          "answer": "H. Roll McLaughlin",
+          "tier": "rare",
+          "aliases": [
+            "Roll McLaughlin"
+          ],
+          "sourceIds": [
+            "n1",
+            "e5",
+            "w2"
+          ]
+        },
+        {
+          "answer": "Linda Hamilton McLaughlin",
+          "tier": "deepcut",
+          "aliases": [
+            "Linda McLaughlin"
+          ],
+          "sourceIds": [
+            "n1",
+            "e5"
+          ]
+        },
+        {
+          "answer": "Thomas Hibben",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "George MacDougall",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "James Mustard",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Jules Ulrich",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Fletcher Hodges Jr.",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1",
+            "w13"
+          ]
+        },
+        {
+          "answer": "Walter R. Whittlesey",
+          "tier": "deepcut",
+          "aliases": [
+            "Walter Whittlesey"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Marion Foster Welch",
+          "tier": "deepcut",
+          "aliases": [
+            "Marion Foster"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "John Tasker Howard",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "George M. Robinson Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "George Robinson"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Harmon Bradshaw",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a person the 2005 National Register registration form for Foster Hall names in the story of the land or the building. Harmon Bradshaw owned the failing chicken ranch J.K. Lilly Sr. bought on 9 June 1896; James Mustard sold the adjacent fifteen acres in 1901; Robert Frost Daggett and his associate Thomas Hibben designed the hall (built 1927, first called Melodeon Hall); George MacDougall laid out the grounds; Walter R. Whittlesey and Fletcher Hodges Jr. worked on the Stephen Foster collection housed there from 1931 to 1937; Marion Foster Welch, Foster's daughter, visited in 1934; John Tasker Howard used the collection for his Foster biography; George M. Robinson Jr. founded the Foster Hall Quartet; Jules Ulrich was the orchard supervisor whose 1965 retirement led Eli Lilly and J.K. Lilly Jr. to give the land to Park School; H. Roll McLaughlin and Linda Hamilton McLaughlin led the 1976 restoration. Two men are called Eli Lilly: this answer is the grandson (1885-1977), whom Wikipedia's school article calls Eli Lilly Jr.; Colonel Eli Lilly appears in the form only as J.K. Sr.'s father and is not an answer. Bare \"J.K. Lilly\" resolves to the father. Not included: Mrs. Charles Lynn (her own given name is not in the source), Mark C. Honeywell and Henry Ford (comparisons only), and Bruce W. Galbraith and Liz Gregg (bibliography authors). The list is every qualifying person in the form, so it is complete against that source."
+    },
+    {
+      "key": "foster-hall-features",
+      "category": "Campus & Student Life",
+      "text": "Name an architectural or landscape feature of Foster Hall and its original grounds that is described in the building's National Register nomination.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Fireplace",
+          "tier": "plankton",
+          "aliases": [
+            "Stone fireplace"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Leaded glass windows",
+          "tier": "schooler",
+          "aliases": [
+            "Leaded windows",
+            "Casement windows",
+            "Leaded casement windows",
+            "Leaded glass"
+          ],
+          "sourceIds": [
+            "n1",
+            "w4"
+          ]
+        },
+        {
+          "answer": "Gables",
+          "tier": "schooler",
+          "aliases": [
+            "Seven gables",
+            "Gabled roof"
+          ],
+          "sourceIds": [
+            "n1",
+            "w4"
+          ]
+        },
+        {
+          "answer": "Slate roof",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "n1",
+            "w4"
+          ]
+        },
+        {
+          "answer": "Pipe organ",
+          "tier": "rare",
+          "aliases": [
+            "Organ",
+            "Aeolian organ",
+            "Organ alcove"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Stone bridges",
+          "tier": "rare",
+          "aliases": [
+            "Bridge",
+            "Stone bridge",
+            "Two bridges"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Pond",
+          "tier": "rare",
+          "aliases": [
+            "Ponds",
+            "Two ponds"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Sunroom",
+          "tier": "rare",
+          "aliases": [
+            "Sun porch"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Inglenook",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Bay window",
+          "tier": "deepcut",
+          "aliases": [
+            "Semi-hexagonal bay window"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Bronze plaque",
+          "tier": "deepcut",
+          "aliases": [
+            "Plaque",
+            "Dedicated to Harmony"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Pump house",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Brick entrance piers",
+          "tier": "deepcut",
+          "aliases": [
+            "Entrance piers",
+            "Brick piers",
+            "Gate piers"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Iron chandeliers",
+          "tier": "deepcut",
+          "aliases": [
+            "Chandeliers",
+            "Chandelier"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Half-timbering",
+          "tier": "deepcut",
+          "aliases": [
+            "Timbering",
+            "Half timbered gable"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Marble floor",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Copper door hood",
+          "tier": "deepcut",
+          "aliases": [
+            "Copper hood"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Dumbwaiter",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "n1"
+          ]
+        },
+        {
+          "answer": "Limestone fish",
+          "tier": "krillion",
+          "aliases": [
+            "Stone fish",
+            "Carved fish",
+            "Fish carvings"
+          ],
+          "sourceIds": [
+            "n1"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a feature named in the description or significance sections of the 2005 National Register registration form (Foster Hall was listed on 6 December 2005). The form describes seven steeply pitched gables, a slate roof, leaded glass casement windows, half-timbering, a copper hood over the door, a bronze plaque reading \"Dedicated to Harmony: Let no Discordant Note Enter Here\", a marble-floored foyer, an inglenook with a stone fireplace and a former dumbwaiter, a semi-hexagonal bay window, a sunroom, the alcove built for J.K. Lilly Sr.'s Aeolian pipe organ (the form says the organ was later removed), original iron chandeliers, two limestone fish beside the patio walk, two stone bridges, ponds, a pump house built as a French Eclectic folly, and brick entrance piers at 71st Street and College Avenue. The list is a selection of the nameable features and is not exhaustive. The form is from 2005, so whether each landscape feature still stands in 2026 is not verified."
+    },
+    {
+      "key": "catapult-contest-media",
+      "category": "History & Legacy",
+      "text": "Name a TV programme, magazine or newspaper that covered the National Catapult Contest, which began at Park School in 1966.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Sports Illustrated",
+          "tier": "plankton",
+          "aliases": [
+            "SI"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "The Huntley-Brinkley Report",
+          "tier": "schooler",
+          "aliases": [
+            "Huntley-Brinkley",
+            "NBC National News"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "The New York Times",
+          "tier": "schooler",
+          "aliases": [
+            "NYT"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "To Tell the Truth",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "Seventeen",
+          "tier": "rare",
+          "aliases": [
+            "Seventeen Magazine"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "First Tuesday",
+          "tier": "deepcut",
+          "aliases": [
+            "NBC News First Tuesday"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "Chronolog",
+          "tier": "deepcut",
+          "aliases": [
+            "NBC Chronolog"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "Campus Life",
+          "tier": "deepcut",
+          "aliases": [
+            "Campus Life magazine"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "Outdoor Indiana",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "The Classical Outlook",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "Britannica Review of Foreign Language Education",
+          "tier": "deepcut",
+          "aliases": [
+            "Britannica Review"
+          ],
+          "sourceIds": [
+            "w5"
+          ]
+        },
+        {
+          "answer": "The Stentor",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "w5"
+          ]
+        }
+      ],
+      "notes": "Membership rule: an outlet the Wikipedia article on the National Catapult Contest names as having covered or featured the contest or its winners. The Huntley-Brinkley Report (NBC) showed the first firing on 15 March 1966; NBC's First Tuesday covered it in 1969 and 1970 and Chronolog in 1971 and 1972; winners David Dortch and Mary Hyde appeared on ABC's To Tell the Truth; Sports Illustrated ran pieces on 6 April 1970 and 7 June 1976; Seventeen in May 1975; The New York Times on 18 May 1976; plus Campus Life, Outdoor Indiana, The Classical Outlook, The Stentor (Michigan Classical Conference) and the Britannica Review of Foreign Language Education. Complete against the article: all twelve outlets. Bare \"NBC\" and \"NBC News\" are not aliases, because NBC aired three of the answers (the Huntley-Brinkley Report, First Tuesday and Chronolog). \"Local media\" is mentioned without names and is not an answer."
+    },
+    {
+      "key": "park-school-alumni",
+      "category": "History & Legacy",
+      "text": "Name a man with a published biography who attended Park School or the Brooks School for Boys before the 1970 merger.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Allen W. Clowes",
+          "tier": "schooler",
+          "aliases": [
+            "Allen Whitehill Clowes",
+            "Allen Clowes"
+          ],
+          "sourceIds": [
+            "e6"
+          ]
+        },
+        {
+          "answer": "Bernard Vonnegut",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "w9",
+            "w8",
+            "e16"
+          ]
+        },
+        {
+          "answer": "Tom Binford",
+          "tier": "rare",
+          "aliases": [
+            "Thomas W. Binford",
+            "Thomas Binford"
+          ],
+          "sourceIds": [
+            "e17"
+          ]
+        },
+        {
+          "answer": "Richard M. Fairbanks",
+          "tier": "rare",
+          "aliases": [
+            "Richard Fairbanks"
+          ],
+          "sourceIds": [
+            "e19"
+          ]
+        },
+        {
+          "answer": "John C. Ruckelshaus",
+          "tier": "deepcut",
+          "aliases": [
+            "Jack Ruckelshaus",
+            "John Ruckelshaus"
+          ],
+          "sourceIds": [
+            "w18"
+          ]
+        },
+        {
+          "answer": "David L. Cornwell",
+          "tier": "deepcut",
+          "aliases": [
+            "David Cornwell"
+          ],
+          "sourceIds": [
+            "w19"
+          ]
+        },
+        {
+          "answer": "Chuck DeVoe",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "w20"
+          ]
+        },
+        {
+          "answer": "Paul H. Buchanan Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "Paul Buchanan"
+          ],
+          "sourceIds": [
+            "e18"
+          ]
+        },
+        {
+          "answer": "Bruz Fletcher",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "w21"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a man whom a retrieved Wikipedia or Encyclopedia of Indianapolis page says attended or graduated from Park School, Boys Preparatory School or the Brooks School for Boys. Allen W. Clowes (namesake of Clowes Commons, \"studied at Park School\"), Bernard Vonnegut (atmospheric scientist, brother of Kurt), Tom Binford (class of 1941, Indy 500 chief steward), Richard M. Fairbanks (broadcaster), John C. Ruckelshaus (attended in 1948), David L. Cornwell (class of 1964, U.S. Representative), Chuck DeVoe (played basketball and football at Park, then Princeton), Paul H. Buchanan Jr. (class of 1935, appellate judge) and Bruz Fletcher (cabaret performer, the only Brooks School alumnus found). Nine answers, every qualifying person found by searching both sites on 2026-12-10; it is not a complete alumni roll. Neil Funk (born 1946) is left out because his page does not say which school name he attended under. Kurt Vonnegut is not an answer: he attended public schools."
+    },
+    {
+      "key": "trustees-and-benefactors",
+      "category": "History & Legacy",
+      "text": "Name a trustee, board member or major benefactor of Park Tudor, Park School or Tudor Hall who has a Wikipedia or Encyclopedia of Indianapolis biography.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Eli Lilly",
+          "tier": "plankton",
+          "aliases": [
+            "Eli Lilly Jr."
+          ],
+          "sourceIds": [
+            "n1",
+            "e10",
+            "w24",
+            "w2"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "e15",
+            "w16"
+          ]
+        },
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "schooler",
+          "aliases": [
+            "Carlie Irsay",
+            "Carlie Gordon"
+          ],
+          "sourceIds": [
+            "w23"
+          ]
+        },
+        {
+          "answer": "Allen W. Clowes",
+          "tier": "schooler",
+          "aliases": [
+            "Allen Whitehill Clowes",
+            "Allen Clowes"
+          ],
+          "sourceIds": [
+            "e6"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Jr.",
+          "tier": "rare",
+          "aliases": [
+            "J.K. Lilly Jr.",
+            "Josiah Kirby Lilly Jr."
+          ],
+          "sourceIds": [
+            "n1",
+            "w2",
+            "w3"
+          ]
+        },
+        {
+          "answer": "Fredonia Allen",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "H. Roll McLaughlin",
+          "tier": "deepcut",
+          "aliases": [
+            "Roll McLaughlin"
+          ],
+          "sourceIds": [
+            "e5"
+          ]
+        },
+        {
+          "answer": "Edith Whitehill Clowes",
+          "tier": "deepcut",
+          "aliases": [
+            "Edith Clowes",
+            "Edith Whitehill Hinkel Clowes"
+          ],
+          "sourceIds": [
+            "e7"
+          ]
+        },
+        {
+          "answer": "Charles E. Golden",
+          "tier": "deepcut",
+          "aliases": [
+            "Charles Golden"
+          ],
+          "sourceIds": [
+            "w22"
+          ]
+        },
+        {
+          "answer": "Otto N. Frenzel II",
+          "tier": "deepcut",
+          "aliases": [
+            "Otto Frenzel",
+            "Otto Nicholas Frenzel II"
+          ],
+          "sourceIds": [
+            "e12"
+          ]
+        },
+        {
+          "answer": "Henry Hallam Hornbrook",
+          "tier": "krillion",
+          "aliases": [
+            "Henry Hornbrook"
+          ],
+          "sourceIds": [
+            "e11"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a person whose own Wikipedia or Encyclopedia of Indianapolis biography, or the Foster Hall National Register form, records a board seat, trusteeship or major gift. Eli Lilly and J.K. Lilly Jr. gave the orchard land to Park School in 1965, and the Park-Tudor Foundation received Lilly company stock from Eli Lilly's estate; Ruth Lilly is listed as a benefactor of the school; Fredonia Allen left the bulk of her estate to Tudor Hall; Allen W. Clowes served on the Park Tudor board; Edith Whitehill Clowes started the Park School House and Garden Tour in 1935; H. Roll McLaughlin served on the Park Tudor board; Henry Hallam Hornbrook was a Tudor Hall trustee; Otto N. Frenzel II was a Park School trustee; Charles E. Golden and Carlie Irsay-Gordon are recorded as Park Tudor trustees on their Wikipedia pages (membership \"has served\", not \"serves today\"). Not a complete board history, only the eleven people the retrieved pages support. J.K. Lilly Sr. is left out because the sources disagree on whether he or his sons made the gift. Frederic M. Ayres Sr. is left out because his page says only that he was \"active in\" Park School. Two answers are named Clowes and three Lilly, so no bare-surname alias is given."
+    },
+    {
+      "key": "fredonia-allen-institutions",
+      "category": "History & Legacy",
+      "text": "Name a school, club or building in the life story of Fredonia Allen, the founder of Tudor Hall.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Tudor Hall School for Girls",
+          "tier": "plankton",
+          "aliases": [
+            "Tudor Hall",
+            "Tudor Hall School",
+            "Old Tudor Hall"
+          ],
+          "sourceIds": [
+            "e2",
+            "e1"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "Cornell"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "rare",
+          "aliases": [
+            "UChicago",
+            "Chicago"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Shortridge High School",
+          "tier": "rare",
+          "aliases": [
+            "Shortridge",
+            "Indianapolis High School"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Indianapolis Public Schools",
+          "tier": "rare",
+          "aliases": [
+            "IPS"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Girls' Classical School",
+          "tier": "deepcut",
+          "aliases": [
+            "Classical School for Girls",
+            "Classical School"
+          ],
+          "sourceIds": [
+            "e2",
+            "e1"
+          ]
+        },
+        {
+          "answer": "Woodstock Country Club",
+          "tier": "deepcut",
+          "aliases": [
+            "Woodstock Club",
+            "Woodstock"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Contemporary Club of Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "Contemporary Club"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Fortnightly Literary Club",
+          "tier": "deepcut",
+          "aliases": [
+            "Fortnightly Club",
+            "Fortnightly"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Allen Apartments",
+          "tier": "deepcut",
+          "aliases": [
+            "Allen Apartment Building"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        },
+        {
+          "answer": "Lumley Apartment Building",
+          "tier": "krillion",
+          "aliases": [
+            "Lumley Apartments",
+            "Lumley Building"
+          ],
+          "sourceIds": [
+            "e2"
+          ]
+        }
+      ],
+      "notes": "Closed set of eleven, complete against the source: every school, club and building named in the Encyclopedia of Indianapolis biography of Fredonia Allen (1859-1927). She attended Indianapolis Public Schools, spent one quarter at the University of Chicago in 1897 and graduated from Cornell in 1900; taught at Indianapolis High School (later Shortridge); was headmistress at May Wright Sewall's Girls' Classical School; founded Tudor Hall in 1902; belonged to the Woodstock Country Club, the Contemporary Club and the Fortnightly Literary Club; and built the Allen Apartments (1913, 17th and Pennsylvania) and the Lumley Apartment Building (1922, 16th and Meridian, razed 1976), named for the English family she traced her descent from. Park School and Park Tudor appear in the entry only as later history and are not answers. Paris, where she also taught, is a city and is outside the rule."
+    }
+  ]
+}

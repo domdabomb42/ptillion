@@ -1,0 +1,4156 @@
+{
+  "pack": "indiana-history-people",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/List_of_governors_of_Indiana",
+      "title": "List of governors of Indiana - Wikipedia"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/List_of_mayors_of_Indianapolis",
+      "title": "List of mayors of Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/List_of_vice_presidents_of_the_United_States_by_home_state",
+      "title": "List of vice presidents of the United States by home state - Wikipedia"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_home_state",
+      "title": "List of presidents of the United States by home state - Wikipedia"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indiana_state_symbols",
+      "title": "List of Indiana state symbols - Wikipedia"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/List_of_sister_cities_in_Indiana",
+      "title": "List of sister cities in the United States (Indiana section) - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/Marion_County,_Indiana",
+      "title": "Marion County, Indiana - Wikipedia"
+    },
+    {
+      "id": "s8",
+      "url": "https://en.wikipedia.org/wiki/Monument_Circle",
+      "title": "Monument Circle - Wikipedia"
+    },
+    {
+      "id": "s9",
+      "url": "https://en.wikipedia.org/wiki/Indiana_World_War_Memorial_Plaza",
+      "title": "Indiana World War Memorial Plaza - Wikipedia"
+    },
+    {
+      "id": "s10",
+      "url": "https://en.wikipedia.org/wiki/List_of_people_from_Indianapolis",
+      "title": "List of people from Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s11",
+      "url": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
+      "title": "Eli Lilly and Company - Wikipedia"
+    },
+    {
+      "id": "s12",
+      "url": "https://en.wikipedia.org/wiki/Lilly_Endowment",
+      "title": "Lilly Endowment - Wikipedia"
+    },
+    {
+      "id": "s13",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Indianapolis",
+      "title": "Timeline of Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s14",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_Indianapolis",
+      "title": "Economy of Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s15",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indiana_companies",
+      "title": "List of Indiana companies - Wikipedia"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Park Tudor School - Wikipedia"
+    },
+    {
+      "id": "s17",
+      "url": "https://en.wikipedia.org/wiki/Republic_Airways_Holdings",
+      "title": "Republic Airways Holdings - Wikipedia"
+    },
+    {
+      "id": "s18",
+      "url": "https://en.wikipedia.org/wiki/Corteva",
+      "title": "Corteva - Wikipedia"
+    }
+  ],
+  "questions": [
+    {
+      "key": "indiana-governors-since-1970",
+      "category": "History & Legacy",
+      "text": "Name a governor of Indiana who has served since 1970.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Mike Braun",
+          "tier": "plankton",
+          "aliases": [
+            "braun",
+            "michael braun",
+            "gov braun",
+            "governor braun"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Eric Holcomb",
+          "tier": "plankton",
+          "aliases": [
+            "holcomb",
+            "eric holcolm",
+            "holcolm",
+            "gov holcomb"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Mike Pence",
+          "tier": "plankton",
+          "aliases": [
+            "pence",
+            "michael pence",
+            "mike pense",
+            "pense"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Mitch Daniels",
+          "tier": "schooler",
+          "aliases": [
+            "daniels",
+            "mitch",
+            "mitchell daniels",
+            "mitch daniel"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Evan Bayh",
+          "tier": "rare",
+          "aliases": [
+            "bayh",
+            "evan bay",
+            "evan byah"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Frank O'Bannon",
+          "tier": "rare",
+          "aliases": [
+            "obannon",
+            "o bannon",
+            "frank obannon",
+            "frank o bannon"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Joe Kernan",
+          "tier": "deepcut",
+          "aliases": [
+            "kernan",
+            "joseph kernan",
+            "joe kernen"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Otis Bowen",
+          "tier": "deepcut",
+          "aliases": [
+            "bowen",
+            "doc bowen",
+            "otis bowan"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Robert D. Orr",
+          "tier": "deepcut",
+          "aliases": [
+            "orr",
+            "robert orr",
+            "bob orr"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Edgar Whitcomb",
+          "tier": "krillion",
+          "aliases": [
+            "whitcomb",
+            "ed whitcomb",
+            "edgar whitcombe"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Closed set: every governor in office at any point from January 1, 1970 through December 10, 2026 (governors 43 to 52). Edgar Whitcomb counts because his 1969-1973 term covers 1970. Mike Braun is the incumbent. The bare first name \"Mike\" is deliberately not an alias because Braun and Pence share it."
+    },
+    {
+      "key": "indianapolis-mayors-since-1960",
+      "category": "History & Legacy",
+      "text": "Name a mayor of Indianapolis who has served since 1960.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Joe Hogsett",
+          "tier": "plankton",
+          "aliases": [
+            "hogsett",
+            "hogsett joe",
+            "joseph hogsett",
+            "joe hogset",
+            "hogset",
+            "mayor hogsett"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Greg Ballard",
+          "tier": "schooler",
+          "aliases": [
+            "ballard",
+            "gregory ballard",
+            "greg balard"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Richard Lugar",
+          "tier": "schooler",
+          "aliases": [
+            "lugar",
+            "dick lugar",
+            "richard luger",
+            "luger"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Bart Peterson",
+          "tier": "rare",
+          "aliases": [
+            "peterson",
+            "bart petersen"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "William H. Hudnut",
+          "tier": "rare",
+          "aliases": [
+            "hudnut",
+            "bill hudnut",
+            "william hudnut",
+            "william hudnut iii"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Stephen Goldsmith",
+          "tier": "rare",
+          "aliases": [
+            "goldsmith",
+            "steve goldsmith",
+            "steven goldsmith"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "John J. Barton",
+          "tier": "deepcut",
+          "aliases": [
+            "barton",
+            "john barton"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Charles H. Boswell",
+          "tier": "deepcut",
+          "aliases": [
+            "boswell",
+            "charles boswell",
+            "charlie boswell"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Albert H. Losche",
+          "tier": "krillion",
+          "aliases": [
+            "losche",
+            "albert losche",
+            "al losche"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Closed set: every mayor whose term ran past January 1, 1960, through December 10, 2026 (mayors 41 to 49, Charles Boswell to Joe Hogsett). Philip L. Bayt, whose second term the source ends on January 1, 1960, is excluded. The window starts at 1960 because a 1968 start (Lugar onward) gives only six names. Joe Hogsett is the incumbent."
+    },
+    {
+      "key": "presidents-and-vice-presidents-indiana",
+      "category": "History & Legacy",
+      "text": "Name a U.S. president or vice president who lived in Indiana.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Mike Pence",
+          "tier": "plankton",
+          "aliases": [
+            "pence",
+            "michael pence",
+            "mike pense"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Benjamin Harrison",
+          "tier": "plankton",
+          "aliases": [
+            "harrison",
+            "ben harrison",
+            "benjamin harison",
+            "president harrison"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Abraham Lincoln",
+          "tier": "schooler",
+          "aliases": [
+            "lincoln",
+            "abe lincoln",
+            "abe",
+            "abraham lincon"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Dan Quayle",
+          "tier": "schooler",
+          "aliases": [
+            "quayle",
+            "dan quale",
+            "quale",
+            "james danforth quayle"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "William Henry Harrison",
+          "tier": "rare",
+          "aliases": [
+            "whh",
+            "william harrison",
+            "w h harrison",
+            "william h harrison",
+            "tippecanoe"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Thomas R. Marshall",
+          "tier": "deepcut",
+          "aliases": [
+            "marshall",
+            "thomas marshall",
+            "tom marshall"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Thomas A. Hendricks",
+          "tier": "deepcut",
+          "aliases": [
+            "hendricks",
+            "thomas hendricks",
+            "tom hendricks"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Charles W. Fairbanks",
+          "tier": "deepcut",
+          "aliases": [
+            "fairbanks",
+            "charles fairbanks",
+            "charlie fairbanks"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Schuyler Colfax",
+          "tier": "krillion",
+          "aliases": [
+            "colfax",
+            "skyler colfax",
+            "schuyler colfacks",
+            "shuyler colfax"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ],
+      "notes": "Closed set of nine as of December 10, 2026: the six vice presidents whose home state is Indiana (Colfax, Hendricks, Fairbanks, Marshall, Quayle, Pence), the one president whose home state is Indiana (Benjamin Harrison), and two presidents with documented Indiana residence: Abraham Lincoln (boyhood home at Lincoln City, Indiana, per the presidents-by-home-state page) and William Henry Harrison (governor of Indiana Territory, 1800-1812, per the governors list). The bare surname \"Harrison\" is aliased to Benjamin Harrison, the Indianapolis president; William Henry Harrison needs a first name or \"WHH\"."
+    },
+    {
+      "key": "lilly-family-and-company-leaders",
+      "category": "History & Legacy",
+      "text": "Name a Lilly family member or a president or CEO of Eli Lilly and Company.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Eli Lilly",
+          "tier": "plankton",
+          "aliases": [
+            "colonel eli lilly",
+            "eli lily",
+            "col eli lilly",
+            "col lilly",
+            "colonel lilly",
+            "eli lilly sr"
+          ],
+          "sourceIds": [
+            "s11",
+            "s10"
+          ]
+        },
+        {
+          "answer": "David A. Ricks",
+          "tier": "schooler",
+          "aliases": [
+            "david ricks",
+            "dave ricks",
+            "ricks"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "schooler",
+          "aliases": [
+            "ruth lily",
+            "ruth"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Sr.",
+          "tier": "rare",
+          "aliases": [
+            "jk lilly",
+            "j k lilly",
+            "jk lilly sr",
+            "j k lilly sr",
+            "josiah lilly sr",
+            "jk lily"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Eli Lilly Jr.",
+          "tier": "rare",
+          "aliases": [
+            "eli lilly junior",
+            "eli jr",
+            "eli lily jr"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Jr.",
+          "tier": "rare",
+          "aliases": [
+            "jk lilly jr",
+            "j k lilly jr",
+            "josiah lilly jr",
+            "joe lilly",
+            "jk lilly junior"
+          ],
+          "sourceIds": [
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "answer": "John C. Lechleiter",
+          "tier": "rare",
+          "aliases": [
+            "john lechleiter",
+            "lechleiter",
+            "lechliter",
+            "john lechliter"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Sidney Taurel",
+          "tier": "deepcut",
+          "aliases": [
+            "taurel",
+            "sid taurel",
+            "sidney tourel"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Randall L. Tobias",
+          "tier": "deepcut",
+          "aliases": [
+            "randall tobias",
+            "randy tobias",
+            "tobias"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Richard Donald Wood",
+          "tier": "deepcut",
+          "aliases": [
+            "richard wood",
+            "dick wood",
+            "richard d wood",
+            "wood"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Eugene N. Beesley",
+          "tier": "deepcut",
+          "aliases": [
+            "eugene beesley",
+            "gene beesley",
+            "beesley"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly III",
+          "tier": "deepcut",
+          "aliases": [
+            "jk lilly iii",
+            "j k lilly iii",
+            "josiah lilly iii",
+            "jk lilly 3",
+            "jk lilly the third"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Vaughn Bryson",
+          "tier": "krillion",
+          "aliases": [
+            "bryson",
+            "vaughn d bryson",
+            "vaughan bryson"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Membership: the four family presidents of the company, every non-family president or CEO named on the company article through the incumbent David Ricks (as of December 10, 2026), and two further family members tied to Indianapolis philanthropy (Ruth Lilly; Josiah K. Lilly III, early Lilly Endowment staff). Burton E. Beck was left out because the source gives no title for him. Two men are named Eli Lilly: the bare name is aliased to the founder (Colonel Eli Lilly); his grandson is entered as Eli Lilly Jr., the form the Lilly Endowment article uses. Bare \"J.K. Lilly\" and \"Josiah Lilly\" resolve to J.K. Lilly Sr. The founder's brother James Lilly and cousin Evan Lilly, named on the company article only as an early salesman and bookkeeper, are not included. The grandson is called plain \"Eli Lilly\" on the company article; \"Eli Lilly Jr.\" follows the Lilly Endowment article. Ruth Lilly and the founder are also sourced to the List of people from Indianapolis. Integration 2026-12-10: the founder's canonical name is now the bare \"Eli Lilly\" (with \"Colonel Eli Lilly\" as an alias) so the bare name grades to him exactly and \"Eli Lilly Jr.\" stays distinct. The aliases \"josiah lilly\" and \"josiah k lilly\" were removed from Josiah K. Lilly Sr. because three answers share that name and the engine asks the player for more."
+    },
+    {
+      "key": "indiana-state-symbols",
+      "category": "History & Legacy",
+      "text": "Name an official Indiana state symbol.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Northern cardinal",
+          "tier": "plankton",
+          "aliases": [
+            "cardinal",
+            "cardinals",
+            "the cardinal",
+            "red cardinal",
+            "state bird"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Peony",
+          "tier": "schooler",
+          "aliases": [
+            "peonies",
+            "peony flower",
+            "peonie",
+            "state flower"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Tulip tree",
+          "tier": "schooler",
+          "aliases": [
+            "tulip poplar",
+            "yellow poplar",
+            "tulip",
+            "tuliptree",
+            "tulip poplar tree",
+            "state tree"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "\"Crossroads of America\"",
+          "tier": "schooler",
+          "aliases": [
+            "crossroads of america",
+            "the crossroads of america",
+            "crossroads",
+            "state motto"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Flag of Indiana",
+          "tier": "rare",
+          "aliases": [
+            "indiana flag",
+            "state flag",
+            "flag",
+            "the flag",
+            "indiana state flag"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Indiana limestone",
+          "tier": "rare",
+          "aliases": [
+            "limestone",
+            "salem limestone",
+            "bedford limestone",
+            "state stone"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Wabash River",
+          "tier": "rare",
+          "aliases": [
+            "wabash",
+            "the wabash",
+            "wabash river",
+            "state river"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Say's firefly",
+          "tier": "rare",
+          "aliases": [
+            "firefly",
+            "fireflies",
+            "says firefly",
+            "lightning bug",
+            "lightning bugs",
+            "state insect"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Indiana-grown popcorn",
+          "tier": "rare",
+          "aliases": [
+            "popcorn",
+            "pop corn",
+            "indiana popcorn",
+            "state snack"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Mastodon",
+          "tier": "deepcut",
+          "aliases": [
+            "mastodons",
+            "mastadon",
+            "american mastodon",
+            "state fossil"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "\"On the Banks of the Wabash, Far Away\"",
+          "tier": "deepcut",
+          "aliases": [
+            "on the banks of the wabash far away",
+            "on the banks of the wabash",
+            "banks of the wabash",
+            "state song"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Seal of Indiana",
+          "tier": "deepcut",
+          "aliases": [
+            "state seal",
+            "indiana seal",
+            "seal",
+            "indiana state seal"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Republic P-47 Thunderbolt",
+          "tier": "deepcut",
+          "aliases": [
+            "p-47 thunderbolt",
+            "p47 thunderbolt",
+            "p-47",
+            "p47",
+            "thunderbolt",
+            "hoosier spirit ii",
+            "state aircraft"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "English",
+          "tier": "deepcut",
+          "aliases": [
+            "english language",
+            "the english language"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "American Sign Language",
+          "tier": "deepcut",
+          "aliases": [
+            "asl",
+            "sign language"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "\"Indiana\" (state poem)",
+          "tier": "deepcut",
+          "aliases": [
+            "indiana poem",
+            "state poem",
+            "the poem indiana",
+            "poem indiana"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Grouseland Rifle",
+          "tier": "krillion",
+          "aliases": [
+            "grouseland",
+            "grouseland rifle",
+            "the grouseland rifle",
+            "state rifle",
+            "state firearm"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Closed set: the official symbols and insignia on the list as of December 10, 2026. English and American Sign Language are two entries. The state poet laureate was left out because it is an office with a changing holder. Unofficial items are excluded: the nickname \"The Hoosier State\", sugar cream pie (unofficial state pie), water (a Senate resolution only), Miami soil and Traminette wine. The bare word \"Wabash\" resolves to the river, and the state song needs \"banks\" or \"song\" in the answer. The state poem is titled \"Indiana\", so only \"Indiana poem\" style answers match it."
+    },
+    {
+      "key": "indianapolis-sister-cities",
+      "category": "History & Legacy",
+      "text": "Name a sister city of Indianapolis.",
+      "type": "city",
+      "answers": [
+        {
+          "answer": "Cologne, Germany",
+          "tier": "plankton",
+          "aliases": [
+            "cologne",
+            "koln",
+            "köln",
+            "koeln",
+            "cologne germany"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Taipei, Taiwan",
+          "tier": "schooler",
+          "aliases": [
+            "taipei",
+            "taipei taiwan",
+            "taipai"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Monza, Italy",
+          "tier": "schooler",
+          "aliases": [
+            "monza",
+            "monza italy"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Le Mans, France",
+          "tier": "rare",
+          "aliases": [
+            "le mans",
+            "lemans",
+            "le mans france"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hangzhou, China",
+          "tier": "rare",
+          "aliases": [
+            "hangzhou",
+            "hangzhou china",
+            "hang zhou",
+            "hangchow"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Hyderabad, India",
+          "tier": "rare",
+          "aliases": [
+            "hyderabad",
+            "hyderabad india",
+            "hyderbad"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Campinas, Brazil",
+          "tier": "deepcut",
+          "aliases": [
+            "campinas",
+            "campinas brazil"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Querétaro City, Mexico",
+          "tier": "deepcut",
+          "aliases": [
+            "queretaro",
+            "querétaro",
+            "queretaro city",
+            "queretaro mexico",
+            "santiago de queretaro"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Northamptonshire, England",
+          "tier": "deepcut",
+          "aliases": [
+            "northamptonshire",
+            "northampton",
+            "northamptonshire england",
+            "northamptonshire uk"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Onitsha, Nigeria",
+          "tier": "deepcut",
+          "aliases": [
+            "onitsha",
+            "onitsha nigeria"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Piran, Slovenia",
+          "tier": "krillion",
+          "aliases": [
+            "piran",
+            "piran slovenia"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Closed set: the 11 sister cities listed for Indianapolis as retrieved December 10, 2026. Northamptonshire is an English county and is listed as such. Friendship cities are not included."
+    },
+    {
+      "key": "counties-bordering-marion-county",
+      "category": "History & Legacy",
+      "text": "Name a county that borders Marion County.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Hamilton County",
+          "tier": "plankton",
+          "aliases": [
+            "hamilton",
+            "hamilton co"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Hendricks County",
+          "tier": "schooler",
+          "aliases": [
+            "hendricks",
+            "hendricks co",
+            "hendrix",
+            "hendrix county"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Boone County",
+          "tier": "schooler",
+          "aliases": [
+            "boone",
+            "boone co",
+            "boon county",
+            "boon"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Johnson County",
+          "tier": "rare",
+          "aliases": [
+            "johnson",
+            "johnson co"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Hancock County",
+          "tier": "rare",
+          "aliases": [
+            "hancock",
+            "hancock co"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Morgan County",
+          "tier": "deepcut",
+          "aliases": [
+            "morgan",
+            "morgan co"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Shelby County",
+          "tier": "krillion",
+          "aliases": [
+            "shelby",
+            "shelby co"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Closed set of seven adjacent counties; the set cannot reach eight answers. Tiers follow how often Park Tudor families live in or pass through each county."
+    },
+    {
+      "key": "marion-county-cities-and-towns",
+      "category": "History & Legacy",
+      "text": "Name a city or town in Marion County other than Indianapolis.",
+      "type": "city",
+      "answers": [
+        {
+          "answer": "Speedway",
+          "tier": "plankton",
+          "aliases": [
+            "speedway indiana",
+            "town of speedway"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lawrence",
+          "tier": "plankton",
+          "aliases": [
+            "lawrence indiana",
+            "city of lawrence"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Meridian Hills",
+          "tier": "schooler",
+          "aliases": [
+            "meridian hills indiana",
+            "meridan hills"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Beech Grove",
+          "tier": "schooler",
+          "aliases": [
+            "beechgrove",
+            "beach grove"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "schooler",
+          "aliases": [
+            "south port",
+            "southport indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Williams Creek",
+          "tier": "rare",
+          "aliases": [
+            "williams creek indiana",
+            "william creek",
+            "williamscreek",
+            "Williams Creek Town"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Crows Nest",
+          "tier": "rare",
+          "aliases": [
+            "crow's nest",
+            "crowsnest",
+            "crows nest indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Rocky Ripple",
+          "tier": "rare",
+          "aliases": [
+            "rocky ripple indiana",
+            "rockyripple"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Cumberland",
+          "tier": "rare",
+          "aliases": [
+            "cumberland indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Clermont",
+          "tier": "deepcut",
+          "aliases": [
+            "clermont indiana",
+            "claremont"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Homecroft",
+          "tier": "deepcut",
+          "aliases": [
+            "home croft",
+            "homecroft indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Warren Park",
+          "tier": "deepcut",
+          "aliases": [
+            "warren park indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Wynnedale",
+          "tier": "deepcut",
+          "aliases": [
+            "wynndale",
+            "wynnedale indiana",
+            "wynedale"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "North Crows Nest",
+          "tier": "deepcut",
+          "aliases": [
+            "north crow's nest",
+            "n crows nest",
+            "north crowsnest"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Spring Hill",
+          "tier": "krillion",
+          "aliases": [
+            "springhill",
+            "spring hill indiana"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Closed set: the four excluded cities and towns and the eleven included towns listed for Marion County as retrieved December 10, 2026. Neighborhoods that are not separate municipalities (Broad Ripple, Nora, Irvington and so on) do not count. Crows Nest and North Crows Nest are separate towns; the \"north\" must be typed for the second. Integration 2026-12-10: pt-indy-places-marion-county-other-municipalities was dropped as a duplicate of this question and 1 of its aliases were merged in."
+    },
+    {
+      "key": "monument-circle-landmarks",
+      "category": "History & Legacy",
+      "text": "Name a building, monument or statue on Monument Circle.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Soldiers' and Sailors' Monument",
+          "tier": "plankton",
+          "aliases": [
+            "soldiers and sailors monument",
+            "soldiers and sailors",
+            "soldiers & sailors monument",
+            "the monument",
+            "monument",
+            "sailors and soldiers monument"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Hilbert Circle Theatre",
+          "tier": "schooler",
+          "aliases": [
+            "hilbert circle theater",
+            "circle theatre",
+            "circle theater",
+            "hilbert theatre",
+            "hilbert theater",
+            "hilbert",
+            "symphony"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Columbia Club",
+          "tier": "rare",
+          "aliases": [
+            "the columbia club",
+            "columbia"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Christ Church Cathedral",
+          "tier": "rare",
+          "aliases": [
+            "christ church",
+            "christ church cathedral indianapolis",
+            "the cathedral"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "AES Indiana headquarters",
+          "tier": "rare",
+          "aliases": [
+            "aes indiana",
+            "aes",
+            "aes building",
+            "ipl",
+            "ipl building",
+            "indianapolis power and light"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Circle Tower",
+          "tier": "deepcut",
+          "aliases": [
+            "the circle tower",
+            "circle tower building"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Victory (statue atop the monument)",
+          "tier": "deepcut",
+          "aliases": [
+            "victory",
+            "victory statue",
+            "statue of victory",
+            "lady victory"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Statue of George Rogers Clark",
+          "tier": "deepcut",
+          "aliases": [
+            "george rogers clark",
+            "george rogers clark statue",
+            "clark statue",
+            "clark"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Statue of William Henry Harrison",
+          "tier": "deepcut",
+          "aliases": [
+            "william henry harrison",
+            "william henry harrison statue",
+            "harrison statue",
+            "harrison"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Statue of Oliver P. Morton",
+          "tier": "deepcut",
+          "aliases": [
+            "oliver p morton",
+            "oliver morton",
+            "morton statue",
+            "morton",
+            "oliver morton statue"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "War and Peace sculpture groups",
+          "tier": "deepcut",
+          "aliases": [
+            "war and peace",
+            "war",
+            "peace",
+            "war and peace statues"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Statue of James Whitcomb",
+          "tier": "krillion",
+          "aliases": [
+            "james whitcomb",
+            "james whitcomb statue",
+            "whitcomb statue",
+            "whitcomb"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ],
+      "notes": "Membership: structures and sculptures the Monument Circle article places on the Circle as retrieved December 10, 2026. Former features (the 1827 governor's residence, Circle Park) are excluded. The Colonel Eli Lilly Civil War Museum is excluded because it moved to the Indiana War Memorial building. Unnamed shops and studios are excluded. The four bronze statues are answered by the name of the person depicted. The source sentence that places the AES Indiana headquarters on the Circle carries a citation-needed tag, and the article carries an accuracy-dispute notice. War and Peace are the two Rudolf Schwarz limestone groups on the monument; Victory is the George Brewster figure that crowns it."
+    },
+    {
+      "key": "war-memorial-plaza-landmarks",
+      "category": "History & Legacy",
+      "text": "Name a memorial, monument, park, fountain or sculpture in the Indiana World War Memorial Plaza Historic District.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Indiana World War Memorial",
+          "tier": "plankton",
+          "aliases": [
+            "indiana war memorial",
+            "war memorial",
+            "world war memorial",
+            "the war memorial",
+            "indiana world war memorial building"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Soldiers' and Sailors' Monument",
+          "tier": "schooler",
+          "aliases": [
+            "soldiers and sailors monument",
+            "soldiers and sailors",
+            "soldiers & sailors monument",
+            "monument circle"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "American Legion Mall",
+          "tier": "schooler",
+          "aliases": [
+            "legion mall",
+            "american legion",
+            "the american legion mall",
+            "american legion national headquarters",
+            "american legion headquarters"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "University Park",
+          "tier": "rare",
+          "aliases": [
+            "university park indianapolis",
+            "university square"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Veterans Memorial Plaza (Obelisk Square)",
+          "tier": "rare",
+          "aliases": [
+            "veterans memorial plaza",
+            "obelisk square",
+            "obelisk",
+            "the obelisk",
+            "veterans plaza"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "USS Indianapolis Memorial",
+          "tier": "rare",
+          "aliases": [
+            "uss indianapolis",
+            "uss indianapolis ca-35 memorial",
+            "uss indy memorial",
+            "indianapolis memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Medal of Honor Memorial",
+          "tier": "rare",
+          "aliases": [
+            "medal of honor",
+            "congressional medal of honor memorial",
+            "medal of honor monument"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Indiana 9/11 Memorial",
+          "tier": "rare",
+          "aliases": [
+            "9/11 memorial",
+            "911 memorial",
+            "september 11 memorial",
+            "indiana 911 memorial",
+            "9 11 memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "World War II Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "wwii memorial",
+            "ww2 memorial",
+            "world war 2 memorial",
+            "world war two memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Vietnam and Korean Wars Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "vietnam memorial",
+            "korean war memorial",
+            "vietnam and korean war memorial",
+            "vietnam war memorial",
+            "korea memorial",
+            "vietnam and korea memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Gold Star Families Memorial Monument",
+          "tier": "deepcut",
+          "aliases": [
+            "gold star families memorial",
+            "gold star memorial",
+            "gold star families monument",
+            "gold star"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Cenotaph Square",
+          "tier": "deepcut",
+          "aliases": [
+            "cenotaph",
+            "the cenotaph",
+            "cenotaph sq"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Depew Memorial Fountain",
+          "tier": "deepcut",
+          "aliases": [
+            "depew fountain",
+            "depew",
+            "depew memorial"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Pro Patria",
+          "tier": "deepcut",
+          "aliases": [
+            "pro patria statue",
+            "pro patria sculpture"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Statue of Benjamin Harrison",
+          "tier": "deepcut",
+          "aliases": [
+            "benjamin harrison",
+            "benjamin harrison statue",
+            "harrison statue",
+            "harrison"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Statue of Abraham Lincoln",
+          "tier": "deepcut",
+          "aliases": [
+            "abraham lincoln",
+            "lincoln statue",
+            "abraham lincoln statue",
+            "lincoln",
+            "abe lincoln statue"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Colfax Memorial",
+          "tier": "deepcut",
+          "aliases": [
+            "colfax",
+            "schuyler colfax statue",
+            "colfax statue",
+            "schuyler colfax memorial",
+            "schuyler colfax"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Pan (sculpture)",
+          "tier": "deepcut",
+          "aliases": [
+            "pan",
+            "pan statue",
+            "pan sculpture"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Syrinx (sculpture)",
+          "tier": "krillion",
+          "aliases": [
+            "syrinx",
+            "syrinx statue",
+            "syrinx sculpture"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "Membership: outdoor memorials, monuments, plaza blocks, fountains and sculptures the Indiana World War Memorial Plaza article lists for the historic district as retrieved December 10, 2026, including the three off-site memorials (USS Indianapolis, Medal of Honor, Indiana 9/11) and the Soldiers' and Sailors' Monument added in the 2016 enlargement. Rooms and museums inside the main memorial building (Shrine Room, Pershing Auditorium, Indiana War Memorial Museum, Colonel Eli Lilly Civil War Museum) were removed in review because they are not separate memorials and their short forms collide with the building itself. Adjacent landmarks the article only references (Central Library, the federal courthouse) do not count. \"War memorial\" and \"world war memorial\" resolve to the main building; the cylindrical 1998 monument needs \"World War II\" or \"WWII\". \"Harrison\" here means the Benjamin Harrison statue in University Park. The Colfax Memorial is named on the source without the first name."
+    },
+    {
+      "key": "indianapolis-institutions-founded-before-1950",
+      "category": "History & Legacy",
+      "text": "Name an Indianapolis institution founded before 1950 that still exists today.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler",
+            "butler u",
+            "bu"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Eli Lilly and Company",
+          "tier": "plankton",
+          "aliases": [
+            "eli lilly",
+            "lilly",
+            "eli lily",
+            "lilly and company",
+            "eli lilly and co"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Motor Speedway",
+          "tier": "plankton",
+          "aliases": [
+            "ims",
+            "the speedway",
+            "motor speedway",
+            "indy motor speedway",
+            "speedway"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis 500",
+          "tier": "plankton",
+          "aliases": [
+            "indy 500",
+            "the 500",
+            "indianapolis 500 mile race",
+            "the indy 500"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "The Children's Museum of Indianapolis",
+          "tier": "plankton",
+          "aliases": [
+            "children's museum",
+            "childrens museum",
+            "the children's museum",
+            "childrens museum of indianapolis",
+            "kids museum"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Park Tudor School",
+          "tier": "plankton",
+          "aliases": [
+            "park tudor",
+            "pt",
+            "tudor hall",
+            "park school",
+            "tudor hall school"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Indianapolis Indians",
+          "tier": "schooler",
+          "aliases": [
+            "indians",
+            "indy indians",
+            "the indians"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "St. Elmo Steak House",
+          "tier": "schooler",
+          "aliases": [
+            "st elmo",
+            "st elmos",
+            "st. elmo's",
+            "saint elmo",
+            "st elmo steakhouse",
+            "saint elmos"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "The Indianapolis Star",
+          "tier": "schooler",
+          "aliases": [
+            "indianapolis star",
+            "indy star",
+            "indystar",
+            "the star"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Shortridge High School",
+          "tier": "schooler",
+          "aliases": [
+            "shortridge",
+            "shortridge hs"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Cathedral High School",
+          "tier": "schooler",
+          "aliases": [
+            "cathedral",
+            "cathedral hs",
+            "cathedral high"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Crown Hill Cemetery",
+          "tier": "schooler",
+          "aliases": [
+            "crown hill",
+            "crownhill",
+            "crown hill cemetary"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana State Fair",
+          "tier": "schooler",
+          "aliases": [
+            "state fair",
+            "the state fair",
+            "indiana state fairgrounds"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Riley Hospital for Children",
+          "tier": "schooler",
+          "aliases": [
+            "riley",
+            "riley hospital",
+            "riley childrens hospital",
+            "riley children's hospital",
+            "riley childrens"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "uindy",
+            "u indy",
+            "indiana central",
+            "indiana central university"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Holliday Park",
+          "tier": "schooler",
+          "aliases": [
+            "holiday park",
+            "holliday"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks High School",
+          "tier": "rare",
+          "aliases": [
+            "crispus attucks",
+            "attucks",
+            "attucks high school",
+            "crispus attucks hs"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Arsenal Technical High School",
+          "tier": "rare",
+          "aliases": [
+            "arsenal tech",
+            "tech",
+            "tech high school",
+            "arsenal technical",
+            "arsenal tech high school"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "rare",
+          "aliases": [
+            "marian",
+            "marian college",
+            "marian u"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Herron School of Art and Design",
+          "tier": "rare",
+          "aliases": [
+            "herron",
+            "herron school of art",
+            "john herron art institute",
+            "herron art school"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Symphony Orchestra",
+          "tier": "rare",
+          "aliases": [
+            "iso",
+            "indianapolis symphony",
+            "the symphony",
+            "symphony orchestra",
+            "indy symphony"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana Historical Society",
+          "tier": "rare",
+          "aliases": [
+            "historical society",
+            "ihs",
+            "indiana history center"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana State Museum",
+          "tier": "rare",
+          "aliases": [
+            "state museum",
+            "the state museum"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Public Library",
+          "tier": "rare",
+          "aliases": [
+            "indypl",
+            "public library",
+            "indianapolis library",
+            "central library",
+            "indianapolis public library central library",
+            "the library"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Public Schools",
+          "tier": "rare",
+          "aliases": [
+            "ips"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Athenaeum",
+          "tier": "rare",
+          "aliases": [
+            "the athenaeum",
+            "athenæum",
+            "atheneum",
+            "das deutsche haus",
+            "rathskeller"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Lilly Endowment",
+          "tier": "rare",
+          "aliases": [
+            "the lilly endowment",
+            "lilly endowment inc",
+            "lily endowment"
+          ],
+          "sourceIds": [
+            "s13",
+            "s12"
+          ]
+        },
+        {
+          "answer": "Methodist Hospital",
+          "tier": "rare",
+          "aliases": [
+            "methodist",
+            "iu health methodist",
+            "iu methodist",
+            "iu health methodist hospital"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "St. Vincent Hospital",
+          "tier": "rare",
+          "aliases": [
+            "st vincent",
+            "st vincents",
+            "st. vincent's",
+            "saint vincent",
+            "ascension st vincent",
+            "saint vincent hospital"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Art Center",
+          "tier": "rare",
+          "aliases": [
+            "art center",
+            "the art center",
+            "indianapolis art league",
+            "indy art center"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Second Presbyterian Church",
+          "tier": "rare",
+          "aliases": [
+            "second presbyterian",
+            "second pres",
+            "2nd presbyterian",
+            "2nd pres",
+            "second presbyterian church indianapolis"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana University School of Medicine",
+          "tier": "rare",
+          "aliases": [
+            "iu school of medicine",
+            "iu med school",
+            "iusm",
+            "iu medical school",
+            "iu med"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "YMCA of Greater Indianapolis",
+          "tier": "rare",
+          "aliases": [
+            "ymca",
+            "the y",
+            "indianapolis ymca",
+            "the ymca"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Garfield Park",
+          "tier": "rare",
+          "aliases": [
+            "garfield",
+            "garfield park conservatory"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Emmerich Manual High School",
+          "tier": "deepcut",
+          "aliases": [
+            "manual",
+            "manual high school",
+            "emmerich manual",
+            "manual hs"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana State Library",
+          "tier": "deepcut",
+          "aliases": [
+            "state library",
+            "the state library"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Fire Department",
+          "tier": "deepcut",
+          "aliases": [
+            "ifd",
+            "fire department",
+            "indy fire department"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Columbia Club",
+          "tier": "deepcut",
+          "aliases": [
+            "the columbia club",
+            "columbia"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Recorder",
+          "tier": "deepcut",
+          "aliases": [
+            "the recorder",
+            "recorder",
+            "indianapolis recorder newspaper",
+            "the indianapolis recorder"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "deepcut",
+          "aliases": [
+            "school for the deaf",
+            "isd",
+            "deaf school",
+            "indiana deaf school"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Blind and Visually Impaired",
+          "tier": "deepcut",
+          "aliases": [
+            "indiana school for the blind",
+            "school for the blind",
+            "isbvi",
+            "blind school"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Christ Church Cathedral",
+          "tier": "deepcut",
+          "aliases": [
+            "christ church",
+            "christ church cathedral indianapolis"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Hebrew Congregation",
+          "tier": "deepcut",
+          "aliases": [
+            "ihc",
+            "hebrew congregation"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Congregation Beth-El Zedeck",
+          "tier": "deepcut",
+          "aliases": [
+            "beth-el zedeck",
+            "beth el zedeck",
+            "bez",
+            "bethel zedeck",
+            "congregation beth el zedeck"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Bethel A.M.E. Church",
+          "tier": "deepcut",
+          "aliases": [
+            "bethel ame",
+            "bethel ame church",
+            "bethel african methodist episcopal church"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Tabernacle Presbyterian Church",
+          "tier": "deepcut",
+          "aliases": [
+            "tabernacle presbyterian",
+            "tab",
+            "tab pres",
+            "tabernacle"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Flanner House",
+          "tier": "deepcut",
+          "aliases": [
+            "flanner",
+            "the flanner house"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Jewish Federation of Greater Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "jewish federation",
+            "jfgi",
+            "the jewish federation"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Woman's Club",
+          "tier": "deepcut",
+          "aliases": [
+            "woman's club",
+            "womans club",
+            "indianapolis womans club",
+            "indianapolis women's club",
+            "womens club"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Literary Club",
+          "tier": "deepcut",
+          "aliases": [
+            "literary club",
+            "the literary club"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Indianapolis Propylaeum",
+          "tier": "krillion",
+          "aliases": [
+            "propylaeum",
+            "the propylaeum",
+            "propyleum",
+            "propylaeum club"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        }
+      ],
+      "notes": "Membership: schools, universities, hospitals, museums, cultural groups, newspapers, congregations, companies, clubs, parks, teams and annual events that the Timeline of Indianapolis dates before 1950, plus Park Tudor itself (Tudor Hall 1902, Park School 1914). Founding years, per the sources: Indiana State Library 1825; Indiana Historical Society 1830; Bethel A.M.E. 1836; Christ Church Cathedral 1837; Second Presbyterian 1838; School for the Deaf 1844; School for the Blind 1847; Butler 1850; Tabernacle Presbyterian 1851; State Fair 1852; IPS 1853; YMCA 1854; Indianapolis Hebrew Congregation 1856; Fire Department 1859; State Museum 1862; Crown Hill 1863; Shortridge 1864; Public Library 1872; Woman's Club 1875; Eli Lilly and Company 1876; Literary Club 1877; St. Vincent 1881; Garfield Park 1881; Columbia Club 1888; Propylaeum 1888; Athenaeum 1893; Manual 1895; Recorder 1896; Flanner House 1898; St. Elmo 1902; UIndy 1902; Herron 1902; Indians 1902; Star 1903; IU School of Medicine 1903; Jewish Federation 1905; Methodist Hospital 1908; Speedway 1909; Indianapolis 500 1911; Arsenal Tech 1912; Holliday Park 1916; Cathedral 1918; Riley Hospital 1924; Children's Museum 1925; Crispus Attucks 1927; Beth-El Zedeck 1927; Symphony 1929; Art Center 1934; Marian 1936; Lilly Endowment 1937. Entries the timeline lists but that have since closed, merged away or could not be confirmed as operating were left out (Indianapolis News, Indianapolis Times, Maennerchor, City Market, Wishard, L.S. Ayres-era retailers, Indianapolis Athletic Club). This is a sample of a large open set, not a complete list."
+    },
+    {
+      "key": "companies-headquartered-indianapolis-area",
+      "category": "History & Legacy",
+      "text": "Name a company headquartered in Indianapolis or Carmel.",
+      "type": "business",
+      "answers": [
+        {
+          "answer": "Eli Lilly and Company",
+          "tier": "plankton",
+          "aliases": [
+            "eli lilly",
+            "lilly",
+            "eli lily",
+            "lily",
+            "lilly and company"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Elevance Health",
+          "tier": "plankton",
+          "aliases": [
+            "elevance",
+            "anthem",
+            "anthem inc",
+            "anthem blue cross",
+            "elevance health inc"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Corteva",
+          "tier": "schooler",
+          "aliases": [
+            "corteva agriscience",
+            "corteva inc",
+            "cortiva"
+          ],
+          "sourceIds": [
+            "s14",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Simon Property Group",
+          "tier": "schooler",
+          "aliases": [
+            "simon",
+            "simon property",
+            "simon malls",
+            "simon properties"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Finish Line",
+          "tier": "schooler",
+          "aliases": [
+            "finish line inc",
+            "finishline",
+            "the finish line"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Steak 'n Shake",
+          "tier": "schooler",
+          "aliases": [
+            "steak n shake",
+            "steak and shake",
+            "steak & shake",
+            "steaknshake"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Elanco",
+          "tier": "rare",
+          "aliases": [
+            "elanco animal health"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Allison Transmission",
+          "tier": "rare",
+          "aliases": [
+            "allison",
+            "allison transmissions"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "OneAmerica Financial",
+          "tier": "rare",
+          "aliases": [
+            "oneamerica",
+            "one america",
+            "one america financial"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "AES Indiana",
+          "tier": "rare",
+          "aliases": [
+            "aes",
+            "ipl",
+            "indianapolis power and light",
+            "indianapolis power & light"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Republic Airways",
+          "tier": "rare",
+          "aliases": [
+            "republic airways holdings",
+            "republic airline",
+            "republic airlines",
+            "republic"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15",
+            "s17"
+          ]
+        },
+        {
+          "answer": "CNO Financial Group",
+          "tier": "rare",
+          "aliases": [
+            "cno",
+            "cno financial",
+            "conseco"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "Herff Jones",
+          "tier": "rare",
+          "aliases": [
+            "herff-jones",
+            "herf jones",
+            "herff"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Klipsch",
+          "tier": "deepcut",
+          "aliases": [
+            "klipsch audio",
+            "klipsch audio technologies",
+            "klipsh"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "OpenLane",
+          "tier": "deepcut",
+          "aliases": [
+            "open lane",
+            "kar",
+            "kar global",
+            "kar auction services"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Calumet",
+          "tier": "deepcut",
+          "aliases": [
+            "calumet inc",
+            "calumet specialty products",
+            "calumet specialty products partners"
+          ],
+          "sourceIds": [
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "answer": "CountryMark",
+          "tier": "deepcut",
+          "aliases": [
+            "country mark",
+            "countrymark co-op"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Emmis Corporation",
+          "tier": "deepcut",
+          "aliases": [
+            "emmis",
+            "emmis communications"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Noble Roman's",
+          "tier": "deepcut",
+          "aliases": [
+            "noble romans",
+            "noble romans pizza",
+            "noble roman's pizza"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "MCL Cafeterias",
+          "tier": "deepcut",
+          "aliases": [
+            "mcl",
+            "mcl cafeteria",
+            "mcl restaurant and bakery"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "First Internet Bancorp",
+          "tier": "deepcut",
+          "aliases": [
+            "first internet bank",
+            "first internet",
+            "first internet bank of indiana"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Wheaton World Wide Moving",
+          "tier": "deepcut",
+          "aliases": [
+            "wheaton",
+            "wheaton moving",
+            "wheaton van lines"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Monarch Beverage",
+          "tier": "deepcut",
+          "aliases": [
+            "monarch",
+            "monarch beverage company",
+            "monarch beverage inc"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Paige's Music",
+          "tier": "deepcut",
+          "aliases": [
+            "paiges music",
+            "paige music",
+            "paiges"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Midcontinent Independent System Operator",
+          "tier": "deepcut",
+          "aliases": [
+            "miso",
+            "midcontinent iso",
+            "midwest iso"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Applied Instruments",
+          "tier": "krillion",
+          "aliases": [
+            "applied instruments inc"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        }
+      ],
+      "notes": "Membership: companies that the Economy of Indianapolis article or the Indianapolis and Carmel entries of the List of Indiana companies name as based in the region, as retrieved December 10, 2026. The brief asked for Fortune 500 companies; the only sourced statement found names three (Elevance Health, Eli Lilly and Company, Corteva, tied to the 2021 list), and a current-year ranking could not be retrieved, so the question was widened. Those three carry the common tiers. Left out: defunct or absorbed names on the list (Guidant, ITT Technical Institute, Indiana Bell), branch offices of companies based elsewhere (Salesforce, Rolls-Royce, Roche, Amazon, FedEx), Angi, and hospital systems. Anthem is accepted as the former name of Elevance Health. Review of December 10, 2026: American Red Ball was removed because its own article gives no current headquarters. Republic Airways Holdings merged with Mesa in November 2025 and its article now gives Carmel as the base, which still satisfies the rule. Corteva confirmed in October 2025 that it plans to separate its seed business (named Vylor in May 2026); its article still gives Indianapolis as headquarters and does not report the split as complete. Finish Line (JD Sports), Klipsch (Voxx) and Herff Jones (Atlas Holdings) are subsidiaries that keep their own Indianapolis headquarters. This is a sample of an open set, so a valid company may be missing."
+    },
+    {
+      "key": "athletes-from-indianapolis",
+      "category": "History & Legacy",
+      "text": "Name an athlete or sports figure from Indianapolis.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Oscar Robertson",
+          "tier": "plankton",
+          "aliases": [
+            "the big o",
+            "big o",
+            "oscar robinson",
+            "robertson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Gordon Hayward",
+          "tier": "plankton",
+          "aliases": [
+            "hayward",
+            "gordon heyward",
+            "g hayward"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Brad Stevens",
+          "tier": "plankton",
+          "aliases": [
+            "stevens",
+            "bradley stevens",
+            "brad stephens"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "George Hill",
+          "tier": "schooler",
+          "aliases": [
+            "g hill",
+            "george hill jr"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Eric Gordon",
+          "tier": "schooler",
+          "aliases": [
+            "eric gordon jr",
+            "ej gordon",
+            "e gordon"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jeff Teague",
+          "tier": "schooler",
+          "aliases": [
+            "teague",
+            "jeffrey teague",
+            "jeff tegue"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Greg Oden",
+          "tier": "schooler",
+          "aliases": [
+            "oden",
+            "gregory oden",
+            "greg odon"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Terry McLaurin",
+          "tier": "schooler",
+          "aliases": [
+            "mclaurin",
+            "scary terry",
+            "terry mclauren"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Cole Hocker",
+          "tier": "schooler",
+          "aliases": [
+            "hocker",
+            "cole hawker"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Zack Martin",
+          "tier": "schooler",
+          "aliases": [
+            "zach martin",
+            "zac martin",
+            "zachary martin"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Mike Conley Jr.",
+          "tier": "schooler",
+          "aliases": [
+            "mike conley",
+            "conley",
+            "michael conley",
+            "mike conley junior"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "George McGinnis",
+          "tier": "rare",
+          "aliases": [
+            "mcginnis",
+            "george mcginnes"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Major Taylor",
+          "tier": "rare",
+          "aliases": [
+            "marshall taylor",
+            "marshall major taylor",
+            "marshall walter taylor"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jeff George",
+          "tier": "rare",
+          "aliases": [
+            "jeffrey george"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lauren Holiday",
+          "tier": "rare",
+          "aliases": [
+            "lauren cheney",
+            "lauren cheney holiday",
+            "lauren holliday"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Courtney Lee",
+          "tier": "rare",
+          "aliases": [
+            "courtney lee nba",
+            "cortney lee"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Eric Montross",
+          "tier": "rare",
+          "aliases": [
+            "montross",
+            "eric montros"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jack Doyle",
+          "tier": "rare",
+          "aliases": [
+            "doyle",
+            "jack doyal"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Oscar Charleston",
+          "tier": "deepcut",
+          "aliases": [
+            "charleston",
+            "oscar charlston"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jack Johnson",
+          "tier": "deepcut",
+          "aliases": [
+            "jack johnson hockey",
+            "jack johnson nhl",
+            "john johnson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Kenny Irwin",
+          "tier": "deepcut",
+          "aliases": [
+            "kenny irwin jr",
+            "irwin",
+            "kenneth irwin",
+            "kenny irwin jr."
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lori Lindsey",
+          "tier": "deepcut",
+          "aliases": [
+            "lindsey",
+            "lori lindsay"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Chuck Klein",
+          "tier": "deepcut",
+          "aliases": [
+            "klein",
+            "charles klein"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jaycie Phelps",
+          "tier": "deepcut",
+          "aliases": [
+            "phelps",
+            "jaycee phelps",
+            "jacie phelps"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Kim Ng",
+          "tier": "deepcut",
+          "aliases": [
+            "ng",
+            "kimberly ng"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Frank McKinney",
+          "tier": "deepcut",
+          "aliases": [
+            "mckinney",
+            "frank mckinney jr",
+            "frank mckinny"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Maicel Malone-Wallace",
+          "tier": "deepcut",
+          "aliases": [
+            "maicel malone",
+            "malone-wallace",
+            "maicel malone wallace",
+            "maicel wallace"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Johnny Weaver",
+          "tier": "deepcut",
+          "aliases": [
+            "weaver"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Alan Henderson",
+          "tier": "deepcut",
+          "aliases": [
+            "allan henderson",
+            "allen henderson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Rodney Carney",
+          "tier": "deepcut",
+          "aliases": [
+            "carney",
+            "rodney carny"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Mathias Kiwanuka",
+          "tier": "deepcut",
+          "aliases": [
+            "kiwanuka",
+            "matthias kiwanuka"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Randy Wittman",
+          "tier": "deepcut",
+          "aliases": [
+            "wittman",
+            "randy witman"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Donie Bush",
+          "tier": "deepcut",
+          "aliases": [
+            "donnie bush",
+            "owen bush"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Sarah Bacon",
+          "tier": "deepcut",
+          "aliases": [
+            "bacon",
+            "sara bacon"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Euphrasia Donnelly",
+          "tier": "krillion",
+          "aliases": [
+            "donnelly",
+            "euphrasia donnely"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Membership: a selection from the Athletes section of Wikipedia's List of people from Indianapolis as retrieved December 10, 2026, plus baseball executive Kim Ng from the Business and philanthropy section. The section holds about 67 names; the lesser-known soccer, overseas-basketball and early-baseball entries were left out, so this is a sample of an open set. Choreographer Lester Horton sits in that section on the page and was left out as a non-athlete. The list uses a broad \"from Indianapolis\" that takes in the metro area (Gordon Hayward, Brad Stevens). Jack Johnson is the NHL player; Jack Doyle is the NFL tight end."
+    },
+    {
+      "key": "actors-and-entertainers-from-indianapolis",
+      "category": "History & Legacy",
+      "text": "Name an actor or entertainer from Indianapolis.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "David Letterman",
+          "tier": "plankton",
+          "aliases": [
+            "letterman",
+            "dave letterman",
+            "david leterman"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Brendan Fraser",
+          "tier": "plankton",
+          "aliases": [
+            "fraser",
+            "brendan frasier",
+            "brenden fraser",
+            "brendon fraser"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Mike Epps",
+          "tier": "schooler",
+          "aliases": [
+            "epps",
+            "michael epps",
+            "mike eps"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Steve McQueen",
+          "tier": "schooler",
+          "aliases": [
+            "mcqueen",
+            "steve mc queen",
+            "steven mcqueen"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Vivica A. Fox",
+          "tier": "schooler",
+          "aliases": [
+            "vivica fox",
+            "vivica",
+            "vivika fox",
+            "viveca fox"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Ryan Murphy",
+          "tier": "rare",
+          "aliases": [
+            "murphy",
+            "ryan murphey"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Chase Infiniti",
+          "tier": "rare",
+          "aliases": [
+            "infiniti",
+            "chase infinity",
+            "chase infiniti payne"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jake Short",
+          "tier": "rare",
+          "aliases": [
+            "short",
+            "jacob short"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Sasheer Zamata",
+          "tier": "rare",
+          "aliases": [
+            "zamata",
+            "sasheer",
+            "sasheer zamatta"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Joyce DeWitt",
+          "tier": "rare",
+          "aliases": [
+            "dewitt",
+            "joyce de witt",
+            "joyce dewit"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Doug Jones",
+          "tier": "rare",
+          "aliases": [
+            "douglas jones",
+            "doug jones actor"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Marc Summers",
+          "tier": "rare",
+          "aliases": [
+            "summers",
+            "mark summers",
+            "marc sumers"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Katy O'Brian",
+          "tier": "deepcut",
+          "aliases": [
+            "katy obrian",
+            "katy o'brien",
+            "katy obrien",
+            "obrian"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Abraham Benrubi",
+          "tier": "deepcut",
+          "aliases": [
+            "benrubi",
+            "abe benrubi"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Connie Booth",
+          "tier": "deepcut",
+          "aliases": [
+            "booth",
+            "constance booth"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Clifton Webb",
+          "tier": "deepcut",
+          "aliases": [
+            "webb",
+            "clifton web"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Marjorie Main",
+          "tier": "deepcut",
+          "aliases": [
+            "main",
+            "ma kettle",
+            "marjorie mane"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Steve Burton",
+          "tier": "deepcut",
+          "aliases": [
+            "burton",
+            "steven burton"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Ken Foree",
+          "tier": "deepcut",
+          "aliases": [
+            "foree",
+            "kentotis foree",
+            "ken forree"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Blair St. Clair",
+          "tier": "deepcut",
+          "aliases": [
+            "blair st clair",
+            "blair saint clair",
+            "andrew bryson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Monte Blue",
+          "tier": "deepcut",
+          "aliases": [
+            "blue",
+            "monty blue"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Harry von Zell",
+          "tier": "deepcut",
+          "aliases": [
+            "von zell",
+            "harry vonzell",
+            "harry von zel"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Steve Talley",
+          "tier": "deepcut",
+          "aliases": [
+            "talley",
+            "steve tally",
+            "steven talley"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Brook Kerr",
+          "tier": "deepcut",
+          "aliases": [
+            "kerr",
+            "brooke kerr"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Rhett Fisher",
+          "tier": "deepcut",
+          "aliases": [
+            "fisher",
+            "rhett fischer"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Cullen Douglas",
+          "tier": "deepcut",
+          "aliases": [
+            "douglas",
+            "cullen douglass"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Dohn Norwood",
+          "tier": "deepcut",
+          "aliases": [
+            "norwood",
+            "don norwood"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Robert Emhardt",
+          "tier": "deepcut",
+          "aliases": [
+            "emhardt",
+            "bob emhardt",
+            "robert emhart"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Priscilla Lawson",
+          "tier": "deepcut",
+          "aliases": [
+            "lawson",
+            "pricilla lawson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Julie McWhirter",
+          "tier": "deepcut",
+          "aliases": [
+            "mcwhirter",
+            "julie mcwhirter dees",
+            "julie dees"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Margo Moore",
+          "tier": "krillion",
+          "aliases": [
+            "moore",
+            "margot moore"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Membership: the Actors section and the performers and producers in the Entertainment section of Wikipedia's List of people from Indianapolis as retrieved December 10, 2026. Pageant and modelling entries and screenwriters were left out (writers have their own question). The list uses a broad \"from Indianapolis\" that takes in the metro area. Doug Jones is the actor, not the Alabama senator. Removed in review: Frances Farmer (born and raised in Seattle; lived in Indianapolis only from about 1958 until her death) and Dayo Okeniyi (born and raised in Nigeria; his own article names no Indianapolis tie), although both appear on the list. Rupert Boneham (reality contestant) and Ken Hixon (screenwriter) were also left out."
+    },
+    {
+      "key": "musicians-from-indianapolis",
+      "category": "History & Legacy",
+      "text": "Name a musician or band from Indianapolis.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Kenneth \"Babyface\" Edmonds",
+          "tier": "plankton",
+          "aliases": [
+            "babyface",
+            "baby face",
+            "kenneth edmonds",
+            "kenny edmonds",
+            "babyface edmonds",
+            "kenneth babyface edmonds"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Adam Lambert",
+          "tier": "plankton",
+          "aliases": [
+            "lambert",
+            "adam lambart"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Wes Montgomery",
+          "tier": "schooler",
+          "aliases": [
+            "montgomery",
+            "wes",
+            "john leslie montgomery",
+            "wes montgomory"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "John Hiatt",
+          "tier": "rare",
+          "aliases": [
+            "hiatt",
+            "john hyatt"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Freddie Hubbard",
+          "tier": "rare",
+          "aliases": [
+            "hubbard",
+            "freddy hubbard",
+            "frederick hubbard"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "J. J. Johnson",
+          "tier": "rare",
+          "aliases": [
+            "jj johnson",
+            "j.j. johnson",
+            "jay jay johnson",
+            "j j johnson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Tim McIlrath",
+          "tier": "rare",
+          "aliases": [
+            "mcilrath",
+            "tim mcilrath rise against",
+            "tim mcillrath",
+            "timothy mcilrath"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Keke Wyatt",
+          "tier": "rare",
+          "aliases": [
+            "wyatt",
+            "ke ke wyatt",
+            "keke wyat"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Adrianne Lenker",
+          "tier": "rare",
+          "aliases": [
+            "lenker",
+            "adrienne lenker",
+            "adrian lenker"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Mark Battles",
+          "tier": "deepcut",
+          "aliases": [
+            "battles",
+            "mark battle"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Carl Broemel",
+          "tier": "deepcut",
+          "aliases": [
+            "broemel",
+            "carl bromel"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Noble Sissle",
+          "tier": "deepcut",
+          "aliases": [
+            "sissle",
+            "noble sissel"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Scrapper Blackwell",
+          "tier": "deepcut",
+          "aliases": [
+            "blackwell",
+            "francis blackwell",
+            "scrapper"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Albert Von Tilzer",
+          "tier": "deepcut",
+          "aliases": [
+            "von tilzer",
+            "albert vontilzer",
+            "al von tilzer"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Josh Kaufman",
+          "tier": "deepcut",
+          "aliases": [
+            "kaufman",
+            "joshua kaufman",
+            "josh kaufmann"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Tiara Thomas",
+          "tier": "deepcut",
+          "aliases": [
+            "tiara",
+            "tiarra thomas"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Plumb",
+          "tier": "deepcut",
+          "aliases": [
+            "plum"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lily & Madeleine",
+          "tier": "deepcut",
+          "aliases": [
+            "lily and madeleine",
+            "lily madeleine",
+            "lily and madeline",
+            "lily & madeline"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Margot & the Nuclear So and So's",
+          "tier": "deepcut",
+          "aliases": [
+            "margot and the nuclear so and sos",
+            "margot",
+            "margot & the nuclear so and sos",
+            "nuclear so and sos"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jan Garber",
+          "tier": "deepcut",
+          "aliases": [
+            "garber"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "George Shirley",
+          "tier": "deepcut",
+          "aliases": [
+            "shirley"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Thurston Harris",
+          "tier": "deepcut",
+          "aliases": [
+            "harris",
+            "thurston haris"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Billy Henderson",
+          "tier": "deepcut",
+          "aliases": [
+            "henderson",
+            "william henderson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Pharez Whitted",
+          "tier": "deepcut",
+          "aliases": [
+            "whitted",
+            "pharez whited"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Guitar Pete Franklin",
+          "tier": "deepcut",
+          "aliases": [
+            "pete franklin",
+            "guitar pete"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Blind Leroy Garnett",
+          "tier": "deepcut",
+          "aliases": [
+            "leroy garnett",
+            "garnett"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Darrell Clanton",
+          "tier": "deepcut",
+          "aliases": [
+            "clanton",
+            "darell clanton"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Charles Scott Leonard",
+          "tier": "deepcut",
+          "aliases": [
+            "scott leonard",
+            "leonard"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "David Michael Schuster",
+          "tier": "deepcut",
+          "aliases": [
+            "david schuster",
+            "schuster"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Larry Ridley",
+          "tier": "krillion",
+          "aliases": [
+            "ridley",
+            "laurence ridley"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Membership: the Musicians section of Wikipedia's List of people from Indianapolis as retrieved December 10, 2026 (33 entries). Three were left out: Ted Leo (his own article has him born in South Bend and raised in New Jersey, with no Indianapolis tie), the single-name hip-hop artist Dorian (too ambiguous to match) and voice artist Hal Rayle (not a musician). Jeremy Spencer, filed under Artists on the page, was also left out. The list uses a broad \"from Indianapolis\" that takes in the metro area. J. J. Johnson is the jazz trombonist."
+    },
+    {
+      "key": "writers-and-journalists-from-indianapolis",
+      "category": "History & Legacy",
+      "text": "Name a writer or journalist from Indianapolis.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Kurt Vonnegut",
+          "tier": "plankton",
+          "aliases": [
+            "vonnegut",
+            "kurt vonnegut jr",
+            "kurt vonegut",
+            "vonegut",
+            "kurt vonnegutt"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "John Green",
+          "tier": "plankton",
+          "aliases": [
+            "green",
+            "john greene"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "James Whitcomb Riley",
+          "tier": "schooler",
+          "aliases": [
+            "riley",
+            "james riley",
+            "james whitcomb reilly",
+            "jw riley",
+            "whitcomb riley"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Booth Tarkington",
+          "tier": "schooler",
+          "aliases": [
+            "tarkington",
+            "newton booth tarkington",
+            "booth tarkinton"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jane Pauley",
+          "tier": "rare",
+          "aliases": [
+            "pauley",
+            "jane pauly",
+            "jane paulie"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Dan Wakefield",
+          "tier": "rare",
+          "aliases": [
+            "wakefield",
+            "daniel wakefield"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Kathryn Lasky",
+          "tier": "rare",
+          "aliases": [
+            "lasky",
+            "katherine lasky",
+            "kathryn laskey"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Bill Peet",
+          "tier": "deepcut",
+          "aliases": [
+            "peet",
+            "william peet",
+            "bill peete"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Madelyn Pugh",
+          "tier": "deepcut",
+          "aliases": [
+            "pugh",
+            "madelyn pugh davis",
+            "madeline pugh",
+            "madelyn davis"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Janet Flanner",
+          "tier": "deepcut",
+          "aliases": [
+            "genet",
+            "janet flaner"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Allan Bloom",
+          "tier": "deepcut",
+          "aliases": [
+            "bloom",
+            "alan bloom",
+            "allen bloom"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Roy Blount Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "roy blount",
+            "blount",
+            "roy blount junior"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Myrta Pulliam",
+          "tier": "deepcut",
+          "aliases": [
+            "pulliam",
+            "myrta pullium"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Alice Wong",
+          "tier": "deepcut",
+          "aliases": [
+            "wong"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Louis McHenry Howe",
+          "tier": "deepcut",
+          "aliases": [
+            "louis howe",
+            "howe",
+            "louis m howe"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Mari Evans",
+          "tier": "deepcut",
+          "aliases": [
+            "evans",
+            "marie evans"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Phillip Hoose",
+          "tier": "deepcut",
+          "aliases": [
+            "hoose",
+            "philip hoose",
+            "phil hoose"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "A'Lelia Bundles",
+          "tier": "deepcut",
+          "aliases": [
+            "alelia bundles",
+            "bundles",
+            "a lelia bundles"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Charles Major",
+          "tier": "deepcut",
+          "aliases": [
+            "major"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jack Olsen",
+          "tier": "deepcut",
+          "aliases": [
+            "olsen",
+            "jack olson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Jared Carter",
+          "tier": "deepcut",
+          "aliases": [
+            "carter"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Joseph Hayes",
+          "tier": "deepcut",
+          "aliases": [
+            "hayes",
+            "joe hayes"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Hildegarde Flanner",
+          "tier": "deepcut",
+          "aliases": [
+            "hildegard flanner"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "John David Anderson",
+          "tier": "deepcut",
+          "aliases": [
+            "john anderson",
+            "john d anderson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Margaret C. Anderson",
+          "tier": "krillion",
+          "aliases": [
+            "margaret anderson",
+            "margaret caroline anderson"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Membership: a selection from the Writers section (25 names) and the Journalists and media section (6 names) of Wikipedia's List of people from Indianapolis as retrieved December 10, 2026, plus novelist and screenwriter Dan Wakefield from the Entertainment section. Left out: Scott Evans (name shared by several public figures, no detail on the page) and six lesser-known Writers entries (Georgia Alexander, Grace Alexander, Matt Dellinger, Elliot Engel, Alex Hall, Elizabeth Miller). Two Flanners and two Andersons are on the list, so the bare surnames \"Flanner\" and \"Anderson\" are not aliases. The list uses a broad \"from Indianapolis\" that takes in people strongly associated with the city."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 294,
+    "answersRemoved": 8,
+    "answersAdded": 34,
+    "method": "Skeptic pass on 2026-12-10. Every listed source page (s1-s16) was re-fetched from Wikipedia and all 294 original answers were compared with it: the closed sets (governors, mayors, presidents and vice presidents, state symbols, sister cities, adjacent counties, Marion County municipalities) were matched member by member and found complete; the Lilly, Monument Circle, War Memorial Plaza, pre-1950 institutions and company answers were each confirmed against the named article, with founding years read from the Timeline of Indianapolis; every person answer was confirmed present in the stated section of the List of people from Indianapolis. Individual articles were then read for three doubtful people (Ted Leo, Frances Farmer, Dayo Okeniyi, all removed) and eight companies (Corteva, Republic Airways, Noble Roman's, Klipsch, Steak 'n Shake, Emmis, American Red Ball, Herff Jones; American Red Ball removed). Not individually checked: the birthplace of each remaining person beyond list membership, and the current operating status of the smaller private companies beyond their List of Indiana companies entry. Alias collisions and krillion counts were re-checked by script."
+  }
+}

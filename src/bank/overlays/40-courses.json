@@ -1,0 +1,447 @@
+{
+  "pt-16": {
+    "type": "course",
+    "text": "Name a Park Tudor English class.",
+    "rename": {
+      "AP English Language and Composition (Grade 11)": "AP English Language and Composition",
+      "AP English Literature and Composition (Grade 12)": "AP English Literature and Composition",
+      "Creative Writing: Poetry (Fall Semester)": "Creative Writing: Poetry",
+      "Creative Writing: Short Story (Spring Semester)": "Creative Writing: Short Stories"
+    },
+    "add": [
+      {
+        "answer": "Marketing Communications",
+        "tier": "deepcut",
+        "aliases": [
+          "Marketing Comm",
+          "Marketing Comms",
+          "MarComm"
+        ]
+      }
+    ],
+    "aliases": {
+      "AP English Language and Composition": [
+        "AP Lang",
+        "AP Language",
+        "AP English Language",
+        "AP English Lang",
+        "AP Lang and Comp",
+        "AP Language and Composition",
+        "AP English III",
+        "English III AP"
+      ],
+      "AP English Literature and Composition": [
+        "AP Lit",
+        "AP Literature",
+        "AP English Literature",
+        "AP English Lit",
+        "AP Lit and Comp",
+        "AP Literature and Composition",
+        "AP English IV",
+        "English IV AP"
+      ],
+      "Creative Writing: Poetry": [
+        "Poetry",
+        "Poetry Writing"
+      ],
+      "Creative Writing: Short Stories": [
+        "Creative Writing: Short Story",
+        "Short Story",
+        "Short Stories",
+        "Short Story Writing"
+      ],
+      "English I Plus": [
+        "Plus English I",
+        "English Plus I"
+      ],
+      "English II Plus": [
+        "Plus English II",
+        "English Plus II"
+      ]
+    }
+  },
+  "pt-17": {
+    "type": "course",
+    "rename": {
+      "New Edition/Applied Music": "New Edition",
+      "Park Tudor Singers/Advanced Applied Music": "Park Tudor Singers"
+    },
+    "add": [
+      {
+        "answer": "Drawing & Painting",
+        "tier": "schooler",
+        "aliases": [
+          "Drawing/Painting",
+          "Painting and Drawing"
+        ]
+      },
+      {
+        "answer": "Madrigal Singers",
+        "tier": "rare",
+        "aliases": [
+          "Madrigals",
+          "Madrigal",
+          "Vocal Music: Madrigal Singers",
+          "Madrigal Choir"
+        ]
+      },
+      {
+        "answer": "Applied Music: Musical Theatre",
+        "tier": "rare",
+        "aliases": [
+          "Musical Theatre"
+        ]
+      },
+      {
+        "answer": "Comics and Graphic Novels",
+        "tier": "rare",
+        "aliases": [
+          "Comics",
+          "Graphic Novels"
+        ]
+      },
+      {
+        "answer": "Digital Art Illustration",
+        "tier": "rare",
+        "aliases": [
+          "Digital Art",
+          "Digital Illustration",
+          "Digital Art & Illustration"
+        ]
+      },
+      {
+        "answer": "Digital Content Creation",
+        "tier": "rare",
+        "aliases": [
+          "Content Creation",
+          "Digital Content"
+        ]
+      },
+      {
+        "answer": "Studio 72",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Photography II",
+        "tier": "rare",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "New Edition": [
+        "New Edition/Applied Music",
+        "Vocal Music: New Edition",
+        "New Edition Choir"
+      ],
+      "Park Tudor Singers": [
+        "Park Tudor Singers/Advanced Applied Music",
+        "PT Singers",
+        "Advanced Applied Music",
+        "Vocal Music: Park Tudor Singers"
+      ],
+      "AP Music Theory": [
+        "AP Theory",
+        "APMT"
+      ],
+      "Acting: Text in Performance": [
+        "Acting",
+        "Text in Performance"
+      ],
+      "Contemporary Theatre Practice": [
+        "Contemporary Theatre"
+      ],
+      "Repertory Theatre": [
+        "Repertory",
+        "Rep Theatre"
+      ],
+      "Technical Theatre I": [
+        "Tech Theatre I"
+      ],
+      "Technical Theatre II": [
+        "Tech Theatre II"
+      ],
+      "Technical Theatre III": [
+        "Tech Theatre III"
+      ],
+      "Technical Theatre IV": [
+        "Tech Theatre IV"
+      ],
+      "AP Art History": [
+        "APAH",
+        "AP Art Hist"
+      ],
+      "Yearbook Writing & Design": [
+        "Yearbook",
+        "Yearbook Design"
+      ],
+      "Advanced Studio Art": [
+        "Adv Studio Art",
+        "Advanced Studio"
+      ],
+      "Advanced Photography": [
+        "Adv Photography",
+        "Adv Photo"
+      ]
+    }
+  },
+  "pt-18": {
+    "type": "course",
+    "rename": {
+      "Functions, Statistics, and Geometry": "Functions, Statistics and Trigonometry",
+      "Precalculus/Differential Calculus": "Pre-Calculus/Differential Calculus"
+    },
+    "aliases": {
+      "Functions, Statistics and Trigonometry": [
+        "Functions, Statistics, and Geometry",
+        "Functions Stats Trig"
+      ],
+      "Pre-Calculus/Differential Calculus": [
+        "Diff Calc",
+        "Precalc Diff Calc",
+        "Precalc/Diff Calc",
+        "Precalculus and Differential Calculus"
+      ],
+      "Advanced Algebra II with Trigonometry": [
+        "Advanced Algebra II",
+        "Adv Algebra II",
+        "Adv Alg II",
+        "Adv Algebra II with Trig"
+      ],
+      "Algebra II with Trigonometry": [
+        "Alg II Trig",
+        "Algebra II and Trig"
+      ],
+      "Algebra I": [
+        "Alg I"
+      ],
+      "Algebra II": [
+        "Alg II"
+      ],
+      "AP Statistics": [
+        "AP Stats"
+      ],
+      "AP Calculus BC": [
+        "Calc BC",
+        "BC Calc",
+        "BC Calculus"
+      ],
+      "Mathematics Seminar": [
+        "Math Seminar",
+        "Advanced Mathematics Seminar"
+      ]
+    }
+  },
+  "pt-19": {
+    "type": "course",
+    "rename": {
+      "Anatomy & Physiology": "Human Anatomy & Physiology"
+    },
+    "add": [
+      {
+        "answer": "AP Computer Science Principles",
+        "tier": "plankton",
+        "aliases": [
+          "AP CSP",
+          "CSP",
+          "AP CS Principles",
+          "CS Principles",
+          "AP Comp Sci Principles",
+          "Comp Sci Principles",
+          "Computer Science Principles"
+        ]
+      },
+      {
+        "answer": "AP Computer Science A",
+        "tier": "plankton",
+        "aliases": [
+          "AP CSA",
+          "CSA",
+          "AP CS A",
+          "AP Comp Sci A",
+          "Comp Sci A"
+        ]
+      },
+      {
+        "answer": "Advanced Chemistry",
+        "tier": "rare",
+        "aliases": [
+          "Adv Chem",
+          "Adv Chemistry"
+        ]
+      },
+      {
+        "answer": "Data Structures",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Bioinformatics and Data Science",
+        "tier": "rare",
+        "aliases": [
+          "Bioinformatics",
+          "Data Science"
+        ]
+      },
+      {
+        "answer": "Computer Science Seminar",
+        "tier": "deepcut",
+        "aliases": [
+          "CS Seminar",
+          "Comp Sci Seminar"
+        ]
+      }
+    ],
+    "aliases": {
+      "Human Anatomy & Physiology": [
+        "Anatomy & Physiology",
+        "Anatomy",
+        "Human Anatomy",
+        "A&P"
+      ],
+      "AP Biology": [
+        "AP Bio"
+      ],
+      "AP Chemistry": [
+        "AP Chem"
+      ],
+      "AP Physics": [
+        "AP Physics C",
+        "Physics C"
+      ],
+      "Introduction to Biochemistry and Organic Chemistry": [
+        "Intro to Biochemistry and Organic Chemistry",
+        "Biochemistry and Organic Chemistry",
+        "Biochemistry",
+        "Biochem",
+        "Organic Chemistry",
+        "Orgo",
+        "Biochem and Orgo"
+      ],
+      "Microbiology": [
+        "Microbio"
+      ],
+      "Advanced Interdisciplinary Studies I": [
+        "AIS I",
+        "Advanced Interdisciplinary Science I"
+      ],
+      "Advanced Interdisciplinary Studies II": [
+        "AIS II",
+        "Advanced Interdisciplinary Science II"
+      ],
+      "Environmental Science": [
+        "Enviro",
+        "Enviro Sci",
+        "Env Sci"
+      ]
+    }
+  },
+  "pt-20": {
+    "type": "course",
+    "aliases": {
+      "U.S. History": [
+        "United States History",
+        "American History"
+      ],
+      "AP U.S. History": [
+        "APUSH",
+        "AP United States History",
+        "AP American History"
+      ],
+      "AP World History": [
+        "AP World",
+        "APWH",
+        "WHAP",
+        "AP World History: Modern"
+      ],
+      "Social History and Ethics Seminar": [
+        "Social History and Ethics",
+        "Ethics Seminar",
+        "Social History",
+        "Social History Seminar"
+      ],
+      "U.S. Government and Political History": [
+        "Gov",
+        "Government",
+        "US Government",
+        "United States Government",
+        "American Government",
+        "Government and Political History",
+        "U.S. Govt. & Political History",
+        "United States Government and Political History"
+      ],
+      "Microeconomics": [
+        "Microecon",
+        "Economics: Micro",
+        "Econ Micro"
+      ],
+      "Macroeconomics": [
+        "Macroecon",
+        "Economics: Macro",
+        "Econ Macro"
+      ],
+      "International Relations": [
+        "Intl Relations"
+      ],
+      "Introduction to Business Administration": [
+        "Intro to Business Administration",
+        "Intro to Business Admin",
+        "Intro to Business",
+        "Introduction to Business",
+        "Business Administration",
+        "Business Admin"
+      ],
+      "Gender and Race Studies": [
+        "Gender and Race",
+        "Race and Gender Studies",
+        "Race and Gender",
+        "Gender Studies"
+      ]
+    }
+  },
+  "pt-21": {
+    "type": "course",
+    "aliases": {
+      "Chinese I": [
+        "Mandarin I",
+        "Mandarin Chinese I"
+      ],
+      "Chinese II": [
+        "Mandarin II",
+        "Mandarin Chinese II"
+      ],
+      "Chinese III": [
+        "Mandarin III",
+        "Mandarin Chinese III"
+      ],
+      "Chinese IV": [
+        "Mandarin IV",
+        "Mandarin Chinese IV"
+      ],
+      "French V AP": [
+        "AP French",
+        "AP French Language",
+        "AP French Language and Culture",
+        "French V"
+      ],
+      "French VI Seminar": [
+        "French Seminar",
+        "French VI"
+      ],
+      "Latin IV AP": [
+        "AP Latin",
+        "Latin IV"
+      ],
+      "Spanish V AP": [
+        "AP Spanish",
+        "AP Spanish Language",
+        "AP Spanish Language and Culture",
+        "Spanish V"
+      ],
+      "Spanish VI: Seminar": [
+        "Spanish Seminar",
+        "Spanish VI"
+      ]
+    }
+  }
+}

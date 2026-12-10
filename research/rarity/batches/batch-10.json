@@ -1,0 +1,1224 @@
+[
+ {
+  "id": "pt-indiana-hs-sports-archdiocese-indianapolis-catholic-high-schools",
+  "category": "Athletics",
+  "text": "Name a Catholic high school in the Archdiocese of Indianapolis.",
+  "answers": [
+   {
+    "answer": "Cathedral High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brebeuf Jesuit Preparatory School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Chatard High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Roncalli High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cardinal Ritter High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Father Thomas Scecina Memorial High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Providence Cristo Rey High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Seton Catholic High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Our Lady of Providence Junior-Senior High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oldenburg Academy of the Immaculate Conception",
+    "workbookTier": null
+   },
+   {
+    "answer": "Father Michael Shawe Memorial High School",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-ihsaa-2a-boys-basketball-champions",
+  "category": "Athletics",
+  "text": "Name a school that has won the IHSAA Class 2A boys basketball state title.",
+  "answers": [
+   {
+    "answer": "Park Tudor",
+    "workbookTier": null
+   },
+   {
+    "answer": "Speedway",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lapel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wheeler",
+    "workbookTier": null
+   },
+   {
+    "answer": "Andrean",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Bishop Luers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Blackhawk Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Frankton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Alexandria",
+    "workbookTier": null
+   },
+   {
+    "answer": "Parke Heritage",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clarksville Providence",
+    "workbookTier": null
+   },
+   {
+    "answer": "Westview",
+    "workbookTier": null
+   },
+   {
+    "answer": "Forest Park",
+    "workbookTier": null
+   },
+   {
+    "answer": "Harding",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bowman Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oak Hill",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brownstown Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Manchester",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jimtown",
+    "workbookTier": null
+   },
+   {
+    "answer": "Northwestern",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cass",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-ihsaa-4a-boys-basketball-champions",
+  "category": "Athletics",
+  "text": "Name a school that has won the IHSAA Class 4A boys basketball state title.",
+  "answers": [
+   {
+    "answer": "Carmel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis North Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Cathedral",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ben Davis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence North",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pike",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warren Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fishers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brownsburg",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indianapolis Arsenal Technical",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mt. Vernon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bloomington South",
+    "workbookTier": null
+   },
+   {
+    "answer": "Homestead",
+    "workbookTier": null
+   },
+   {
+    "answer": "New Albany",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marion",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeffersonville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gary West Side",
+    "workbookTier": null
+   },
+   {
+    "answer": "East Chicago Central",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-ihsaa-sanctioned-sports",
+  "category": "Athletics",
+  "text": "Name a sport sanctioned by the IHSAA.",
+  "answers": [
+   {
+    "answer": "Basketball",
+    "workbookTier": null
+   },
+   {
+    "answer": "Football",
+    "workbookTier": null
+   },
+   {
+    "answer": "Baseball",
+    "workbookTier": null
+   },
+   {
+    "answer": "Soccer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tennis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Volleyball",
+    "workbookTier": null
+   },
+   {
+    "answer": "Track & Field",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cross Country",
+    "workbookTier": null
+   },
+   {
+    "answer": "Golf",
+    "workbookTier": null
+   },
+   {
+    "answer": "Softball",
+    "workbookTier": null
+   },
+   {
+    "answer": "Swimming & Diving",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wrestling",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gymnastics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Unified Track & Field",
+    "workbookTier": null
+   },
+   {
+    "answer": "Unified Flag Football",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-ihsaa-state-finals-venues",
+  "category": "Athletics",
+  "text": "Name a venue that hosts an IHSAA state finals.",
+  "answers": [
+   {
+    "answer": "Lucas Oil Stadium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gainbridge Fieldhouse",
+    "workbookTier": null
+   },
+   {
+    "answer": "Victory Field",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Natatorium",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence North High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Carroll Track & Soccer Stadium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Corteva Coliseum",
+    "workbookTier": null
+   },
+   {
+    "answer": "LaVern Gibson Championship Cross Country Course",
+    "workbookTier": null
+   },
+   {
+    "answer": "Prairie View Golf Club",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bittinger Stadium",
+    "workbookTier": null
+   },
+   {
+    "answer": "Worthen Arena",
+    "workbookTier": null
+   },
+   {
+    "answer": "Community Health Network Events Center",
+    "workbookTier": null
+   },
+   {
+    "answer": "Battle Ground Golf Club",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-indiana-crossroads-conference-mascots",
+  "category": "Athletics",
+  "text": "Name the mascot of a school that is or has been in the Indiana Crossroads Conference.",
+  "answers": [
+   {
+    "answer": "Panthers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eagles",
+    "workbookTier": null
+   },
+   {
+    "answer": "Raiders",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warriors",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crusaders",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sparkplugs",
+    "workbookTier": null
+   },
+   {
+    "answer": "Saints",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hornets",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cougars",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bulldogs",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tigers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cadets",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-indiana-crossroads-conference-members",
+  "category": "Athletics",
+  "text": "Name a school that is or has been a member of the Indiana Crossroads Conference.",
+  "answers": [
+   {
+    "answer": "Heritage Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cardinal Ritter",
+    "workbookTier": null
+   },
+   {
+    "answer": "Covenant Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Park Tudor",
+    "workbookTier": null
+   },
+   {
+    "answer": "Scecina Memorial",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lutheran",
+    "workbookTier": null
+   },
+   {
+    "answer": "Speedway",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beech Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greenwood Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lapel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Monrovia",
+    "workbookTier": null
+   },
+   {
+    "answer": "Triton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cascade",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-indiana-miss-basketball-winners",
+  "category": "Athletics",
+  "text": "Name an Indiana Miss Basketball winner.",
+  "answers": [
+   {
+    "answer": "Judi Warren",
+    "workbookTier": null
+   },
+   {
+    "answer": "Teri Rosinski",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chanda Kline",
+    "workbookTier": null
+   },
+   {
+    "answer": "LaTaunya Pollard",
+    "workbookTier": null
+   },
+   {
+    "answer": "Maria Stack",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cheryl Cook",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trena Keys",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jody Beerman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sharon Versyp",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jodie Whitaker",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kim Barrier",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lori Meinerding",
+    "workbookTier": null
+   },
+   {
+    "answer": "Vicki Hall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Renee Westmoreland",
+    "workbookTier": null
+   },
+   {
+    "answer": "Patricia Babcock",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Jacoby",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marla Inman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Abby Conklin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tiffany Gooden",
+    "workbookTier": null
+   },
+   {
+    "answer": "Stephanie White",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lisa Winter",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lisa Shepherd",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kelly Komara",
+    "workbookTier": null
+   },
+   {
+    "answer": "April McDivitt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sara Nord",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shyra Ely",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shanna Zolman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Katie Gearlds",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jaclyn Leininger",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jodi Howell",
+    "workbookTier": null
+   },
+   {
+    "answer": "Amber Harris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ta'Shia Phillips",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brittany Rayburn",
+    "workbookTier": null
+   },
+   {
+    "answer": "Skylar Diggins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Courtney Moses",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bria Goss",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jessica Rupright",
+    "workbookTier": null
+   },
+   {
+    "answer": "Stephanie Mavunga",
+    "workbookTier": null
+   },
+   {
+    "answer": "Whitney Jennings",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ali Patberg",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jackie Young",
+    "workbookTier": null
+   },
+   {
+    "answer": "Karissa McLaughlin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Amy Dilk",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jorie Allen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sydney Parrish",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jayla Smith",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ayanna Patterson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Laila Hull",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chloe Spreen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Maya Makalusky",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gracyn Gilliard",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-indiana-mr-basketball-winners",
+  "category": "Athletics",
+  "text": "Name an Indiana Mr. Basketball winner.",
+  "answers": [
+   {
+    "answer": "George Crowe",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ed Schienbein",
+    "workbookTier": null
+   },
+   {
+    "answer": "John Bass",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bud Brown",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tom Schwartz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Johnny Wilson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bill Garrett",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bob Masters",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dee Monroe",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ronald \"Pat\" Klein",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tom Harrold",
+    "workbookTier": null
+   },
+   {
+    "answer": "Joe Sexson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hallie Bryant",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bobby Plump",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wilson Eison",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oscar Robertson",
+    "workbookTier": null
+   },
+   {
+    "answer": "John Coalmon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mike McCoy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jimmy Rayl",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ron Bonham",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tom Van Arsdale",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dick Van Arsdale",
+    "workbookTier": null
+   },
+   {
+    "answer": "Larry Humes",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rick Jones",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dennis Brady",
+    "workbookTier": null
+   },
+   {
+    "answer": "Billy Keller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rick Mount",
+    "workbookTier": null
+   },
+   {
+    "answer": "Willie Long",
+    "workbookTier": null
+   },
+   {
+    "answer": "Billy Shepherd",
+    "workbookTier": null
+   },
+   {
+    "answer": "George McGinnis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dave Shepherd",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mike Flynn",
+    "workbookTier": null
+   },
+   {
+    "answer": "Phil Cox",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kent Benson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Steve Collier",
+    "workbookTier": null
+   },
+   {
+    "answer": "Roy Taylor",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kyle Macy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dave Colescott",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ray Tolbert",
+    "workbookTier": null
+   },
+   {
+    "answer": "David Magley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Steve Bouchie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jim Master",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dan Palombizio",
+    "workbookTier": null
+   },
+   {
+    "answer": "Roger Harden",
+    "workbookTier": null
+   },
+   {
+    "answer": "Steve Alford",
+    "workbookTier": null
+   },
+   {
+    "answer": "Troy Lewis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Delray Brooks",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeff Grose",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mark Jewell",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jay Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lyndon Jones",
+    "workbookTier": null
+   },
+   {
+    "answer": "Woody Austin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pat Graham",
+    "workbookTier": null
+   },
+   {
+    "answer": "Damon Bailey",
+    "workbookTier": null
+   },
+   {
+    "answer": "Glenn Robinson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Charles Macon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Maurice \"Kojak\" Fuller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bryce Drew",
+    "workbookTier": null
+   },
+   {
+    "answer": "Damon Frierson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kevin Ault",
+    "workbookTier": null
+   },
+   {
+    "answer": "Luke Recker",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tom Coverdale",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jason Gardner",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jared Jeffries",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chris Thomas",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sean May",
+    "workbookTier": null
+   },
+   {
+    "answer": "Justin Cage",
+    "workbookTier": null
+   },
+   {
+    "answer": "A.J. Ratliff",
+    "workbookTier": null
+   },
+   {
+    "answer": "Luke Zeller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greg Oden",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eric Gordon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tyler Zeller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jordan Hulls",
+    "workbookTier": null
+   },
+   {
+    "answer": "Deshaun Thomas",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cody Zeller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gary Harris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Zak Irvin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trey Lyles",
+    "workbookTier": null
+   },
+   {
+    "answer": "Caleb Swanigan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kyle Guy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kris Wilkes",
+    "workbookTier": null
+   },
+   {
+    "answer": "Romeo Langford",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trayce Jackson-Davis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anthony Leal",
+    "workbookTier": null
+   },
+   {
+    "answer": "Caleb Furst",
+    "workbookTier": null
+   },
+   {
+    "answer": "Braden Smith",
+    "workbookTier": null
+   },
+   {
+    "answer": "Markus Burton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Flory Bidunga",
+    "workbookTier": null
+   },
+   {
+    "answer": "Braylon Mullins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Luke Ertel",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-indiana-hs-sports-marion-county-high-schools",
+  "category": "Athletics",
+  "text": "Name a high school in Marion County.",
+  "answers": [
+   {
+    "answer": "Park Tudor School",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brebeuf Jesuit Preparatory School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cathedral High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Chatard High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shortridge High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Herron High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "International School of Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence North High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ben Davis High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pike High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warren Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Roncalli High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Heritage Christian School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Arsenal Technical High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crispus Attucks High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cardinal Ritter High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Covenant Christian High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Scecina Memorial High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lutheran High School of Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Speedway Senior High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Southport High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Perry Meridian High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Franklin Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Decatur Central High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beech Grove High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tindley Accelerated High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "George Washington Community High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Metropolitan High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Christel House Watanabe High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue Polytechnic High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Providence Cristo Rey High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Victory College Prep Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "KIPP Indy Legacy High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Herron-Riverside High School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana School for the Deaf",
+    "workbookTier": null
+   },
+   {
+    "answer": "Calvary Christian School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Horizon Christian School",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rooted School",
+    "workbookTier": null
+   },
+   {
+    "answer": "BELIEVE Circle City High School",
+    "workbookTier": null
+   }
+  ]
+ }
+]

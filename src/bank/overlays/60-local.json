@@ -1,0 +1,257 @@
+{
+ "_note": "Local geography overlay built from research/local-geography.json (retrieved 2026-12-10). Only skeptic-verified entities are added; removals are restaurants the research found closed.",
+ "pt-74": {
+  "type": "business",
+  "remove": [
+   "Apocalypse Burger",
+   "Chalet",
+   "MacKenzie River Pizza Co"
+  ],
+  "add": [
+   {
+    "answer": "Dave's Hot Chicken",
+    "tier": "schooler",
+    "aliases": []
+   },
+   {
+    "answer": "Flower Child",
+    "tier": "rare",
+    "aliases": []
+   },
+   {
+    "answer": "Ruth's Chris Steakhouse",
+    "tier": "rare",
+    "aliases": []
+   },
+   {
+    "answer": "Poke Bros",
+    "tier": "deepcut",
+    "aliases": []
+   }
+  ],
+  "aliases": {
+   "Chick-fil-A": [
+    "CFA"
+   ],
+   "McDonald's": [
+    "Mickey D's",
+    "McD's"
+   ],
+   "Jimmy John's": [
+    "JJ's"
+   ],
+   "Buffalo Wild Wings": [
+    "BWW",
+    "B-Dubs"
+   ],
+   "DQ Grill & Chill": [
+    "Dairy Queen",
+    "DQ"
+   ],
+   "Dunkin'": [
+    "Dunkin Donuts"
+   ],
+   "Starbucks": [
+    "Starbs",
+    "Starbies",
+    "Sbux"
+   ],
+   "Taco Bell": [
+    "T-Bell"
+   ],
+   "Chipotle": [
+    "Chipotle Mexican Grill"
+   ],
+   "BRICS": [
+    "Broad Ripple Ice Cream Station"
+   ],
+   "Maggiano's Little Italy": [
+    "Maggiano's"
+   ],
+   "Firebirds Wood Fired Grill": [
+    "Firebirds"
+   ],
+   "Puccini's Pizza Pasta": [
+    "Puccini's",
+    "Puccini's Smiling Teeth"
+   ],
+   "Hollyhock Hill": [
+    "Hollyhock"
+   ],
+   "Half Liter BBQ": [
+    "Half Liter",
+    "Half Liter Beer and BBQ Hall"
+   ],
+   "Mama Carolla's": [
+    "Mama Carolla's Old Italian Restaurant"
+   ],
+   "Fat Dan's": [
+    "Fat Dan's Deli",
+    "Fat Dan's Chicago-Style Deli"
+   ],
+   "Luciana's Mexican Restaurant & Cantina": [
+    "Luciana's",
+    "Luciana's Mexican"
+   ],
+   "Kyoto Nora Hibachi Express Ramen and Sushi": [
+    "Kyoto Nora",
+    "Kyoto Hibachi Express"
+   ],
+   "Terra Gaucha Brazilian Steakhouse": [
+    "Terra Gaucha"
+   ],
+   "Piada Italian Street Food": [
+    "Piada"
+   ],
+   "Desi Chowrastha Indian Eatery": [
+    "Desi Chowrastha"
+   ],
+   "Food King Chinese Restaurant": [
+    "Food King"
+   ],
+   "Jinnie's Italian Kitchen": [
+    "Jinnie's"
+   ],
+   "La Guanaquita 3": [
+    "La Guanaquita"
+   ],
+   "Pots and Pans Pie Company": [
+    "Pots and Pans"
+   ],
+   "Cafe Bistro at Nordstrom": [
+    "Nordstrom Cafe"
+   ],
+   "Yats": [
+    "Yats Cajun Creole"
+   ],
+   "Church's Chicken": [
+    "Church's",
+    "Church's Texas Chicken"
+   ],
+   "Bazbeaux": [
+    "Bazbeaux Pizza"
+   ]
+  }
+ },
+ "pt-75": {
+  "type": "city",
+  "add": [
+   {
+    "answer": "Meridian Hills",
+    "tier": "plankton",
+    "aliases": []
+   },
+   {
+    "answer": "Williams Creek",
+    "tier": "rare",
+    "aliases": []
+   },
+   {
+    "answer": "Rocky Ripple",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "Crows Nest",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "North Crows Nest",
+    "tier": "deepcut",
+    "aliases": [
+     "N Crows Nest"
+    ]
+   },
+   {
+    "answer": "Spring Hill",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "Wynnedale",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "Warren Park",
+    "tier": "deepcut",
+    "aliases": []
+   }
+  ],
+  "aliases": {
+   "Indianapolis": [
+    "Indy",
+    "Naptown",
+    "Circle City"
+   ],
+   "Zionsville": [
+    "Z-ville"
+   ]
+  }
+ },
+ "pt-76": {
+  "type": "street",
+  "rename": {
+   "N College Ave": "College Avenue",
+   "N Keystone Ave": "Keystone Avenue",
+   "N Meridian St": "Meridian Street",
+   "N Illinois St": "Illinois Street",
+   "N Pennsylvania St": "Pennsylvania Street",
+   "E Westfield Blvd": "Westfield Boulevard",
+   "Ferguson St": "Ferguson Street",
+   "Guilford Ave": "Guilford Avenue",
+   "Ruth Dr": "Ruth Drive",
+   "Winthrop Ave": "Winthrop Avenue",
+   "River Crossing Blvd": "River Crossing Boulevard"
+  },
+  "add": [
+   {
+    "answer": "86th Street",
+    "tier": "plankton",
+    "aliases": []
+   },
+   {
+    "answer": "71st Street",
+    "tier": "schooler",
+    "aliases": []
+   },
+   {
+    "answer": "Kessler Boulevard",
+    "tier": "schooler",
+    "aliases": []
+   },
+   {
+    "answer": "79th Street",
+    "tier": "rare",
+    "aliases": []
+   },
+   {
+    "answer": "54th Street",
+    "tier": "rare",
+    "aliases": []
+   },
+   {
+    "answer": "66th Street",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "52nd Street",
+    "tier": "deepcut",
+    "aliases": []
+   },
+   {
+    "answer": "Rural Street",
+    "tier": "deepcut",
+    "aliases": []
+   }
+  ],
+  "aliases": {
+   "Meridian Street": [
+    "US 31",
+    "US Highway 31"
+   ]
+  }
+ }
+}

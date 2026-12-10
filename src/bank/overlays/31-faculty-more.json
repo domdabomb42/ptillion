@@ -1,0 +1,4 @@
+{
+  "_comment": "Faculty follow-up (research/faculty-more.json, 2026-12-10). No answers are added: no document opened in that pass lists a 2025-26 or 2026-27 employee who was missing from the bank or from 30-faculty.json. Medium and low confidence names stay in the research file only. Nobody is removed on a not-found basis.",
+  "_skeptic": "Skeptic check 2026-12-10: the five opened sources were re-read and support no new 2025-26 or 2026-27 employee, so this overlay still adds, removes and renames nothing. Names that rested on unopened search summaries were deleted from the research file."
+}

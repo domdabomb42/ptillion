@@ -1,0 +1,1146 @@
+[
+ {
+  "id": "pt-24",
+  "category": "Athletics",
+  "text": "Name a current Park Tudor coach.",
+  "answers": [
+   {
+    "answer": "Abbie Markey",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Allison Harvey",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Andre Kleijn",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Andrew Kiernan",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Andrew Trachtman",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Autumn Brown",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Brenna Pawelkowski",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Courtney Whitehead",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Drew Bogan",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Dwayne Cobb",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Eddy Wagner",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Hector Clavijo",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jessie Sondhi",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Kirsten Edwards",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lizzie Muller",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Mark O'Malley",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Madison Foster",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Max Johnson",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Megan Parcell",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Michael Smiley",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Morgan Soderholm",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Shelby Denny",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sidney Klinger",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Steve Lebovits",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "TJ Whiteman",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Inga Kahre",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Joshua Kelly",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Julio Sanchez",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Brooke McNary",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-25",
+  "category": "Campus & Student Life",
+  "text": "Name a Park Tudor building.",
+  "answers": [
+   {
+    "answer": "Clowes Commons",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Foster Hall",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ayres Auditorium",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Hilbert Early Education Center",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Irsay Family Sports Center",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Lower School",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Middle School",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Ruth Lilly Science Center",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Upper School",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Tennis Center",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-27",
+  "category": "Campus & Student Life",
+  "text": "Name a Park Tudor school break or long weekend.",
+  "answers": [
+   {
+    "answer": "Fall Break",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Labor Day",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Martin Luther King Jr. Day",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Memorial Day",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "October Conference Day",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Parent-teacher conference day",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Presidents Day",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Spring Break",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Thanksgiving Break",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Winter Break",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "February 12 School Closure",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-28",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor employee who attended Park Tudor.",
+  "answers": [
+   {
+    "answer": "Ahrod Lloyd",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Andrea Untama",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Autumn Brown",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Cathy Chapelle",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Chloe English",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Emily Groves",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lara Daniel",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Lili Helmuth",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Eddy Wagner",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jessica Siebert",
+    "workbookTier": "schooler"
+   }
+  ]
+ },
+ {
+  "id": "pt-29",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with A.",
+  "answers": [
+   {
+    "answer": "A.J. McIntosh",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Abby Diaz",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Abby Ford",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Abby Stewart",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Ahrod Lloyd",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Alexandra Nahmias",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Allison Flook",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Amber Chance",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Amy Schmidt",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Andrea Untama",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Ann Kizer",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Annie Crafton",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "April Thomas",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Ariana Wiggins",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Ariel Baker-Alfeld",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ashley Bennett",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Audra McAllister",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Autumn Brown",
+    "workbookTier": "plankton"
+   }
+  ]
+ },
+ {
+  "id": "pt-30",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with B.",
+  "answers": [
+   {
+    "answer": "Barb Laughner",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Barbara Skelton",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Becky Nelson",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Beth Whitehead",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Bethanie Cosman",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Bill Langley-Bostick",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Blair Richards",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Brandi Williams",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Brent England",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Brian Clarke",
+    "workbookTier": "plankton"
+   }
+  ]
+ },
+ {
+  "id": "pt-31",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with C.",
+  "answers": [
+   {
+    "answer": "Camille T. Wiggins",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Carmen Taylor",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Carolyn Schilling",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Carrie Blankenbaker",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Carrie Bragg",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Carrie Poehlein",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Cassie Nelson Craig",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Cathy Chapelle",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Chia-Chee Chiu",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chloe English",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Chris Arney",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Chris Cowie",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Chris Front",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Chuck Flowers",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Cindy White",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Colin Oakley",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Courtney Whitehead",
+    "workbookTier": "plankton"
+   }
+  ]
+ },
+ {
+  "id": "pt-32",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with E.",
+  "answers": [
+   {
+    "answer": "Eddy Wagner",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Eli Salatich",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Elizabeth Recio-Wentz",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Brosius",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Butler",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily DeLaney",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Groves",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Emily Hoff",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Emily Schick",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Wilhelm",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Emma DePrez",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Emma Kirby",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Eric Petenbrink",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Eva-Maria Lemon",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-33",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with J.",
+  "answers": [
+   {
+    "answer": "Jackie Doyle",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jacob Kowal",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jacqueline Fish",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jamey Everett",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jamie Elkins",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jamie Napier",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jamie Salatich",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jane Sidey",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Janice Vote",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Janine Huber",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jeff Edwards",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jennifer Davison",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jennifer Gulino",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jennifer Hufford",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jennifer Mehringer",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jennifer Nie",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Jessica Siebert",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Jessica Spiars",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Joseph Fumusa",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "José Valencia",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Julie Scull",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Jacqueline Rosen",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-34",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with K.",
+  "answers": [
+   {
+    "answer": "Kali Flores",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Kate Broadbent",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kate Fallon",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Kathryn Lerch",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kathy Knisely",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Katie Berline",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Katrina Dawson",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Katy Gentry McCord",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Kelin Mark",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Kelly Johnson",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Kelly Norton",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kelly Rees",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Kirsten Edwards",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Krista Fox",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Kristy Lynch",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-35",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with L.",
+  "answers": [
+   {
+    "answer": "Lamonte Kuskye",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lane Waters",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lara Daniel",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Laura Gellin",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Laura Isaacson",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Laura Murphy",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Les McSparrin",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Leslie Trtan",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "LiAnn Wolfe",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lili Helmuth",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lily Forrestal",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lina Kesner",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lindsey Lawrence",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lisa Picha",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Liz Odmark",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lizzie Muller",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Lori Colcord",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Lori Morales",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Loïc André",
+    "workbookTier": "rare"
+   }
+  ]
+ },
+ {
+  "id": "pt-36",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with M.",
+  "answers": [
+   {
+    "answer": "Madilyn Wincek",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Madison Quinnette",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Makenzie Cerny",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Mallory Jurkash",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Marshay Allen",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Martha Zetzl",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Marty Mehringer",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Mary McGonagle",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Matthew McGrath",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Maxwell Johnson",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Melissa Garcia",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Melody Finchum",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Michael Saridakis",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Michael Webster",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Michelle VanderPlaats",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Missy Berny",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Mitch Poetter",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Molly Murphy",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Monica Untama",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Morgan Johnson",
+    "workbookTier": "deepcut"
+   }
+  ]
+ },
+ {
+  "id": "pt-37",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with S.",
+  "answers": [
+   {
+    "answer": "Sandi Johnson",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Sara Rogers",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Sara South",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Sarah Bigler",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sarah Freehauf",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sarah Webster",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Scott McDougall",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Seth Risinger",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Shannon Chapman",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Shari Sutton",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Sheila Bilimoria",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Shelle Wright",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Stephanie Behringer",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Stephen Greiner",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Sven Dubie",
+    "workbookTier": "schooler"
+   }
+  ]
+ },
+ {
+  "id": "pt-38",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name starts with T.",
+  "answers": [
+   {
+    "answer": "T.J. Gee",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Tami Hunt",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Tami Roth",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Tiffany Venturi",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Toby Rogers",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Tom McTamney",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Tracey Petrov",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Tracy Borel",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Tyra Seldon",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Tomi Hsiao",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-39",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name starts with B.",
+  "answers": [
+   {
+    "answer": "Ariel Baker-Alfeld",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Ashley Bennett",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Autumn Brown",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Carrie Blankenbaker",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Carrie Bragg",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Drew Bogan",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Brosius",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Emily Butler",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Gary Bender",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Kate Broadbent",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Katie Berline",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Missy Berny",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Nolan Brokamp",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Rebecca Belu-Henss",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sarah Bigler",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Sheila Bilimoria",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Stephanie Behringer",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Tracy Borel",
+    "workbookTier": "rare"
+   }
+  ]
+ },
+ {
+  "id": "pt-40",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name starts with C.",
+  "answers": [
+   {
+    "answer": "Amber Chance",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Annie Crafton",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Bethanie Cosman",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Brian Clarke",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Cassie Nelson Craig",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Cathy Chapelle",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Chia-Chee Chiu",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Chris Cowie",
+    "workbookTier": "plankton"
+   },
+   {
+    "answer": "Heather Carmody",
+    "workbookTier": "rare"
+   },
+   {
+    "answer": "Lori Colcord",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Makenzie Cerny",
+    "workbookTier": "krillion"
+   },
+   {
+    "answer": "Rachel Couch",
+    "workbookTier": "schooler"
+   },
+   {
+    "answer": "Shannon Chapman",
+    "workbookTier": "deepcut"
+   },
+   {
+    "answer": "Ying-Sin Chen",
+    "workbookTier": "schooler"
+   }
+  ]
+ }
+]

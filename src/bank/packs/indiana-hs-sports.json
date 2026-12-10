@@ -1,0 +1,4620 @@
+{
+  "pack": "indiana-hs-sports",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Pioneer_Conference_(Indiana)",
+      "title": "Pioneer Conference (Indiana) (Wikipedia)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Indiana_High_School_Athletic_Association",
+      "title": "Indiana High School Athletic Association (Wikipedia)"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ihsaa.org/sports",
+      "title": "IHSAA Sports (ihsaa.org)"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Indiana_High_School_Boys_Basketball_Tournament",
+      "title": "Indiana High School Boys Basketball Tournament (Wikipedia)"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Mr._Basketball",
+      "title": "Indiana Mr. Basketball (Wikipedia)"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Miss_Basketball",
+      "title": "Indiana Miss Basketball (Wikipedia)"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/List_of_high_schools_in_Indiana",
+      "title": "List of high schools in Indiana (Wikipedia)"
+    },
+    {
+      "id": "s8",
+      "url": "https://en.wikipedia.org/wiki/Roman_Catholic_Archdiocese_of_Indianapolis",
+      "title": "Roman Catholic Archdiocese of Indianapolis (Wikipedia)"
+    },
+    {
+      "id": "s9",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Crossroads_Conference",
+      "title": "Indiana Crossroads Conference (Wikipedia)"
+    },
+    {
+      "id": "s10",
+      "url": "https://en.wikipedia.org/wiki/Metropolitan_Interscholastic_Conference",
+      "title": "Metropolitan Interscholastic Conference (Wikipedia)"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.ihsaa.org/sports/boys/basketball/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Basketball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s12",
+      "url": "https://www.ihsaa.org/sports/boys/football/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Football State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s13",
+      "url": "https://www.ihsaa.org/sports/girls/basketball/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Basketball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s14",
+      "url": "https://www.ihsaa.org/sports/boys/wrestling/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Wrestling State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s15",
+      "url": "https://www.ihsaa.org/sports/boys/swimming-diving/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Swimming & Diving State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s16",
+      "url": "https://www.ihsaa.org/sports/boys/soccer/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Soccer State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s17",
+      "url": "https://www.ihsaa.org/sports/boys/cross-country/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Cross Country State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s18",
+      "url": "https://www.ihsaa.org/sports/girls/volleyball/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Volleyball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s19",
+      "url": "https://www.ihsaa.org/sports/girls/golf/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Golf State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s20",
+      "url": "https://www.ihsaa.org/sports/boys/baseball/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Baseball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s21",
+      "url": "https://www.ihsaa.org/sports/girls/softball/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Softball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s22",
+      "url": "https://www.ihsaa.org/sports/boys/track-field/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Boys Track & Field State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s23",
+      "url": "https://www.ihsaa.org/sports/boys/golf/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Boys Golf State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s24",
+      "url": "https://www.ihsaa.org/sports/boys/volleyball/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Boys Volleyball State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s25",
+      "url": "https://www.ihsaa.org/sports/girls/wrestling/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Wrestling State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s26",
+      "url": "https://statelinesportsnetwork.net/2026/03/13/gilliard-named-2026-miss-indiana-basketball",
+      "title": "Gilliard named 2026 Miss Indiana Basketball (Stateline Sports Network, 2026-03-13)"
+    },
+    {
+      "id": "s27",
+      "url": "https://www.ihsaa.org/archive/b-basketball/MrBasketball.htm",
+      "title": "Indiana's Mr. Basketball, 1939-2003 (IHSAA archive)"
+    },
+    {
+      "id": "s28",
+      "url": "https://en.wikipedia.org/wiki/International_School_of_Indiana",
+      "title": "International School of Indiana (Wikipedia)"
+    },
+    {
+      "id": "s29",
+      "url": "https://www.ihsaa.org/schools/ihsaa-school-directory",
+      "title": "IHSAA School Directory, provisional members (ihsaa.org)"
+    },
+    {
+      "id": "s30",
+      "url": "https://www.ihsaa.org/sports/girls/gymnastics/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Gymnastics State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s31",
+      "url": "https://www.ihsaa.org/sports/unified/flag-football/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Unified Flag Football State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s32",
+      "url": "https://www.ihsaa.org/sports/unified/track-field/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Unified Track & Field State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s33",
+      "url": "https://www.ihsaa.org/sports/boys/tennis/team/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Tennis Team State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s34",
+      "url": "https://www.ihsaa.org/sports/boys/tennis/individual/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Boys Tennis Singles/Doubles State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s35",
+      "url": "https://www.ihsaa.org/sports/girls/tennis/team/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Girls Tennis Team State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s36",
+      "url": "https://www.ihsaa.org/sports/girls/tennis/individual/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Girls Tennis Singles/Doubles State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s37",
+      "url": "https://www.ihsaa.org/sports/girls/soccer/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Soccer State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s38",
+      "url": "https://www.ihsaa.org/sports/girls/cross-country/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Cross Country State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s39",
+      "url": "https://www.ihsaa.org/sports/girls/swimming-diving/2026-27-tournament?round=state-finals",
+      "title": "IHSAA 2026-27 Girls Swimming & Diving State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s40",
+      "url": "https://www.ihsaa.org/sports/girls/track-field/2025-26-tournament?round=state-finals",
+      "title": "IHSAA 2025-26 Girls Track & Field State Finals (ihsaa.org)"
+    },
+    {
+      "id": "s41",
+      "url": "https://www.wvxu.org/2026-07-27/indiana-girls-flag-football-road-to-100-ihsaa-sanctioning",
+      "title": "Girls flag football moves closer to becoming varsity sport in Indiana (WVXU, 2026-07-27)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "paac-mascots",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name the mascot of a school in the Pioneer Conference (PAAC), Park Tudor's athletic conference.",
+      "answers": [
+        {
+          "answer": "Panthers",
+          "tier": "plankton",
+          "aliases": [
+            "Panther",
+            "Park Tudor Panthers",
+            "PT Panthers"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Trailblazers",
+          "tier": "plankton",
+          "aliases": [
+            "Trailblazer",
+            "Blazers",
+            "University Trailblazers"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Gryphons",
+          "tier": "plankton",
+          "aliases": [
+            "Gryphon",
+            "Griffins",
+            "Griffin",
+            "Griffons",
+            "Gryphins",
+            "ISI Gryphons"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Blue Devils",
+          "tier": "schooler",
+          "aliases": [
+            "Blue Devil",
+            "Devils",
+            "Shortridge Blue Devils"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Achaeans",
+          "tier": "schooler",
+          "aliases": [
+            "Achaean",
+            "Acheans",
+            "Achaens",
+            "Achians",
+            "Herron Achaeans"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Patriots",
+          "tier": "rare",
+          "aliases": [
+            "Patriot",
+            "Pats",
+            "Bethesda Patriots"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Jets",
+          "tier": "rare",
+          "aliases": [
+            "Jet",
+            "APA Jets",
+            "Anderson Prep Jets"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Owls",
+          "tier": "deepcut",
+          "aliases": [
+            "Owl",
+            "Burris Owls",
+            "Muncie Burris Owls"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lions",
+          "tier": "deepcut",
+          "aliases": [
+            "Lion",
+            "Liberty Christian Lions"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Cardinals",
+          "tier": "krillion",
+          "aliases": [
+            "Cardinal",
+            "Cards",
+            "Seton Cardinals",
+            "Seton Catholic Cardinals"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Park Tudor's conference is the Pioneer Conference (PAAC), which it joined in 2019. Closed set as of the 2026-27 school year: the ten current members listed on the source (re-read 2026-12-10) (Anderson Prep Jets, Bethesda Christian Patriots, Herron Achaeans, Shortridge Blue Devils, International Gryphons, Liberty Christian Lions, Muncie Burris Owls, Park Tudor Panthers, Seton Catholic Cardinals, University Trailblazers). Former members (Crispus Attucks Tigers, Central Christian Chargers, Greenwood Christian Cougars, which left in 2025) are excluded; Herron joined in 2025. The source shows no membership change for 2026-27. School names are not accepted; the prompt asks for the mascot."
+    },
+    {
+      "key": "ihsaa-sanctioned-sports",
+      "category": "Athletics",
+      "type": "sport",
+      "text": "Name a sport sanctioned by the IHSAA.",
+      "answers": [
+        {
+          "answer": "Basketball",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Basketball",
+            "Girls Basketball",
+            "Bball",
+            "Hoops"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Football",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Football",
+            "Tackle Football"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Baseball",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Soccer",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Soccer",
+            "Girls Soccer"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Tennis",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Tennis",
+            "Girls Tennis"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Volleyball",
+          "tier": "plankton",
+          "aliases": [
+            "Girls Volleyball",
+            "Boys Volleyball",
+            "Vball"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Track & Field",
+          "tier": "schooler",
+          "aliases": [
+            "Track",
+            "Track and Field",
+            "Boys Track",
+            "Girls Track",
+            "T&F"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Cross Country",
+          "tier": "schooler",
+          "aliases": [
+            "XC",
+            "Cross",
+            "Boys Cross Country",
+            "Girls Cross Country"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Golf",
+          "tier": "schooler",
+          "aliases": [
+            "Boys Golf",
+            "Girls Golf"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Softball",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Swimming & Diving",
+          "tier": "schooler",
+          "aliases": [
+            "Swimming",
+            "Swim",
+            "Diving",
+            "Swimming and Diving",
+            "Swim and Dive",
+            "Swim & Dive"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Wrestling",
+          "tier": "rare",
+          "aliases": [
+            "Boys Wrestling",
+            "Girls Wrestling"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Gymnastics",
+          "tier": "deepcut",
+          "aliases": [
+            "Girls Gymnastics",
+            "Gym"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Unified Track & Field",
+          "tier": "deepcut",
+          "aliases": [
+            "Unified Track",
+            "Unified Track and Field"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Unified Flag Football",
+          "tier": "krillion",
+          "aliases": [
+            "Flag Football",
+            "Unified Football",
+            "Unified Flag"
+          ],
+          "sourceIds": [
+            "s2",
+            "s3",
+            "s41"
+          ]
+        }
+      ],
+      "notes": "Closed set as of 2026-27, matching both the Wikipedia table and the ihsaa.org sports listing (re-read 2026-12-10). Boys and girls versions are collapsed into one answer per sport: 11 boys sports, 11 girls sports and 2 unified sports give 15 distinct answers. Boys volleyball and girls wrestling held their first IHSAA state championships in 2024-25. Girls flag football and girls lacrosse are listed on ihsaa.org under Emerging Sports and are not sanctioned; a sanctioning vote on girls flag football is expected in May 2027, so revisit then. Bare 'Flag Football' is accepted as the sanctioned unified sport. Lacrosse, cheerleading, crew, hockey and other club sports are excluded, which differs from the existing 'Name a Park Tudor sport' question."
+    },
+    {
+      "key": "ihsaa-2a-boys-basketball-champions",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a school that has won the IHSAA Class 2A boys basketball state title.",
+      "answers": [
+        {
+          "answer": "Park Tudor",
+          "tier": "plankton",
+          "aliases": [
+            "PT",
+            "Park Tudor School",
+            "Indianapolis Park Tudor",
+            "Panthers"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [
+            "Speedway High School",
+            "Sparkplugs"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lapel",
+          "tier": "schooler",
+          "aliases": [
+            "Lapel High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wheeler",
+          "tier": "rare",
+          "aliases": [
+            "Wheeler High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Andrean",
+          "tier": "rare",
+          "aliases": [
+            "Andrean High School",
+            "Merrillville Andrean"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Bishop Luers",
+          "tier": "rare",
+          "aliases": [
+            "Bishop Luers",
+            "Luers",
+            "FW Bishop Luers",
+            "Ft. Wayne Bishop Luers",
+            "Ft Wayne Bishop Luers"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Blackhawk Christian",
+          "tier": "rare",
+          "aliases": [
+            "Blackhawk Christian",
+            "Blackhawk",
+            "Black Hawk Christian",
+            "FW Blackhawk"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Frankton",
+          "tier": "rare",
+          "aliases": [
+            "Frankton High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Alexandria",
+          "tier": "rare",
+          "aliases": [
+            "Alexandria-Monroe",
+            "Alex",
+            "Alexandria Monroe"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Parke Heritage",
+          "tier": "rare",
+          "aliases": [
+            "Park Heritage"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Providence (Clarksville)",
+          "tier": "deepcut",
+          "aliases": [
+            "Providence",
+            "Our Lady of Providence",
+            "Clarksville Providence"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "deepcut",
+          "aliases": [
+            "Westview High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Forest Park",
+          "tier": "deepcut",
+          "aliases": [
+            "Forest Park High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Harding",
+          "tier": "deepcut",
+          "aliases": [
+            "Fort Wayne Harding",
+            "Ft. Wayne Harding",
+            "FW Harding"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bowman Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "Bowman",
+            "Gary Bowman",
+            "Bowman Leadership Academy"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Oak Hill",
+          "tier": "deepcut",
+          "aliases": [
+            "Oak Hill High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Brownstown Central",
+          "tier": "deepcut",
+          "aliases": [
+            "Brownstown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Manchester",
+          "tier": "deepcut",
+          "aliases": [
+            "Manchester High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Jimtown",
+          "tier": "deepcut",
+          "aliases": [
+            "Jimtown High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Northwestern",
+          "tier": "deepcut",
+          "aliases": [
+            "Northwestern High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Cass",
+          "tier": "krillion",
+          "aliases": [
+            "Lewis Cass",
+            "Cass High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Class 2A is the class in which Park Tudor won its four boys basketball titles (2010-11, 2011-12, 2013-14, 2014-15). Closed set: every Class 2A champion from the first class tournament (1997-98) through 2025-26; the 2019-20 tournament was canceled. Runners-up (for example University in 2024-25 and Park Tudor in 2009-10) are not answers. School names follow the source's labels. All 21 champions were re-read against the source on 2026-12-10; the 2026-27 tournament has not been played yet."
+    },
+    {
+      "key": "ihsaa-4a-boys-basketball-champions",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a school that has won the IHSAA Class 4A boys basketball state title.",
+      "answers": [
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [
+            "Carmel High School",
+            "Greyhounds"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "North Central (Indianapolis)",
+          "tier": "plankton",
+          "aliases": [
+            "North Central",
+            "NC",
+            "NCHS",
+            "Indianapolis North Central"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indianapolis Cathedral",
+          "tier": "plankton",
+          "aliases": [
+            "Cathedral",
+            "Cathedral High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "plankton",
+          "aliases": [
+            "BD",
+            "Ben Davis High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "plankton",
+          "aliases": [
+            "LN",
+            "Lawrence North High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [
+            "Pike High School",
+            "Indianapolis Pike"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "schooler",
+          "aliases": [
+            "Warren",
+            "WC",
+            "Warren Central High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "schooler",
+          "aliases": [
+            "Fishers High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "schooler",
+          "aliases": [
+            "Brownsburg High School",
+            "Burg"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indianapolis Arsenal Technical",
+          "tier": "rare",
+          "aliases": [
+            "Arsenal Tech",
+            "Tech",
+            "Arsenal Technical",
+            "Indianapolis Tech",
+            "Arsenal Tech High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mt. Vernon",
+          "tier": "rare",
+          "aliases": [
+            "Mount Vernon",
+            "MV",
+            "Mt. Vernon Fortville",
+            "Mt Vernon Fortville",
+            "Mount Vernon Fortville",
+            "Fortville Mt. Vernon"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bloomington South",
+          "tier": "rare",
+          "aliases": [
+            "Bloomington High School South",
+            "B South",
+            "BHSS"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Homestead",
+          "tier": "rare",
+          "aliases": [
+            "Homestead High School",
+            "Fort Wayne Homestead"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "New Albany",
+          "tier": "rare",
+          "aliases": [
+            "New Albany High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Marion",
+          "tier": "deepcut",
+          "aliases": [
+            "Marion High School",
+            "Marion Giants"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Jeffersonville",
+          "tier": "deepcut",
+          "aliases": [
+            "Jeff",
+            "Jeffersonville High School"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Gary West Side",
+          "tier": "deepcut",
+          "aliases": [
+            "West Side",
+            "Westside"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "East Chicago Central",
+          "tier": "krillion",
+          "aliases": [
+            "East Chicago",
+            "EC Central",
+            "E.C. Central"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Class 4A is the largest-school class. Closed set: every Class 4A champion from the first class tournament (1997-98) through 2025-26; the 2019-20 tournament was canceled. School names follow the source's labels; the source lists the 2025-26 champion only as 'Mt. Vernon'. That is Mt. Vernon of Fortville (Hancock County), the school of 2026 Mr. Basketball Luke Ertel, and the Posey County school of the same name is not meant. All 18 champions were re-read against the source on 2026-12-10; the 2026-27 tournament has not been played yet."
+    },
+    {
+      "key": "indiana-mr-basketball-winners",
+      "category": "Athletics",
+      "type": "person",
+      "text": "Name an Indiana Mr. Basketball winner.",
+      "answers": [
+        {
+          "answer": "George Crowe",
+          "tier": "deepcut",
+          "aliases": [
+            "Crowe"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Ed Schienbein",
+          "tier": "krillion",
+          "aliases": [
+            "Schienbien",
+            "Shienbein",
+            "Schienbein",
+            "Scheibein",
+            "Ed Scheibein"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "John Bass",
+          "tier": "deepcut",
+          "aliases": [
+            "Bass"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Bud Brown",
+          "tier": "deepcut",
+          "aliases": [
+            "Brown"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Tom Schwartz",
+          "tier": "deepcut",
+          "aliases": [
+            "Schwartz"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Johnny Wilson",
+          "tier": "deepcut",
+          "aliases": [
+            "John Wilson",
+            "Jumpin Johnny Wilson",
+            "Wilson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Bill Garrett",
+          "tier": "rare",
+          "aliases": [
+            "William Garrett",
+            "Garrett"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Bob Masters",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dee Monroe",
+          "tier": "deepcut",
+          "aliases": [
+            "Monroe"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Ronald \"Pat\" Klein",
+          "tier": "deepcut",
+          "aliases": [
+            "Pat Klein",
+            "Ronald Klein",
+            "Ron Klein",
+            "Klein"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Tom Harrold",
+          "tier": "deepcut",
+          "aliases": [
+            "Harrold"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Joe Sexson",
+          "tier": "deepcut",
+          "aliases": [
+            "Sexson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Hallie Bryant",
+          "tier": "deepcut",
+          "aliases": [
+            "Bryant"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Bobby Plump",
+          "tier": "schooler",
+          "aliases": [
+            "Bob Plump",
+            "Plump"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Wilson Eison",
+          "tier": "deepcut",
+          "aliases": [
+            "Eison",
+            "Jake Eison"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Oscar Robertson",
+          "tier": "plankton",
+          "aliases": [
+            "The Big O",
+            "Big O",
+            "Oscar",
+            "Robertson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "John Coalmon",
+          "tier": "deepcut",
+          "aliases": [
+            "Coalmon"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Mike McCoy",
+          "tier": "deepcut",
+          "aliases": [
+            "McCoy"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jimmy Rayl",
+          "tier": "deepcut",
+          "aliases": [
+            "Jim Rayl",
+            "Rayl"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Ron Bonham",
+          "tier": "deepcut",
+          "aliases": [
+            "Bonham"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Tom Van Arsdale",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dick Van Arsdale",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Larry Humes",
+          "tier": "deepcut",
+          "aliases": [
+            "Humes"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Rick Jones",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dennis Brady",
+          "tier": "deepcut",
+          "aliases": [
+            "Brady"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Billy Keller",
+          "tier": "deepcut",
+          "aliases": [
+            "Bill Keller",
+            "Keller"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Rick Mount",
+          "tier": "schooler",
+          "aliases": [
+            "The Rocket",
+            "Mount"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Willie Long",
+          "tier": "deepcut",
+          "aliases": [
+            "Long"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Billy Shepherd",
+          "tier": "deepcut",
+          "aliases": [
+            "Bill Shepherd"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "George McGinnis",
+          "tier": "schooler",
+          "aliases": [
+            "McGinnis"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dave Shepherd",
+          "tier": "deepcut",
+          "aliases": [
+            "David Shepherd"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Mike Flynn",
+          "tier": "deepcut",
+          "aliases": [
+            "Flynn"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Phil Cox",
+          "tier": "deepcut",
+          "aliases": [
+            "Cox"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Kent Benson",
+          "tier": "rare",
+          "aliases": [
+            "Benson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Steve Collier",
+          "tier": "deepcut",
+          "aliases": [
+            "Collier"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Roy Taylor",
+          "tier": "deepcut",
+          "aliases": [
+            "Taylor"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Kyle Macy",
+          "tier": "rare",
+          "aliases": [
+            "Macy"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dave Colescott",
+          "tier": "deepcut",
+          "aliases": [
+            "Colescott"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Ray Tolbert",
+          "tier": "deepcut",
+          "aliases": [
+            "Tolbert"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "David Magley",
+          "tier": "deepcut",
+          "aliases": [
+            "Dave Magley",
+            "Magley"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Steve Bouchie",
+          "tier": "deepcut",
+          "aliases": [
+            "Bouchie"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jim Master",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Dan Palombizio",
+          "tier": "deepcut",
+          "aliases": [
+            "Palombizio"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Roger Harden",
+          "tier": "deepcut",
+          "aliases": [
+            "Harden"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Steve Alford",
+          "tier": "schooler",
+          "aliases": [
+            "Alford"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Troy Lewis",
+          "tier": "deepcut",
+          "aliases": [
+            "Lewis"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Delray Brooks",
+          "tier": "deepcut",
+          "aliases": [
+            "Brooks"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jeff Grose",
+          "tier": "deepcut",
+          "aliases": [
+            "Grose"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Mark Jewell",
+          "tier": "deepcut",
+          "aliases": [
+            "Jewell"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jay Edwards",
+          "tier": "rare",
+          "aliases": [
+            "Edwards"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Lyndon Jones",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Woody Austin",
+          "tier": "deepcut",
+          "aliases": [
+            "Austin"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Pat Graham",
+          "tier": "deepcut",
+          "aliases": [
+            "Graham"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Damon Bailey",
+          "tier": "schooler",
+          "aliases": [
+            "Bailey"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Glenn Robinson",
+          "tier": "schooler",
+          "aliases": [
+            "Big Dog",
+            "Glenn Big Dog Robinson",
+            "Robinson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Charles Macon",
+          "tier": "deepcut",
+          "aliases": [
+            "Macon"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Maurice \"Kojak\" Fuller",
+          "tier": "deepcut",
+          "aliases": [
+            "Kojak Fuller",
+            "Maurice Fuller",
+            "Kojak",
+            "Fuller"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Bryce Drew",
+          "tier": "rare",
+          "aliases": [
+            "Drew"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Damon Frierson",
+          "tier": "deepcut",
+          "aliases": [
+            "Frierson"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Kevin Ault",
+          "tier": "deepcut",
+          "aliases": [
+            "Ault"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Luke Recker",
+          "tier": "rare",
+          "aliases": [
+            "Recker"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Tom Coverdale",
+          "tier": "rare",
+          "aliases": [
+            "Coverdale"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jason Gardner",
+          "tier": "rare",
+          "aliases": [
+            "Gardner"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Jared Jeffries",
+          "tier": "schooler",
+          "aliases": [
+            "Jeffries"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Chris Thomas",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Sean May",
+          "tier": "schooler",
+          "aliases": [
+            "May"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "Justin Cage",
+          "tier": "deepcut",
+          "aliases": [
+            "Cage"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        },
+        {
+          "answer": "A.J. Ratliff",
+          "tier": "rare",
+          "aliases": [
+            "Ratliff"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Luke Zeller",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Greg Oden",
+          "tier": "plankton",
+          "aliases": [
+            "Oden"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eric Gordon",
+          "tier": "plankton",
+          "aliases": [
+            "EJ Gordon",
+            "Eric Gordon Jr",
+            "Gordon"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Tyler Zeller",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jordan Hulls",
+          "tier": "schooler",
+          "aliases": [
+            "Hulls"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Deshaun Thomas",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Cody Zeller",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gary Harris",
+          "tier": "plankton",
+          "aliases": [
+            "Harris"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Zak Irvin",
+          "tier": "schooler",
+          "aliases": [
+            "Zach Irvin",
+            "Zack Irvin",
+            "Irvin"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Trey Lyles",
+          "tier": "plankton",
+          "aliases": [
+            "Lyles"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Caleb Swanigan",
+          "tier": "schooler",
+          "aliases": [
+            "Biggie Swanigan",
+            "Biggie",
+            "Swanigan"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Kyle Guy",
+          "tier": "schooler",
+          "aliases": [
+            "Guy"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Kris Wilkes",
+          "tier": "schooler",
+          "aliases": [
+            "Chris Wilkes",
+            "Wilkes"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Romeo Langford",
+          "tier": "plankton",
+          "aliases": [
+            "Romeo",
+            "Langford"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Trayce Jackson-Davis",
+          "tier": "plankton",
+          "aliases": [
+            "TJD",
+            "Jackson Davis",
+            "Trace Jackson-Davis",
+            "Jackson-Davis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Anthony Leal",
+          "tier": "schooler",
+          "aliases": [
+            "Leal"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Caleb Furst",
+          "tier": "schooler",
+          "aliases": [
+            "Furst"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Braden Smith",
+          "tier": "plankton",
+          "aliases": [
+            "Brayden Smith",
+            "Smith"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Markus Burton",
+          "tier": "schooler",
+          "aliases": [
+            "Marcus Burton",
+            "Burton"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Flory Bidunga",
+          "tier": "plankton",
+          "aliases": [
+            "Flory",
+            "Bidunga"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Braylon Mullins",
+          "tier": "plankton",
+          "aliases": [
+            "Braylen Mullins",
+            "Brayden Mullins",
+            "Mullins"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Luke Ertel",
+          "tier": "plankton",
+          "aliases": [
+            "Ertel"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Closed set: every winner listed on the source from the first award (1939) through 2026, 90 names. No award in 1943 and 1944. Co-winners are both answers (1961 Tom and Dick Van Arsdale, 1974 Steve Collier and Roy Taylor, 1984 Troy Lewis and Delray Brooks, 1987 Jay Edwards and Lyndon Jones). Bare surnames are aliased only when unique in the list: 'Zeller' (Luke 2005, Tyler 2008, Cody 2011), 'Van Arsdale', 'Shepherd' (Billy 1968, Dave 1970), 'Jones' (Rick 1963, Lyndon 1987) and 'Thomas' (Chris 2001, Deshaun 2010) need a first name. Bob Masters (1948) and Jim Master (1980) have no bare-surname alias because the two surnames differ by one letter. The IHSAA archive list (1939-2003) spells the 1940 winner 'Ed Scheibein'; the Wikipedia spelling is the display name and the other is an alias. Winners through 2003 were cross-checked against the IHSAA archive on 2026-12-10, later winners against Wikipedia only."
+    },
+    {
+      "key": "indiana-miss-basketball-winners",
+      "category": "Athletics",
+      "type": "person",
+      "text": "Name an Indiana Miss Basketball winner.",
+      "answers": [
+        {
+          "answer": "Judi Warren",
+          "tier": "rare",
+          "aliases": [
+            "Judy Warren",
+            "Warren"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Teri Rosinski",
+          "tier": "krillion",
+          "aliases": [
+            "Terri Rosinski",
+            "Rosinski"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Chanda Kline",
+          "tier": "deepcut",
+          "aliases": [
+            "Kline"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "LaTaunya Pollard",
+          "tier": "deepcut",
+          "aliases": [
+            "Latonya Pollard",
+            "Pollard"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Maria Stack",
+          "tier": "deepcut",
+          "aliases": [
+            "Stack"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Cheryl Cook",
+          "tier": "deepcut",
+          "aliases": [
+            "Cook"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Trena Keys",
+          "tier": "deepcut",
+          "aliases": [
+            "Keys"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jody Beerman",
+          "tier": "deepcut",
+          "aliases": [
+            "Jodi Beerman",
+            "Beerman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sharon Versyp",
+          "tier": "schooler",
+          "aliases": [
+            "Versyp"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jodie Whitaker",
+          "tier": "deepcut",
+          "aliases": [
+            "Jodi Whitaker",
+            "Whitaker"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kim Barrier",
+          "tier": "deepcut",
+          "aliases": [
+            "Barrier"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lori Meinerding",
+          "tier": "deepcut",
+          "aliases": [
+            "Meinerding"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Vicki Hall",
+          "tier": "schooler",
+          "aliases": [
+            "Vickie Hall",
+            "Vicky Hall",
+            "Hall"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Renee Westmoreland",
+          "tier": "deepcut",
+          "aliases": [
+            "Westmoreland"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Patricia Babcock",
+          "tier": "deepcut",
+          "aliases": [
+            "Patricia Babcock McGraw",
+            "Pat Babcock",
+            "Babcock"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jennifer Jacoby",
+          "tier": "deepcut",
+          "aliases": [
+            "Jen Jacoby",
+            "Jacoby"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Marla Inman",
+          "tier": "deepcut",
+          "aliases": [
+            "Inman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Abby Conklin",
+          "tier": "deepcut",
+          "aliases": [
+            "Conklin"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Tiffany Gooden",
+          "tier": "deepcut",
+          "aliases": [
+            "Gooden"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stephanie White",
+          "tier": "plankton",
+          "aliases": [
+            "Steph White",
+            "White"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lisa Winter",
+          "tier": "deepcut",
+          "aliases": [
+            "Winter"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lisa Shepherd",
+          "tier": "deepcut",
+          "aliases": [
+            "Shepherd"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kelly Komara",
+          "tier": "deepcut",
+          "aliases": [
+            "Komara"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "April McDivitt",
+          "tier": "deepcut",
+          "aliases": [
+            "McDivitt"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sara Nord",
+          "tier": "deepcut",
+          "aliases": [
+            "Sarah Nord",
+            "Nord"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Shyra Ely",
+          "tier": "schooler",
+          "aliases": [
+            "Shyra Ely-Gash",
+            "Ely"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Shanna Zolman",
+          "tier": "rare",
+          "aliases": [
+            "Zolman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Katie Gearlds",
+          "tier": "schooler",
+          "aliases": [
+            "Gearlds"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jaclyn Leininger",
+          "tier": "deepcut",
+          "aliases": [
+            "Leininger"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jodi Howell",
+          "tier": "deepcut",
+          "aliases": [
+            "Howell"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Amber Harris",
+          "tier": "schooler",
+          "aliases": [
+            "Harris"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ta'Shia Phillips",
+          "tier": "schooler",
+          "aliases": [
+            "Phillips"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Brittany Rayburn",
+          "tier": "rare",
+          "aliases": [
+            "Rayburn"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Skylar Diggins",
+          "tier": "plankton",
+          "aliases": [
+            "Skylar Diggins-Smith",
+            "Skyler Diggins",
+            "Diggins-Smith",
+            "Diggins Smith",
+            "Diggins"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Courtney Moses",
+          "tier": "rare",
+          "aliases": [
+            "Moses"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bria Goss",
+          "tier": "rare",
+          "aliases": [
+            "Goss"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jessica Rupright",
+          "tier": "rare",
+          "aliases": [
+            "Rupright"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Stephanie Mavunga",
+          "tier": "rare",
+          "aliases": [
+            "Mavunga"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Whitney Jennings",
+          "tier": "rare",
+          "aliases": [
+            "Jennings"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ali Patberg",
+          "tier": "schooler",
+          "aliases": [
+            "Allie Patberg",
+            "Patberg"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jackie Young",
+          "tier": "plankton",
+          "aliases": [
+            "Young"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Karissa McLaughlin",
+          "tier": "rare",
+          "aliases": [
+            "McLaughlin"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Amy Dilk",
+          "tier": "schooler",
+          "aliases": [
+            "Dilk"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jorie Allen",
+          "tier": "rare",
+          "aliases": [
+            "Allen"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Sydney Parrish",
+          "tier": "plankton",
+          "aliases": [
+            "Sidney Parrish",
+            "Parrish"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jayla Smith",
+          "tier": "schooler",
+          "aliases": [
+            "Smith"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Ayanna Patterson",
+          "tier": "schooler",
+          "aliases": [
+            "Patterson"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Laila Hull",
+          "tier": "schooler",
+          "aliases": [
+            "Layla Hull",
+            "Hull"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Chloe Spreen",
+          "tier": "plankton",
+          "aliases": [
+            "Spreen"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Maya Makalusky",
+          "tier": "plankton",
+          "aliases": [
+            "Maya Makaluski",
+            "Makalusky"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Gracyn Gilliard",
+          "tier": "plankton",
+          "aliases": [
+            "Gilliard",
+            "Gracyn",
+            "Gracen Gilliard",
+            "Gracyn Gillard",
+            "Gracyn Gilliard Center Grove"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        }
+      ],
+      "notes": "Closed set: every winner from the first award (1976) through 2026, 51 names, one per year. The 1976-2025 winners are as listed on the Wikipedia page (re-read 2026-12-10); that page did not yet list a 2026 winner, so Gracyn Gilliard of Center Grove (announced 2026-03-13) comes from a news report. Vicki Hall (1988) and Ta'Shia Phillips (2007) played at Brebeuf; Amber Harris (2006) at North Central. The 2027 winner will be named in spring 2027."
+    },
+    {
+      "key": "mr-basketball-high-schools",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a high school that has produced an Indiana Mr. Basketball.",
+      "answers": [
+        {
+          "answer": "North Central (Indianapolis)",
+          "tier": "plankton",
+          "aliases": [
+            "North Central",
+            "NC",
+            "NCHS",
+            "Indianapolis North Central"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [
+            "Carmel High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "plankton",
+          "aliases": [
+            "LN",
+            "Lawrence North High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "plankton",
+          "aliases": [
+            "BD",
+            "Ben Davis High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Hamilton Southeastern",
+          "tier": "plankton",
+          "aliases": [
+            "HSE",
+            "Hamilton SE"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "plankton",
+          "aliases": [
+            "Pike High School",
+            "Indianapolis Pike"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "schooler",
+          "aliases": [
+            "LC",
+            "Lawrence Central High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "schooler",
+          "aliases": [
+            "CG",
+            "Center Grove High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Westfield",
+          "tier": "schooler",
+          "aliases": [
+            "Westfield High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "schooler",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Crispus Attucks",
+            "Indianapolis Attucks",
+            "Crispus Attucks High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "schooler",
+          "aliases": [
+            "Tech",
+            "Indianapolis Tech",
+            "Arsenal Technical",
+            "Indianapolis Arsenal Technical",
+            "Arsenal Tech High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Noblesville",
+          "tier": "schooler",
+          "aliases": [
+            "Noblesville High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Mt. Vernon",
+          "tier": "schooler",
+          "aliases": [
+            "Mount Vernon",
+            "MV",
+            "Mt. Vernon Fortville",
+            "Mt Vernon Fortville",
+            "Mount Vernon Fortville",
+            "Fortville Mt. Vernon"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Greenfield-Central",
+          "tier": "schooler",
+          "aliases": [
+            "Greenfield"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Muncie Burris",
+          "tier": "schooler",
+          "aliases": [
+            "Burris",
+            "Burris Laboratory School",
+            "Muncie Burris Laboratory"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "rare",
+          "aliases": [
+            "Southport High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Greenwood",
+          "tier": "rare",
+          "aliases": [
+            "Greenwood High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Franklin",
+          "tier": "rare",
+          "aliases": [
+            "Franklin High School",
+            "Franklin Community"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Indianapolis Washington",
+          "tier": "rare",
+          "aliases": [
+            "George Washington",
+            "Indy Washington",
+            "GWHS",
+            "George Washington High School",
+            "Washington Indianapolis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Washington",
+          "tier": "rare",
+          "aliases": [
+            "Washington Hatchets",
+            "Washington (Daviess County)",
+            "Washington High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Milan",
+          "tier": "rare",
+          "aliases": [
+            "Milan High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Kokomo",
+          "tier": "rare",
+          "aliases": [
+            "Kokomo High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Anderson",
+          "tier": "rare",
+          "aliases": [
+            "Anderson High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "New Castle",
+          "tier": "rare",
+          "aliases": [
+            "New Castle High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bloomington North",
+          "tier": "rare",
+          "aliases": [
+            "Bloomington High School North",
+            "B North",
+            "BHSN"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bloomington South",
+          "tier": "rare",
+          "aliases": [
+            "Bloomington High School South",
+            "B South",
+            "BHSS"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Indianapolis Manual",
+          "tier": "rare",
+          "aliases": [
+            "Manual",
+            "Emmerich Manual",
+            "Manual High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lebanon",
+          "tier": "rare",
+          "aliases": [
+            "Lebanon High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "New Albany",
+          "tier": "rare",
+          "aliases": [
+            "New Albany High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Homestead",
+          "tier": "rare",
+          "aliases": [
+            "Homestead High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Penn",
+          "tier": "rare",
+          "aliases": [
+            "Penn High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Blackhawk Christian",
+          "tier": "rare",
+          "aliases": [
+            "Blackhawk",
+            "Blackhawk Christian School",
+            "Fort Wayne Blackhawk Christian"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Marion",
+          "tier": "deepcut",
+          "aliases": [
+            "Marion High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Muncie Central",
+          "tier": "deepcut",
+          "aliases": [
+            "Muncie Central High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Shelbyville",
+          "tier": "deepcut",
+          "aliases": [
+            "Shelbyville High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bedford North Lawrence",
+          "tier": "deepcut",
+          "aliases": [
+            "BNL",
+            "Bedford"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bishop Luers",
+          "tier": "deepcut",
+          "aliases": [
+            "Luers",
+            "Fort Wayne Bishop Luers",
+            "Ft. Wayne Bishop Luers"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lafayette Jefferson",
+          "tier": "deepcut",
+          "aliases": [
+            "Lafayette Jeff",
+            "Laf Jeff",
+            "Lafayette Jefferson High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jeffersonville",
+          "tier": "deepcut",
+          "aliases": [
+            "Jeffersonville High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Valparaiso",
+          "tier": "deepcut",
+          "aliases": [
+            "Valpo",
+            "Valparaiso High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Warsaw",
+          "tier": "deepcut",
+          "aliases": [
+            "Warsaw High School",
+            "Warsaw Community"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Richmond",
+          "tier": "deepcut",
+          "aliases": [
+            "Richmond High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Madison",
+          "tier": "deepcut",
+          "aliases": [
+            "Madison High School",
+            "Madison Consolidated"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gary Roosevelt",
+          "tier": "deepcut",
+          "aliases": [
+            "Roosevelt",
+            "Gary Roosevelt High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Connersville",
+          "tier": "deepcut",
+          "aliases": [
+            "Connersville High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Peru",
+          "tier": "deepcut",
+          "aliases": [
+            "Peru High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "DeKalb",
+          "tier": "deepcut",
+          "aliases": [
+            "DeKalb High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Floyd Central",
+          "tier": "deepcut",
+          "aliases": [
+            "Floyd Central High School"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Madison Heights",
+          "tier": "deepcut",
+          "aliases": [
+            "Anderson Madison Heights"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Michigan City Rogers",
+          "tier": "deepcut",
+          "aliases": [
+            "Rogers",
+            "MC Rogers"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Michigan City Elston",
+          "tier": "deepcut",
+          "aliases": [
+            "Elston",
+            "MC Elston"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Fort Wayne South Side",
+          "tier": "deepcut",
+          "aliases": [
+            "South Side",
+            "Ft. Wayne South Side",
+            "FW South Side",
+            "Ft Wayne South Side"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Harding",
+          "tier": "deepcut",
+          "aliases": [
+            "Harding",
+            "Ft. Wayne Harding",
+            "FW Harding",
+            "Ft Wayne Harding"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "South Bend Central",
+          "tier": "deepcut",
+          "aliases": [
+            "SB Central"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "South Bend LaSalle",
+          "tier": "deepcut",
+          "aliases": [
+            "LaSalle",
+            "La Salle",
+            "SB LaSalle"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Southwestern (Hanover)",
+          "tier": "krillion",
+          "aliases": [
+            "Southwestern",
+            "Hanover Southwestern",
+            "Southwestern High School"
+          ],
+          "sourceIds": [
+            "s5",
+            "s27"
+          ]
+        }
+      ],
+      "notes": "Closed set: the 56 distinct high schools credited with a Mr. Basketball on the source, 1939 through 2026. Schools are answers even if since closed or consolidated (for example Madison Heights, Fort Wayne Harding, South Bend Central, Michigan City Rogers and Elston). Two different Washingtons are on the list: bare 'Washington' means Washington High School in Washington, Indiana (Steve Bouchie and the three Zellers); Indianapolis Washington (Billy Keller, George McGinnis) needs 'Indianapolis', 'Indy' or 'George'. Madison and Madison Heights are different schools; bare 'Madison' means Madison. Bare 'Jeff' and 'Jefferson' are not aliased because both Lafayette Jefferson and Jeffersonville are answers; 'Lafayette Jeff' works. The source lists the 2026 winner's school only as 'Mt. Vernon'; it is Mt. Vernon of Fortville. Wikipedia lists Steve Collier's school as 'Southwestern'; the IHSAA archive list gives 'Southwestern (Hanover)'. 'GC' is not aliased to Greenfield-Central because 'CG' is Center Grove."
+    },
+    {
+      "key": "marion-county-high-schools",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a high school in Marion County.",
+      "answers": [
+        {
+          "answer": "Park Tudor School",
+          "tier": "plankton",
+          "aliases": [
+            "Park Tudor",
+            "PT",
+            "PTS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "North Central High School",
+          "tier": "plankton",
+          "aliases": [
+            "North Central",
+            "NC",
+            "NCHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit Preparatory School",
+          "tier": "plankton",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit",
+            "BJPHS",
+            "BJPS",
+            "Brebuf",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Cathedral High School",
+          "tier": "plankton",
+          "aliases": [
+            "Cathedral",
+            "Indianapolis Cathedral"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard High School",
+          "tier": "plankton",
+          "aliases": [
+            "Chatard",
+            "Bishop Chatard",
+            "BCHS",
+            "IBCHS",
+            "Indianapolis Bishop Chatard",
+            "Chartard"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Shortridge High School",
+          "tier": "plankton",
+          "aliases": [
+            "Shortridge",
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Herron High School",
+          "tier": "plankton",
+          "aliases": [
+            "Herron",
+            "Herron Classical"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "International School",
+            "International",
+            "ISI",
+            "International School of Indiana High School"
+          ],
+          "sourceIds": [
+            "s1",
+            "s28"
+          ]
+        },
+        {
+          "answer": "Lawrence North High School",
+          "tier": "schooler",
+          "aliases": [
+            "Lawrence North",
+            "LN",
+            "LNHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lawrence Central High School",
+          "tier": "schooler",
+          "aliases": [
+            "Lawrence Central",
+            "LC",
+            "LCHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ben Davis High School",
+          "tier": "schooler",
+          "aliases": [
+            "Ben Davis",
+            "BD",
+            "BDHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Pike High School",
+          "tier": "schooler",
+          "aliases": [
+            "Pike",
+            "Indianapolis Pike"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Warren Central High School",
+          "tier": "schooler",
+          "aliases": [
+            "Warren Central",
+            "Warren",
+            "WC",
+            "WCHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Roncalli High School",
+          "tier": "schooler",
+          "aliases": [
+            "Roncalli"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Heritage Christian School",
+          "tier": "schooler",
+          "aliases": [
+            "Heritage Christian",
+            "Heritage"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Arsenal Technical High School",
+          "tier": "schooler",
+          "aliases": [
+            "Arsenal Tech",
+            "Tech",
+            "Arsenal Technical",
+            "Indianapolis Tech",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks High School",
+          "tier": "schooler",
+          "aliases": [
+            "Crispus Attucks",
+            "Attucks",
+            "Indianapolis Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter High School",
+          "tier": "schooler",
+          "aliases": [
+            "Cardinal Ritter",
+            "Ritter"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Covenant Christian High School",
+          "tier": "schooler",
+          "aliases": [
+            "Covenant Christian",
+            "Covenant"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Scecina Memorial High School",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina",
+            "Scecina Memorial",
+            "Father Thomas Scecina",
+            "Secina",
+            "Scecena"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lutheran High School of Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "Lutheran",
+            "Indianapolis Lutheran",
+            "Lutheran High School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Speedway Senior High School",
+          "tier": "schooler",
+          "aliases": [
+            "Speedway",
+            "Speedway High School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Southport High School",
+          "tier": "rare",
+          "aliases": [
+            "Southport"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Perry Meridian High School",
+          "tier": "rare",
+          "aliases": [
+            "Perry Meridian",
+            "Perry",
+            "PM"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Franklin Central High School",
+          "tier": "rare",
+          "aliases": [
+            "Franklin Central",
+            "FC",
+            "FCHS"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Decatur Central High School",
+          "tier": "rare",
+          "aliases": [
+            "Decatur Central",
+            "Decatur",
+            "DC"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Beech Grove High School",
+          "tier": "rare",
+          "aliases": [
+            "Beech Grove",
+            "BG"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Tindley Accelerated High School",
+          "tier": "rare",
+          "aliases": [
+            "Tindley",
+            "Charles A. Tindley",
+            "Tindley Accelerated School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "George Washington Community High School",
+          "tier": "rare",
+          "aliases": [
+            "George Washington",
+            "Washington",
+            "Indianapolis Washington",
+            "GWHS",
+            "George Washington High School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Metropolitan High School",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Metropolitan",
+            "Indy Met",
+            "Metropolitan",
+            "Indianapolis Met",
+            "Met"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Christel House Watanabe High School",
+          "tier": "rare",
+          "aliases": [
+            "Christel House",
+            "Christel House Academy",
+            "Christel House Watanabe",
+            "Crystal House",
+            "Christel House Manual",
+            "Christel House Watanabe Manual High School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Purdue Polytechnic High School",
+          "tier": "rare",
+          "aliases": [
+            "Purdue Polytechnic",
+            "PPHS",
+            "Purdue Poly",
+            "Purdue Polytechnic Englewood",
+            "Purdue Polytechnic Broad Ripple",
+            "Purdue Polytechnic North",
+            "Purdue Polytechnic High School Englewood",
+            "Purdue Polytechnic High School Broad Ripple"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Providence Cristo Rey High School",
+          "tier": "rare",
+          "aliases": [
+            "Providence Cristo Rey",
+            "Cristo Rey",
+            "PCR",
+            "Providence"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Irvington Preparatory Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "Irvington Prep",
+            "Irvington",
+            "IPA"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Victory College Prep Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "Victory College Prep",
+            "VCP",
+            "Victory"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "KIPP Indy Legacy High School",
+          "tier": "deepcut",
+          "aliases": [
+            "KIPP",
+            "KIPP Indy",
+            "KIPP Legacy",
+            "KIPP Indy Legacy"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Herron-Riverside High School",
+          "tier": "deepcut",
+          "aliases": [
+            "Herron Riverside",
+            "Riverside",
+            "Riverside High School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "deepcut",
+          "aliases": [
+            "ISD",
+            "School for the Deaf",
+            "Indiana Deaf",
+            "Deaf School"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Calvary Christian School",
+          "tier": "deepcut",
+          "aliases": [
+            "Calvary Christian",
+            "Calvary"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Horizon Christian School",
+          "tier": "deepcut",
+          "aliases": [
+            "Horizon Christian",
+            "Horizon",
+            "Horizon Christian Academy"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "Rooted School",
+          "tier": "deepcut",
+          "aliases": [
+            "Rooted",
+            "Rooted School Indianapolis",
+            "Rooted School Indy"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "BELIEVE Circle City High School",
+          "tier": "krillion",
+          "aliases": [
+            "Believe Circle City",
+            "BELIEVE",
+            "Believe High School",
+            "Believe Circle City High"
+          ],
+          "sourceIds": [
+            "s7",
+            "s29"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a school in the Marion County table of Wikipedia's List of high schools in Indiana as re-read 2026-12-10 (40 rows), plus the International School of Indiana (its Wikipedia page places it in Indianapolis, Marion County, grades through 12, Pioneer Conference) and Horizon Christian School and Rooted School (listed by the IHSAA as provisional member schools in Indianapolis). The two Purdue Polytechnic campuses (Englewood and Broad Ripple) are merged into one answer because their short forms are identical. Known limit: no public list retrieved is a complete roster of Marion County high schools, so a few small schools (for example the Indiana School for the Blind and Visually Impaired, Lumen Christi, adult and alternative high schools) are not accepted; the IHSAA member directory sits on myihsaa.net and was not read. Closed schools (Broad Ripple, Arlington, Northwest, Howe) are not answers; Emmerich Manual is covered by Christel House Watanabe High School, which occupies it. Bare 'Herron' means Herron High School; Herron-Riverside needs 'Riverside'. Schools outside the county that students may try (University, Carmel, Guerin Catholic, Zionsville, Hamilton Southeastern) are not answers. Ambiguous initialisms (CHS, SHS, RHS, LHS, HCS) are not aliased. Filed under Athletics because these are the schools Park Tudor teams see most."
+    },
+    {
+      "key": "archdiocese-indianapolis-catholic-high-schools",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a Catholic high school in the Archdiocese of Indianapolis.",
+      "answers": [
+        {
+          "answer": "Cathedral High School",
+          "tier": "plankton",
+          "aliases": [
+            "Cathedral",
+            "Indianapolis Cathedral"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit Preparatory School",
+          "tier": "plankton",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit",
+            "BJPHS",
+            "BJPS",
+            "Brebuf",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard High School",
+          "tier": "plankton",
+          "aliases": [
+            "Chatard",
+            "Bishop Chatard",
+            "BCHS",
+            "IBCHS",
+            "Indianapolis Bishop Chatard",
+            "Chartard"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Roncalli High School",
+          "tier": "schooler",
+          "aliases": [
+            "Roncalli"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter High School",
+          "tier": "schooler",
+          "aliases": [
+            "Cardinal Ritter",
+            "Ritter"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Father Thomas Scecina Memorial High School",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina",
+            "Scecina Memorial",
+            "Scecina Memorial High School",
+            "Father Thomas Scecina",
+            "Secina",
+            "Scecena"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Providence Cristo Rey High School",
+          "tier": "rare",
+          "aliases": [
+            "Providence Cristo Rey",
+            "Cristo Rey",
+            "PCR"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Seton Catholic High School",
+          "tier": "rare",
+          "aliases": [
+            "Seton Catholic",
+            "Seton",
+            "Richmond Seton",
+            "Seton Catholic Richmond"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Our Lady of Providence Junior-Senior High School",
+          "tier": "deepcut",
+          "aliases": [
+            "Our Lady of Providence",
+            "Providence Clarksville",
+            "Clarksville Providence",
+            "Providence (Clarksville)",
+            "Our Lady of Providence High School"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Oldenburg Academy of the Immaculate Conception",
+          "tier": "deepcut",
+          "aliases": [
+            "Oldenburg Academy",
+            "Oldenburg",
+            "OA"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Father Michael Shawe Memorial High School",
+          "tier": "krillion",
+          "aliases": [
+            "Shawe Memorial",
+            "Shawe",
+            "Father Michael Shawe",
+            "Madison Shawe",
+            "Shawe Memorial High School"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ],
+      "notes": "Closed set: the 11 high schools named on the source (re-read 2026-12-10), seven operated by the archdiocese and four by religious institutes. The source notes that in July 2019 the archdiocese said Brebeuf was 'no longer recognized as a Catholic institution' but it still lists the school, so Brebeuf is kept. Guerin Catholic (Noblesville) is not on the archdiocese's list and is not an answer. Bare 'Providence' is deliberately not aliased because it could mean Providence Cristo Rey (Indianapolis) or Our Lady of Providence (Clarksville). Filed under Athletics because most of these are regular Park Tudor opponents. The archdiocese's own schools page refused automated access, so the Wikipedia list is the only source; independent Catholic schools it does not name (for example Lumen Christi) are not answers."
+    },
+    {
+      "key": "indiana-crossroads-conference-members",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a school that is or has been a member of the Indiana Crossroads Conference.",
+      "answers": [
+        {
+          "answer": "Heritage Christian",
+          "tier": "plankton",
+          "aliases": [
+            "Heritage",
+            "Heritage Christian School"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "plankton",
+          "aliases": [
+            "Ritter",
+            "Cardinal Ritter High School",
+            "indianapolis cardinal ritter",
+            "crhs"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "plankton",
+          "aliases": [
+            "Covenant",
+            "Covenant Christian High School"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Park Tudor",
+          "tier": "schooler",
+          "aliases": [
+            "PT",
+            "Park Tudor School",
+            "Indianapolis Park Tudor"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Scecina Memorial",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina",
+            "Scecina Memorial High School",
+            "Father Thomas Scecina",
+            "Secina",
+            "Scecena",
+            "indianapolis scecina"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Lutheran",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Lutheran",
+            "Lutheran High School",
+            "Lutheran High School of Indianapolis",
+            "indy lutheran"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [
+            "Speedway High School",
+            "speedway sparkplugs"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Beech Grove",
+          "tier": "rare",
+          "aliases": [
+            "Beech Grove High School",
+            "BG"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian",
+          "tier": "rare",
+          "aliases": [
+            "Greenwood Christian Academy",
+            "GCA"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Lapel",
+          "tier": "rare",
+          "aliases": [
+            "Lapel High School"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "deepcut",
+          "aliases": [
+            "Monrovia High School"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "deepcut",
+          "aliases": [
+            "Triton",
+            "TC"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Cascade",
+          "tier": "krillion",
+          "aliases": [
+            "Cascade High School"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "Closed set: six current members as of 2026-27 (Cardinal Ritter, Covenant Christian, Greenwood Christian, Heritage Christian, Lutheran, Scecina) and seven former members (Beech Grove, Park Tudor 2005-2019, Lapel, Monrovia, Cascade, Speedway, Triton Central). Beech Grove, Monrovia, Speedway and Triton Central left in 2025 to form the Hoosier Legends Conference; Park Tudor left in 2019 for the Pioneer Conference. All 13 re-read against the source on 2026-12-10; Covenant Christian joined in 2024 and Greenwood Christian and Heritage Christian in July 2025. Integration 2026-12-10: pt-park-tudor-deep-cuts-crossroads-conference-members was dropped as a duplicate of this question and 5 of its aliases were merged in."
+    },
+    {
+      "key": "indiana-crossroads-conference-mascots",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name the mascot of a school that is or has been in the Indiana Crossroads Conference.",
+      "answers": [
+        {
+          "answer": "Panthers",
+          "tier": "plankton",
+          "aliases": [
+            "Panther",
+            "Park Tudor Panthers"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Eagles",
+          "tier": "plankton",
+          "aliases": [
+            "Eagle",
+            "Heritage Christian Eagles"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Raiders",
+          "tier": "schooler",
+          "aliases": [
+            "Raider",
+            "Ritter Raiders",
+            "Cardinal Ritter Raiders"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Warriors",
+          "tier": "schooler",
+          "aliases": [
+            "Warrior",
+            "Covenant Warriors",
+            "Covenant Christian Warriors"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Crusaders",
+          "tier": "schooler",
+          "aliases": [
+            "Crusader",
+            "Scecina Crusaders"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Sparkplugs",
+          "tier": "schooler",
+          "aliases": [
+            "Sparkplug",
+            "Spark Plug",
+            "Plugs",
+            "Speedway Sparkplugs"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Saints",
+          "tier": "rare",
+          "aliases": [
+            "Saint",
+            "Lutheran Saints"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Hornets",
+          "tier": "rare",
+          "aliases": [
+            "Hornet",
+            "Beech Grove Hornets"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Cougars",
+          "tier": "rare",
+          "aliases": [
+            "Cougar",
+            "Greenwood Christian Cougars"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Bulldogs",
+          "tier": "deepcut",
+          "aliases": [
+            "Bulldog",
+            "Lapel Bulldogs",
+            "Monrovia Bulldogs",
+            "Dogs"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Tigers",
+          "tier": "deepcut",
+          "aliases": [
+            "Tiger",
+            "Triton Central Tigers"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Cadets",
+          "tier": "krillion",
+          "aliases": [
+            "Cadet",
+            "Cascade Cadets"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "Closed set of 12 distinct mascots for the 13 current and former members listed on the source: Cardinal Ritter Raiders, Covenant Christian Warriors, Greenwood Christian Cougars, Heritage Christian Eagles, Lutheran Saints, Scecina Crusaders, Beech Grove Hornets, Park Tudor Panthers, Lapel Bulldogs, Monrovia Bulldogs, Cascade Cadets, Speedway Sparkplugs, Triton Central Tigers. Lapel and Monrovia share Bulldogs. School names are not accepted."
+    },
+    {
+      "key": "mic-members",
+      "category": "Athletics",
+      "type": "school",
+      "text": "Name a school that is or has been a member of the Metropolitan Interscholastic Conference (MIC).",
+      "answers": [
+        {
+          "answer": "North Central",
+          "tier": "plankton",
+          "aliases": [
+            "NC",
+            "NCHS",
+            "North Central High School",
+            "Indianapolis North Central"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [
+            "Carmel High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "plankton",
+          "aliases": [
+            "BD",
+            "Ben Davis High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "plankton",
+          "aliases": [
+            "LN",
+            "Lawrence North High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "schooler",
+          "aliases": [
+            "Warren",
+            "WC",
+            "Warren Central High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "schooler",
+          "aliases": [
+            "LC",
+            "Lawrence Central High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [
+            "Pike High School",
+            "Indianapolis Pike"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "rare",
+          "aliases": [
+            "CG",
+            "Center Grove High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Terre Haute South",
+          "tier": "deepcut",
+          "aliases": [
+            "TH South",
+            "Terre Haute South Vigo",
+            "THS"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Terre Haute North",
+          "tier": "krillion",
+          "aliases": [
+            "TH North",
+            "Terre Haute North Vigo",
+            "THN"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Closed set of 10. Eight members for 2026-27: Ben Davis, Carmel, Center Grove, Lawrence Central, Lawrence North, North Central, Pike, Warren Central. Carmel and Center Grove were voted out in December 2021 and, per a September 2025 vote, rejoin for the 2026-27 school year. Terre Haute North and Terre Haute South were members from 1997 to 2013. Bare 'Lawrence' and bare 'Terre Haute' are ambiguous and not aliased."
+    },
+    {
+      "key": "mic-mascots",
+      "category": "Athletics",
+      "type": "generic",
+      "text": "Name the mascot of a current member of the Metropolitan Interscholastic Conference (MIC).",
+      "answers": [
+        {
+          "answer": "Panthers",
+          "tier": "plankton",
+          "aliases": [
+            "Panther",
+            "North Central Panthers",
+            "NC Panthers"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Greyhounds",
+          "tier": "plankton",
+          "aliases": [
+            "Greyhound",
+            "Hounds",
+            "Grayhounds",
+            "Carmel Greyhounds"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Giants",
+          "tier": "schooler",
+          "aliases": [
+            "Giant",
+            "Ben Davis Giants"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Wildcats",
+          "tier": "schooler",
+          "aliases": [
+            "Wildcat",
+            "Cats",
+            "Lawrence North Wildcats",
+            "LN Wildcats"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Warriors",
+          "tier": "schooler",
+          "aliases": [
+            "Warrior",
+            "Warren Central Warriors"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Trojans",
+          "tier": "rare",
+          "aliases": [
+            "Trojan",
+            "Center Grove Trojans",
+            "CG Trojans"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Bears",
+          "tier": "rare",
+          "aliases": [
+            "Bear",
+            "Lawrence Central Bears",
+            "LC Bears"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Red Devils",
+          "tier": "deepcut",
+          "aliases": [
+            "Red Devil",
+            "Devils",
+            "Pike Red Devils"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Closed set: the eight MIC members for 2026-27 as listed on the source (Ben Davis Giants, Carmel Greyhounds, Center Grove Trojans, Lawrence Central Bears, Lawrence North Wildcats, North Central Panthers, Pike Red Devils, Warren Central Warriors). Former members Terre Haute North (Patriots) and Terre Haute South (Braves) are excluded. No krillion is assigned because every answer belongs to a large, well-known school. School names are not accepted."
+    },
+    {
+      "key": "ihsaa-state-finals-venues",
+      "category": "Athletics",
+      "type": "place",
+      "text": "Name a venue that hosts an IHSAA state finals.",
+      "answers": [
+        {
+          "answer": "Lucas Oil Stadium",
+          "tier": "plankton",
+          "aliases": [
+            "Lucas Oil",
+            "Lucas Oil Stadium Indianapolis",
+            "LOS"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Gainbridge Fieldhouse",
+          "tier": "plankton",
+          "aliases": [
+            "Gainbridge",
+            "Bankers Life Fieldhouse",
+            "Bankers Life",
+            "Conseco Fieldhouse",
+            "Conseco",
+            "The Fieldhouse"
+          ],
+          "sourceIds": [
+            "s11",
+            "s13",
+            "s14",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Victory Field",
+          "tier": "schooler",
+          "aliases": [
+            "Victory",
+            "Victory Field Indianapolis"
+          ],
+          "sourceIds": [
+            "s20"
+          ]
+        },
+        {
+          "answer": "Indiana University Natatorium",
+          "tier": "schooler",
+          "aliases": [
+            "IU Natatorium",
+            "Natatorium",
+            "The Nat",
+            "IUPUI Natatorium",
+            "IU Indianapolis Natatorium",
+            "Nat"
+          ],
+          "sourceIds": [
+            "s15",
+            "s39"
+          ]
+        },
+        {
+          "answer": "North Central High School",
+          "tier": "schooler",
+          "aliases": [
+            "North Central",
+            "NC",
+            "NCHS",
+            "North Central Track",
+            "North Central High School Track & Field Complex",
+            "North Central Track and Field Complex",
+            "Barbara S. Wynne Tennis Center",
+            "Barbara Wynne Tennis Center",
+            "Wynne Tennis Center",
+            "North Central Tennis Center"
+          ],
+          "sourceIds": [
+            "s22",
+            "s40",
+            "s32",
+            "s33",
+            "s35"
+          ]
+        },
+        {
+          "answer": "Park Tudor School",
+          "tier": "schooler",
+          "aliases": [
+            "Park Tudor",
+            "PT",
+            "PTS",
+            "Park Tudor Tennis Courts",
+            "Park Tudor Tennis Center"
+          ],
+          "sourceIds": [
+            "s34",
+            "s36"
+          ]
+        },
+        {
+          "answer": "Lawrence North High School",
+          "tier": "rare",
+          "aliases": [
+            "Lawrence North",
+            "LN",
+            "LNHS"
+          ],
+          "sourceIds": [
+            "s24"
+          ]
+        },
+        {
+          "answer": "Michael Carroll Track & Soccer Stadium",
+          "tier": "rare",
+          "aliases": [
+            "Michael Carroll Stadium",
+            "Carroll Stadium",
+            "Michael A. Carroll Stadium",
+            "Michael Carroll",
+            "IU Indianapolis Stadium",
+            "IUPUI Stadium",
+            "Carroll Track and Soccer Stadium"
+          ],
+          "sourceIds": [
+            "s16",
+            "s37"
+          ]
+        },
+        {
+          "answer": "Corteva Coliseum",
+          "tier": "rare",
+          "aliases": [
+            "Fairgrounds Coliseum",
+            "State Fairgrounds Coliseum",
+            "Indiana Farmers Coliseum",
+            "Pepsi Coliseum",
+            "Coliseum",
+            "State Fairgrounds",
+            "Indiana State Fairgrounds",
+            "Corteva"
+          ],
+          "sourceIds": [
+            "s25"
+          ]
+        },
+        {
+          "answer": "LaVern Gibson Championship Cross Country Course",
+          "tier": "deepcut",
+          "aliases": [
+            "LaVern Gibson",
+            "Lavern Gibson Course",
+            "LaVern Gibson Cross Country Course",
+            "Gibson Course",
+            "Wabash Valley Family Sports Center",
+            "Terre Haute Cross Country Course",
+            "Lavern Gibson Championship Course"
+          ],
+          "sourceIds": [
+            "s17",
+            "s38"
+          ]
+        },
+        {
+          "answer": "Prairie View Golf Club",
+          "tier": "deepcut",
+          "aliases": [
+            "Prairie View",
+            "Prairie View Golf Course",
+            "Prairie View GC"
+          ],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "Bittinger Stadium",
+          "tier": "deepcut",
+          "aliases": [
+            "Bittinger",
+            "Purdue Bittinger Stadium",
+            "Purdue Softball Stadium"
+          ],
+          "sourceIds": [
+            "s21"
+          ]
+        },
+        {
+          "answer": "Worthen Arena",
+          "tier": "deepcut",
+          "aliases": [
+            "Worthen",
+            "Ball State Worthen Arena",
+            "John E. Worthen Arena",
+            "Worthen Arena Ball State"
+          ],
+          "sourceIds": [
+            "s30"
+          ]
+        },
+        {
+          "answer": "Community Health Network Events Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Grand Park Events Center",
+            "Grand Park",
+            "Community Health Network Event Center",
+            "Grand Park Sports Campus",
+            "Events Center at Grand Park"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "answer": "Battle Ground Golf Club",
+          "tier": "krillion",
+          "aliases": [
+            "Battle Ground",
+            "Battle Ground GC",
+            "Battleground",
+            "Battle Ground Golf Course"
+          ],
+          "sourceIds": [
+            "s19"
+          ]
+        }
+      ],
+      "notes": "Membership rule: the site named on the most recent ihsaa.org state finals page that names a site, as read on 2026-12-10 (2026-27 pages for fall and winter sports, 2025-26 pages for spring sports and gymnastics). All 24 sanctioned-sport tournaments were checked, 15 venues result. Football: Lucas Oil Stadium. Boys and girls basketball, boys wrestling, girls volleyball: Gainbridge Fieldhouse. Girls wrestling: Corteva Coliseum. Boys and girls swimming and diving: IU Natatorium. Boys and girls soccer: Michael Carroll Track & Soccer Stadium. Boys and girls cross country: LaVern Gibson course, Terre Haute. Girls golf: Battle Ground Golf Club. Boys golf: Prairie View Golf Club, Carmel. Baseball: Victory Field. Softball: Bittinger Stadium at Purdue. Boys, girls and unified track and field, plus boys and girls team tennis (Barbara S. Wynne Tennis Center): North Central High School. Boys and girls tennis singles and doubles: Park Tudor School. Boys volleyball: Lawrence North High School. Unified flag football: Community Health Network Events Center, Westfield. Gymnastics: Worthen Arena, Ball State (March 2026; the 2027 site is listed as TBD, so re-check). Earlier-round sites (sectional, regional, semi-state) are not answers. Former names of the same building are aliases. Spring 2027 sites may differ from the 2026 sites."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 366,
+    "answersRemoved": 0,
+    "answersAdded": 6,
+    "method": "Skeptic pass. Every closed set was re-read in full against its source and compared name by name: Wikipedia pages for the Pioneer, Indiana Crossroads and Metropolitan Interscholastic conferences, the boys basketball tournament champions table, the Mr. Basketball and Miss Basketball winner tables, the Marion County table of the list of Indiana high schools, the Archdiocese of Indianapolis schools list, and the IHSAA sports list on both Wikipedia and ihsaa.org. Mr. Basketball winners and schools for 1939-2003 were cross-checked against the IHSAA archive list. Every ihsaa.org state finals page cited for venues was re-fetched, and the pages for girls soccer, girls cross country, girls swimming, girls track, boys and girls tennis (team and individual), gymnastics and both unified sports were added. No listed answer failed its check. Added: the 2026 Miss Basketball winner, two IHSAA provisional member schools in Indianapolis, and three state finals venues (Park Tudor School, Worthen Arena, Community Health Network Events Center). Aliases that were ambiguous between two answers or between several schools were removed (Jeff, Jefferson, GC, Master, Masters, CHS, SHS, RHS, LHS, HCS, Jackie Young Jr). Not verified: archindy.org refused automated access and the IHSAA member directory on myihsaa.net was not read, so the Catholic schools set rests on Wikipedia alone and the Marion County set is a documented subset."
+  }
+}

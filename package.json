@@ -13,6 +13,8 @@
     "db:remote": "wrangler d1 migrations apply openkrillion --remote --config wrangler.production.jsonc",
     "db:vercel": "node scripts/migrate-vercel.mjs",
     "check": "node scripts/audit.mjs",
+    "bank:build": "node scripts/build-bank.mjs",
+    "bank:check": "node scripts/check-bank.mjs",
     "test:browser": "node scripts/browser-audit.mjs",
     "test:audio": "node scripts/audio-audit.mjs",
     "test:mobile": "node scripts/mobile-flow-audit.mjs",

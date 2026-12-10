@@ -1,0 +1,43 @@
+{
+  "_about": "History additions from the history-deep research pass of 2026-12-10. Sources are listed in packs/pt2-history-deep.json under the ids quoted below.",
+  "_sources": {
+    "pt-65": "Alias spellings only. \"Wendell S. Brooks\" is the form used by the Encyclopedia of Indianapolis (Knickerbacker Hall entry, source e3). No head beyond those already added by 70-history.json could be verified.",
+    "pt-25": "Tennis Center: the school's 2025 Alumni Weekend schedule (https://boostmyschool.com/orgs/parktudor/events/parktudor-alumni-weekend/schedule) places Pickle@Park at the \"Park Tudor Tennis Center\". A pump house named in the 2005 National Register form for Foster Hall was removed from this patch in review because nothing retrieved shows it still stands in 2026.",
+    "pt-pt-history-milestone-years": "1928: the Encyclopedia of Indianapolis (Marian University Mansions, source e4) and Wikipedia (Carl G. Fisher, source w7) date Park School's move onto the Fisher estate to 1928. 1967: the Encyclopedia (Meridian Hills entry, https://indyencyclopedia.org/meridian-hills/) says the College Avenue campus \"opened as Park School in 1967\", and the 2011 Wikipedia revision (source w3) says Park School acquired the campus in 1967. Both are alternative dates for moves the question already covers with 1929 and 1966."
+  },
+  "pt-65": {
+    "aliases": {
+      "Wendell Stanton Brooks": [
+        "Wendell S. Brooks"
+      ],
+      "I. Hilda Stewart": [
+        "Hilda Stewart"
+      ]
+    }
+  },
+  "pt-25": {
+    "add": [
+      {
+        "answer": "Tennis Center",
+        "tier": "rare",
+        "aliases": [
+          "Park Tudor Tennis Center"
+        ]
+      }
+    ]
+  },
+  "pt-pt-history-milestone-years": {
+    "add": [
+      {
+        "answer": "1928",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "1967",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ]
+  }
+}

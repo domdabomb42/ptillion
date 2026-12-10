@@ -1,0 +1,353 @@
+{
+ "pt-pt2-alumni-alumni-born-1980-or-later": {
+  "scores": {
+   "Jaren Jackson Jr.": 5,
+   "Yogi Ferrell": 5,
+   "Midwxst": 4,
+   "Trevon Bluiett": 3,
+   "Carlie Irsay-Gordon": 3,
+   "Eli Simon": 2,
+   "Ed Carpenter": 3,
+   "Micah Johnson": 2,
+   "Casey Foyt": 1,
+   "Kalen Jackson": 2,
+   "Drew Elliott": 1,
+   "Melanie Wood": 1
+  },
+  "gem": "Melanie Wood"
+ },
+ "pt-pt2-alumni-alumni-colleges": {
+  "scores": {
+   "Indiana University": 5,
+   "Michigan State University": 4,
+   "Harvard University": 4,
+   "Xavier University": 2,
+   "Duke University": 3,
+   "Princeton University": 3,
+   "University of Notre Dame": 3,
+   "University of Pennsylvania": 2,
+   "Massachusetts Institute of Technology": 2,
+   "New York University": 2,
+   "Northwestern University": 2,
+   "Vanderbilt University": 2,
+   "DePauw University": 2,
+   "Syracuse University": 1,
+   "Vassar College": 1,
+   "University of Chicago": 2,
+   "Skidmore College": 1,
+   "Davidson College": 1,
+   "University of Cambridge": 1,
+   "University of Illinois": 1,
+   "University of Virginia": 1,
+   "Juilliard School": 1,
+   "Western Michigan University": 1,
+   "Herron School of Art": 1,
+   "Hillsdale College": 1
+  },
+  "gem": "Xavier University"
+ },
+ "pt-pt2-alumni-alumni-led-organizations": {
+  "scores": {
+   "Indianapolis Colts": 5,
+   "Simon Property Group": 4,
+   "Indiana Pacers": 4,
+   "Ed Carpenter Racing": 3,
+   "Gorgeous Ladies of Wrestling": 2,
+   "Davidson College": 1,
+   "Women of Wrestling": 1,
+   "DePauw University": 1,
+   "Indianapolis Racers": 1,
+   "Chicago Symphony Chorus": 1,
+   "Bowen McCauley Dance Company": 1,
+   "UC Davis School of Medicine": 1,
+   "Jacobs School of Medicine and Biomedical Sciences": 1,
+   "Oxford College of Emory University": 1,
+   "Indiana National Corporation": 1,
+   "World Roller Hockey League": 1,
+   "Pro Beach Hockey": 1,
+   "Chorus America": 1,
+   "L. M. DeVoe Co.": 1,
+   "Theater of the Apes": 1
+  },
+  "gem": "Gorgeous Ladies of Wrestling"
+ },
+ "pt-pt2-alumni-alumni-major-honors": {
+  "scores": {
+   "NBA All-Star": 5,
+   "NBA Defensive Player of the Year": 4,
+   "McDonald's All-American": 3,
+   "Grammy Award": 3,
+   "All-American": 3,
+   "NBA All-Rookie Team": 2,
+   "NBA All-Defensive Team": 2,
+   "Indianapolis 500 pole position": 2,
+   "MacArthur Fellowship": 1,
+   "Caldecott Medal": 1,
+   "National Book Award": 1,
+   "Big Ten Defensive Player of the Year": 2,
+   "Big Ten Freshman of the Year": 1,
+   "Legion of Honour": 1,
+   "Phi Beta Kappa": 1,
+   "National Academy of Sciences": 1,
+   "Putnam Fellow": 1,
+   "Alan T. Waterman Award": 1,
+   "Morgan Prize": 1,
+   "EuroCup Top Scorer": 1,
+   "Emmy Award": 2,
+   "Guggenheim Fellowship": 1,
+   "Ig Nobel Prize": 1
+  },
+  "gem": "Indianapolis 500 pole position"
+ },
+ "pt-pt2-alumni-alumni-screen-credits": {
+  "scores": {
+   "American Pie 2": 2,
+   "America's Next Top Model": 3,
+   "American Pie": 4,
+   "There's Something About Mary": 3,
+   "Gorgeous Ladies of Wrestling": 2,
+   "Me, Myself & Irene": 2,
+   "Hall Pass": 2,
+   "Women of Wrestling": 1,
+   "Spare Parts": 1,
+   "Say It Isn't So": 1,
+   "Red Doors": 1,
+   "Demoted": 1,
+   "The Pool Boys": 1,
+   "Open House": 1,
+   "Dancing Across Borders": 1,
+   "Pro Beach Hockey": 1,
+   "Triple Crown of Polo": 1,
+   "13 Dead Men": 1
+  },
+  "gem": "Hall Pass"
+ },
+ "pt-pt2-alumni-arts-and-entertainment-alumni": {
+  "scores": {
+   "Midwxst": 5,
+   "Drew Elliott": 2,
+   "Micah Johnson": 2,
+   "J. B. Rogers": 2,
+   "Janet Flanner": 2,
+   "David McLane": 1,
+   "Mia Riverton": 1,
+   "Ayun Halliday": 1,
+   "Lucy Bowen McCauley": 1,
+   "Anne Hendricks Bass": 1,
+   "Margaret Hodges": 1,
+   "Margaret Hillis": 1,
+   "Bertina Foltz": 1,
+   "Ruth Page": 1,
+   "Bruz Fletcher": 1
+  },
+  "gem": "Janet Flanner"
+ },
+ "pt-pt2-alumni-division-i-athletes": {
+  "scores": {
+   "Yogi Ferrell": 5,
+   "Jaren Jackson Jr.": 5,
+   "Trevon Bluiett": 4,
+   "Micah Johnson": 2,
+   "Bryce Moore": 2,
+   "Brandon Tiassum": 1,
+   "Isaiah Rice": 1,
+   "Chuck DeVoe": 1
+  },
+  "gem": "Micah Johnson"
+ },
+ "pt-pt2-alumni-division-i-colleges": {
+  "scores": {
+   "Indiana University": 5,
+   "Michigan State University": 4,
+   "Xavier University": 3,
+   "University of Notre Dame": 3,
+   "Vanderbilt University": 2,
+   "Western Michigan University": 1,
+   "Princeton University": 2,
+   "Purdue University Fort Wayne": 1,
+   "University of St. Thomas": 1
+  },
+  "gem": "Vanderbilt University"
+ },
+ "pt-pt2-alumni-ed-carpenter-racing-teams": {
+  "scores": {
+   "Ed Carpenter Racing": 5,
+   "A. J. Foyt Enterprises": 3,
+   "Sarah Fisher Racing": 2,
+   "Panther Racing": 3,
+   "Vision Racing": 2,
+   "CFH Racing": 1,
+   "Red Bull Cheever Racing": 1,
+   "Sinden Racing": 1,
+   "PDM Racing": 1
+  },
+  "gem": "Vision Racing"
+ },
+ "pt-pt2-alumni-ferrell-bluiett-minor-and-overseas-clubs": {
+  "scores": {
+   "Salt Lake City Stars": 2,
+   "Westchester Knicks": 3,
+   "Long Island Nets": 3,
+   "Panathinaikos": 4,
+   "Shanghai Sharks": 2,
+   "Cedevita Olimpija": 1,
+   "Budućnost": 1,
+   "Beşiktaş": 2,
+   "Hamburg Towers": 1,
+   "Limoges CSP": 1,
+   "Victoria Libertas Pesaro": 1,
+   "MKS Dąbrowa Górnicza": 1
+  },
+  "gem": "Shanghai Sharks"
+ },
+ "pt-pt2-alumni-micah-johnson-teams": {
+  "scores": {
+   "Chicago White Sox": 5,
+   "Los Angeles Dodgers": 4,
+   "Atlanta Braves": 3,
+   "Durham Bulls": 2,
+   "Charlotte Knights": 2,
+   "Oklahoma City Dodgers": 1,
+   "Gwinnett Braves": 1,
+   "Birmingham Barons": 2,
+   "Winston-Salem Dash": 1,
+   "Kannapolis Intimidators": 1,
+   "Rome Braves": 1,
+   "Gulf Coast Braves": 1,
+   "Arizona League White Sox": 1,
+   "Great Falls Voyagers": 1
+  },
+  "gem": "Durham Bulls"
+ },
+ "pt-pt2-alumni-midwxst-releases": {
+  "scores": {
+   "Trying": 5,
+   "E3": 4,
+   "Back in Action": 4,
+   "Summer03": 3,
+   "Archangel": 2,
+   "Tally": 2,
+   "I Know You Hate Me": 2,
+   "Better Luck Next Time.": 3,
+   "Secrets": 2,
+   "Solitude In Silence": 1
+  },
+  "gem": "Archangel"
+ },
+ "pt-pt2-alumni-ruth-lilly-colleges": {
+  "scores": {
+   "Indiana University": 5,
+   "Butler University": 4,
+   "University of Indianapolis": 3,
+   "DePauw University": 3,
+   "Marian University": 3,
+   "Wabash College": 2,
+   "Duke University": 2,
+   "Hanover College": 2,
+   "Franklin College": 1,
+   "Anderson University": 1,
+   "Tufts University": 1
+  },
+  "gem": "Wabash College"
+ },
+ "pt-pt2-alumni-scholars-leaders-alumni": {
+  "scores": {
+   "Eli Simon": 3,
+   "Carlie Irsay-Gordon": 4,
+   "Ruth Lilly": 5,
+   "Melanie Wood": 2,
+   "Bernard Vonnegut": 3,
+   "Tom Binford": 1,
+   "Douglas A. Hicks": 1,
+   "John C. Ruckelshaus": 2,
+   "David L. Cornwell": 1,
+   "Allison Brashear": 1,
+   "Anne Hendricks Bass": 1,
+   "Chuck DeVoe": 1,
+   "Gertrude Sawyer": 1,
+   "Katharine F. Pantzer": 1
+  },
+  "gem": "Melanie Wood"
+ },
+ "pt-pt2-alumni-sports-figures-alumni": {
+  "scores": {
+   "Jaren Jackson Jr.": 5,
+   "Yogi Ferrell": 5,
+   "Carlie Irsay-Gordon": 4,
+   "Trevon Bluiett": 3,
+   "Ed Carpenter": 3,
+   "Micah Johnson": 2,
+   "Kalen Jackson": 2,
+   "Casey Foyt": 1,
+   "Neil Funk": 1,
+   "Tom Binford": 1,
+   "Chuck DeVoe": 1
+  },
+  "gem": "Neil Funk"
+ },
+ "pt-pt2-alumni-tudor-hall-alumnae": {
+  "scores": {
+   "Ruth Lilly": 5,
+   "Janet Flanner": 3,
+   "Anne Hendricks Bass": 2,
+   "Margaret Hillis": 2,
+   "Margaret Hodges": 2,
+   "Bertina Foltz": 1,
+   "Katharine F. Pantzer": 1,
+   "Ruth Page": 2,
+   "Gertrude Sawyer": 1
+  },
+  "gem": "Ruth Page"
+ },
+ "pt-pt2-arts-publications-arts-events-2022-2026": {
+  "scores": {
+   "Upper School Spring Musical": 5,
+   "Fall Play": 5,
+   "Senior Serenade": 3,
+   "Middle School Musical": 4,
+   "Upper School Spring Concert": 3,
+   "ISSMA Solo & Ensemble": 3,
+   "Brisket and Brews": 1,
+   "Young Strings Concert": 2,
+   "7th/8th Grade Choir Concert": 2,
+   "7th/8th Grade Instrumental Concert": 1,
+   "6th Grade Concert": 2,
+   "5th Grade Concert": 2,
+   "Applied Music at The Cabaret": 1
+  },
+  "gem": "Young Strings Concert"
+ },
+ "pt-pt2-arts-publications-school-publications": {
+  "scores": {
+   "The Tribune": 5,
+   "Chronicle": 4,
+   "The Artisan": 4,
+   "The Phoenix": 3,
+   "Park Tudor Times": 1,
+   "Annual Report": 2,
+   "Curriculum Guide": 2,
+   "Words of War": 2,
+   "The Apple Press": 1,
+   "Viewbook": 1,
+   "The Park Tudor Story": 1,
+   "PT2020": 1,
+   "Park Tudor School: The First 100 Years": 1,
+   "The Red and Black": 1
+  },
+  "gem": "Words of War"
+ },
+ "pt-pt2-arts-publications-student-stage-productions": {
+  "scores": {
+   "You Can't Take It with You": 2,
+   "Mean Girls": 5,
+   "Firebringer": 3,
+   "Newsies Jr.": 3,
+   "The Little Mermaid Jr.": 3,
+   "Legally Blonde": 4,
+   "Macbeth": 3,
+   "Beauty and the Beast Jr.": 2,
+   "The Music Man Jr.": 2
+  },
+  "gem": "You Can't Take It with You"
+ }
+}

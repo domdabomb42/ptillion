@@ -1,0 +1,1508 @@
+{
+  "pack": "pt3-history",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "site-history",
+      "url": "https://www.parktudor.org/about/history",
+      "title": "Park Tudor School: History (read 2026-12-10, saved in research/site/school-pages.txt)"
+    },
+    {
+      "id": "site-notable-alumni",
+      "url": "https://www.parktudor.org/about/notable-alumni",
+      "title": "Park Tudor School: Notable Alumni (read 2026-12-10, saved in research/site/school-pages.txt)"
+    },
+    {
+      "id": "site-administration",
+      "url": "https://www.parktudor.org/about/school-administration",
+      "title": "Park Tudor School: School Administration (read 2026-12-10, saved in research/site/school-pages.txt)"
+    },
+    {
+      "id": "site-board",
+      "url": "https://www.parktudor.org/about/board-of-directors",
+      "title": "Park Tudor School: Board of Directors and Board of Trustees (read 2026-12-10, saved in research/site/school-pages.txt)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "pre-merger-heads",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a head of Tudor Hall or Park School before the 1970 merger.",
+      "answers": [
+        {
+          "answer": "Fredonia Allen",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Nell Farrar",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Florence J. Morgan",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Hazel McKee",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "I. Hilda Stewart",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Patricia J. Fulton",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Alma Whitford",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "James T. Barrett",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Clifton O. Page",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "E. Francis Bowditch",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "John Caldow",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Norman Johnson",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Gaither Garrett",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Earl L. Kimber",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Nathaniel H. Batchelder, Jr.",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Richard M. Garten",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "William A. McCluskey III",
+          "tier": "rare",
+          "aliases": [
+            "William McCluskey"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        }
+      ],
+      "notes": "Closed set of 17 from the leadership lists on the history page. Tudor Hall (7): Allen 1902-1927, Farrar 1927-1929, Morgan 1929-1930, McKee (acting) 1930-1931, Stewart 1931-1961, Fulton 1961-1962, Whitford 1963-1970; the six-member administrative committee of 1962-1963 is not a person and is left out. Boys Preparatory / Park School (10): Barrett 1920-1928, Page 1928-1939, Bowditch 1939-1941, Caldow 1941-1948, Johnson 1948-1952, Garrett 1952-1957, Kimber (acting) 1957-1958, Batchelder 1959-1960, Garten 1960-1964, McCluskey 1964-1970. The page lists no head for The Brooks School (1914-1920), so Wendell Stanton Brooks, staged earlier from another source, is not an answer. Titles (Miss, Dr.) dropped from the canonical names."
+    },
+    {
+      "key": "distinguished-alumni-award",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a recipient of Park Tudor's Distinguished Alumni Award.",
+      "answers": [
+        {
+          "answer": "Doug Hicks",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Chris Stack",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Erik Ochsner",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kate Lehman Trumbull",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Drew Elliott",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Janis Smith-Gomez",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "David Casey",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Carolyn Balven",
+          "tier": "deepcut",
+          "aliases": [
+            "Lyndi Balven",
+            "Carolyn Hutchison Balven",
+            "Lyndi Hutchison Balven",
+            "Carolyn Hutchison",
+            "Lyndi Hutchison"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "David Chambers",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Cathy Ferree",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Michael Wallace",
+          "tier": "deepcut",
+          "aliases": [
+            "Boomer Wallace",
+            "Michael Boomer Wallace"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Janet Flanner",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Irene Lilly McCutchen",
+          "tier": "deepcut",
+          "aliases": [
+            "Renie McCutchen",
+            "Renie Lilly McCutchen",
+            "Renie Lilly",
+            "Irene Lilly"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Marya Jones",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Sam Jones",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Michael Jones",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Susan Batchelder Plimpton",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Ed Harris III",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Neil Funk",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kay Ryan Booth",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Hurst Groves",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Emily Moore Sturman",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Jim Sturman",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Alan Keller",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Elizabeth Wiest Johnson",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Frank Watanabe",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "John Krauss",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Leanne Smith Hardy",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Rob Brown",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Steve Colwell",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Paul Colwell",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Ralph Colwell",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Anne Delizzoni Lanier",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Allison Brashear",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "John N. Atcheson",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Susanah Mayberry Mead",
+          "tier": "deepcut",
+          "aliases": [
+            "Susie Mead",
+            "Susie Mayberry Mead",
+            "Susie Mayberry"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "John Neighbours",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "William C. Baker Jr.",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Barbara Kroeger Gamble",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Richard A. West",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Thomas Osborne",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Katharine Mothershead Kruse",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Charles Black",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Gordon D. Wishard",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Sally Reahard",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "William Rhodehamel",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Megan Crowell Rhodehamel",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "William S. Hall",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Dob Bennett",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Deborah Stuart Everett",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Charles E. Test",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Joel C. Boaz",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Frederick D. Leete III",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kathryn A. Bard",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Susan McVie Tolbert",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Garvin Eddy",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Andrea Neal",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Louis C. Randle",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Ellen Wardwell Lee",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Lori Stephens-Bonner",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Marianne Williams Tobias",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Norbert F. Schaefer Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "Bud Schaefer",
+            "Norbert Bud Schaefer"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Sherry Mills",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Steve Cagle",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Alex Carroll",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Myrta Pulliam",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Joseph Meyer Bloch Jr.",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Catherine Wood Lawson",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kathryn Lasky Knight",
+          "tier": "rare",
+          "aliases": [
+            "Kathryn Lasky"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Bernard Vonnegut",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Lucina Ball Moxley",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Paul H. Buchanan Jr.",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Linda Hamilton McLaughlin",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Allen Whitehill Clowes",
+          "tier": "schooler",
+          "aliases": [
+            "Allen W. Clowes"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Sarah Margaret Moore Hodges",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Thomas C. Binford",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Margaret E. Hillis",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        }
+      ],
+      "notes": "The full Distinguished Alumni Award section of the Notable Alumni page (award established 1987, open to Park Tudor, Tudor Hall and Park School alumni), 1987 through 2026. Joint awards are split into people: Marya, Sam and Michael Jones (2017); Steve, Paul and Ralph Colwell (2008); William and Megan Crowell Rhodehamel (2004). \"The Rogers Family\" (1997) and \"Park Tudor Class of 1971\" are left out because the page names no individuals. Nicknames the page prints in quotation marks or parentheses are aliases: Lyndi (Carolyn Balven, with her maiden name Hutchison), Boomer (Michael Wallace), Renie (Irene Lilly McCutchen), Susie (Susanah Mayberry Mead), Bud (Norbert F. Schaefer Jr.). The page prints \"Judge Paul H. Buchanan Jr.\"; the title is dropped. Bare surnames Jones, Colwell, Rhodehamel and Sturman fit more than one answer and are not aliases. Integration 2026-12-10: pt-pt3-history-pre-1971-alumni-on-notable-page was dropped as a duplicate of this question and 0 of its aliases were merged in."
+    },
+    {
+      "key": "young-alumni-and-phoenix-features",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page.",
+      "answers": [
+        {
+          "answer": "Richard Ni",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Pavani Peri",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Spencer Summerville",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Colton Voege",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Jacobi Petrucciani",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Prahasith Veluvolu",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Steve Schenberg",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kalen Irsay Jackson",
+          "tier": "schooler",
+          "aliases": [
+            "Kalen Irsay"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Danny Chin",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Jen Bohler Johansen",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Melissa Sondhi",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Robert Black",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Maya Leibman",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Becca Ito",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Katie Ito",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Lisa Muloma",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Skye Wallin",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Melanie Matchett Wood",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Evan Lee",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Jason Sondhi",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "J.B. Rogers",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Jay Ferguson",
+          "tier": "rare",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Casey Mitchell Kelley",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kirstin Brueckmann",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kelly Lamm Teller",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Michael Harris",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Bob Markley",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Erin Hoffman",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Nolan Smith",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Matt Lanter",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Fletcher Heisler",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Kathryn Bard",
+          "tier": "deepcut",
+          "aliases": [
+            "Kathryn A. Bard"
+          ],
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        },
+        {
+          "answer": "Yaw Anokwa",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-notable-alumni"
+          ]
+        }
+      ],
+      "notes": "Two lists from the Notable Alumni page combined because the award alone has 7 names. Young Alumni Impact Award: Richard Ni (2026), Pavani Peri (2025), Spencer Summerville (2024), Micah Johnson (2023), Colton Voege, Jacobi Petrucciani and Prahasith Veluvolu (2021). Phoenix magazine alumni features: the 27 cards on the page, with \"Becca '13 and Katie Ito '18\" split into two people; Pavani Peri is on both lists and counted once, so 34 answers. Distinguished Alumni Award recipients are a separate question and do not count here unless they also have a Phoenix feature (Kathryn Bard). All are adult alumni the school features publicly."
+    },
+    {
+      "key": "history-page-milestone-years",
+      "category": "History & Legacy",
+      "type": "generic",
+      "text": "Name a year that Park Tudor's own history page gives for a founding, purchase, move, renaming, gift, merger or building opening.",
+      "answers": [
+        {
+          "answer": "1970",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1902",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "2021",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1914",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1967",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1929",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1966",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1923",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1976",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1988",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1989",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1997",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "2000",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1920",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "1992",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-history"
+          ]
+        }
+      ],
+      "notes": "1902 Tudor Hall School for Girls founded; 1914 Park School began as The Brooks School for boys; 1920 seven businessmen bought it and ran it as Boys Preparatory School; 1923 moved to the former Carl Fisher estate on Cold Spring Road; 1929 renamed Park School; 1966 the Lilly summer home and orchard given to Park School and Marian University; 1967 Park School moved to 7200 N. College Avenue; 1970 merger, Upper School built, small gymnasium added; 1976 Fine Arts Building and Frederic M. Ayres Auditorium opened; 1988 Middle School moved into its own facility; 1989 Ruth Lilly Science Center completed; 1992 expanded gymnasium complex opened; 1997 Lower School renovated and joined to the new Hilbert Early Education Center; 2000 addition joining the Upper School to the Fine Arts Building; 2021 Irsay Family Sports Center opened. Years must match exactly. Not answers: 1903 (first Tudor Hall commencement, a tradition and none of the listed kinds of event), the start and end years of heads, and 1959 or 1960 for Tudor Hall moving to Cold Spring Road, which the page does not date. Note the page puts the Cold Spring Road move in 1923 and the renaming in 1929."
+    },
+    {
+      "key": "history-page-buildings",
+      "category": "History & Legacy",
+      "type": "place",
+      "text": "Name a campus building or facility whose opening, construction or renovation is dated on Park Tudor's history page.",
+      "answers": [
+        {
+          "answer": "Upper School",
+          "tier": "plankton",
+          "aliases": [
+            "High School"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Irsay Family Sports Center for Health and Wellness",
+          "tier": "plankton",
+          "aliases": [
+            "Irsay Family Sports Center",
+            "Irsay Sports Center",
+            "Irsay Center",
+            "Irsay"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Lower School",
+          "tier": "schooler",
+          "aliases": [
+            "Lower School building"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Clowes Commons",
+          "tier": "schooler",
+          "aliases": [
+            "Clowes",
+            "Commons",
+            "Dining Hall"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly Science Center",
+          "tier": "schooler",
+          "aliases": [
+            "Lilly Science Center",
+            "Science Center",
+            "Ruth Lilly"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Middle School",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Frederic M. Ayres Auditorium",
+          "tier": "rare",
+          "aliases": [
+            "Ayres Auditorium",
+            "Ayres",
+            "Auditorium"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Fine Arts Building",
+          "tier": "rare",
+          "aliases": [
+            "Fine Arts",
+            "Arts Building"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Hilbert Early Education Center",
+          "tier": "deepcut",
+          "aliases": [
+            "Hilbert Center",
+            "Hilbert",
+            "Early Education Center"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Gymnasium",
+          "tier": "krillion",
+          "aliases": [
+            "Gym",
+            "Small Gymnasium",
+            "Gymnasium Complex",
+            "Expanded Gymnasium Complex"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        }
+      ],
+      "notes": "From the history page: Lower School building (housed the whole school from 1967, renovated 1997), Clowes Commons (dining hall and theatre in 1967), Upper School (built 1970, renovated 2000), small gymnasium (added 1970) and expanded gymnasium complex (1992), counted as one answer, Fine Arts Building and Frederic M. Ayres Auditorium (1976), Middle School (own facility 1988), Ruth Lilly Science Center (1989), Hilbert Early Education Center (1997), Irsay Family Sports Center for Health and Wellness (2021). Unlike pt-25 the auditorium and the Fine Arts Building are separate answers here because the page names both, and Foster Hall is not an answer because the page does not mention it."
+    },
+    {
+      "key": "history-page-people",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a person whose full name appears in the story on Park Tudor's history page as a founder, donor, visitor or building namesake. The lists of heads do not count.",
+      "answers": [
+        {
+          "answer": "Fredonia Allen",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Eli Lilly Jr.",
+          "tier": "schooler",
+          "aliases": [
+            "Col. Eli Lilly",
+            "Colonel Eli Lilly"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Theodore Roosevelt",
+          "tier": "rare",
+          "aliases": [
+            "Teddy Roosevelt",
+            "President Roosevelt"
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Frederic M. Ayres",
+          "tier": "rare",
+          "aliases": [
+            "Frederic M. Ayres Jr."
+          ],
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Carl Fisher",
+          "tier": "rare",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Josiah K. Lilly Jr.",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "James Cumming Smith",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Alma Whitford",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-history"
+          ]
+        },
+        {
+          "answer": "Ann Tudor Allen",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-history"
+          ]
+        }
+      ],
+      "notes": "People named in the narrative of the history page: Fredonia Allen (founder and first principal of Tudor Hall), The Reverend James Cumming Smith (co-founder and first dean), Ann Tudor Allen (the mother the school is named after), President Theodore Roosevelt (one of the first visitors), Alma Whitford (headmistress who recalled the visit), Carl Fisher (his former estate became the Park School campus in 1923), Eli Lilly and his brother Josiah K. Lilly Jr. (gave the Lilly Orchard property), and the two full names on buildings, Frederic M. Ayres (auditorium) and Ruth Lilly (science center). The page prints both \"Col. Eli Lilly\" and \"Eli Lilly Jr.\" for the 1966-67 gift; they are treated as one donor, which is an editorial reading. The theatre page prints the auditorium as \"Frederic M. Ayres, Jr. Auditorium\". Hilbert, Irsay and Clowes appear on the page as surnames only and are not answers. Bare \"Lilly\" and bare \"Allen\" each fit more than one answer and are not aliases."
+    },
+    {
+      "key": "board-directors-and-trustees",
+      "category": "History & Legacy",
+      "type": "person",
+      "text": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
+      "answers": [
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "plankton",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Ersal Ozdemir",
+          "tier": "schooler",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Aman Brar",
+          "tier": "rare",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Woody Myers Jr.",
+          "tier": "rare",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Anoop Sondhi",
+          "tier": "rare",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Joe Hawkins",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Theodore Schenberg",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Mary Appel",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Jessica Benson Cox",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Jennifer Detmer",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Stephanie Goodrid Lawson",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Nikhil Gunale",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Kim Staci Harris",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Todd Katz",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Casey McGaughey",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Ryan Nagy",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Amir Rashidfarokhi",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Adrienne Sims",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Michael J. Stewart",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Evan Bedel",
+          "tier": "krillion",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Ryan Drook",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Julia Kidder",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Alison Maschmeyer",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Fred Scott",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        },
+        {
+          "answer": "Andrew Thornton",
+          "tier": "deepcut",
+          "sourceIds": [
+            "site-board"
+          ]
+        }
+      ],
+      "notes": "As listed on the board page on 2026-12-10. Board of Directors (17): Ersal Ozdemir (Chair), Aman Brar (Vice Chair), Joe Hawkins (Secretary), Theodore Schenberg (Treasurer) and 13 members. Board of Trustees (9): Theodore Schenberg sits on both, so 25 people. Adult volunteers in public governance roles named by the school. Titles (Dr.) and class years dropped. The list changes each school year; re-read the page before reuse."
+    }
+  ]
+}

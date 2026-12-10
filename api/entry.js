@@ -1,5 +1,6 @@
 import worker from '../src/worker.mjs';
 import { vercelDatabase } from '../src/vercel-db.mjs';
+import { withClientAddress } from './_client-ip.js';
 
 let db;
 export default {
@@ -12,9 +13,9 @@ export default {
         url.searchParams.delete('__ptillion_route');
         url.pathname = route === 'home' ? '/' : route === 'api' ? `/api/${url.searchParams.get('__ptillion_path') || ''}` : `/${route}`;
         url.searchParams.delete('__ptillion_path');
-        request = new Request(url, request);
       }
-      return worker.fetch(request, {
+      // The rate limiter keys on the address, so it is always the one Vercel reports.
+      return worker.fetch(withClientAddress(request, url), {
         DB: db,
         BUCKET: null,
         REFERENCE_SYNC: process.env.REFERENCE_SYNC || 'false',

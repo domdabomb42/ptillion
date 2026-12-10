@@ -1,0 +1,47 @@
+{
+  "_about": "Clubs overlay 3. Adds every Upper School club on the school's official list that the staged pt-22 list lacked, and adds the official spellings and acronyms as aliases of clubs already staged. Nothing is removed or renamed. No krillion is assigned here.",
+  "_source": "site: https://www.parktudor.org/student-life/clubs-activities, read 2026-12-10 through the owner's browser and saved in research/site/clubs-activities.txt. Drumline also appears on https://www.parktudor.org/arts/music as 'Upper School Drumline (a club)'; WRPT appears on the team pages as 'WRPT Student Radio'.",
+  "_matching": "Official name -> staged canonical: Artisan -> The Artisan; Banana Splits Club -> Banana Splits; Contemporary Legal Issues and Politics -> Contemporary Legal Issues and Politics Club; DND Club -> Dungeons and Dragons; Gender and Sexualities Alliance -> Genders & Sexualities Alliance; Model United Nations -> Model UN; Park Tudor Ultimate Frisbee (PTUF) -> PT Ultimate Frisbee; PT Drumline and The Park Tudor Drumline -> PT Drumline; Research Club -> Science and Research Club; REV Racing Team -> PT REV Racing Team; Speech Club -> Speech Team; Sweet Treats Club -> Sweet Treats; Ted Talk Club -> Ted Talk; WRPT (PT Radio) -> PT Radio.",
+  "_open": "Park Tudor Student Journalism is added as its own answer because the saved page does not say whether it is the Panther Post. If the owner confirms they are the same, make it an alias of Panther Post.",
+  "pt-22": {
+    "add": [
+      { "answer": "Badminton Club", "tier": "rare", "aliases": ["Badminton"] },
+      { "answer": "EC Compass", "tier": "deepcut", "aliases": [] },
+      { "answer": "Finance Club", "tier": "rare", "aliases": ["Finance"] },
+      { "answer": "Girls for Engineering", "tier": "rare", "aliases": [] },
+      { "answer": "Latino Student Union", "tier": "rare", "aliases": ["LSU"] },
+      { "answer": "Park Tudor Book Club", "tier": "rare", "aliases": ["Book Club", "PT Book Club"] },
+      { "answer": "Park Tudor CPR and Emergency Response Club", "tier": "deepcut", "aliases": ["CPR Club", "CPR and Emergency Response Club", "PT CPR Club", "CPR and Emergency Response", "Emergency Response Club"] },
+      { "answer": "Park Tudor Student Journalism", "tier": "rare", "aliases": ["Student Journalism", "PT Student Journalism", "Journalism"] },
+      { "answer": "Part-Time Writers", "tier": "deepcut", "aliases": [] },
+      { "answer": "PT American Red Cross Club", "tier": "rare", "aliases": ["Red Cross Club", "American Red Cross Club", "Red Cross", "American Red Cross", "Park Tudor American Red Cross Club"] },
+      { "answer": "PT Cubing", "tier": "deepcut", "aliases": ["Cubing", "Cubing Club", "Park Tudor Cubing"] },
+      { "answer": "PT Random Acts of Kindness Club", "tier": "rare", "aliases": ["Random Acts of Kindness", "Random Acts of Kindness Club", "RAK", "RAK Club", "Park Tudor Random Acts of Kindness Club"] },
+      { "answer": "The Caroline Symmes Club", "tier": "deepcut", "aliases": ["Caroline Symmes Club", "Caroline Symmes"] },
+      { "answer": "The Claw Crew", "tier": "deepcut", "aliases": ["Claw Crew"] },
+      { "answer": "Unicef", "tier": "rare", "aliases": ["UNICEF Club"] },
+      { "answer": "Women in Leadership", "tier": "rare", "aliases": [] },
+      { "answer": "Young Entrepreneurs", "tier": "rare", "aliases": ["Young Entrepreneurs Club"] }
+    ],
+    "aliases": {
+      "The Artisan": ["Artisan"],
+      "Asian Student Union": ["ASU"],
+      "Banana Splits": ["Banana Splits Club"],
+      "Black Student Union": ["BSU"],
+      "Christian Student Union": ["CSU"],
+      "Contemporary Legal Issues and Politics Club": ["Contemporary Legal Issues and Politics"],
+      "Dungeons and Dragons": ["DND Club", "D&D Club", "Dungeons and Dragons Club"],
+      "Genders & Sexualities Alliance": ["Gender and Sexualities Alliance"],
+      "Indian and Pakistani Student Union": ["IPSU"],
+      "Jewish Student Union": ["JSU"],
+      "Muslim Student Union": ["MSU"],
+      "PT Ultimate Frisbee": ["PTUF", "Park Tudor Ultimate Frisbee", "Park Tudor Ultimate Frisbee (PTUF)", "Ultimate Frisbee", "Ultimate", "Frisbee"],
+      "PT Drumline": ["The Park Tudor Drumline", "Park Tudor Drumline", "Drumline", "Upper School Drumline"],
+      "PT REV Racing Team": ["REV Racing Team", "REV Racing", "REV"],
+      "Speech Team": ["Speech Club", "Speech"],
+      "Sweet Treats": ["Sweet Treats Club"],
+      "Ted Talk": ["Ted Talk Club", "TED Talks"],
+      "PT Radio": ["WRPT", "WRPT (PT Radio)", "WRPT Student Radio", "Park Tudor Radio", "Radio"]
+    }
+  }
+}

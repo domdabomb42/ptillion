@@ -1,0 +1,316 @@
+{
+  "pack": "pt-athletics",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/State%20Championship%20History.pdf",
+      "title": "IHSAA State Championship History (last update July 8, 2026)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Park Tudor School (Wikipedia)"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201415BBBMediaInformation.pdf",
+      "title": "IHSAA 2014-15 Boys Basketball State Finals media information (PDF)"
+    },
+    {
+      "id": "s4",
+      "url": "https://ihsaa.org/sites/default/files/documents/1112BBBMediaInformation.pdf",
+      "title": "IHSAA 2011-12 Boys Basketball State Finals media information (PDF)"
+    },
+    {
+      "id": "s5",
+      "url": "https://ihsaa.org/media/news/park-tudor-ends-bishop-nolls-unbeaten-year-class-2a",
+      "title": "IHSAA news: Park Tudor ends Bishop Noll's unbeaten year in Class 2A"
+    },
+    {
+      "id": "s6",
+      "url": "https://Ihsaa.org/sites/default/files/documents/Boys%20Tennis%20Records%20Book_0.pdf",
+      "title": "IHSAA Boys Tennis Records Book (PDF)"
+    },
+    {
+      "id": "s7",
+      "url": "https://ihsaa.org/media/news/park-tudor-tops-bloomington-south-boys-tennis-state-championship",
+      "title": "IHSAA news: Park Tudor tops Bloomington South for boys tennis state championship"
+    },
+    {
+      "id": "s8",
+      "url": "https://ihsaa.org/media/news/park-tudor-claims-first-soccer-state-title",
+      "title": "IHSAA news: Park Tudor claims first soccer state title"
+    },
+    {
+      "id": "s9",
+      "url": "https://rrsn.com/?p=50270",
+      "title": "RRSN: Park Tudor claims second straight Class 1A girls soccer state championship"
+    },
+    {
+      "id": "s10",
+      "url": "https://sports.yahoo.com/articles/several-years-assistant-eddy-wagner-202139483.html",
+      "title": "After several years as assistant, Eddy Wagner set to slide over a seat at Park Tudor (IndyStar via Yahoo Sports, May 26, 2026)"
+    },
+    {
+      "id": "s11",
+      "url": "https://www.ibcacoaches.org/enews/pdf/2026_IBCA_Academic_All_State.pdf",
+      "title": "IBCA 2026 Academic All-State release (PDF, March 11 2026)"
+    },
+    {
+      "id": "s12",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/history/",
+      "title": "MaxPreps football history, Park Tudor"
+    },
+    {
+      "id": "s13",
+      "url": "https://en.wikipedia.org/wiki/Jaren_Jackson_Jr.",
+      "title": "Jaren Jackson Jr. (Wikipedia)"
+    },
+    {
+      "id": "s14",
+      "url": "https://en.wikipedia.org/wiki/Yogi_Ferrell",
+      "title": "Yogi Ferrell (Wikipedia)"
+    },
+    {
+      "id": "s15",
+      "url": "https://en.wikipedia.org/wiki/Trevon_Bluiett",
+      "title": "Trevon Bluiett (Wikipedia)"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/Micah_Johnson_(baseball)",
+      "title": "Micah Johnson (baseball) (Wikipedia)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "pt-former-head-coaches",
+      "category": "Athletics",
+      "text": "Name a former Park Tudor varsity head coach.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Tim Adams",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s10",
+            "s11"
+          ]
+        },
+        {
+          "answer": "Ed Schilling",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "answer": "John Simmonds",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "answer": "Kyle Cox",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Dave Heffern",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "answer": "Orlando Lowry",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Spencer Fields",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kevin Gill",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bill Burgman",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Open set limited to head coaches named in retrieved IHSAA, MaxPreps and news sources whose teams now have a different verified head coach. Tim Adams, boys basketball, left for Bishop Chatard in May 2026. Ed Schilling, boys basketball, state titles 2011 and 2012. Kyle Cox, boys basketball, 2014 title and 2015 final. John Simmonds, girls soccer, 2019 and 2023 titles. Dave Heffern, tennis, 12 IHSAA team titles. Orlando Lowry, football. Spencer Fields and Kevin Gill, boys tennis, state runner-up teams of 2013 and 2015. Bill Burgman, boys tennis, the 1990 title. Darren Thomas (golf) and Andrea Calvert-Sanders (tennis) are left out because MaxPreps still lists them as current and their departure could not be confirmed. No aliases: surnames and titles are handled by the grading engine."
+    },
+    {
+      "key": "pt-alumni-pro-teams",
+      "category": "History & Legacy",
+      "text": "Name a pro sports team that a Park Tudor alum has played for or signed with.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Memphis Grizzlies",
+          "tier": "plankton",
+          "aliases": [
+            "Grizzlies"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Utah Jazz",
+          "tier": "schooler",
+          "aliases": [
+            "Jazz"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Dallas Mavericks",
+          "tier": "schooler",
+          "aliases": [
+            "Mavericks",
+            "Mavs"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Brooklyn Nets",
+          "tier": "rare",
+          "aliases": [
+            "Nets"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Sacramento Kings",
+          "tier": "rare",
+          "aliases": [
+            "Kings"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Cleveland Cavaliers",
+          "tier": "rare",
+          "aliases": [
+            "Cavaliers",
+            "Cavs"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "LA Clippers",
+          "tier": "rare",
+          "aliases": [
+            "Clippers",
+            "Los Angeles Clippers"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Chicago White Sox",
+          "tier": "rare",
+          "aliases": [
+            "White Sox"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "New Orleans Pelicans",
+          "tier": "deepcut",
+          "aliases": [
+            "Pelicans"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Los Angeles Dodgers",
+          "tier": "deepcut",
+          "aliases": [
+            "Dodgers",
+            "LA Dodgers"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Atlanta Braves",
+          "tier": "deepcut",
+          "aliases": [
+            "Braves"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Westchester Knicks",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Salt Lake City Stars",
+          "tier": "krillion",
+          "aliases": [
+            "SLC Stars"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        }
+      ],
+      "notes": "Teams listed on the Wikipedia pages of four Park Tudor alumni: Jaren Jackson Jr. (Grizzlies, Jazz), Yogi Ferrell (Nets, Mavericks, Kings, Cavaliers, Clippers), Trevon Bluiett (Pelicans on a two-way contract, Westchester Knicks, Salt Lake City Stars) and Micah Johnson (White Sox, Dodgers, Braves). Jackson attended Park Tudor for three years and finished high school elsewhere. Overseas clubs are left out. Bare \"Knicks\" is not an alias because it reads as the New York Knicks. City-only forms are not aliases. Neil Funk called games for the 76ers, Kings and Bulls as a broadcaster and Ed Carpenter owns a racing team; neither counts here."
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "pack": "pt-opponents",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "swim",
+      "url": "https://www.ihsaa.org/sports/girls/swimming-diving/2025-26-tournament",
+      "title": "IHSAA 2025-26 girls swimming and diving tournament page"
+    },
+    {
+      "id": "golf-sched",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/golf/spring/25-26/schedule/",
+      "title": "MaxPreps Park Tudor boys golf schedule 2025-26 (spring 2026)"
+    },
+    {
+      "id": "golf-sect",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2025-26%20BGO%20Indianapolis%20Cathedral%20Sectional.pdf",
+      "title": "IHSAA 2026 boys golf Cathedral sectional scoresheet (PDF)"
+    },
+    {
+      "id": "fb26",
+      "url": "https://www.ihsaa.org/sports/boys/football/2026-27-tournament",
+      "title": "IHSAA 2026-27 football tournament"
+    },
+    {
+      "id": "fb25",
+      "url": "https://www.ihsaa.org/sports/boys/football/2025-26-tournament",
+      "title": "IHSAA 2025-26 football tournament"
+    },
+    {
+      "id": "bbb",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/25-26/schedule/",
+      "title": "MaxPreps Park Tudor boys basketball schedule 2025-26"
+    },
+    {
+      "id": "base",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/baseball/25-26/schedule/",
+      "title": "MaxPreps Park Tudor baseball schedule 2025-26 (spring 2026)"
+    },
+    {
+      "id": "blax",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/25-26/schedule/",
+      "title": "MaxPreps Park Tudor boys lacrosse schedule 2025-26 (spring 2026)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "swimming-sectional",
+      "category": "Athletics",
+      "text": "Name a school in Park Tudor's swimming and diving sectional.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Herron",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "plankton",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "schooler",
+          "aliases": [
+            "Ritter",
+            "ICRHS",
+            "Indianapolis Cardinal Ritter"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "rare",
+          "aliases": [
+            "IATHS",
+            "Arsenal Technical",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "George Washington",
+          "tier": "deepcut",
+          "aliases": [
+            "Indianapolis Washington",
+            "Indianapolis George Washington"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Decatur Central",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "swim"
+          ]
+        },
+        {
+          "answer": "Tri-West",
+          "tier": "krillion",
+          "aliases": [
+            "Tri-West Hendricks"
+          ],
+          "sourceIds": [
+            "swim"
+          ]
+        }
+      ],
+      "notes": "Membership rule: the other schools in the IHSAA 2025-26 swimming and diving sectional field that includes Park Tudor (the research found the boys and girls fields identical). No public dual-meet schedule exists, so the sectional field is the list. Re-read when the 2026-27 assignments post."
+    },
+    {
+      "key": "boys-golf-opponents",
+      "category": "Athletics",
+      "text": "Name a school Park Tudor faces in boys golf.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "University",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sched"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sched",
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Cathedral",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "plankton",
+          "aliases": [
+            "Chatard",
+            "IBCHS",
+            "Indianapolis Bishop Chatard"
+          ],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "ISI"
+          ],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sched"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "golf-sched"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "krillion",
+          "aliases": [
+            "IATHS",
+            "Arsenal Technical",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "golf-sect"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a head-to-head dual or tri-match opponent on the spring 2026 MaxPreps schedule (University, North Central, Pike, Ben Davis) or a team in the 2026 IHSAA sectional hosted by Cathedral at Maple Creek. The 2027 schedule was not posted at retrieval."
+    },
+    {
+      "key": "football-sectional",
+      "category": "Athletics",
+      "text": "Name a school in Park Tudor's football sectional in 2025 or 2026.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Heritage Christian",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "fb25"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "schooler",
+          "aliases": [
+            "Ritter",
+            "ICRHS",
+            "Indianapolis Cardinal Ritter"
+          ],
+          "sourceIds": [
+            "fb26",
+            "fb25"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "fb26"
+          ]
+        },
+        {
+          "answer": "Indianapolis Lutheran",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "fb26"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "fb26",
+            "fb25"
+          ]
+        },
+        {
+          "answer": "Christel House",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "fb26"
+          ]
+        },
+        {
+          "answer": "Eastern Hancock",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "fb26"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "fb25"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "fb26"
+          ]
+        }
+      ],
+      "notes": "Membership rule: assigned with Park Tudor to IHSAA Class 2A Sectional 37 in 2025 or 2026. Heritage Christian and Monrovia were in the 2025 field only; the other seven are the 2026 field. Several of these never played Park Tudor, so this is not the same list as the football schedule question."
+    },
+    {
+      "key": "boys-basketball-wins-2025-26",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team beat in the 2025-26 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "University",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "ISI"
+          ],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA"
+          ],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Indianapolis Lutheran",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Franklin Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Purdue Polytechnic",
+          "tier": "rare",
+          "aliases": [
+            "Purdue Poly"
+          ],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Indian Creek",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Liberty Christian",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        },
+        {
+          "answer": "Phalen Leadership Academy",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "bbb"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a Park Tudor win on the 2025-26 MaxPreps boys basketball schedule (15-9 season, 14 distinct schools). Frozen to one season, so it does not need updating."
+    },
+    {
+      "key": "baseball-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor baseball team beat in the 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Herron",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "plankton",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "plankton",
+          "aliases": [
+            "Chatard",
+            "IBCHS",
+            "Indianapolis Bishop Chatard"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Roncalli",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "schooler",
+          "aliases": [
+            "Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Purdue Polytechnic",
+          "tier": "rare",
+          "aliases": [
+            "Purdue Poly"
+          ],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Lapel",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Wapahani",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        },
+        {
+          "answer": "Donelson Christian Academy",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "base"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a Park Tudor win on the spring 2026 MaxPreps baseball schedule (18-7 season, 15 schools). University counts for the 17-7 regular-season win even though University won the sectional game. Travel teams on the schedule are not schools and are left out. Donelson Christian Academy is the out-of-state spring-trip opponent."
+    },
+    {
+      "key": "boys-lacrosse-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys lacrosse team beat in the 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "North Central",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Noblesville",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Roncalli",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Avon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Carroll",
+          "tier": "deepcut",
+          "aliases": [
+            "Fort Wayne Carroll"
+          ],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Argos",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Mishawaka Marian",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Northridge",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        },
+        {
+          "answer": "Nazareth Academy",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "blax"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a Park Tudor win over a school team on the spring 2026 MaxPreps boys lacrosse schedule (12-6 season, 11 school wins). Carroll is the Fort Wayne school per the MaxPreps link. Nazareth Academy was an out-of-state road trip opponent."
+    }
+  ]
+}

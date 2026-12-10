@@ -1,0 +1,37 @@
+{
+  "_comment": "pt-65 brought back to Park Tudor heads only, matching the ten on the school's history page (https://www.parktudor.org/about/history, read 2026-12-10, source id site). Heads of Tudor Hall and Park School move to pack pt3-history (pre-merger-heads, all-heads-three-schools). Wendell Stanton Brooks is not on the school's page at all. The site prints 'William McCluskey' for 1970-1972 and 'William A. McCluskey III' for his Park School years, so the long form stays as an alias. Tiers are left as staged.",
+  "pt-65": {
+    "text": "Name a Park Tudor Head of School. Acting and interim heads count.",
+    "rename": {
+      "William A. McCluskey III": "William McCluskey",
+      "Thomas E. Black Jr.": {
+        "to": "Thomas E. Black, Jr.",
+        "alias": false
+      }
+    },
+    "remove": [
+      "Fredonia Allen",
+      "Nell Farrar",
+      "Florence J. Morgan",
+      "Hazel McKee",
+      "I. Hilda Stewart",
+      "Patricia J. Fulton",
+      "Alma Whitford",
+      "Wendell Stanton Brooks",
+      "James T. Barrett",
+      "Clifton O. Page",
+      "E. Francis Bowditch",
+      "John Caldow",
+      "Norman Johnson",
+      "Gaither Garrett",
+      "Earl L. Kimber",
+      "Nathaniel H. Batchelder Jr.",
+      "Richard M. Garten"
+    ],
+    "removeAliases": {
+      "William McCluskey": [
+        "William McCluskey"
+      ]
+    }
+  }
+}

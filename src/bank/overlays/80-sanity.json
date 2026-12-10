@@ -1,0 +1,150 @@
+{
+  "_comment": "Display clean-ups found by src/bank/tools/sanity-sweep.mjs on 2026-12-10: answers with parentheses or wrapping quotation marks that a player would not type. No answer is added or removed. A plain rename keeps the old spelling as an alias; descriptive parentheticals are renamed with \"alias\": false because the question already lists the useful short forms as aliases.",
+  "_schools": "School names that carried the town in parentheses now use the town-first form that the packs already listed as an alias (Indianapolis North Central, Clarksville Providence, Hanover Southwestern); pt-9 follows the same pattern.",
+  "_colleges": "The College Profile prints \"Wheaton College (IL)\", \"California Polytechnic State University (SLO)\" and \"University of California (Los Angeles)\" / \"(Santa Barbara)\". The same four renames are repeated in every question that holds those colleges so the names stay identical across questions.",
+  "_donors": "pt-26: a maiden name in parentheses in the middle of a name is kept without the parentheses and the plain first-and-last form is added as an alias; a family note in parentheses at the end is dropped from the canonical name and the old spelling stays as an alias.",
+  "_left_alone": "Not changed, and listed as exceptions in the sweep script: \"Dunkin'\" (pt-74), the titles \"What's for Lunch, Charley?\" and \"Better Luck Next Time.\" (their punctuation is part of the title and the engine accepts them without it), the one-digit answer \"9\" in the Fast Facts question, and the alum Nolan Smith in pt-pt3-history-young-alumni-and-phoenix-features, who shares a name with a current student on a roster.",
+  "pt-9": {
+    "rename": {
+      "North Central (Farmersburg)": "Farmersburg North Central"
+    },
+    "aliases": {
+      "Farmersburg North Central": [
+        "North Central"
+      ]
+    }
+  },
+  "pt-26": {
+    "rename": {
+      "Brooke (Steichen) Barrow": "Brooke Steichen Barrow",
+      "Jenna (Ramsey) Applegate": "Jenna Ramsey Applegate",
+      "Laura (Buonanno) Isaacson": "Laura Buonanno Isaacson",
+      "Meg (Bourdillon) Kedrowski": "Meg Bourdillon Kedrowski",
+      "Dr. Rina Yadav (Prusinski Family)": "Dr. Rina Yadav",
+      "Laura & Adam Isaacson (Buonanno)": "Laura & Adam Isaacson",
+      "Morgan Saxon (McGaughey)": "Morgan Saxon"
+    },
+    "aliases": {
+      "Brooke Steichen Barrow": [
+        "Brooke Barrow"
+      ],
+      "Jenna Ramsey Applegate": [
+        "Jenna Applegate"
+      ],
+      "Meg Bourdillon Kedrowski": [
+        "Meg Kedrowski"
+      ],
+      "Dr. Rina Yadav": [
+        "Rina Yadav"
+      ]
+    }
+  },
+  "pt-colleges-and-academics-pt-college-matriculation-2022-2026": {
+    "rename": {
+      "Wheaton College (IL)": "Wheaton College",
+      "California Polytechnic State University (SLO)": "California Polytechnic State University, San Luis Obispo",
+      "University of California (Los Angeles)": "University of California, Los Angeles",
+      "University of California (Santa Barbara)": "University of California, Santa Barbara"
+    }
+  },
+  "pt-pt2-programs-numbers-big-ten-on-matriculation-list": {
+    "rename": {
+      "University of California (Los Angeles)": "University of California, Los Angeles"
+    }
+  },
+  "pt-pt2-programs-numbers-colleges-in-california-on-matriculation-list": {
+    "rename": {
+      "California Polytechnic State University (SLO)": "California Polytechnic State University, San Luis Obispo",
+      "University of California (Los Angeles)": "University of California, Los Angeles",
+      "University of California (Santa Barbara)": "University of California, Santa Barbara"
+    }
+  },
+  "pt-pt2-programs-numbers-colleges-in-illinois-on-matriculation-list": {
+    "rename": {
+      "Wheaton College (IL)": "Wheaton College"
+    }
+  },
+  "pt-pt2-programs-numbers-colleges-midwest-region": {
+    "rename": {
+      "Wheaton College (IL)": "Wheaton College"
+    }
+  },
+  "pt-pt2-programs-numbers-colleges-west-region": {
+    "rename": {
+      "California Polytechnic State University (SLO)": "California Polytechnic State University, San Luis Obispo",
+      "University of California (Los Angeles)": "University of California, Los Angeles",
+      "University of California (Santa Barbara)": "University of California, Santa Barbara"
+    }
+  },
+  "pt-pt2-programs-numbers-colleges-with-state-in-name": {
+    "rename": {
+      "California Polytechnic State University (SLO)": "California Polytechnic State University, San Luis Obispo"
+    }
+  },
+  "pt-indiana-history-people-indiana-state-symbols": {
+    "rename": {
+      "\"Crossroads of America\"": "Crossroads of America",
+      "\"On the Banks of the Wabash, Far Away\"": "On the Banks of the Wabash, Far Away",
+      "\"Indiana\" (state poem)": {
+        "to": "Indiana, the state poem",
+        "alias": false
+      }
+    }
+  },
+  "pt-indiana-history-people-monument-circle-landmarks": {
+    "rename": {
+      "Victory (statue atop the monument)": {
+        "to": "Victory",
+        "alias": false
+      }
+    }
+  },
+  "pt-indiana-history-people-war-memorial-plaza-landmarks": {
+    "rename": {
+      "Veterans Memorial Plaza (Obelisk Square)": {
+        "to": "Veterans Memorial Plaza",
+        "alias": false
+      },
+      "Pan (sculpture)": {
+        "to": "Pan",
+        "alias": false
+      },
+      "Syrinx (sculpture)": {
+        "to": "Syrinx",
+        "alias": false
+      }
+    }
+  },
+  "pt-indiana-hs-sports-ihsaa-2a-boys-basketball-champions": {
+    "rename": {
+      "Providence (Clarksville)": "Clarksville Providence"
+    }
+  },
+  "pt-indiana-hs-sports-ihsaa-4a-boys-basketball-champions": {
+    "rename": {
+      "North Central (Indianapolis)": "Indianapolis North Central"
+    }
+  },
+  "pt-indiana-hs-sports-mr-basketball-high-schools": {
+    "rename": {
+      "North Central (Indianapolis)": "Indianapolis North Central",
+      "Southwestern (Hanover)": "Hanover Southwestern"
+    }
+  },
+  "pt-indy-places-indianapolis-area-venues": {
+    "rename": {
+      "Athenæum (Das Deutsche Haus)": {
+        "to": "Athenæum",
+        "alias": false
+      }
+    }
+  },
+  "pt-park-tudor-deep-cuts-calendar-events-2026-27": {
+    "rename": {
+      "Standardized Testing (ERB/CTP)": {
+        "to": "Standardized Testing",
+        "alias": false
+      }
+    }
+  }
+}

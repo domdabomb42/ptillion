@@ -1,0 +1,139 @@
+{
+ "_note": "Hand corrections to tiers, applied last (after 95-rarity.json and 96-renames.json). Tiers only: this file never adds, removes, renames or aliases anything. Each entry is a case a sceptical read of the rated bank found, mostly a well-known name that the raters scored too rare for one prompt. Every patch carries a \"_reasons\" map with one line per answer. Answers are keyed by the name they have in the built bank. research/rarity/scripts/self-check.mjs reads this file and expects exactly these tiers; research/rarity/report.md lists them under \"Hand corrections\".",
+ "pt-5": {
+  "_reasons": {
+   "Les McSparrin": "Science Department Chair in the faculty directory; plankton or schooler in every other question he is in, deepcut only here.",
+   "Nisha Padhye": "Upper School chemistry teacher, schooler or rare in the three name-letter questions she is in; the sceptical read found deepcut too rare here."
+  },
+  "tiers": {
+   "Les McSparrin": "schooler",
+   "Nisha Padhye": "rare"
+  }
+ },
+ "pt-pt-faculty-last-name-starts-with-g": {
+  "_reasons": {
+   "T.J. Gee": "Middle School history teacher; the sceptical read ranks Laura Gellin above him for this prompt, so he moves one step down.",
+   "Laura Gellin": "Upper School English teacher, schooler in four other questions; the sceptical read makes her the common answer of this seven-name list."
+  },
+  "tiers": {
+   "T.J. Gee": "schooler",
+   "Laura Gellin": "plankton"
+  }
+ },
+ "pt-pt-faculty-director-in-job-title": {
+  "_reasons": {
+   "Courtney Whitehead": "Director of Athletics in the faculty directory and plankton in eight other questions; rare here was too rare.",
+   "Nicole Tremblay": "Theatre Director in the faculty directory, schooler or rare in five other questions; deepcut here was too rare.",
+   "Mary McGonagle": "Director of Lower School in the faculty directory and rare or better in every other question; deepcut here was too rare."
+  },
+  "tiers": {
+   "Courtney Whitehead": "schooler",
+   "Nicole Tremblay": "rare",
+   "Mary McGonagle": "rare"
+  }
+ },
+ "pt-pt3-faculty-upper-school-teachers": {
+  "_reasons": {
+   "Joseph Fumusa": "Plankton or schooler in every other question he is in, plankton in the history-teacher question; rare only here."
+  },
+  "tiers": {
+   "Joseph Fumusa": "schooler"
+  }
+ },
+ "pt-24": {
+  "_reasons": {
+   "Kirsten Edwards": "Volleyball coach in the faculty directory; her final score here (3.05) sat just under the 3.2 cut-off for schooler.",
+   "Andrew Kiernan": "Schooler in his three other coaching questions; his final score here (3.10) sat just under the 3.2 cut-off."
+  },
+  "tiers": {
+   "Kirsten Edwards": "schooler",
+   "Andrew Kiernan": "schooler"
+  }
+ },
+ "pt-27": {
+  "_reasons": {
+   "Memorial Day": "Final score 2.13, just under the 2.2 cut-off for rare; the sceptical read found deepcut too rare for a national holiday."
+  },
+  "tiers": {
+   "Memorial Day": "rare"
+  }
+ },
+ "pt-25": {
+  "_reasons": {
+   "Hilbert Early Education Center": "Sceptical read: a campus building students know by name; deepcut (final 1.88) was too rare.",
+   "Foster Hall": "Sceptical read: a campus building students know by name; final score 2.13 sat just under the 2.2 cut-off for rare."
+  },
+  "tiers": {
+   "Hilbert Early Education Center": "rare",
+   "Foster Hall": "rare"
+  }
+ },
+ "pt-pt3-history-history-page-buildings": {
+  "_reasons": {
+   "Hilbert Early Education Center": "Same building as in pt-25, where it is now rare; the sceptical read found it too well known to be the krillion.",
+   "Gymnasium": "Takes the krillion from the Hilbert Early Education Center: lowest-scored remaining answer (final 1.67)."
+  },
+  "tiers": {
+   "Hilbert Early Education Center": "rare",
+   "Gymnasium": "krillion"
+  }
+ },
+ "pt-indy-places-indianapolis-area-malls": {
+  "_reasons": {
+   "Eastgate Consumer Mall": "Lowest-scored answer of the question (final 1.00); takes the krillion from Lafayette Square Mall.",
+   "Lafayette Square Mall": "Sceptical read: better known than Eastgate Consumer Mall (final 2.00 against 1.00), so it gives up the krillion."
+  },
+  "tiers": {
+   "Eastgate Consumer Mall": "krillion",
+   "Lafayette Square Mall": "deepcut"
+  }
+ },
+ "pt-colleges-and-academics-ivy-league-schools": {
+  "_reasons": {
+   "Dartmouth College": "Sceptical read: no school in a closed set of eight famous names earns 100 points; the question is served without a krillion.",
+   "University of Pennsylvania": "Sceptical read: an Ivy League school is not a deepcut for this prompt; one step more common than Dartmouth."
+  },
+  "tiers": {
+   "Dartmouth College": "deepcut",
+   "University of Pennsylvania": "rare"
+  }
+ },
+ "pt-22": {
+  "_reasons": {
+   "Young Democrats": "Sceptical read: Young Democrats is a club students know by name; deepcut was too rare for the open club list.",
+   "Young Republicans": "Sceptical read: Young Republicans is a club students know by name; deepcut was too rare for the open club list.",
+   "Jewish Student Union": "Sceptical read: Jewish Student Union is a club students know by name; deepcut was too rare for the open club list.",
+   "Latino Student Union": "Sceptical read: Latino Student Union is a club students know by name; deepcut was too rare for the open club list.",
+   "Spanish Club": "Sceptical read: Spanish Club is a club students know by name; deepcut was too rare for the open club list.",
+   "French Club": "Sceptical read: French Club is a club students know by name; deepcut was too rare for the open club list.",
+   "Studio 72": "Sceptical read: Studio 72 is a club students know by name; deepcut was too rare for the open club list.",
+   "Finance Club": "Sceptical read: Finance Club is a club students know by name; deepcut was too rare for the open club list.",
+   "Women In Business": "Sceptical read: Women In Business is a club students know by name; deepcut was too rare for the open club list."
+  },
+  "tiers": {
+   "Young Democrats": "rare",
+   "Young Republicans": "rare",
+   "Jewish Student Union": "rare",
+   "Latino Student Union": "rare",
+   "Spanish Club": "rare",
+   "French Club": "rare",
+   "Studio 72": "rare",
+   "Finance Club": "rare",
+   "Women In Business": "rare"
+  }
+ },
+ "pt-74": {
+  "_reasons": {
+   "Ruth's Chris Steakhouse": "Sceptical read: Ruth's Chris Steakhouse is a name students know; deepcut was too rare for the restaurant list.",
+   "Church's Chicken": "Sceptical read: Church's Chicken is a name students know; deepcut was too rare for the restaurant list.",
+   "Puccini's Pizza Pasta": "Sceptical read: Puccini's Pizza Pasta is a name students know; deepcut was too rare for the restaurant list.",
+   "Poke Bros": "Sceptical read: Poke Bros is a name students know; deepcut was too rare for the restaurant list."
+  },
+  "tiers": {
+   "Ruth's Chris Steakhouse": "rare",
+   "Church's Chicken": "rare",
+   "Puccini's Pizza Pasta": "rare",
+   "Poke Bros": "rare"
+  }
+ }
+}

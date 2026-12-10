@@ -1,0 +1,449 @@
+{
+ "pack": "pt-local",
+ "retrievedOn": "2026-12-10",
+ "sources": [
+  {
+   "id": "s2",
+   "url": "https://en.wikipedia.org/wiki/Broad_Ripple_Village,_Indianapolis",
+   "title": "Broad Ripple Village (Wikipedia)"
+  },
+  {
+   "id": "s3",
+   "url": "https://en.wikipedia.org/wiki/Nora,_Indianapolis",
+   "title": "Nora (Wikipedia)"
+  },
+  {
+   "id": "s4",
+   "url": "https://en.wikipedia.org/wiki/Meridian-Kessler,_Indianapolis",
+   "title": "Meridian-Kessler (Wikipedia)"
+  },
+  {
+   "id": "s6",
+   "url": "https://en.wikipedia.org/wiki/Williams_Creek,_Indiana",
+   "title": "Williams Creek, Indiana (Wikipedia)"
+  },
+  {
+   "id": "s7",
+   "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_neighborhoods",
+   "title": "List of Indianapolis neighborhoods (Wikipedia)"
+  },
+  {
+   "id": "s8",
+   "url": "https://en.wikipedia.org/wiki/Washington_Township,_Marion_County,_Indiana",
+   "title": "Washington Township, Marion County (Wikipedia)"
+  },
+  {
+   "id": "s9",
+   "url": "https://en.wikipedia.org/wiki/Glendale_Town_Center",
+   "title": "Glendale Town Center (Wikipedia)"
+  },
+  {
+   "id": "s10",
+   "url": "https://en.wikipedia.org/wiki/Keystone_at_the_Crossing",
+   "title": "The Fashion Mall at Keystone (Wikipedia)"
+  },
+  {
+   "id": "s11",
+   "url": "https://en.wikipedia.org/wiki/Butler%E2%80%93Tarkington,_Indianapolis",
+   "title": "Butler-Tarkington (Wikipedia)"
+  },
+  {
+   "id": "s12",
+   "url": "https://en.wikipedia.org/wiki/Castleton,_Indianapolis",
+   "title": "Castleton (Wikipedia)"
+  },
+  {
+   "id": "s13",
+   "url": "https://en.wikipedia.org/wiki/List_of_parks_in_Indianapolis",
+   "title": "List of parks in Indianapolis (Wikipedia)"
+  },
+  {
+   "id": "s14",
+   "url": "https://en.wikipedia.org/wiki/Monon_Trail",
+   "title": "Monon Trail (Wikipedia)"
+  },
+  {
+   "id": "s21",
+   "url": "https://ibj.com/topics/restaurant-closings",
+   "title": "IBJ restaurant closings topic, page 1"
+  },
+  {
+   "id": "s22",
+   "url": "https://ibj.com/topics/restaurant-closings/page/2",
+   "title": "IBJ restaurant closings topic, page 2"
+  },
+  {
+   "id": "s23",
+   "url": "https://ibj.com/topics/restaurant-closings/page/3",
+   "title": "IBJ restaurant closings topic, page 3"
+  },
+  {
+   "id": "s24",
+   "url": "https://www.ibj.com/articles/upland-taproom-planned-at-82nd-street-and-allisonville-road",
+   "title": "IBJ, Upland taproom planned at 82nd Street and Allisonville Road (Sept 27 2022)"
+  },
+  {
+   "id": "s26",
+   "url": "https://www.ibj.com/articles/chalet-landlocked-baking-company-to-close-as-small-victories-tries-to-sharpen-focus",
+   "title": "IBJ, Chalet and Landlocked Baking Company to close (April 2024)"
+  },
+  {
+   "id": "s29",
+   "url": "https://visitindiana.in.gov/blog/post/10-broad-ripple-best-bets/",
+   "title": "Visit Indiana, 10 Broad Ripple best bets (Nov 4 2013)"
+  },
+  {
+   "id": "s30",
+   "url": "https://www.wrtv.com/news/local-news/drakes-indianapolis-in-keystone-closes-permanently",
+   "title": "WRTV, Drake's Indianapolis in Keystone closes permanently"
+  },
+  {
+   "id": "s32",
+   "url": "https://www.ibj.com/articles/joellas-hot-chicken-closes-broad-ripple-restaurant-along-white-river",
+   "title": "IBJ, Joella's Hot Chicken closes Broad Ripple restaurant"
+  }
+ ],
+ "questions": [
+  {
+   "key": "parks-within-5-miles",
+   "category": "Campus & Student Life",
+   "text": "Name a park within 5 miles of Park Tudor.",
+   "type": "place",
+   "answers": [
+    {
+     "answer": "Holliday Park",
+     "tier": "plankton",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Broad Ripple Park",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s13",
+      "s2"
+     ]
+    },
+    {
+     "answer": "Marott Park",
+     "tier": "schooler",
+     "aliases": [
+      "Marott Woods",
+      "Marott Woods Nature Preserve",
+      "Marott Park Nature Preserve"
+     ],
+     "sourceIds": [
+      "s13",
+      "s6",
+      "s14"
+     ]
+    },
+    {
+     "answer": "Dan Wakefield Park",
+     "tier": "deepcut",
+     "aliases": [
+      "Wakefield Park"
+     ],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Juan Solomon Park",
+     "tier": "deepcut",
+     "aliases": [
+      "Solomon Park"
+     ],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Tarkington Park",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Town Run Trail Park",
+     "tier": "deepcut",
+     "aliases": [
+      "Town Run",
+      "Town Run Trail"
+     ],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Virginia B. Fairbanks Art & Nature Park",
+     "tier": "deepcut",
+     "aliases": [
+      "100 Acres",
+      "Art and Nature Park",
+      "Fairbanks Park",
+      "Fairbanks Art and Nature Park",
+      "Virginia Fairbanks Park"
+     ],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Friedman Park",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Arsenal Park",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "WISH Park",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    },
+    {
+     "answer": "Canterbury Park",
+     "tier": "krillion",
+     "aliases": [],
+     "sourceIds": [
+      "s13"
+     ]
+    }
+   ],
+   "notes": "Membership: a park on Wikipedia's list of Indianapolis parks whose straight-line distance from campus (7200 N College Ave) is under 5 miles; the research computed 0.3 to 4.7 miles from Wikipedia coordinates and the skeptic did not recompute them. Bare one-word forms (Holliday, Tarkington, Arsenal, WISH, Canterbury, Friedman, Wakefield) were flagged dangerous and are not aliases."
+  },
+  {
+   "key": "north-side-neighborhoods",
+   "category": "Campus & Student Life",
+   "text": "Name a neighborhood on the north side of Indianapolis.",
+   "type": "place",
+   "answers": [
+    {
+     "answer": "Broad Ripple",
+     "tier": "plankton",
+     "aliases": [
+      "Broad Ripple Village",
+      "BRip"
+     ],
+     "sourceIds": [
+      "s2",
+      "s8",
+      "s14"
+     ]
+    },
+    {
+     "answer": "Nora",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s3",
+      "s8",
+      "s14"
+     ]
+    },
+    {
+     "answer": "Meridian-Kessler",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s4",
+      "s8",
+      "s14"
+     ]
+    },
+    {
+     "answer": "Castleton",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s12",
+      "s8"
+     ]
+    },
+    {
+     "answer": "Keystone at the Crossing",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s10"
+     ]
+    },
+    {
+     "answer": "Butler-Tarkington",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "s11",
+      "s8"
+     ]
+    },
+    {
+     "answer": "Glendale",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "s9",
+      "s8"
+     ]
+    },
+    {
+     "answer": "Allisonville",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s7"
+     ]
+    },
+    {
+     "answer": "Ravenswood",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s8"
+     ]
+    },
+    {
+     "answer": "Mapleton-Fall Creek",
+     "tier": "deepcut",
+     "aliases": [
+      "Mapleton"
+     ],
+     "sourceIds": [
+      "s8",
+      "s14"
+     ]
+    },
+    {
+     "answer": "Ladywood Estates",
+     "tier": "krillion",
+     "aliases": [
+      "Ladywood"
+     ],
+     "sourceIds": [
+      "s8"
+     ]
+    }
+   ],
+   "notes": "Membership: a neighbourhood the skeptic found on Wikipedia's list of Indianapolis neighborhoods, in Washington Township or on the near-north side. Meridian Hills and Williams Creek are incorporated towns and belong to pt-75, so they are left out here; Forest Hills is only a historic district inside Meridian-Kessler and is left out. \"MK\", \"BT\", \"Keystone Crossing\", \"the Crossing\", \"Ripple\" and \"BR\" were flagged dangerous and are not aliases."
+  },
+  {
+   "key": "north-side-closed-restaurants",
+   "category": "Campus & Student Life",
+   "text": "Name a restaurant on the north side of Indianapolis that has closed since 2022.",
+   "type": "business",
+   "answers": [
+    {
+     "answer": "Chalet",
+     "tier": "schooler",
+     "aliases": [],
+     "sourceIds": [
+      "s23",
+      "s26"
+     ]
+    },
+    {
+     "answer": "HopCat",
+     "tier": "rare",
+     "aliases": [],
+     "sourceIds": [
+      "s23"
+     ]
+    },
+    {
+     "answer": "Condado Tacos",
+     "tier": "rare",
+     "aliases": [
+      "Condado"
+     ],
+     "sourceIds": [
+      "s21"
+     ]
+    },
+    {
+     "answer": "Sakura",
+     "tier": "rare",
+     "aliases": [
+      "Sakura Japanese Restaurant"
+     ],
+     "sourceIds": [
+      "s21",
+      "s30"
+     ]
+    },
+    {
+     "answer": "Public Greens",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s23",
+      "s29"
+     ]
+    },
+    {
+     "answer": "Joella's Hot Chicken",
+     "tier": "deepcut",
+     "aliases": [
+      "Joella's"
+     ],
+     "sourceIds": [
+      "s22",
+      "s32"
+     ]
+    },
+    {
+     "answer": "Social Cantina",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s21"
+     ]
+    },
+    {
+     "answer": "Root & Bone",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s21"
+     ]
+    },
+    {
+     "answer": "Gallery Pastry Shop",
+     "tier": "deepcut",
+     "aliases": [],
+     "sourceIds": [
+      "s22",
+      "s23"
+     ]
+    },
+    {
+     "answer": "MacKenzie River Pizza Co",
+     "tier": "krillion",
+     "aliases": [
+      "MacKenzie River Pizza, Grill & Pub"
+     ],
+     "sourceIds": [
+      "s24"
+     ]
+    }
+   ],
+   "notes": "Membership: the north-side location closed for good between 2022 and December 2026 per an IBJ report the skeptic re-read (Chalet Apr 2024, HopCat Jan 2024, Public Greens Dec 2024, Joella's Jan 2025, Gallery Pastry Jan 2025, Root & Bone Jun 2026, Condado Jul 2026, Social Cantina and Sakura Nov 2026, MacKenzie River 2022). Condado, Joella's and Social Cantina still run locations elsewhere. Chalet keeps its old pt-74 bank tier (schooler) so the question has a common answer; the other tiers follow research prominence. Left out: Apocalypse Burger (not skeptic-checked), Drake's and Gaucho's Fire (search snippets only), Houlihan's (location inferred), Napolese (one location still open), Sullivan's (temporarily closed)."
+  }
+ ]
+}

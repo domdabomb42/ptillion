@@ -23,7 +23,24 @@ npm run dev
 
 Open `http://localhost:3051`. Wrangler runs a local Worker, SQLite-backed D1, and local R2 emulation. Their data stays in the ignored `.wrangler/` folder. The zero database identifier in `wrangler.jsonc` is deliberately a placeholder; local development works with it.
 
-The daily dive uses the separate `src/ParkTudorQuestions.mjs` bank, prepared from the workbook's 79 playable questions and ranked answers. It deterministically selects one question from each of seven categories per New York day. Practice retains the original sample/reference bank. The workbook's research-only sheets are not served to players. No player answers are sent to the reference service; its optional synchronization can be disabled with `REFERENCE_SYNC=false`.
+The daily dive uses the separate `src/ParkTudorQuestions.mjs` bank: 320 questions and 6,771 ranked answers in seven categories. It grew from the workbook's 79 playable questions, which are kept unchanged as the base under `src/bank/base/`; the rest comes from researched question packs and from overlays that correct, rename and re-tier answers. The file is generated, so it is never edited by hand (see [Question bank](#question-bank)). The game deterministically selects one question from each of seven categories per New York day. Practice retains the original sample/reference bank. The workbook's research-only sheets are not served to players. No player answers are sent to the reference service; its optional synchronization can be disabled with `REFERENCE_SYNC=false`.
+
+## Question bank
+
+`src/ParkTudorQuestions.mjs` is built from three inputs under `src/bank/`: the frozen 79-question base, the overlays that patch existing questions, and the packs that add new ones. To change the bank, edit or add an overlay or a pack, then:
+
+```sh
+npm run bank:build               # writes the candidate bank and a report under src/bank/generated/
+npm run bank:check               # validates the candidate
+npm run bank:build -- --promote  # copies the candidate over src/ParkTudorQuestions.mjs
+npm run bank:check -- --live     # validates the bank the game serves
+```
+
+Both commands exit non-zero when a rule is broken, and a promote does nothing unless the build is clean. The build never reads the live bank, so running it again after a promote reproduces the same bytes. `src/bank/exclude.json` is required: it keeps the pack with current students' names (`src/bank/packs/pt-rosters.json`, which is not in git) and a few disabled questions out of the served bank. Formats, rules, the exclusion list and the audit tools are documented in [src/bank/README.md](src/bank/README.md).
+
+## Grading
+
+The server grades every typed answer with `grade(input, question)` in `src/grading/`, and each answer gets one of four outcomes. `accept` scores the answer; `correct` means the input is close to exactly one answer, so the player is asked "did you mean …?" before it scores; `more` means the input fits several answers, and the player is told to add detail without any answer being named; `reject` means nothing plausible matched. The engine runs only on the server, and `npm run bank:check` verifies that every answer and alias in the bank is accepted for its own answer.
 
 ## Architecture
 
@@ -84,6 +101,9 @@ The R2 bucket remains private. Only objects under `assets/` can be served throug
 ```sh
 npm test
 npm run build
+npm run bank:build
+npm run bank:check
+npm run bank:check -- --live
 npm run check
 node scripts/browser-audit.mjs http://localhost:3051 output/playwright/audit
 npm run test:audio
@@ -92,6 +112,8 @@ npm run test:art
 ```
 
 The art audit samples five depth zones and all six outcome effects on desktop and mobile. Companion SVGs are generated from original pixel geometry in `scripts/pixel-art.mjs`; scenery is drawn and cached by `public/seascape.mjs`, without downloading any reference artwork at build or runtime. The mobile flow audit runs all seven rounds at 390×844 and checks a long question at 390×480 before restoring the viewport. The audio audit renders synthesized cues through OfflineAudioContext, checks envelopes, clipping, mute and countdown timing, and writes WAV samples under ignored `output/audio/`. The visual fidelity pass and remaining differences are recorded in [docs/fidelity-audit.md](docs/fidelity-audit.md).
+
+`npm run bank:build` must leave `src/bank/generated/ParkTudorQuestions.next.mjs` identical to `src/ParkTudorQuestions.mjs`; a difference means an overlay or a pack changed and the bank was not promoted. Before a promote, also run `node src/bank/tools/sanity-sweep.mjs --strict`, which fails when a student's name is served or when no roster file is present to check against.
 
 The unit/integration suite runs against an in-memory SQLite D1 adapter, including seven-round server scoring, duplicate protection, ownership, CSRF checks, deadline expiry, pause/resume, reference validation, DST rollover, and the documentation/SEO contract. Browser validation uses installed Google Chrome (`channel: chrome`) and covers desktop/mobile, correction/rejection, seven rounds, results/review/share, reload, Chinese AI prompts, and a short mobile viewport. Install Chrome or change the browser channel for your environment. Production browser audits use practice mode to avoid contaminating daily population statistics.
 

@@ -1,0 +1,339 @@
+{
+  "pt-pt2-arts-publications-summer-stock-stage-shows": {
+    "scores": {
+      "Grease": 5,
+      "Les Misérables": 4,
+      "Beauty and the Beast": 4,
+      "West Side Story": 4,
+      "Mary Poppins": 3,
+      "The Little Mermaid": 4,
+      "Into the Woods": 3,
+      "Hairspray": 4,
+      "Footloose": 3,
+      "Rent": 3,
+      "Cinderella": 3,
+      "Peter Pan": 2,
+      "Seussical": 2,
+      "Godspell": 2,
+      "Hair": 2,
+      "The King and I": 1,
+      "A Chorus Line": 1,
+      "The Secret Garden": 1,
+      "Urinetown": 2,
+      "Ragtime": 1,
+      "Pippin": 2,
+      "The 25th Annual Putnam County Spelling Bee": 1,
+      "Tuck Everlasting": 1,
+      "Titanic": 1
+    },
+    "gem": "Urinetown"
+  },
+  "pt-pt2-athletics-history-boys-basketball-sectional-years": {
+    "scores": {
+      "2001": 1,
+      "2007": 2,
+      "2010": 3,
+      "2011": 3,
+      "2012": 3,
+      "2014": 4,
+      "2015": 4,
+      "2016": 2,
+      "2023": 4,
+      "2024": 5
+    },
+    "gem": "2007"
+  },
+  "pt-pt2-athletics-history-boys-basketball-state-finals-coaches": {
+    "scores": {
+      "Ed Schilling": 5,
+      "April McDivitt": 2,
+      "Jim Melton": 1,
+      "Joey Burton": 2,
+      "David Dawson": 1,
+      "Mike O'Bryan": 1,
+      "Nolan Bernard": 1,
+      "Lane Waters": 1,
+      "Mike Bennett": 1,
+      "Roy Hairston": 1,
+      "Mike DiBenedetto": 1
+    },
+    "gem": "April McDivitt"
+  },
+  "pt-pt2-athletics-history-boys-basketball-state-finals-players": {
+    "scores": {
+      "Jaren Jackson Jr.": 5,
+      "Yogi Ferrell": 5,
+      "Trevon Bluiett": 4,
+      "Kobe Webster": 2,
+      "Bryce Moore": 2,
+      "Reggie Nesbit": 1,
+      "Austin Kyker": 1,
+      "Brendan Tannenbaum": 1,
+      "J.B. Rapp": 1,
+      "C.J. Harrington": 1,
+      "Christian Englum": 1,
+      "Scott Kincannon": 1,
+      "Paul Bayt": 1,
+      "Troy Spears": 1,
+      "Alex Mack": 1,
+      "Andrew Johnson": 1,
+      "Matt Geddie": 1,
+      "Trey Fehsenfeld": 1,
+      "Ryan Hanley": 1,
+      "Jack Thygesen": 1,
+      "Kevin Rex": 1,
+      "David Kroot": 1,
+      "Dwayne Gibson": 1,
+      "Evan Frank": 1,
+      "Brandon Tiassum": 1,
+      "Austin Shelton": 1,
+      "Sloan Stearman": 1,
+      "Andy Foster": 1,
+      "Nick Beeson": 1,
+      "Isaiah Rice": 1,
+      "Brent Brimmage": 1,
+      "Sam Dattilo": 1,
+      "Trace Arbuckle": 1,
+      "Aidan Baker": 1,
+      "Richard Wilson": 1,
+      "Angad Sikand": 1,
+      "Zach Hale": 1
+    },
+    "gem": "Kobe Webster"
+  },
+  "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015": {
+    "scores": {
+      "Heritage Christian": 5,
+      "Shortridge": 4,
+      "Scecina": 4,
+      "Cardinal Ritter": 4,
+      "Speedway": 3,
+      "Crispus Attucks": 3,
+      "Broad Ripple": 3,
+      "Frankton": 2,
+      "Westview": 2,
+      "Bowman Academy": 2,
+      "Wheeler": 1,
+      "Indianapolis Washington": 2,
+      "Indianapolis Marshall": 1,
+      "Providence": 2,
+      "Linton-Stockton": 1,
+      "Clarksville": 1,
+      "Northeastern": 1,
+      "Forest Park": 1,
+      "Winchester": 1,
+      "South Ripley": 1,
+      "Union County": 1
+    },
+    "gem": "Bowman Academy"
+  },
+  "pt-pt2-athletics-history-boys-golf-sectional-years": {
+    "scores": {
+      "2006": 1,
+      "2012": 2,
+      "2013": 2,
+      "2014": 2,
+      "2016": 3,
+      "2017": 3,
+      "2018": 4,
+      "2019": 4
+    },
+    "gem": "2006"
+  },
+  "pt-pt2-athletics-history-boys-soccer-sectional-years": {
+    "scores": {
+      "1994": 1,
+      "1999": 1,
+      "2006": 1,
+      "2008": 1,
+      "2009": 1,
+      "2010": 2,
+      "2019": 3,
+      "2021": 3,
+      "2022": 4,
+      "2023": 5,
+      "2024": 5
+    },
+    "gem": "2010"
+  },
+  "pt-pt2-athletics-history-boys-tennis-state-finals-years": {
+    "scores": {
+      "1990": 1,
+      "1996": 1,
+      "1997": 1,
+      "1998": 1,
+      "2002": 1,
+      "2006": 1,
+      "2009": 2,
+      "2011": 2,
+      "2012": 3,
+      "2013": 3,
+      "2014": 3,
+      "2015": 4,
+      "2016": 3,
+      "2017": 3,
+      "2018": 4
+    },
+    "gem": "2009"
+  },
+  "pt-pt2-athletics-history-girls-soccer-sectional-years": {
+    "scores": {
+      "2012": 2,
+      "2013": 1,
+      "2014": 2,
+      "2018": 3,
+      "2019": 3,
+      "2020": 3,
+      "2022": 4,
+      "2023": 5,
+      "2025": 5
+    },
+    "gem": "2014"
+  },
+  "pt-pt2-athletics-history-girls-tennis-state-finals-years": {
+    "scores": {
+      "1980": 1,
+      "1981": 1,
+      "1998": 1,
+      "2000": 2,
+      "2005": 2,
+      "2006": 1,
+      "2007": 1,
+      "2008": 2,
+      "2013": 2,
+      "2014": 3,
+      "2019": 4,
+      "2021": 5
+    },
+    "gem": "2000"
+  },
+  "pt-pt2-athletics-history-individual-state-champions": {
+    "scores": {
+      "Katie Martzolf": 3,
+      "Danny Rayl": 2,
+      "Hannah Farley": 3,
+      "Abby Farley": 2,
+      "Brandon Gill": 2,
+      "Megan Martzolf": 2,
+      "Will Emhardt": 2,
+      "Drew Wiegel": 1,
+      "Sam Geier": 1,
+      "Jamie Knall": 1,
+      "Wade Knall": 1,
+      "Brookley Crews": 1,
+      "Brooke Sagalowsky": 1,
+      "John Pearson": 1
+    },
+    "gem": "Danny Rayl"
+  },
+  "pt-pt2-athletics-history-sectional-title-teams": {
+    "scores": {
+      "Boys Basketball": 5,
+      "Girls Soccer": 4,
+      "Boys Soccer": 4,
+      "Boys Tennis": 3,
+      "Girls Tennis": 4,
+      "Football": 4,
+      "Baseball": 3,
+      "Girls Volleyball": 3,
+      "Boys Golf": 3,
+      "Girls Basketball": 3,
+      "Girls Golf": 2
+    },
+    "gem": "Girls Golf"
+  },
+  "pt-pt2-athletics-history-state-final-head-coaches": {
+    "scores": {
+      "Abbie Markey": 3,
+      "Andrew Kiernan": 3,
+      "John Simmonds": 2,
+      "Ed Schilling": 4,
+      "Dave Heffern": 2,
+      "Andrea Calvert-Sanders": 1,
+      "Kevin Gill": 2,
+      "Spencer Fields": 2,
+      "Bill Burgman": 1,
+      "Bob Hildebrand": 1
+    },
+    "gem": "Dave Heffern"
+  },
+  "pt-pt2-athletics-history-statewide-honors-through-2022": {
+    "scores": {
+      "Yogi Ferrell": 5,
+      "Trevon Bluiett": 4,
+      "Aidan Harris": 2,
+      "Austin Kyker": 1,
+      "Reggie Nesbit": 1,
+      "Kishan Shah": 1,
+      "Hannah Farley": 2,
+      "Mary Beth Winingham": 1,
+      "Courtney Clency": 1,
+      "Ashley Walker": 1
+    },
+    "gem": "Aidan Harris"
+  },
+  "pt-pt2-athletics-history-tennis-individual-state-runners-up": {
+    "scores": {
+      "Aidan Harris": 4,
+      "Danny Rayl": 3,
+      "Lauren Long": 2,
+      "Brendan Tannenbaum": 2,
+      "Will Emhardt": 2,
+      "Jaren Katz": 2,
+      "Hannah Klapper": 1,
+      "Ali Lebovits": 1,
+      "Elizabeth Emhardt": 1,
+      "Heather Rogers": 1,
+      "Ryan Gershman": 1,
+      "Jon Lee": 1,
+      "Becky Wallihan": 1,
+      "Cathy Lowe": 1
+    },
+    "gem": "Lauren Long"
+  },
+  "pt-pt2-athletics-history-tennis-state-finals-opponents": {
+    "scores": {
+      "North Central": 5,
+      "Carmel": 5,
+      "Cathedral": 4,
+      "Center Grove": 3,
+      "Zionsville": 4,
+      "Homestead": 2,
+      "Munster": 2,
+      "Jasper": 2,
+      "Penn": 2,
+      "Greenwood": 2,
+      "Columbus North": 2,
+      "Evansville Memorial": 1,
+      "Terre Haute South": 1,
+      "Terre Haute North": 1,
+      "Bloomington South": 2,
+      "Floyd Central": 1,
+      "South Bend St. Joseph": 1,
+      "Castle": 1,
+      "Leo": 1,
+      "Delta": 1,
+      "Valparaiso": 1,
+      "Kokomo": 1,
+      "Concord": 1
+    },
+    "gem": "Jasper"
+  },
+  "pt-pt2-clubs-competitions-brain-game-champions-1988-2015": {
+    "scores": {
+      "Park Tudor": 5,
+      "North Central": 4,
+      "Brebeuf Jesuit": 5,
+      "Cathedral": 4,
+      "Zionsville": 3,
+      "Center Grove": 3,
+      "Pike": 3,
+      "Cardinal Ritter": 2,
+      "Perry Meridian": 2,
+      "Southport": 2,
+      "Scecina Memorial": 1,
+      "Shelbyville": 1
+    },
+    "gem": "Southport"
+  }
+}

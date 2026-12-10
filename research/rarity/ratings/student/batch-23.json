@@ -1,0 +1,310 @@
+{
+  "pt-pt3-faculty-last-name-starts-with-h": {
+    "scores": {
+      "Lili Helmuth": 1,
+      "Hannah Herman": 2,
+      "Francisco Hidalgo": 5,
+      "Emily Hoff": 4,
+      "Heather Hohlt": 1,
+      "Tomi Hsiao": 2,
+      "Janine Huber": 2,
+      "Jennifer Hufford": 1,
+      "Tami Hunt": 1
+    },
+    "gem": "Janine Huber"
+  },
+  "pt-pt3-faculty-last-name-starts-with-vowel": {
+    "scores": {
+      "David Ackerman": 1,
+      "Marshay Allen": 2,
+      "Loïc André": 3,
+      "Chris Arney": 1,
+      "Jeff Edwards": 3,
+      "Kirsten Edwards": 4,
+      "Jamie Elkins": 2,
+      "Brent England": 1,
+      "Chloe English": 1,
+      "Jamey Everett": 1,
+      "Laura Isaacson": 1,
+      "Colin Oakley": 1,
+      "Liz Odmark": 3,
+      "Nathan Uhl": 4,
+      "Andrea Untama": 2,
+      "Dario Untama": 5,
+      "Monica Untama": 2
+    },
+    "gem": "Marshay Allen"
+  },
+  "pt-pt3-faculty-last-name-ten-letters-or-more": {
+    "scores": {
+      "Ariel Baker-Alfeld": 1,
+      "Carrie Blankenbaker": 1,
+      "Katy Gentry McCord": 1,
+      "Bill Langley-Bostick": 4,
+      "Audra McAllister": 1,
+      "Ryan Mossakowski": 5,
+      "Cassie Nelson Craig": 3,
+      "Eric Petenbrink": 4,
+      "Elizabeth Recio-Wentz": 2,
+      "Spencer Summerville": 5,
+      "Michelle VanderPlaats": 3
+    },
+    "gem": "Elizabeth Recio-Wentz"
+  },
+  "pt-pt3-faculty-lower-school-staff-not-assistants": {
+    "scores": {
+      "Emily Brosius": 3,
+      "Lori Colcord": 1,
+      "Lara Daniel": 1,
+      "Melissa Garcia": 2,
+      "Mallory Jurkash": 1,
+      "Lindsey Lawrence": 2,
+      "Mary McGonagle": 4,
+      "Jennifer Nie": 1,
+      "Tracey Petrov": 2,
+      "Lisa Picha": 2,
+      "Elizabeth Recio-Wentz": 3,
+      "Jamie Salatich": 1,
+      "Wendy Sibbitt": 1,
+      "Charlie Stewart": 3
+    },
+    "gem": "Melissa Garcia"
+  },
+  "pt-pt3-faculty-middle-school-staff-not-teachers": {
+    "scores": {
+      "Marshay Allen": 4,
+      "Tracy Borel": 2,
+      "Jeff Edwards": 3,
+      "Tomi Hsiao": 2,
+      "Kelin Mark": 5,
+      "Dede Moore": 3,
+      "Sara Rogers": 2,
+      "Tami Roth": 3
+    },
+    "gem": "Tracy Borel"
+  },
+  "pt-pt3-faculty-middle-school-teachers": {
+    "scores": {
+      "Loïc André": 3,
+      "Drew Bogan": 5,
+      "Emily Brosius": 2,
+      "Emily Butler": 2,
+      "Heather Carmody": 3,
+      "Bethanie Cosman": 2,
+      "Abby Diaz": 3,
+      "Lily Forrestal": 1,
+      "T.J. Gee": 2,
+      "Lina Kesner": 3,
+      "Jacob Kowal": 2,
+      "Lizzie Muller": 3,
+      "Alexandra Nahmias": 2,
+      "Liz Odmark": 3,
+      "Ivone Razzino": 2,
+      "Nicole Tremblay": 4,
+      "Tiffany Venturi": 2
+    },
+    "gem": "Ivone Razzino"
+  },
+  "pt-pt3-faculty-private-lesson-faculty": {
+    "scores": {
+      "David Ackerman": 2,
+      "Missy Berny": 3,
+      "Jennifer Hufford": 2,
+      "Phil Lashley": 2,
+      "Jennifer Nie": 2,
+      "Colin Oakley": 1,
+      "Julie Scull": 1,
+      "Jessica Spiars": 1,
+      "Nathan Uhl": 5
+    },
+    "gem": "Phil Lashley"
+  },
+  "pt-pt3-faculty-same-initials": {
+    "scores": {
+      "Cathy Chapelle": 1,
+      "Chia-Chee Chiu": 3,
+      "Chris Cowie": 3,
+      "Hannah Herman": 1,
+      "Heather Hohlt": 1,
+      "Kathy Knisely": 1,
+      "Lindsey Lawrence": 1,
+      "Mary McGonagle": 3,
+      "Matthew McGrath": 4,
+      "Marty Mehringer": 2,
+      "Molly Murphy": 2,
+      "Ryan Ritz": 5,
+      "Sara South": 1,
+      "Spencer Summerville": 5,
+      "Shari Sutton": 3
+    },
+    "gem": "Molly Murphy"
+  },
+  "pt-pt3-faculty-school-administration-page": {
+    "scores": {
+      "Chris Front": 5,
+      "Marty Mehringer": 2,
+      "Chia-Chee Chiu": 3,
+      "Jamie Elkins": 2,
+      "Mary McGonagle": 3,
+      "Kelin Mark": 4,
+      "Sarah Webster": 5,
+      "Camille T. Wiggins": 2,
+      "Abby Ford": 1,
+      "Emily Groves": 2
+    },
+    "gem": "Emily Groves"
+  },
+  "pt-pt3-faculty-shared-surnames": {
+    "scores": {
+      "Edwards": 4,
+      "Johnson": 5,
+      "Mehringer": 2,
+      "Murphy": 3,
+      "Rogers": 3,
+      "Salatich": 1,
+      "Stewart": 3,
+      "Untama": 4,
+      "Webster": 3,
+      "Whitehead": 3,
+      "Wiggins": 2,
+      "Wright": 2
+    },
+    "gem": "Mehringer"
+  },
+  "pt-pt3-faculty-specialists-and-officers": {
+    "scores": {
+      "Katie Berline": 2,
+      "Kate Broadbent": 2,
+      "Krista Fox": 1,
+      "Morgan Johnson": 2,
+      "Kathy Knisely": 1,
+      "Ahrod Lloyd": 3,
+      "Kristy Lynch": 1,
+      "Marty Mehringer": 3,
+      "Dede Moore": 4,
+      "Kelly Norton": 1
+    },
+    "gem": "Katie Berline"
+  },
+  "pt-pt3-faculty-technology-staff": {
+    "scores": {
+      "Sandi Johnson": 4,
+      "Mallory Jurkash": 1,
+      "Barb Laughner": 2,
+      "Ahrod Lloyd": 3,
+      "Ryan Ritz": 5,
+      "Sara Rogers": 2,
+      "Douglas Stotts": 2,
+      "Michael Webster": 2
+    },
+    "gem": "Douglas Stotts"
+  },
+  "pt-pt3-faculty-upper-school-teachers": {
+    "scores": {
+      "Rebecca Belu-Henss": 2,
+      "Gary Bender": 4,
+      "Sarah Bigler": 3,
+      "Autumn Brown": 3,
+      "Ying-Sin Chen": 2,
+      "Rachel Couch": 2,
+      "Katrina Dawson": 1,
+      "Emma DePrez": 1,
+      "Sven Dubie": 4,
+      "Sarah Freehauf": 2,
+      "Joseph Fumusa": 2,
+      "Laura Gellin": 2,
+      "William Griffiths": 2,
+      "Francisco Hidalgo": 4,
+      "Emily Hoff": 3,
+      "Maxwell Johnson": 5,
+      "Inga Kahre": 4,
+      "William Kelleher": 1,
+      "Bill Langley-Bostick": 3,
+      "Scott McDougall": 1,
+      "Matthew McGrath": 5,
+      "Les McSparrin": 3,
+      "Ryan Mossakowski": 4,
+      "Jamie Napier": 3,
+      "Nisha Padhye": 2,
+      "Eric Petenbrink": 2,
+      "Fred Pinch": 2,
+      "David Pritchard": 3,
+      "Seth Risinger": 4,
+      "Ryan Ritz": 5,
+      "Michael Saridakis": 2,
+      "Tyra Seldon": 2,
+      "Jane Sidey": 4,
+      "Jessica Siebert": 2,
+      "Peter Smith": 2,
+      "Spencer Summerville": 5,
+      "Carmen Taylor": 2,
+      "Nicole Tremblay": 2,
+      "Nathan Uhl": 2,
+      "Dario Untama": 3,
+      "Janice Vote": 2,
+      "Madilyn Wincek": 2
+    },
+    "gem": "Michael Saridakis"
+  },
+  "pt-pt3-faculty-wellness-and-athletics-staff": {
+    "scores": {
+      "Brian Clarke": 3,
+      "Jeff Edwards": 2,
+      "Ann Kizer": 2,
+      "A.J. McIntosh": 3,
+      "Mitch Poetter": 2,
+      "Toby Rogers": 2,
+      "Michelle VanderPlaats": 4,
+      "Eddy Wagner": 3,
+      "Courtney Whitehead": 5
+    },
+    "gem": "Toby Rogers"
+  },
+  "pt-pt3-faculty-world-language-teachers": {
+    "scores": {
+      "Loïc André": 3,
+      "Ying-Sin Chen": 3,
+      "Abby Diaz": 2,
+      "Francisco Hidalgo": 5,
+      "Emily Hoff": 4,
+      "Bill Langley-Bostick": 4,
+      "Ivone Razzino": 2,
+      "Elizabeth Recio-Wentz": 2,
+      "Blair Richards": 1,
+      "Michael Saridakis": 4,
+      "Charlie Stewart": 2,
+      "Janice Vote": 3
+    },
+    "gem": "Charlie Stewart"
+  },
+  "pt-pt3-history-board-directors-and-trustees": {
+    "scores": {
+      "Carlie Irsay-Gordon": 5,
+      "Ersal Ozdemir": 2,
+      "Aman Brar": 2,
+      "Woody Myers Jr.": 2,
+      "Anoop Sondhi": 2,
+      "Joe Hawkins": 1,
+      "Theodore Schenberg": 1,
+      "Mary Appel": 1,
+      "Jessica Benson Cox": 1,
+      "Jennifer Detmer": 1,
+      "Stephanie Goodrid Lawson": 1,
+      "Nikhil Gunale": 1,
+      "Kim Staci Harris": 1,
+      "Todd Katz": 1,
+      "Casey McGaughey": 1,
+      "Ryan Nagy": 1,
+      "Amir Rashidfarokhi": 1,
+      "Adrienne Sims": 1,
+      "Michael J. Stewart": 1,
+      "Evan Bedel": 1,
+      "Ryan Drook": 1,
+      "Julia Kidder": 1,
+      "Alison Maschmeyer": 1,
+      "Fred Scott": 1,
+      "Andrew Thornton": 1
+    },
+    "gem": "Ersal Ozdemir"
+  }
+}

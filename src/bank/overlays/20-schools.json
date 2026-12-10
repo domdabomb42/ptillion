@@ -1,0 +1,1065 @@
+{
+  "_note": "Schools domain. Sets type \"school\" on every opponent and conference question, replaces MaxPreps acronym canonicals with the plain school name, gives each school one spelling across questions, merges same-school duplicate rows by renaming one onto the other (pt-13 Indianapolis Bishop Chatard, pt-69 BJPHS and IBCHS, pt-72 ICRHS and Indianapolis Cardinal Ritter), and adds verified opponents. Rename keys are the names in the live bank; nothing is removed. Sources: research/school-aliases.json, research/athletics-fall-opponents.json, research/athletics-winter-spring-opponents.json. No krillion is assigned here.",
+  "pt-6": {
+    "type": "school",
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "GCA": "Greenwood Christian Academy",
+      "IBCHS": "Bishop Chatard",
+      "Indianapolis Shortridge": "Shortridge",
+      "Indianapolis Washington": "George Washington",
+      "International School": {
+        "to": "International School of Indiana",
+        "alias": false
+      },
+      "ISMHS": "Scecina",
+      "University High School": {
+        "to": "University",
+        "alias": false
+      }
+    },
+    "add": [
+      {
+        "answer": "Covenant Christian",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Monrovia",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "North Central",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Pike",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Franklin Central",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrence North",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Liberty Christian",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Terre Haute North Vigo",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Cardinal Ritter",
+        "tier": "schooler",
+        "aliases": [
+          "Ritter",
+          "ICRHS",
+          "Indianapolis Cardinal Ritter"
+        ]
+      },
+      {
+        "answer": "Purdue Polytechnic",
+        "tier": "rare",
+        "aliases": [
+          "Purdue Poly"
+        ]
+      }
+    ],
+    "aliases": {
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Greenwood Christian Academy": [
+        "GCA"
+      ],
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Indianapolis Metropolitan": [
+        "Indy Met"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "George Washington": [
+        "Indianapolis Washington",
+        "Indianapolis George Washington"
+      ],
+      "International School of Indiana": [
+        "ISI"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ]
+    }
+  },
+  "pt-7": {
+    "type": "school",
+    "rename": {
+      "Herron-Riverside": "Riverside",
+      "Purdue Polytechnic - Broad Ripple": "Purdue Polytechnic Broad Ripple"
+    },
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "George Washington": [
+        "Indianapolis Washington",
+        "Indianapolis George Washington"
+      ],
+      "Riverside": [
+        "Herron-Riverside"
+      ],
+      "Purdue Polytechnic Broad Ripple": [
+        "Purdue Poly",
+        "Purdue Poly Broad Ripple"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ]
+    }
+  },
+  "pt-8": {
+    "type": "school",
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "IBCHS": "Bishop Chatard",
+      "Indianapolis Shortridge": "Shortridge",
+      "International School": {
+        "to": "International School of Indiana",
+        "alias": false
+      }
+    },
+    "add": [
+      {
+        "answer": "Tri-West",
+        "tier": "deepcut",
+        "aliases": [
+          "Tri-West Hendricks"
+        ]
+      },
+      {
+        "answer": "Speedway",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Kokomo",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Southport",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Ben Davis",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrence North",
+        "tier": "schooler",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "International School of Indiana": [
+        "ISI"
+      ],
+      "Mt. Vernon": [
+        "Mount Vernon"
+      ]
+    }
+  },
+  "pt-9": {
+    "type": "school",
+    "rename": {
+      "Indianapolis Shortridge": "Shortridge",
+      "Indianapolis Washington": "George Washington"
+    },
+    "add": [
+      {
+        "answer": "Shenandoah",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Wes-Del",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Sullivan",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "George Washington": [
+        "Indianapolis Washington",
+        "Indianapolis George Washington"
+      ],
+      "Purdue Polytechnic": [
+        "Purdue Poly"
+      ]
+    }
+  },
+  "pt-10": {
+    "type": "school",
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "GCA": "Greenwood Christian Academy",
+      "IATHS": "Arsenal Tech",
+      "Indianapolis Shortridge": "Shortridge"
+    },
+    "add": [
+      {
+        "answer": "Monrovia",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Richmond",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Ben Davis",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Beech Grove",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Purdue Polytechnic",
+        "tier": "rare",
+        "aliases": [
+          "Purdue Poly"
+        ]
+      },
+      {
+        "answer": "Anderson Preparatory Academy",
+        "tier": "deepcut",
+        "aliases": [
+          "Anderson Prep"
+        ]
+      },
+      {
+        "answer": "Crispus Attucks",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Riverside",
+        "tier": "deepcut",
+        "aliases": [
+          "Herron-Riverside"
+        ]
+      }
+    ],
+    "aliases": {
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Greenwood Christian Academy": [
+        "GCA"
+      ],
+      "Harrison": [
+        "West Lafayette Harrison"
+      ],
+      "Arsenal Tech": [
+        "IATHS",
+        "Arsenal Technical",
+        "Indianapolis Arsenal Technical"
+      ],
+      "Indianapolis Metropolitan": [
+        "Indy Met"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ]
+    }
+  },
+  "pt-11": {
+    "type": "school",
+    "rename": {
+      "Herron-Riverside": "Riverside",
+      "Purdue Polytechnic - Broad Ripple": "Purdue Polytechnic Broad Ripple"
+    },
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "George Washington": [
+        "Indianapolis Washington",
+        "Indianapolis George Washington"
+      ],
+      "Riverside": [
+        "Herron-Riverside"
+      ],
+      "Purdue Polytechnic Broad Ripple": [
+        "Purdue Poly",
+        "Purdue Poly Broad Ripple"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ]
+    }
+  },
+  "pt-12": {
+    "type": "school",
+    "add": [
+      {
+        "answer": "North Central",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Cardinal Ritter",
+        "tier": "schooler",
+        "aliases": [
+          "Ritter",
+          "ICRHS",
+          "Indianapolis Cardinal Ritter"
+        ]
+      },
+      {
+        "answer": "Shortridge",
+        "tier": "plankton",
+        "aliases": [
+          "Indianapolis Shortridge"
+        ]
+      },
+      {
+        "answer": "Heritage Christian",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrence North",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrence Central",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Warren Central",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Arsenal Tech",
+        "tier": "rare",
+        "aliases": [
+          "IATHS",
+          "Arsenal Technical",
+          "Indianapolis Arsenal Technical"
+        ]
+      },
+      {
+        "answer": "Hamilton Southeastern",
+        "tier": "rare",
+        "aliases": [
+          "HSE"
+        ]
+      },
+      {
+        "answer": "Noblesville",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Lapel",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Mt. Vernon": [
+        "Mount Vernon"
+      ],
+      "New Palestine": [
+        "New Pal"
+      ]
+    }
+  },
+  "pt-13": {
+    "type": "school",
+    "rename": {
+      "St. Joseph's High School": "South Bend Saint Joseph",
+      "Indianapolis Bishop Chatard": "Bishop Chatard"
+    },
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Hamilton Southeastern": [
+        "HSE"
+      ],
+      "South Bend Saint Joseph": [
+        "St. Joseph's High School"
+      ],
+      "Culver": [
+        "Culver Academies"
+      ]
+    }
+  },
+  "pt-14": {
+    "type": "school",
+    "rename": {
+      "IBCHS": "Bishop Chatard",
+      "Indianapolis Shortridge": "Shortridge"
+    },
+    "add": [
+      {
+        "answer": "Guerin Catholic",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Hamilton Heights",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Brebeuf Jesuit",
+        "tier": "plankton",
+        "aliases": [
+          "Brebeuf",
+          "BJPHS",
+          "Brebeuf Jesuit Preparatory",
+          "Brebeuf Prep"
+        ]
+      },
+      {
+        "answer": "Southport",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Ben Davis",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Zionsville",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Cathedral",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Center Grove",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Lebanon",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrenceburg",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Mishawaka Marian",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "Mt. Vernon": [
+        "Mount Vernon"
+      ]
+    }
+  },
+  "pt-15": {
+    "type": "school",
+    "rename": {
+      "IATHS": "Arsenal Tech",
+      "IBCHS": "Bishop Chatard",
+      "ICRHS": "Cardinal Ritter",
+      "Indianapolis Shortridge": "Shortridge",
+      "International School": {
+        "to": "International School of Indiana",
+        "alias": false
+      },
+      "ISMHS": "Scecina"
+    },
+    "add": [
+      {
+        "answer": "Purdue Polytechnic",
+        "tier": "rare",
+        "aliases": [
+          "Purdue Poly"
+        ]
+      },
+      {
+        "answer": "Monrovia",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Southport",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Union County",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Clinton Central",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Indiana School for the Deaf",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Horizon Christian",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Irvington Preparatory Academy",
+        "tier": "deepcut",
+        "aliases": [
+          "Irvington Prep"
+        ]
+      },
+      {
+        "answer": "Liberty Christian",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Central Christian Academy",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Anderson Preparatory Academy": [
+        "Anderson Prep"
+      ],
+      "Arsenal Tech": [
+        "IATHS",
+        "Arsenal Technical",
+        "Indianapolis Arsenal Technical"
+      ],
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Cardinal Ritter": [
+        "Ritter",
+        "ICRHS",
+        "Indianapolis Cardinal Ritter"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ],
+      "Riverside": [
+        "Herron-Riverside"
+      ]
+    }
+  },
+  "pt-67": {
+    "type": "school",
+    "text": "Name a school in the PAAC.",
+    "rename": {
+      "Indianapolis Shortridge": "Shortridge",
+      "University High School": {
+        "to": "University",
+        "alias": false
+      }
+    },
+    "add": [
+      {
+        "answer": "Muncie Burris",
+        "tier": "rare",
+        "aliases": [
+          "Burris Laboratory School"
+        ]
+      }
+    ],
+    "aliases": {
+      "Anderson Preparatory Academy": [
+        "Anderson Prep"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "International School of Indiana": [
+        "ISI"
+      ]
+    }
+  },
+  "pt-68": {
+    "type": "school",
+    "rename": {
+      "Scecina Memorial": "Scecina",
+      "University High School": {
+        "to": "University",
+        "alias": false
+      }
+    },
+    "add": [
+      {
+        "answer": "Monrovia",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "North Central",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Shortridge",
+        "tier": "plankton",
+        "aliases": [
+          "Indianapolis Shortridge"
+        ]
+      },
+      {
+        "answer": "Roncalli",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Decatur Central",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Greencastle",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Brebeuf Jesuit",
+        "tier": "plankton",
+        "aliases": [
+          "Brebeuf",
+          "BJPHS",
+          "Brebeuf Jesuit Preparatory",
+          "Brebeuf Prep"
+        ]
+      },
+      {
+        "answer": "Speedway",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Bishop Chatard",
+        "tier": "plankton",
+        "aliases": [
+          "Chatard",
+          "IBCHS",
+          "Indianapolis Bishop Chatard"
+        ]
+      },
+      {
+        "answer": "Donelson Christian Academy",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Tri-West": [
+        "Tri-West Hendricks"
+      ],
+      "Greenwood Christian Academy": [
+        "GCA"
+      ],
+      "Purdue Polytechnic": [
+        "Purdue Poly"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ]
+    }
+  },
+  "pt-69": {
+    "type": "school",
+    "rename": {
+      "BJPHS": "Brebeuf Jesuit",
+      "IBCHS": "Bishop Chatard"
+    },
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Carroll": [
+        "Fort Wayne Carroll"
+      ],
+      "South Bend Saint Joseph": [
+        "St. Joseph's High School"
+      ]
+    }
+  },
+  "pt-70": {
+    "type": "school",
+    "rename": {
+      "Indianapolis Shortridge": "Shortridge",
+      "Scecina Memorial": "Scecina"
+    },
+    "add": [
+      {
+        "answer": "Greenwood",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Herron",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "International School of Indiana",
+        "tier": "plankton",
+        "aliases": [
+          "ISI"
+        ]
+      },
+      {
+        "answer": "Guerin Catholic",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Southport",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Traders Point Christian",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Providence Cristo Rey",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Purdue Polytechnic",
+        "tier": "rare",
+        "aliases": [
+          "Purdue Poly"
+        ]
+      },
+      {
+        "answer": "Irvington Preparatory Academy",
+        "tier": "deepcut",
+        "aliases": [
+          "Irvington Prep"
+        ]
+      }
+    ],
+    "aliases": {
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Greenwood Christian Academy": [
+        "GCA"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "New Palestine": [
+        "New Pal"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ]
+    }
+  },
+  "pt-71": {
+    "type": "school",
+    "add": [
+      {
+        "answer": "Pike",
+        "tier": "schooler",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "Bishop Chatard": [
+        "Chatard",
+        "IBCHS",
+        "Indianapolis Bishop Chatard"
+      ],
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Hamilton Southeastern": [
+        "HSE"
+      ],
+      "International School of Indiana": [
+        "ISI"
+      ]
+    }
+  },
+  "pt-72": {
+    "type": "school",
+    "rename": {
+      "Indianapolis Arsenal Technical": "Arsenal Tech",
+      "ICRHS": "Cardinal Ritter",
+      "Indianapolis Cardinal Ritter": "Cardinal Ritter",
+      "Indianapolis Shortridge": "Shortridge",
+      "ISMHS": "Scecina"
+    },
+    "aliases": {
+      "Brebeuf Jesuit": [
+        "Brebeuf",
+        "BJPHS",
+        "Brebeuf Jesuit Preparatory",
+        "Brebeuf Prep"
+      ],
+      "Arsenal Tech": [
+        "IATHS",
+        "Arsenal Technical",
+        "Indianapolis Arsenal Technical"
+      ],
+      "Cardinal Ritter": [
+        "Ritter",
+        "ICRHS",
+        "Indianapolis Cardinal Ritter"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ]
+    }
+  },
+  "pt-73": {
+    "type": "school",
+    "text": "Name a school Park Tudor competes against in track and field (boys or girls).",
+    "rename": {
+      "Indianapolis Cardinal Ritter": "Cardinal Ritter",
+      "Indianapolis Scecina Memorial": "Scecina",
+      "Indianapolis Shortridge": "Shortridge",
+      "Traders Point Christian Academy": {
+        "to": "Traders Point Christian",
+        "alias": false
+      }
+    },
+    "add": [
+      {
+        "answer": "Heritage Christian",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Brebeuf Jesuit",
+        "tier": "plankton",
+        "aliases": [
+          "Brebeuf",
+          "BJPHS",
+          "Brebeuf Jesuit Preparatory",
+          "Brebeuf Prep"
+        ]
+      },
+      {
+        "answer": "Cathedral",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Bishop Chatard",
+        "tier": "plankton",
+        "aliases": [
+          "Chatard",
+          "IBCHS",
+          "Indianapolis Bishop Chatard"
+        ]
+      },
+      {
+        "answer": "North Central",
+        "tier": "plankton",
+        "aliases": []
+      },
+      {
+        "answer": "Lawrence Central",
+        "tier": "schooler",
+        "aliases": []
+      },
+      {
+        "answer": "Arsenal Tech",
+        "tier": "rare",
+        "aliases": [
+          "IATHS",
+          "Arsenal Technical",
+          "Indianapolis Arsenal Technical"
+        ]
+      },
+      {
+        "answer": "Purdue Polytechnic",
+        "tier": "rare",
+        "aliases": [
+          "Purdue Poly"
+        ]
+      },
+      {
+        "answer": "Tindley",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Triton Central",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "KIPP Indy Legacy",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Indiana Math and Science Academy",
+        "tier": "deepcut",
+        "aliases": [
+          "IMSA"
+        ]
+      }
+    ],
+    "aliases": {
+      "Anderson Preparatory Academy": [
+        "Anderson Prep"
+      ],
+      "Greenwood Christian Academy": [
+        "GCA"
+      ],
+      "Cardinal Ritter": [
+        "Ritter",
+        "ICRHS",
+        "Indianapolis Cardinal Ritter"
+      ],
+      "Scecina": [
+        "Scecina Memorial",
+        "ISMHS",
+        "Indianapolis Scecina Memorial"
+      ],
+      "Shortridge": [
+        "Indianapolis Shortridge"
+      ]
+    }
+  }
+}

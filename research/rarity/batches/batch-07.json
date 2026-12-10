@@ -1,0 +1,953 @@
+[
+ {
+  "id": "pt-colleges-and-academics-ap-courses",
+  "category": "Academics",
+  "text": "Name an AP course offered by the College Board.",
+  "answers": [
+   {
+    "answer": "AP Biology",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP United States History",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Calculus BC",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Calculus AB",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Statistics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP English Language and Composition",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP English Literature and Composition",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP World History: Modern",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Psychology",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Computer Science A",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Computer Science Principles",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Spanish Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP French Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Latin",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Art History",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Music Theory",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Physics 1: Algebra-Based",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Physics C: Mechanics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Environmental Science",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Macroeconomics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Microeconomics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP United States Government and Politics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP European History",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Human Geography",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Precalculus",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Physics C: Electricity and Magnetism",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Physics 2: Algebra-Based",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Chinese Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP German Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Spanish Literature and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Comparative Government and Politics",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Seminar",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Research",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Drawing",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP 2-D Art and Design",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP African American Studies",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Japanese Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Italian Language and Culture",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Business with Personal Finance",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP Cybersecurity",
+    "workbookTier": null
+   },
+   {
+    "answer": "AP 3-D Art and Design",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-ap-world-language-exams",
+  "category": "Academics",
+  "text": "Name a language with its own AP course.",
+  "answers": [
+   {
+    "answer": "Spanish",
+    "workbookTier": null
+   },
+   {
+    "answer": "French",
+    "workbookTier": null
+   },
+   {
+    "answer": "Latin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chinese",
+    "workbookTier": null
+   },
+   {
+    "answer": "German",
+    "workbookTier": null
+   },
+   {
+    "answer": "Japanese",
+    "workbookTier": null
+   },
+   {
+    "answer": "Italian",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-branches-of-natural-science",
+  "category": "Academics",
+  "text": "Name a branch of natural science.",
+  "answers": [
+   {
+    "answer": "Biology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Astronomy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Earth science",
+    "workbookTier": null
+   },
+   {
+    "answer": "Geology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ecology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Zoology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Botany",
+    "workbookTier": null
+   },
+   {
+    "answer": "Meteorology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oceanography",
+    "workbookTier": null
+   },
+   {
+    "answer": "Microbiology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Biochemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Environmental science",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anatomy and physiology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Organic chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Virology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Immunology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mycology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Genetics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Molecular biology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cell biology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Biophysics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physical chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Analytical chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hydrology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Planetary science",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bacteriology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Parasitology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Entomology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ornithology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Herpetology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ichthyology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mammalogy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Primatology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Arachnology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cetology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Malacology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Protistology",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-colleges-in-indiana",
+  "category": "Academics",
+  "text": "Name a college or university in Indiana.",
+  "answers": [
+   {
+    "answer": "Indiana University Bloomington",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Butler University",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Notre Dame",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ball State University",
+    "workbookTier": null
+   },
+   {
+    "answer": "DePauw University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ivy Tech Community College of Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wabash College",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marian University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana State University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rose-Hulman Institute of Technology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hanover College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Franklin College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Valparaiso University",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Evansville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Earlham College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Taylor University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anderson University",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Southern Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Wesleyan University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trine University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Saint Mary's College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue University Fort Wayne",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue University Northwest",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue University Global",
+    "workbookTier": null
+   },
+   {
+    "answer": "Vincennes University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Manchester University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Huntington University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Goshen College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Holy Cross College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University South Bend",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Kokomo",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University East",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Southeast",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Northwest",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Columbus",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Fort Wayne",
+    "workbookTier": null
+   },
+   {
+    "answer": "Grace College & Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bethel University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Institute of Technology",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Saint Francis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Saint Mary-of-the-Woods College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Oakland City University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Calumet College of St. Joseph",
+    "workbookTier": null
+   },
+   {
+    "answer": "Christian Theological Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "Saint Meinrad Seminary and School of Theology",
+    "workbookTier": null
+   },
+   {
+    "answer": "American College of Education",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lincoln Tech",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chamberlain University Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fortis College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Salem University-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "South College-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "International Business College-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Bible College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Simon Bruté College Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "College of Biblical Studies",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anabaptist Mennonite Biblical Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bethany Theological Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "Concordia Theological Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "College of Court Reporting",
+    "workbookTier": null
+   },
+   {
+    "answer": "Union Bible College and Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Veritas Baptist College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mid-America College of Funeral Service",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-colleges-in-indianapolis",
+  "category": "Academics",
+  "text": "Name a college or university with a campus in Indianapolis.",
+  "answers": [
+   {
+    "answer": "Butler University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana University Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marian University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Christian Theological Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "American College of Education",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lincoln Tech",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chamberlain University Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fortis College",
+    "workbookTier": null
+   },
+   {
+    "answer": "Salem University-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "South College-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "International Business College-Indianapolis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana Bible College",
+    "workbookTier": null
+   },
+   {
+    "answer": "College of Biblical Studies",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bishop Simon Bruté College Seminary",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ivy Tech Community College of Indiana",
+    "workbookTier": null
+   },
+   {
+    "answer": "Purdue University in Indianapolis",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-high-school-math-courses",
+  "category": "Academics",
+  "text": "Name a course in the standard American high school math sequence.",
+  "answers": [
+   {
+    "answer": "Algebra I",
+    "workbookTier": null
+   },
+   {
+    "answer": "Geometry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Algebra II",
+    "workbookTier": null
+   },
+   {
+    "answer": "Precalculus",
+    "workbookTier": null
+   },
+   {
+    "answer": "Calculus",
+    "workbookTier": null
+   },
+   {
+    "answer": "Statistics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Trigonometry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pre-Algebra",
+    "workbookTier": null
+   },
+   {
+    "answer": "Integrated mathematics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Multivariable calculus",
+    "workbookTier": null
+   },
+   {
+    "answer": "Business math",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-ivy-league-schools",
+  "category": "Academics",
+  "text": "Name an Ivy League school.",
+  "answers": [
+   {
+    "answer": "Harvard University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Yale University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Princeton University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Columbia University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brown University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cornell University",
+    "workbookTier": null
+   },
+   {
+    "answer": "University of Pennsylvania",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dartmouth College",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-nobel-prize-categories",
+  "category": "Academics",
+  "text": "Name a Nobel Prize category.",
+  "answers": [
+   {
+    "answer": "Peace",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "Literature",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physiology or Medicine",
+    "workbookTier": null
+   },
+   {
+    "answer": "Economic Sciences",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-colleges-and-academics-pt-ap-exams-2026",
+  "category": "Academics",
+  "text": "Name an AP exam subject Park Tudor students took in 2026.",
+  "answers": [
+   {
+    "answer": "Biology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chemistry",
+    "workbookTier": null
+   },
+   {
+    "answer": "U.S. History",
+    "workbookTier": null
+   },
+   {
+    "answer": "Calculus BC",
+    "workbookTier": null
+   },
+   {
+    "answer": "Calculus AB",
+    "workbookTier": null
+   },
+   {
+    "answer": "Statistics",
+    "workbookTier": null
+   },
+   {
+    "answer": "English Lang/Comp",
+    "workbookTier": null
+   },
+   {
+    "answer": "English Lit/Comp",
+    "workbookTier": null
+   },
+   {
+    "answer": "World History: Modern",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spanish Language",
+    "workbookTier": null
+   },
+   {
+    "answer": "French Language",
+    "workbookTier": null
+   },
+   {
+    "answer": "Latin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Computer Science A",
+    "workbookTier": null
+   },
+   {
+    "answer": "Computer Science Principles",
+    "workbookTier": null
+   },
+   {
+    "answer": "Art History",
+    "workbookTier": null
+   },
+   {
+    "answer": "Music Theory",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physics C-Mech",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physics C-EM",
+    "workbookTier": null
+   },
+   {
+    "answer": "Psychology",
+    "workbookTier": null
+   },
+   {
+    "answer": "Environmental Science",
+    "workbookTier": null
+   },
+   {
+    "answer": "Macroeconomics",
+    "workbookTier": null
+   },
+   {
+    "answer": "Microeconomics",
+    "workbookTier": null
+   },
+   {
+    "answer": "U.S. Government",
+    "workbookTier": null
+   },
+   {
+    "answer": "European History",
+    "workbookTier": null
+   },
+   {
+    "answer": "Physics 1",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chinese Language",
+    "workbookTier": null
+   },
+   {
+    "answer": "German",
+    "workbookTier": null
+   }
+  ]
+ }
+]

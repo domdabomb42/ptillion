@@ -1,0 +1,4103 @@
+{
+  "pack": "indy-pro-college-sports",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Template:Indiana_Pacers_roster",
+      "title": "Template:Indiana Pacers roster - Wikipedia (roster updated December 6, 2026)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Template:Indianapolis_Colts_roster",
+      "title": "Template:Indianapolis Colts roster - Wikipedia (as of December 9, 2026)"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Fever",
+      "title": "Indiana Fever - Wikipedia (current roster, retired numbers, head coaches)"
+    },
+    {
+      "id": "s4",
+      "url": "https://en.wikipedia.org/wiki/Indiana_Pacers",
+      "title": "Indiana Pacers - Wikipedia (retired numbers, franchise leaders through 2025-26)"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Indianapolis_Colts",
+      "title": "Indianapolis Colts - Wikipedia (retired numbers, Ring of Honor)"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indiana_Pacers_head_coaches",
+      "title": "List of Indiana Pacers head coaches - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_Colts_head_coaches",
+      "title": "List of Indianapolis Colts head coaches - Wikipedia"
+    },
+    {
+      "id": "s8",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_500_winners",
+      "title": "List of Indianapolis 500 winners - Wikipedia"
+    },
+    {
+      "id": "s9",
+      "url": "https://en.wikipedia.org/wiki/Big_Ten_Conference",
+      "title": "Big Ten Conference - Wikipedia"
+    },
+    {
+      "id": "s10",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Indiana",
+      "title": "Sports in Indiana - Wikipedia"
+    },
+    {
+      "id": "s11",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Indianapolis",
+      "title": "Sports in Indianapolis - Wikipedia"
+    },
+    {
+      "id": "s12",
+      "url": "https://en.wikipedia.org/wiki/Butler_Bulldogs_men%27s_basketball",
+      "title": "Butler Bulldogs men's basketball - Wikipedia (Bulldogs in the NBA)"
+    },
+    {
+      "id": "s13",
+      "url": "https://en.wikipedia.org/wiki/Purdue_Boilermakers_men%27s_basketball",
+      "title": "Purdue Boilermakers men's basketball - Wikipedia (draft picks, Boilermakers in the NBA)"
+    },
+    {
+      "id": "s14",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indiana_Hoosiers_in_the_NBA_draft",
+      "title": "List of Indiana Hoosiers in the NBA draft - Wikipedia"
+    },
+    {
+      "id": "s15",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_Colts_starting_quarterbacks",
+      "title": "List of Indianapolis Colts starting quarterbacks - Wikipedia"
+    },
+    {
+      "id": "s16",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indianapolis_Colts_first-round_draft_picks",
+      "title": "List of Indianapolis Colts first-round draft picks - Wikipedia"
+    },
+    {
+      "id": "s17",
+      "url": "https://www.colts.com/team/players-roster/",
+      "title": "Colts Roster - Indianapolis Colts official site (active, reserve/injured and practice squad lists, retrieved December 10, 2026)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "pacers-roster-2026-27",
+      "category": "Athletics",
+      "text": "Name a player on the Indiana Pacers roster as of December 6, 2026.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Tyrese Haliburton",
+          "tier": "plankton",
+          "aliases": [
+            "hali",
+            "halliburton",
+            "tyrese",
+            "haliburton"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Pascal Siakam",
+          "tier": "plankton",
+          "aliases": [
+            "spicy p",
+            "siakim",
+            "pascal",
+            "siakam"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "T. J. McConnell",
+          "tier": "plankton",
+          "aliases": [
+            "tj mcconnell",
+            "tj",
+            "mcconnel",
+            "mcconnell",
+            "t j mcconnell"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Andrew Nembhard",
+          "tier": "schooler",
+          "aliases": [
+            "nembard",
+            "drew nembhard",
+            "nembhard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Aaron Nesmith",
+          "tier": "schooler",
+          "aliases": [
+            "nesmith",
+            "neismith"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Obi Toppin",
+          "tier": "schooler",
+          "aliases": [
+            "obi",
+            "toppin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ivica Zubac",
+          "tier": "schooler",
+          "aliases": [
+            "zu",
+            "zubac"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Braden Smith",
+          "tier": "schooler",
+          "aliases": [
+            "braden",
+            "smith"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Jarace Walker",
+          "tier": "rare",
+          "aliases": [
+            "jarace",
+            "walker"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Ben Sheppard",
+          "tier": "rare",
+          "aliases": [
+            "shepard",
+            "sheppard"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Kelly Oubre Jr.",
+          "tier": "rare",
+          "aliases": [
+            "kelly oubre",
+            "oubre",
+            "kelly oubre jr"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Jay Huff",
+          "tier": "rare",
+          "aliases": [
+            "huff"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Johnny Furphy",
+          "tier": "rare",
+          "aliases": [
+            "furphy"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Larry Nance Jr.",
+          "tier": "rare",
+          "aliases": [
+            "larry nance",
+            "nance",
+            "larry nance jr"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Quenton Jackson",
+          "tier": "deepcut",
+          "aliases": [
+            "quentin jackson",
+            "jackson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Kobe Brown",
+          "tier": "deepcut",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Jalen Slawson",
+          "tier": "krillion",
+          "aliases": [
+            "slawson"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "All 17 players on the Wikipedia roster template as updated December 6, 2026, including the three two-way players (Kobe Brown, Jalen Slawson, Braden Smith) and injured players (Quenton Jackson, Ben Sheppard). Coaches are excluded."
+    },
+    {
+      "key": "colts-roster-2026",
+      "category": "Athletics",
+      "text": "Name a player on the Indianapolis Colts active roster or injured reserve as of December 9, 2026.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Jonathan Taylor",
+          "tier": "plankton",
+          "aliases": [
+            "jonathon taylor",
+            "taylor"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Anthony Richardson",
+          "tier": "plankton",
+          "aliases": [
+            "ar",
+            "ar15",
+            "richardson"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Sauce Gardner",
+          "tier": "plankton",
+          "aliases": [
+            "sauce",
+            "ahmad gardner",
+            "ahmad sauce gardner",
+            "gardner"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Tyler Warren",
+          "tier": "plankton",
+          "aliases": [
+            "warren"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Alec Pierce",
+          "tier": "schooler",
+          "aliases": [
+            "alec peirce",
+            "pierce"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Riley Leonard",
+          "tier": "schooler",
+          "aliases": [
+            "leonard"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Laiatu Latu",
+          "tier": "schooler",
+          "aliases": [
+            "latu"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Grover Stewart",
+          "tier": "schooler",
+          "aliases": [
+            "grover",
+            "stewart"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Bernhard Raimann",
+          "tier": "schooler",
+          "aliases": [
+            "raiman",
+            "bernard raimann",
+            "raimann"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Charvarius Ward",
+          "tier": "schooler",
+          "aliases": [
+            "mooney ward",
+            "ward"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Camryn Bynum",
+          "tier": "schooler",
+          "aliases": [
+            "cam bynum",
+            "bynum"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Rigoberto Sanchez",
+          "tier": "schooler",
+          "aliases": [
+            "rigo",
+            "rigo sanchez",
+            "sanchez"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Mo Alie-Cox",
+          "tier": "rare",
+          "aliases": [
+            "mo alie cox",
+            "alie-cox",
+            "cox"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Tanor Bortolini",
+          "tier": "rare",
+          "aliases": [
+            "bortolini"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Matt Goncalves",
+          "tier": "rare",
+          "aliases": [
+            "goncalves"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "JT Tuimoloau",
+          "tier": "rare",
+          "aliases": [
+            "j.t. tuimoloau",
+            "tuimoloau",
+            "jaylahn tuimoloau"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Luke Rhodes",
+          "tier": "rare",
+          "aliases": [
+            "rhodes"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Spencer Shrader",
+          "tier": "rare",
+          "aliases": [
+            "schrader",
+            "shrader"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Ashton Dulin",
+          "tier": "rare",
+          "aliases": [
+            "dulin"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "DJ Giddens",
+          "tier": "rare",
+          "aliases": [
+            "d.j. giddens",
+            "giddens"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Adetomiwa Adebawore",
+          "tier": "rare",
+          "aliases": [
+            "ade adebawore",
+            "tomiwa adebawore",
+            "adebawore"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Cam Taylor-Britt",
+          "tier": "rare",
+          "aliases": [
+            "cam taylor britt",
+            "taylor-britt",
+            "ctb",
+            "britt"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "CJ Allen",
+          "tier": "rare",
+          "aliases": [
+            "c.j. allen",
+            "allen"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Arden Key",
+          "tier": "rare",
+          "aliases": [
+            "key"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Carl Lawson",
+          "tier": "rare",
+          "aliases": [
+            "lawson"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Laquon Treadwell",
+          "tier": "rare",
+          "aliases": [
+            "treadwell"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Jerry Tillery",
+          "tier": "rare",
+          "aliases": [
+            "tillery"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Drew Ogletree",
+          "tier": "rare",
+          "aliases": [
+            "ogletree"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Will Mallory",
+          "tier": "rare",
+          "aliases": [
+            "mallory"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Jaylon Carlies",
+          "tier": "rare",
+          "aliases": [
+            "carlies"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Shane Buechele",
+          "tier": "deepcut",
+          "aliases": [
+            "buechele"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Seth McGowan",
+          "tier": "deepcut",
+          "aliases": [
+            "mcgowan"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Deion Burks",
+          "tier": "deepcut",
+          "aliases": [
+            "burks"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Anthony Gould",
+          "tier": "deepcut",
+          "aliases": [
+            "gould"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Quez Watkins",
+          "tier": "deepcut",
+          "aliases": [
+            "watkins"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Pharaoh Brown",
+          "tier": "deepcut",
+          "aliases": [
+            "pharoah brown",
+            "brown"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Jalen Farmer",
+          "tier": "deepcut",
+          "aliases": [
+            "farmer"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Easton Kilty",
+          "tier": "deepcut",
+          "aliases": [
+            "kilty"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Wanya Morris",
+          "tier": "deepcut",
+          "aliases": [
+            "morris"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Luke Tenuta",
+          "tier": "deepcut",
+          "aliases": [
+            "tenuta"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Jalen Travis",
+          "tier": "deepcut",
+          "aliases": [
+            "travis"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Dalton Tucker",
+          "tier": "deepcut",
+          "aliases": [
+            "tucker"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Sedrick Van Pran-Granger",
+          "tier": "deepcut",
+          "aliases": [
+            "sedrick van pran",
+            "van pran",
+            "van pran-granger",
+            "granger",
+            "sedrick van pran granger"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Kevin Givens",
+          "tier": "deepcut",
+          "aliases": [
+            "givens"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "George Gumbs Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "george gumbs",
+            "gumbs",
+            "george gumbs jr"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Tim Smith",
+          "tier": "deepcut",
+          "aliases": [
+            "smith"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Austin Ajiake",
+          "tier": "deepcut",
+          "aliases": [
+            "ajiake"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Bryce Boettcher",
+          "tier": "deepcut",
+          "aliases": [
+            "boettcher"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "West Weeks",
+          "tier": "deepcut",
+          "aliases": [
+            "weeks"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Johnathan Edwards",
+          "tier": "deepcut",
+          "aliases": [
+            "jonathan edwards",
+            "edwards"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Kapena Gushiken",
+          "tier": "deepcut",
+          "aliases": [
+            "gushiken"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "A. J. Haulcy",
+          "tier": "deepcut",
+          "aliases": [
+            "aj haulcy",
+            "haulcy",
+            "a j haulcy"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Jonathan Owens",
+          "tier": "deepcut",
+          "aliases": [
+            "johnathan owens",
+            "owens"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Justin Walley",
+          "tier": "deepcut",
+          "aliases": [
+            "walley"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Hunter Wohler",
+          "tier": "deepcut",
+          "aliases": [
+            "wohler"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Akeem Davis-Gaither",
+          "tier": "deepcut",
+          "aliases": [
+            "akeem davis gaither",
+            "davis-gaither",
+            "adg",
+            "gaither"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Micheal Clemons",
+          "tier": "deepcut",
+          "aliases": [
+            "michael clemons",
+            "clemons"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Caden Curry",
+          "tier": "deepcut",
+          "aliases": [
+            "curry"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Cameron Mitchell",
+          "tier": "deepcut",
+          "aliases": [
+            "mitchell"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "D. J. Montgomery",
+          "tier": "deepcut",
+          "aliases": [
+            "dj montgomery",
+            "montgomery",
+            "d j montgomery"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Carson Towt",
+          "tier": "deepcut",
+          "aliases": [
+            "towt"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Tahj Chambers",
+          "tier": "krillion",
+          "aliases": [
+            "chambers"
+          ],
+          "sourceIds": [
+            "s2",
+            "s17"
+          ]
+        }
+      ],
+      "notes": "All 62 players on the 53-man active roster and injured reserve per the Wikipedia roster template as of December 9, 2026. The 17 practice-squad players are excluded. Daniel Jones started 11 games in 2026 according to the starting-quarterbacks list but does not appear on the active or reserve lists on that date, so he is not an answer here. No bare \"taylor\" alias for Cam Taylor-Britt (Jonathan Taylor owns it), and no bare \"jt\", \"dj\" or \"cam\" aliases because several players share them. Skeptic check: all 62 names were matched one by one against both the Wikipedia template and the official colts.com roster page (53 active, 9 reserve/injured) on December 10, 2026; colts.com also does not list Daniel Jones in any group. The unsupported nickname alias \"mac\" was removed from Mo Alie-Cox."
+    },
+    {
+      "key": "fever-roster-2026",
+      "category": "Athletics",
+      "text": "Name a player on the Indiana Fever roster at the end of the 2026 season.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Caitlin Clark",
+          "tier": "plankton",
+          "aliases": [
+            "cc",
+            "caitlyn clark",
+            "kaitlyn clark",
+            "caitlin",
+            "clark"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Aliyah Boston",
+          "tier": "plankton",
+          "aliases": [
+            "aliyah",
+            "alliyah boston",
+            "boston"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Kelsey Mitchell",
+          "tier": "plankton",
+          "aliases": [
+            "kelsey",
+            "mitchell"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Lexie Hull",
+          "tier": "schooler",
+          "aliases": [
+            "lexi hull",
+            "lexie",
+            "hull"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Sophie Cunningham",
+          "tier": "schooler",
+          "aliases": [
+            "sophie",
+            "cunningham"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Raven Johnson",
+          "tier": "rare",
+          "aliases": [
+            "johnson"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Myisha Hines-Allen",
+          "tier": "rare",
+          "aliases": [
+            "myisha hines allen",
+            "hines-allen",
+            "hines allen",
+            "allen"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Monique Billings",
+          "tier": "rare",
+          "aliases": [
+            "billings"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Damiris Dantas",
+          "tier": "rare",
+          "aliases": [
+            "dantas"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Makayla Timpson",
+          "tier": "rare",
+          "aliases": [
+            "timpson"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Tyasha Harris",
+          "tier": "deepcut",
+          "aliases": [
+            "ty harris",
+            "harris"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Bree Hall",
+          "tier": "deepcut",
+          "aliases": [
+            "hall"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Mercedes Russell",
+          "tier": "deepcut",
+          "aliases": [
+            "russell"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Grace VanSlooten",
+          "tier": "deepcut",
+          "aliases": [
+            "grace van slooten",
+            "van slooten",
+            "vanslooten"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Ugonne Onyiah",
+          "tier": "krillion",
+          "aliases": [
+            "onyiah"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ],
+      "notes": "The 15 players in the current-roster table of the Fever Wikipedia article as retrieved December 10, 2026 (the 2026 season roster). Players the table marks as free agents (Cunningham, Harris, Hines-Allen, Mitchell, Onyiah, Russell, VanSlooten) are included because they are still listed; revisit once 2027 free agency settles. Skeptic check: the question text now carries the cut-off. All 15 rows of the table were re-read; players waived or traded during the 2026 season are not answers."
+    },
+    {
+      "key": "pacers-fever-colts-retired-numbers",
+      "category": "Athletics",
+      "text": "Name a person whose number has been retired by the Pacers, the Fever, or the Colts.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Peyton Manning",
+          "tier": "plankton",
+          "aliases": [
+            "peyton",
+            "payton manning",
+            "manning"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Reggie Miller",
+          "tier": "plankton",
+          "aliases": [
+            "reggie",
+            "miller"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Tamika Catchings",
+          "tier": "schooler",
+          "aliases": [
+            "catch",
+            "tamika",
+            "catchings"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Johnny Unitas",
+          "tier": "schooler",
+          "aliases": [
+            "johnny u",
+            "john unitas",
+            "unitas"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bobby Leonard",
+          "tier": "rare",
+          "aliases": [
+            "slick leonard",
+            "slick",
+            "bob leonard",
+            "bobby slick leonard",
+            "leonard"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "George McGinnis",
+          "tier": "rare",
+          "aliases": [
+            "mcginnis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mel Daniels",
+          "tier": "rare",
+          "aliases": [
+            "daniels"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Roger Brown",
+          "tier": "rare",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Raymond Berry",
+          "tier": "deepcut",
+          "aliases": [
+            "berry"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Lenny Moore",
+          "tier": "deepcut",
+          "aliases": [
+            "moore"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Gino Marchetti",
+          "tier": "deepcut",
+          "aliases": [
+            "marchetti"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Art Donovan",
+          "tier": "deepcut",
+          "aliases": [
+            "donovan"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jim Parker",
+          "tier": "deepcut",
+          "aliases": [
+            "parker"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Buddy Young",
+          "tier": "krillion",
+          "aliases": [
+            "young"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Complete set of 14: Pacers 30 McGinnis, 31 Miller, 34 Daniels, 35 Brown and 529 for coach Bobby \"Slick\" Leonard; Fever 24 Catchings; Colts 18 Manning plus the Baltimore-era numbers 19 Unitas, 22 Young, 24 Moore, 70 Donovan, 77 Parker, 82 Berry, 89 Marchetti. The league-wide retirement of Bill Russell's 6 is excluded."
+    },
+    {
+      "key": "colts-ring-of-honor",
+      "category": "Athletics",
+      "text": "Name a member of the Indianapolis Colts Ring of Honor.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Peyton Manning",
+          "tier": "plankton",
+          "aliases": [
+            "peyton",
+            "payton manning",
+            "manning"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Reggie Wayne",
+          "tier": "plankton",
+          "aliases": [
+            "reggie",
+            "wayne"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Marvin Harrison",
+          "tier": "plankton",
+          "aliases": [
+            "marvin",
+            "harrison"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Tony Dungy",
+          "tier": "schooler",
+          "aliases": [
+            "dungee",
+            "dungy"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Edgerrin James",
+          "tier": "schooler",
+          "aliases": [
+            "edge",
+            "edgerin james",
+            "james"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Dwight Freeney",
+          "tier": "schooler",
+          "aliases": [
+            "freeny",
+            "freeney"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Robert Mathis",
+          "tier": "schooler",
+          "aliases": [
+            "mathis"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jeff Saturday",
+          "tier": "schooler",
+          "aliases": [
+            "saturday"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Dallas Clark",
+          "tier": "schooler",
+          "aliases": [
+            "clark"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Adam Vinatieri",
+          "tier": "schooler",
+          "aliases": [
+            "vinny",
+            "vinatieri",
+            "vinateri"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jim Irsay",
+          "tier": "schooler",
+          "aliases": [
+            "jimmy irsay"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Marshall Faulk",
+          "tier": "rare",
+          "aliases": [
+            "faulk"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Eric Dickerson",
+          "tier": "rare",
+          "aliases": [
+            "dickerson"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Jim Harbaugh",
+          "tier": "rare",
+          "aliases": [
+            "captain comeback",
+            "harbaugh"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bill Polian",
+          "tier": "rare",
+          "aliases": [
+            "polian"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Tarik Glenn",
+          "tier": "rare",
+          "aliases": [
+            "glenn"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Robert Irsay",
+          "tier": "deepcut",
+          "aliases": [
+            "bob irsay"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ted Marchibroda",
+          "tier": "deepcut",
+          "aliases": [
+            "marchibroda"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bill Brooks",
+          "tier": "deepcut",
+          "aliases": [
+            "brooks"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "The 12th Man",
+          "tier": "deepcut",
+          "aliases": [
+            "12th man",
+            "twelfth man",
+            "the twelfth man",
+            "the fans",
+            "fans",
+            "colts fans"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Chris Hinton",
+          "tier": "krillion",
+          "aliases": [
+            "hinton"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        }
+      ],
+      "notes": "Complete Ring of Honor as listed on Wikipedia through the 2026 induction of Adam Vinatieri: 20 people plus the 12th Man (the fans, inducted 2007). A bare \"Irsay\" is not an alias because Robert Irsay (1996) and Jim Irsay (2025) are both members."
+    },
+    {
+      "key": "colts-head-coaches-indianapolis-era",
+      "category": "Athletics",
+      "text": "Name a head coach of the Indianapolis Colts since the team moved to Indianapolis in 1984.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Shane Steichen",
+          "tier": "plankton",
+          "aliases": [
+            "steichen",
+            "shane stiechen",
+            "stiechen"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Tony Dungy",
+          "tier": "plankton",
+          "aliases": [
+            "dungee",
+            "dungy"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Frank Reich",
+          "tier": "schooler",
+          "aliases": [
+            "reich"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Chuck Pagano",
+          "tier": "schooler",
+          "aliases": [
+            "pagano"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Jeff Saturday",
+          "tier": "schooler",
+          "aliases": [
+            "saturday"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Jim Caldwell",
+          "tier": "schooler",
+          "aliases": [
+            "caldwell"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Jim Mora",
+          "tier": "rare",
+          "aliases": [
+            "jim e. mora",
+            "jim mora sr",
+            "mora"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ted Marchibroda",
+          "tier": "rare",
+          "aliases": [
+            "marchibroda"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Lindy Infante",
+          "tier": "deepcut",
+          "aliases": [
+            "infante"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Ron Meyer",
+          "tier": "deepcut",
+          "aliases": [
+            "meyer"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Rod Dowhower",
+          "tier": "deepcut",
+          "aliases": [
+            "dowhower"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Frank Kush",
+          "tier": "deepcut",
+          "aliases": [
+            "kush"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Rick Venturi",
+          "tier": "deepcut",
+          "aliases": [
+            "venturi"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Hal Hunter",
+          "tier": "krillion",
+          "aliases": [
+            "hunter"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "All 14 coaches in the Wikipedia head-coach table for the Indianapolis era (1984 through Shane Steichen in 2026), including the interim coaches Hal Hunter (1984), Rick Venturi (1991) and Jeff Saturday (2022). Baltimore-only coaches are excluded. Bruce Arians, who filled in during Chuck Pagano's 2012 leave, has no row in that table and is excluded."
+    },
+    {
+      "key": "pacers-head-coaches",
+      "category": "Athletics",
+      "text": "Name a head coach in Indiana Pacers history.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Rick Carlisle",
+          "tier": "plankton",
+          "aliases": [
+            "carlyle",
+            "rick carlyle",
+            "carlisle"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Larry Bird",
+          "tier": "plankton",
+          "aliases": [
+            "larry legend",
+            "bird"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Nate McMillan",
+          "tier": "schooler",
+          "aliases": [
+            "mcmillian",
+            "mcmillan"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Frank Vogel",
+          "tier": "schooler",
+          "aliases": [
+            "vogel"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Nate Bjorkgren",
+          "tier": "rare",
+          "aliases": [
+            "bjorkgren",
+            "nate bjorkgen"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Isiah Thomas",
+          "tier": "rare",
+          "aliases": [
+            "isaiah thomas",
+            "zeke",
+            "thomas"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bobby Leonard",
+          "tier": "rare",
+          "aliases": [
+            "slick leonard",
+            "slick",
+            "bob leonard",
+            "bobby slick leonard",
+            "leonard"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jim O'Brien",
+          "tier": "rare",
+          "aliases": [
+            "jim obrien",
+            "obrien",
+            "brien",
+            "jim o brien"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Larry Brown",
+          "tier": "rare",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bob Hill",
+          "tier": "deepcut",
+          "aliases": [
+            "hill"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Dick Versace",
+          "tier": "deepcut",
+          "aliases": [
+            "versace"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Mel Daniels",
+          "tier": "deepcut",
+          "aliases": [
+            "daniels"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jack Ramsay",
+          "tier": "deepcut",
+          "aliases": [
+            "dr. jack",
+            "jack ramsey",
+            "ramsay"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "George Irvine",
+          "tier": "deepcut",
+          "aliases": [
+            "irvine"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Jack McKinney",
+          "tier": "deepcut",
+          "aliases": [
+            "mckinney"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Larry Staverman",
+          "tier": "krillion",
+          "aliases": [
+            "staverman"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "All 16 people (18 coaching stints) in the Wikipedia list of Pacers head coaches, ABA years included (1967 through Rick Carlisle's current stint in 2026-27). Mel Daniels coached briefly in 1988. George Irvine and Rick Carlisle each had two stints and count once. No bare \"larry\" or \"nate\" alias because several coaches share those first names."
+    },
+    {
+      "key": "fever-head-coaches",
+      "category": "Athletics",
+      "text": "Name a head coach in Indiana Fever history.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Stephanie White",
+          "tier": "plankton",
+          "aliases": [
+            "steph white",
+            "stephanie white-mccarty",
+            "white"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Christie Sides",
+          "tier": "schooler",
+          "aliases": [
+            "christy sides",
+            "sides"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Lin Dunn",
+          "tier": "rare",
+          "aliases": [
+            "lynn dunn",
+            "dunn"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Marianne Stanley",
+          "tier": "rare",
+          "aliases": [
+            "stanley"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Pokey Chatman",
+          "tier": "rare",
+          "aliases": [
+            "pokey",
+            "chatman"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Carlos Knox",
+          "tier": "deepcut",
+          "aliases": [
+            "knox"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Brian Winters",
+          "tier": "deepcut",
+          "aliases": [
+            "winters"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Nell Fortner",
+          "tier": "deepcut",
+          "aliases": [
+            "fortner"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Anne Donovan",
+          "tier": "krillion",
+          "aliases": [
+            "ann donovan",
+            "donovan"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ],
+      "notes": "Complete set of nine people from the Fever head-coach list (1999-2000 through 2026). Stephanie White has had two stints and counts once. Carlos Knox coached the rest of the 2022 season."
+    },
+    {
+      "key": "indy-500-winners-since-2000",
+      "category": "Athletics",
+      "text": "Name a driver who has won the Indianapolis 500 since 2000.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Hélio Castroneves",
+          "tier": "plankton",
+          "aliases": [
+            "helio",
+            "spiderman",
+            "helio castro neves",
+            "castroneves",
+            "helio castroneves"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Josef Newgarden",
+          "tier": "plankton",
+          "aliases": [
+            "joseph newgarden",
+            "josef",
+            "newgarden"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Álex Palou",
+          "tier": "plankton",
+          "aliases": [
+            "alex palou",
+            "palou"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Scott Dixon",
+          "tier": "schooler",
+          "aliases": [
+            "dixon"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Felix Rosenqvist",
+          "tier": "schooler",
+          "aliases": [
+            "rosenquist",
+            "felix rosenquist",
+            "felix",
+            "rosenqvist"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Tony Kanaan",
+          "tier": "schooler",
+          "aliases": [
+            "tk",
+            "kanaan"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Dario Franchitti",
+          "tier": "schooler",
+          "aliases": [
+            "dario",
+            "franchitti"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Will Power",
+          "tier": "rare",
+          "aliases": [
+            "power"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Takuma Sato",
+          "tier": "rare",
+          "aliases": [
+            "taku",
+            "sato"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Alexander Rossi",
+          "tier": "rare",
+          "aliases": [
+            "alex rossi",
+            "rossi"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Marcus Ericsson",
+          "tier": "rare",
+          "aliases": [
+            "ericson",
+            "marcus ericson",
+            "marcus erickson",
+            "ericsson"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Juan Pablo Montoya",
+          "tier": "rare",
+          "aliases": [
+            "jpm",
+            "juan montoya",
+            "montoya"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Simon Pagenaud",
+          "tier": "rare",
+          "aliases": [
+            "pagenaud"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Ryan Hunter-Reay",
+          "tier": "rare",
+          "aliases": [
+            "ryan hunter reay",
+            "hunter-reay",
+            "rhr",
+            "reay"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Dan Wheldon",
+          "tier": "deepcut",
+          "aliases": [
+            "weldon",
+            "dan weldon",
+            "wheldon"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Sam Hornish Jr.",
+          "tier": "deepcut",
+          "aliases": [
+            "sam hornish",
+            "hornish",
+            "sam hornish jr"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Gil de Ferran",
+          "tier": "deepcut",
+          "aliases": [
+            "de ferran",
+            "gil deferran",
+            "ferran"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Buddy Rice",
+          "tier": "krillion",
+          "aliases": [
+            "rice"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ],
+      "notes": "All 18 different winners of the 27 races from 2000 through 2026 (Felix Rosenqvist won in 2026). Multiple winners (Castroneves, Franchitti, Montoya, Wheldon, Sato, Newgarden) count once."
+    },
+    {
+      "key": "big-ten-schools",
+      "category": "Athletics",
+      "text": "Name a school that is a full member of the Big Ten Conference as of the 2026-27 school year.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana university bloomington",
+            "iu bloomington",
+            "hoosiers",
+            "indiana hoosiers"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Purdue",
+          "tier": "plankton",
+          "aliases": [
+            "purdue university",
+            "boilermakers",
+            "boilers",
+            "purdue boilermakers"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Michigan",
+          "tier": "plankton",
+          "aliases": [
+            "university of michigan",
+            "umich",
+            "wolverines"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Ohio State",
+          "tier": "plankton",
+          "aliases": [
+            "ohio state university",
+            "the ohio state university",
+            "osu",
+            "tosu",
+            "buckeyes"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Illinois",
+          "tier": "schooler",
+          "aliases": [
+            "university of illinois",
+            "uiuc",
+            "illini",
+            "fighting illini"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Northwestern",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern university",
+            "nu"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Michigan State",
+          "tier": "schooler",
+          "aliases": [
+            "michigan state university",
+            "msu",
+            "spartans",
+            "mich state",
+            "michigan st"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "university of wisconsin",
+            "badgers",
+            "wisco",
+            "uw madison",
+            "wisconsin madison"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Iowa",
+          "tier": "schooler",
+          "aliases": [
+            "university of iowa",
+            "hawkeyes"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Penn State",
+          "tier": "schooler",
+          "aliases": [
+            "pennsylvania state university",
+            "psu",
+            "nittany lions",
+            "penn st"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Minnesota",
+          "tier": "rare",
+          "aliases": [
+            "university of minnesota",
+            "golden gophers",
+            "gophers",
+            "umn"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Nebraska",
+          "tier": "rare",
+          "aliases": [
+            "university of nebraska",
+            "cornhuskers",
+            "huskers",
+            "unl"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Oregon",
+          "tier": "rare",
+          "aliases": [
+            "university of oregon",
+            "ducks",
+            "uo"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "USC",
+          "tier": "rare",
+          "aliases": [
+            "university of southern california",
+            "southern california",
+            "southern cal",
+            "trojans"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "UCLA",
+          "tier": "rare",
+          "aliases": [
+            "university of california los angeles",
+            "bruins",
+            "ucla bruins"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Maryland",
+          "tier": "deepcut",
+          "aliases": [
+            "university of maryland",
+            "umd",
+            "terrapins",
+            "terps"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Washington",
+          "tier": "deepcut",
+          "aliases": [
+            "university of washington",
+            "udub",
+            "huskies",
+            "u dub"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Rutgers",
+          "tier": "krillion",
+          "aliases": [
+            "rutgers university",
+            "scarlet knights"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "All 18 full members as of the 2026-27 school year. Sport-only affiliates (Johns Hopkins lacrosse, Notre Dame men's hockey) are excluded. \"uw\" is deliberately not an alias because it could mean Washington or Wisconsin; \"wildcats\" is left off Northwestern to avoid guesses meant for other conferences. \"u of m\" (Michigan, Minnesota or Maryland) and \"u of i\" (Illinois, Iowa or Indiana) were removed as ambiguous."
+    },
+    {
+      "key": "indiana-division-i-colleges",
+      "category": "Athletics",
+      "text": "Name a college in Indiana that plays NCAA Division I sports as of the 2026-27 school year.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Indiana University",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana",
+            "indiana university bloomington",
+            "iu bloomington",
+            "hoosiers"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Purdue",
+          "tier": "plankton",
+          "aliases": [
+            "purdue university",
+            "boilermakers",
+            "boilers",
+            "purdue west lafayette"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Butler",
+          "tier": "plankton",
+          "aliases": [
+            "butler university",
+            "bulldogs",
+            "butler bulldogs",
+            "bu"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "university of notre dame",
+            "nd",
+            "fighting irish",
+            "notre dame fighting irish"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Ball State",
+          "tier": "schooler",
+          "aliases": [
+            "ball state university",
+            "bsu",
+            "ball st"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indiana State",
+          "tier": "schooler",
+          "aliases": [
+            "indiana state university",
+            "isu",
+            "sycamores",
+            "indiana st"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "IU Indy",
+          "tier": "schooler",
+          "aliases": [
+            "iu indianapolis",
+            "indiana university indianapolis",
+            "iupui",
+            "jaguars",
+            "iui"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Valparaiso",
+          "tier": "rare",
+          "aliases": [
+            "valpo",
+            "valparaiso university",
+            "beacons"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Evansville",
+          "tier": "rare",
+          "aliases": [
+            "university of evansville",
+            "purple aces",
+            "ue"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Purdue Fort Wayne",
+          "tier": "deepcut",
+          "aliases": [
+            "pfw",
+            "purdue university fort wayne",
+            "ipfw",
+            "fort wayne",
+            "mastodons"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Southern Indiana",
+          "tier": "krillion",
+          "aliases": [
+            "usi",
+            "university of southern indiana",
+            "screaming eagles"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Complete set of 11 Division I athletic programs in Indiana as of 2026-27. IU Indy is the former IUPUI. Division II (UIndy), Division III and NAIA (Marian) schools are excluded. A bare \"indiana\" resolves to Indiana University; Indiana State needs \"state\", \"isu\" or \"sycamores\" typed."
+    },
+    {
+      "key": "pro-teams-in-indiana",
+      "category": "Athletics",
+      "text": "Name a current professional sports team based in Indiana, major or minor league.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Indianapolis Colts",
+          "tier": "plankton",
+          "aliases": [
+            "colts",
+            "indy colts"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indiana Pacers",
+          "tier": "plankton",
+          "aliases": [
+            "pacers"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indiana Fever",
+          "tier": "plankton",
+          "aliases": [
+            "fever"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indianapolis Indians",
+          "tier": "schooler",
+          "aliases": [
+            "indians",
+            "indy indians"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indy Eleven",
+          "tier": "schooler",
+          "aliases": [
+            "indy 11",
+            "eleven",
+            "indy eleven fc"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indy Fuel",
+          "tier": "schooler",
+          "aliases": [
+            "fuel",
+            "indianapolis fuel"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indy Ignite",
+          "tier": "rare",
+          "aliases": [
+            "ignite",
+            "indianapolis ignite"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Noblesville Boom",
+          "tier": "rare",
+          "aliases": [
+            "boom"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Fishers Freight",
+          "tier": "rare",
+          "aliases": [
+            "freight"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Fort Wayne TinCaps",
+          "tier": "rare",
+          "aliases": [
+            "tincaps",
+            "tin caps",
+            "fort wayne tin caps"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "South Bend Cubs",
+          "tier": "rare",
+          "aliases": [
+            "sb cubs"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Komets",
+          "tier": "rare",
+          "aliases": [
+            "komets",
+            "fort wayne comets"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indianapolis AlleyCats",
+          "tier": "deepcut",
+          "aliases": [
+            "alleycats",
+            "alley cats",
+            "indy alleycats",
+            "indianapolis alley cats"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Evansville Otters",
+          "tier": "deepcut",
+          "aliases": [
+            "otters"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Gary SouthShore RailCats",
+          "tier": "deepcut",
+          "aliases": [
+            "railcats",
+            "gary railcats",
+            "rail cats",
+            "southshore railcats",
+            "gary south shore railcats"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Evansville Thunderbolts",
+          "tier": "deepcut",
+          "aliases": [
+            "thunderbolts"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Fort Wayne FC",
+          "tier": "deepcut",
+          "aliases": [
+            "fort wayne football club",
+            "fwfc"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Kokomo BobKats",
+          "tier": "deepcut",
+          "aliases": [
+            "bobkats",
+            "kokomo bobcats"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lebanon Leprechauns",
+          "tier": "deepcut",
+          "aliases": [
+            "leprechauns"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Hamilton County Huskers",
+          "tier": "deepcut",
+          "aliases": [
+            "huskers"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indiana Sentinels",
+          "tier": "krillion",
+          "aliases": [
+            "sentinels"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "The 21 current professional teams listed on Wikipedia's Sports in Indiana page as retrieved December 10, 2026, from the NFL, NBA and WNBA down to minor-league baseball, hockey, soccer, indoor football, volleyball, ultimate and The Basketball League. College teams, amateur summer-league clubs and defunct teams are excluded. The Noblesville Boom is the Pacers' G League affiliate."
+    },
+    {
+      "key": "indianapolis-sports-venues",
+      "category": "Athletics",
+      "text": "Name a sports venue in the Indianapolis area, past or present.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Lucas Oil Stadium",
+          "tier": "plankton",
+          "aliases": [
+            "lucas oil",
+            "lucas oil stadium indianapolis"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Gainbridge Fieldhouse",
+          "tier": "plankton",
+          "aliases": [
+            "gainbridge",
+            "bankers life fieldhouse",
+            "bankers life",
+            "conseco fieldhouse",
+            "conseco"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Indianapolis Motor Speedway",
+          "tier": "plankton",
+          "aliases": [
+            "ims",
+            "the speedway",
+            "indy motor speedway",
+            "the brickyard",
+            "brickyard",
+            "motor speedway"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Hinkle Fieldhouse",
+          "tier": "schooler",
+          "aliases": [
+            "hinkle",
+            "butler fieldhouse"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Victory Field",
+          "tier": "schooler",
+          "aliases": [
+            "victory feild"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Grand Park",
+          "tier": "schooler",
+          "aliases": [
+            "grand park westfield",
+            "grand park events center"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Fishers Event Center",
+          "tier": "schooler",
+          "aliases": [
+            "fishers events center",
+            "fishers event centre"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Carroll Stadium",
+          "tier": "rare",
+          "aliases": [
+            "michael a. carroll stadium",
+            "michael carroll stadium",
+            "iu michael a. carroll track & soccer stadium",
+            "iu track and soccer stadium",
+            "carroll track and soccer stadium"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Indiana Farmers Coliseum",
+          "tier": "rare",
+          "aliases": [
+            "corteva coliseum",
+            "fairgrounds coliseum",
+            "indiana state fairgrounds coliseum",
+            "state fairgrounds coliseum",
+            "pepsi coliseum",
+            "farmers coliseum",
+            "the coliseum"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Indiana University Natatorium",
+          "tier": "rare",
+          "aliases": [
+            "iu natatorium",
+            "natatorium",
+            "the nat",
+            "iupui natatorium"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Lucas Oil Raceway",
+          "tier": "rare",
+          "aliases": [
+            "lucas oil raceway park",
+            "lucas oil indianapolis raceway park",
+            "o'reilly raceway park",
+            "oreilly raceway park"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "RCA Dome",
+          "tier": "rare",
+          "aliases": [
+            "hoosier dome",
+            "the rca dome",
+            "the hoosier dome"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Market Square Arena",
+          "tier": "rare",
+          "aliases": [
+            "msa",
+            "market square"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Crooked Stick Golf Club",
+          "tier": "rare",
+          "aliases": [
+            "crooked stick"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "The Club at Chatham Hills",
+          "tier": "deepcut",
+          "aliases": [
+            "chatham hills",
+            "club at chatham hills"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Riverview Health Arena at Innovation Mile",
+          "tier": "deepcut",
+          "aliases": [
+            "riverview health arena",
+            "arena at innovation mile",
+            "innovation mile",
+            "the arena at innovation mile"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Eagle Creek Park",
+          "tier": "deepcut",
+          "aliases": [
+            "eagle creek"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Indianapolis Tennis Center",
+          "tier": "deepcut",
+          "aliases": [
+            "indy tennis center"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Indianapolis World Sports Park",
+          "tier": "deepcut",
+          "aliases": [
+            "world sports park"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Brickyard Crossing",
+          "tier": "deepcut",
+          "aliases": [
+            "brickyard crossing golf course",
+            "brickyard crossing course",
+            "brickyard crossing golf"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Reuben F. Glick Little League Center",
+          "tier": "krillion",
+          "aliases": [
+            "glick little league center",
+            "little league center",
+            "reuben glick little league center"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        }
+      ],
+      "notes": "The venues named on Wikipedia's Sports in Indianapolis page as retrieved December 10, 2026, covering Indianapolis and suburbs (Carmel, Westfield, Fishers, Noblesville). Former and demolished venues count (RCA Dome/Hoosier Dome, Market Square Arena, Indianapolis Tennis Center). One building under several names is one answer: the Fairgrounds/Pepsi/Indiana Farmers/Corteva Coliseum, and the Hoosier Dome/RCA Dome. A bare \"lucas oil\" resolves to the stadium, so the raceway needs \"raceway\" typed. Proposed sites such as Eleven Park are excluded. School gyms and fields are out of scope. Skeptic check: Brickyard Crossing, the golf course at the Speedway that the page lists for PGA, Champions and LPGA events, was added; a bare \"brickyard\" still resolves to the Indianapolis Motor Speedway, so the course needs \"crossing\" typed. \"the fieldhouse\" was removed from Gainbridge Fieldhouse because it could equally mean Hinkle. The Corteva Coliseum is the current name of the Indiana Farmers Coliseum."
+    },
+    {
+      "key": "butler-iu-purdue-nba-draft-2008-2024",
+      "category": "Athletics",
+      "text": "Name a Butler, Indiana, or Purdue player picked in the NBA draft from 2008 through 2024.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Victor Oladipo",
+          "tier": "plankton",
+          "aliases": [
+            "vic oladipo",
+            "dipo",
+            "oladipo"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Zach Edey",
+          "tier": "plankton",
+          "aliases": [
+            "zack edey",
+            "zach eddy",
+            "edy",
+            "edey"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Gordon Hayward",
+          "tier": "plankton",
+          "aliases": [
+            "gordan hayward",
+            "heyward",
+            "hayward"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Jaden Ivey",
+          "tier": "schooler",
+          "aliases": [
+            "jayden ivey",
+            "ivey"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Cody Zeller",
+          "tier": "schooler",
+          "aliases": [
+            "zeller"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Eric Gordon",
+          "tier": "schooler",
+          "aliases": [
+            "eg",
+            "gordon"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "OG Anunoby",
+          "tier": "schooler",
+          "aliases": [
+            "o.g. anunoby",
+            "og",
+            "anunoby"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Trayce Jackson-Davis",
+          "tier": "schooler",
+          "aliases": [
+            "tjd",
+            "trayce jackson davis",
+            "jackson-davis",
+            "trace jackson-davis"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Carsen Edwards",
+          "tier": "rare",
+          "aliases": [
+            "carson edwards"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Caleb Swanigan",
+          "tier": "rare",
+          "aliases": [
+            "biggie",
+            "biggie swanigan",
+            "swanigan"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Kel'el Ware",
+          "tier": "rare",
+          "aliases": [
+            "kelel ware",
+            "kel el ware",
+            "ware"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Romeo Langford",
+          "tier": "rare",
+          "aliases": [
+            "romeo",
+            "langford"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Thomas Bryant",
+          "tier": "rare",
+          "aliases": [
+            "bryant"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Robbie Hummel",
+          "tier": "rare",
+          "aliases": [
+            "rob hummel",
+            "hummel"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "E'Twaun Moore",
+          "tier": "rare",
+          "aliases": [
+            "etwaun moore",
+            "e twaun moore",
+            "moore"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Shelvin Mack",
+          "tier": "rare",
+          "aliases": [
+            "mack"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Jalen Hood-Schifino",
+          "tier": "deepcut",
+          "aliases": [
+            "jalen hood schifino",
+            "hood-schifino",
+            "jhs",
+            "schifino"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Noah Vonleh",
+          "tier": "deepcut",
+          "aliases": [
+            "vonleh"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Vincent Edwards",
+          "tier": "deepcut",
+          "aliases": [
+            "vince edwards"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "AJ Hammons",
+          "tier": "deepcut",
+          "aliases": [
+            "a.j. hammons",
+            "hammons"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "JaJuan Johnson",
+          "tier": "deepcut",
+          "aliases": [
+            "jj johnson",
+            "jajuan",
+            "johnson"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "D. J. White",
+          "tier": "krillion",
+          "aliases": [
+            "dj white",
+            "white",
+            "d j white"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        }
+      ],
+      "notes": "Drafted players only, 2008 through 2024: Butler 2 (Hayward 2010, Mack 2011), Indiana 11, Purdue 9. The 2024 cut-off is where the Indiana draft list retrieved on December 10, 2026 ends, so later picks such as Purdue's Braden Smith and Trey Kaufman-Renn (2026) are outside the window. Undrafted players who reached the NBA (for example Kelan Martin, Sean McDermott, Dakota Mathias) are excluded. Carsen Edwards and Vincent Edwards share a surname, so a bare \"Edwards\" is not accepted."
+    },
+    {
+      "key": "colts-starting-quarterbacks-2000-2025",
+      "category": "Athletics",
+      "text": "Name a quarterback who started a regular-season game for the Colts from the 2000 season through the 2025 season.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Peyton Manning",
+          "tier": "plankton",
+          "aliases": [
+            "peyton",
+            "payton manning",
+            "manning"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Andrew Luck",
+          "tier": "plankton",
+          "aliases": [
+            "luck"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Anthony Richardson",
+          "tier": "plankton",
+          "aliases": [
+            "ar",
+            "ar15",
+            "richardson"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Daniel Jones",
+          "tier": "plankton",
+          "aliases": [
+            "danny dimes",
+            "indiana jones",
+            "jones"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Philip Rivers",
+          "tier": "schooler",
+          "aliases": [
+            "phillip rivers",
+            "rivers"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Joe Flacco",
+          "tier": "schooler",
+          "aliases": [
+            "flacco"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Carson Wentz",
+          "tier": "schooler",
+          "aliases": [
+            "wentz"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Matt Ryan",
+          "tier": "schooler",
+          "aliases": [
+            "matty ice",
+            "ryan"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Gardner Minshew",
+          "tier": "schooler",
+          "aliases": [
+            "minshew mania",
+            "gardner minshew ii",
+            "minshew"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Jacoby Brissett",
+          "tier": "rare",
+          "aliases": [
+            "brisset",
+            "jacoby brisset",
+            "brissett"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Riley Leonard",
+          "tier": "rare",
+          "aliases": [
+            "leonard"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Sam Ehlinger",
+          "tier": "rare",
+          "aliases": [
+            "ehlinger",
+            "sam elinger"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Nick Foles",
+          "tier": "rare",
+          "aliases": [
+            "foles"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Matt Hasselbeck",
+          "tier": "rare",
+          "aliases": [
+            "hasselback",
+            "matt hasselback",
+            "hasselbeck"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Curtis Painter",
+          "tier": "deepcut",
+          "aliases": [
+            "painter"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Dan Orlovsky",
+          "tier": "deepcut",
+          "aliases": [
+            "orlovsky",
+            "dan orlovski"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Kerry Collins",
+          "tier": "deepcut",
+          "aliases": [
+            "collins"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Brian Hoyer",
+          "tier": "deepcut",
+          "aliases": [
+            "hoyer"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Scott Tolzien",
+          "tier": "deepcut",
+          "aliases": [
+            "tolzien"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Josh Freeman",
+          "tier": "krillion",
+          "aliases": [
+            "freeman"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        }
+      ],
+      "notes": "All 20 quarterbacks with at least one regular-season start from 2000 through 2025 per the Wikipedia list. The window stops at 2025 because the 2026 season was still in progress on the retrieval date. Playoff-only starters would not count, and there are none in this window. Daniel Jones (13 starts in 2025) is tiered plankton as the most recent regular starter."
+    },
+    {
+      "key": "colts-first-round-picks-1998-2026",
+      "category": "Athletics",
+      "text": "Name a player the Colts drafted in the first round from 1998 through 2026.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Peyton Manning",
+          "tier": "plankton",
+          "aliases": [
+            "peyton",
+            "payton manning",
+            "manning"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Andrew Luck",
+          "tier": "plankton",
+          "aliases": [
+            "luck"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Anthony Richardson",
+          "tier": "plankton",
+          "aliases": [
+            "ar",
+            "ar15",
+            "richardson"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Tyler Warren",
+          "tier": "schooler",
+          "aliases": [
+            "warren"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Reggie Wayne",
+          "tier": "schooler",
+          "aliases": [
+            "reggie",
+            "wayne"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Quenton Nelson",
+          "tier": "schooler",
+          "aliases": [
+            "quentin nelson",
+            "big q",
+            "nelson"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Dwight Freeney",
+          "tier": "schooler",
+          "aliases": [
+            "freeny",
+            "freeney"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Edgerrin James",
+          "tier": "schooler",
+          "aliases": [
+            "edge",
+            "edgerin james",
+            "james"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Dallas Clark",
+          "tier": "schooler",
+          "aliases": [
+            "clark"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Laiatu Latu",
+          "tier": "schooler",
+          "aliases": [
+            "latu"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Kwity Paye",
+          "tier": "rare",
+          "aliases": [
+            "paye"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Ryan Kelly",
+          "tier": "rare",
+          "aliases": [
+            "kelly"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Joseph Addai",
+          "tier": "rare",
+          "aliases": [
+            "joe addai",
+            "addai"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Anthony Castonzo",
+          "tier": "rare",
+          "aliases": [
+            "castonzo"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Malik Hooker",
+          "tier": "rare",
+          "aliases": [
+            "hooker"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Phillip Dorsett",
+          "tier": "deepcut",
+          "aliases": [
+            "philip dorsett",
+            "dorsett"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Jerry Hughes",
+          "tier": "deepcut",
+          "aliases": [
+            "hughes"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Donald Brown",
+          "tier": "deepcut",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Anthony Gonzalez",
+          "tier": "deepcut",
+          "aliases": [
+            "gonzalez"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Marlin Jackson",
+          "tier": "deepcut",
+          "aliases": [
+            "jackson"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Rob Morris",
+          "tier": "deepcut",
+          "aliases": [
+            "morris"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Björn Werner",
+          "tier": "krillion",
+          "aliases": [
+            "bjorn werner",
+            "bjoern werner",
+            "werner"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        }
+      ],
+      "notes": "All 22 first-round selections from Peyton Manning (1998) through the 2026 draft. The Colts had no first-round pick in 2004, 2008, 2014, 2019, 2020, 2022 or 2026."
+    },
+    {
+      "key": "pacers-top-20-scorers",
+      "category": "Athletics",
+      "text": "Name one of the 20 leading regular-season scorers in Indiana Pacers history through the 2025-26 season.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Reggie Miller",
+          "tier": "plankton",
+          "aliases": [
+            "reggie",
+            "miller"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Paul George",
+          "tier": "schooler",
+          "aliases": [
+            "pg",
+            "pg13",
+            "pg-13",
+            "george"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Myles Turner",
+          "tier": "schooler",
+          "aliases": [
+            "miles turner",
+            "turner"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Danny Granger",
+          "tier": "schooler",
+          "aliases": [
+            "granger"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Jermaine O'Neal",
+          "tier": "rare",
+          "aliases": [
+            "jermaine oneal",
+            "oneal",
+            "jo",
+            "neal",
+            "jermaine o neal"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Rik Smits",
+          "tier": "rare",
+          "aliases": [
+            "rick smits",
+            "the dunking dutchman",
+            "smits"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Roy Hibbert",
+          "tier": "rare",
+          "aliases": [
+            "hibbert"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Jalen Rose",
+          "tier": "rare",
+          "aliases": [
+            "rose"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "George McGinnis",
+          "tier": "rare",
+          "aliases": [
+            "mcginnis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Mel Daniels",
+          "tier": "deepcut",
+          "aliases": [
+            "daniels"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Roger Brown",
+          "tier": "deepcut",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Dale Davis",
+          "tier": "deepcut",
+          "aliases": [
+            "davis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Detlef Schrempf",
+          "tier": "deepcut",
+          "aliases": [
+            "schrempf",
+            "detlef"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chuck Person",
+          "tier": "deepcut",
+          "aliases": [
+            "the rifleman",
+            "person"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Vern Fleming",
+          "tier": "deepcut",
+          "aliases": [
+            "fleming"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Billy Knight",
+          "tier": "deepcut",
+          "aliases": [
+            "knight"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Herb Williams",
+          "tier": "deepcut",
+          "aliases": [
+            "williams"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Freddie Lewis",
+          "tier": "deepcut",
+          "aliases": [
+            "lewis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bob Netolicky",
+          "tier": "deepcut",
+          "aliases": [
+            "neto",
+            "netolicky"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Billy Keller",
+          "tier": "krillion",
+          "aliases": [
+            "keller"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "The top 20 in regular-season points for the franchise (ABA and NBA combined) as of the end of the 2025-26 season, from Reggie Miller (25,279) to Jalen Rose (5,712). Pascal Siakam and Tyrese Haliburton are not in the top 20 on that list."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 340,
+    "answersRemoved": 0,
+    "answersAdded": 1,
+    "method": "Skeptic pass on December 10, 2026. Every answer in all 17 questions was compared name by name against a fresh retrieval of the cited Wikipedia page (roster templates, team articles, coach, winner, starter and draft lists, Big Ten, Sports in Indiana, Sports in Indianapolis); long articles were read via their wikitext at later offsets to reach the retired-number, Ring of Honor, franchise-leader and draft tables. The Colts roster was additionally cross-checked against the official colts.com roster page (s17). No answer failed its membership rule and no closed set was missing a member. Changes: one supported venue added, five ambiguous or unsupported aliases removed, three aliases added, one tier raised, and seven question texts tightened to state their cut-off. Alias collisions and krillion counts were re-checked by script."
+  }
+}

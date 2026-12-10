@@ -1,0 +1,175 @@
+{
+ "batchCount": 27,
+ "questions": 325,
+ "answers": 6872,
+ "workbookAnswers": 2068,
+ "workbookAnswersMatchedThroughRename": 80,
+ "newAnswers": 4804,
+ "donorBatches": 2,
+ "skippedRosterQuestions": 0,
+ "stagedQuestions": 325,
+ "files": [
+  {
+   "file": "batch-01.json",
+   "questions": 14,
+   "answers": 252,
+   "donor": false
+  },
+  {
+   "file": "batch-02.json",
+   "questions": 9,
+   "answers": 250,
+   "donor": false
+  },
+  {
+   "file": "batch-03.json",
+   "questions": 16,
+   "answers": 258,
+   "donor": false
+  },
+  {
+   "file": "batch-04.json",
+   "questions": 16,
+   "answers": 276,
+   "donor": false
+  },
+  {
+   "file": "batch-05.json",
+   "questions": 14,
+   "answers": 255,
+   "donor": false
+  },
+  {
+   "file": "batch-06.json",
+   "questions": 9,
+   "answers": 251,
+   "donor": false
+  },
+  {
+   "file": "batch-07.json",
+   "questions": 9,
+   "answers": 222,
+   "donor": false
+  },
+  {
+   "file": "batch-08.json",
+   "questions": 5,
+   "answers": 267,
+   "donor": false
+  },
+  {
+   "file": "batch-09.json",
+   "questions": 14,
+   "answers": 254,
+   "donor": false
+  },
+  {
+   "file": "batch-10.json",
+   "questions": 10,
+   "answers": 288,
+   "donor": false
+  },
+  {
+   "file": "batch-11.json",
+   "questions": 12,
+   "answers": 266,
+   "donor": false
+  },
+  {
+   "file": "batch-12.json",
+   "questions": 3,
+   "answers": 124,
+   "donor": false
+  },
+  {
+   "file": "batch-13.json",
+   "questions": 6,
+   "answers": 266,
+   "donor": false
+  },
+  {
+   "file": "batch-14.json",
+   "questions": 13,
+   "answers": 265,
+   "donor": false
+  },
+  {
+   "file": "batch-15.json",
+   "questions": 17,
+   "answers": 251,
+   "donor": false
+  },
+  {
+   "file": "batch-16.json",
+   "questions": 19,
+   "answers": 266,
+   "donor": false
+  },
+  {
+   "file": "batch-17.json",
+   "questions": 19,
+   "answers": 256,
+   "donor": false
+  },
+  {
+   "file": "batch-18.json",
+   "questions": 17,
+   "answers": 252,
+   "donor": false
+  },
+  {
+   "file": "batch-19.json",
+   "questions": 18,
+   "answers": 249,
+   "donor": false
+  },
+  {
+   "file": "batch-20.json",
+   "questions": 10,
+   "answers": 263,
+   "donor": false
+  },
+  {
+   "file": "batch-21.json",
+   "questions": 19,
+   "answers": 254,
+   "donor": false
+  },
+  {
+   "file": "batch-22.json",
+   "questions": 16,
+   "answers": 265,
+   "donor": false
+  },
+  {
+   "file": "batch-23.json",
+   "questions": 16,
+   "answers": 228,
+   "donor": false
+  },
+  {
+   "file": "batch-24.json",
+   "questions": 14,
+   "answers": 252,
+   "donor": false
+  },
+  {
+   "file": "batch-25.json",
+   "questions": 9,
+   "answers": 153,
+   "donor": false
+  },
+  {
+   "file": "batch-26.json",
+   "questions": 1,
+   "answers": 345,
+   "donor": true
+  },
+  {
+   "file": "batch-27.json",
+   "questions": 1,
+   "answers": 344,
+   "donor": true
+  }
+ ]
+}

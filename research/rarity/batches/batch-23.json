@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "pt-pt3-faculty-last-name-starts-with-h",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name starts with H.",
+  "answers": [
+   {
+    "answer": "Lili Helmuth",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hannah Herman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Francisco Hidalgo",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Hoff",
+    "workbookTier": null
+   },
+   {
+    "answer": "Heather Hohlt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tomi Hsiao",
+    "workbookTier": null
+   },
+   {
+    "answer": "Janine Huber",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Hufford",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tami Hunt",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-last-name-starts-with-vowel",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name begins with a vowel.",
+  "answers": [
+   {
+    "answer": "David Ackerman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marshay Allen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Loïc André",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chris Arney",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeff Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kirsten Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jamie Elkins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brent England",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chloe English",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jamey Everett",
+    "workbookTier": null
+   },
+   {
+    "answer": "Laura Isaacson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Colin Oakley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Liz Odmark",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nathan Uhl",
+    "workbookTier": null
+   },
+   {
+    "answer": "Andrea Untama",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dario Untama",
+    "workbookTier": null
+   },
+   {
+    "answer": "Monica Untama",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-last-name-ten-letters-or-more",
+  "category": "Last Names",
+  "text": "Name a Park Tudor faculty member whose last name has ten or more letters.",
+  "answers": [
+   {
+    "answer": "Ariel Baker-Alfeld",
+    "workbookTier": null
+   },
+   {
+    "answer": "Carrie Blankenbaker",
+    "workbookTier": null
+   },
+   {
+    "answer": "Katy Gentry McCord",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bill Langley-Bostick",
+    "workbookTier": null
+   },
+   {
+    "answer": "Audra McAllister",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Mossakowski",
+    "workbookTier": null
+   },
+   {
+    "answer": "Cassie Nelson Craig",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eric Petenbrink",
+    "workbookTier": null
+   },
+   {
+    "answer": "Elizabeth Recio-Wentz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michelle VanderPlaats",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-lower-school-staff-not-assistants",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor employee with \"Lower School\" in their job title who is not an instructional assistant.",
+  "answers": [
+   {
+    "answer": "Emily Brosius",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lori Colcord",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lara Daniel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Melissa Garcia",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mallory Jurkash",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lindsey Lawrence",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mary McGonagle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Nie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tracey Petrov",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lisa Picha",
+    "workbookTier": null
+   },
+   {
+    "answer": "Elizabeth Recio-Wentz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jamie Salatich",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wendy Sibbitt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-middle-school-staff-not-teachers",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor employee with \"Middle School\" in their job title who is not listed as a teacher.",
+  "answers": [
+   {
+    "answer": "Marshay Allen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tracy Borel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeff Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tomi Hsiao",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kelin Mark",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dede Moore",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sara Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tami Roth",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-middle-school-teachers",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor Middle School teacher.",
+  "answers": [
+   {
+    "answer": "Loïc André",
+    "workbookTier": null
+   },
+   {
+    "answer": "Drew Bogan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Brosius",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Butler",
+    "workbookTier": null
+   },
+   {
+    "answer": "Heather Carmody",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bethanie Cosman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Abby Diaz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lily Forrestal",
+    "workbookTier": null
+   },
+   {
+    "answer": "T.J. Gee",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lina Kesner",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jacob Kowal",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lizzie Muller",
+    "workbookTier": null
+   },
+   {
+    "answer": "Alexandra Nahmias",
+    "workbookTier": null
+   },
+   {
+    "answer": "Liz Odmark",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ivone Razzino",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nicole Tremblay",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tiffany Venturi",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-private-lesson-faculty",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor private-lesson or adjunct music or dance instructor.",
+  "answers": [
+   {
+    "answer": "David Ackerman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Missy Berny",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Hufford",
+    "workbookTier": null
+   },
+   {
+    "answer": "Phil Lashley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Nie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Colin Oakley",
+    "workbookTier": null
+   },
+   {
+    "answer": "Julie Scull",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jessica Spiars",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nathan Uhl",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-same-initials",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty member whose first name and last name begin with the same letter.",
+  "answers": [
+   {
+    "answer": "Cathy Chapelle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chia-Chee Chiu",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chris Cowie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Hannah Herman",
+    "workbookTier": null
+   },
+   {
+    "answer": "Heather Hohlt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kathy Knisely",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lindsey Lawrence",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mary McGonagle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Matthew McGrath",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marty Mehringer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Molly Murphy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Ritz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sara South",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Shari Sutton",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-school-administration-page",
+  "category": "Faculty & Staff",
+  "text": "Name a member of Park Tudor's senior administration as listed on the school's School Administration page.",
+  "answers": [
+   {
+    "answer": "Chris Front",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marty Mehringer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chia-Chee Chiu",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jamie Elkins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mary McGonagle",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kelin Mark",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sarah Webster",
+    "workbookTier": null
+   },
+   {
+    "answer": "Camille T. Wiggins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Abby Ford",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Groves",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-shared-surnames",
+  "category": "Last Names",
+  "text": "Name a surname shared by at least two Park Tudor faculty or staff members.",
+  "answers": [
+   {
+    "answer": "Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Johnson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mehringer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Murphy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Salatich",
+    "workbookTier": null
+   },
+   {
+    "answer": "Stewart",
+    "workbookTier": null
+   },
+   {
+    "answer": "Untama",
+    "workbookTier": null
+   },
+   {
+    "answer": "Webster",
+    "workbookTier": null
+   },
+   {
+    "answer": "Whitehead",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wiggins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Wright",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-specialists-and-officers",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor employee with \"Specialist\" or \"Officer\" in their job title.",
+  "answers": [
+   {
+    "answer": "Katie Berline",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kate Broadbent",
+    "workbookTier": null
+   },
+   {
+    "answer": "Krista Fox",
+    "workbookTier": null
+   },
+   {
+    "answer": "Morgan Johnson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kathy Knisely",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ahrod Lloyd",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kristy Lynch",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marty Mehringer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dede Moore",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kelly Norton",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-technology-staff",
+  "category": "Faculty & Staff",
+  "text": "Name a member of Park Tudor's technology staff or its computer science teacher.",
+  "answers": [
+   {
+    "answer": "Sandi Johnson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mallory Jurkash",
+    "workbookTier": null
+   },
+   {
+    "answer": "Barb Laughner",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ahrod Lloyd",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Ritz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sara Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Douglas Stotts",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Webster",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-upper-school-teachers",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor Upper School teacher.",
+  "answers": [
+   {
+    "answer": "Rebecca Belu-Henss",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gary Bender",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sarah Bigler",
+    "workbookTier": null
+   },
+   {
+    "answer": "Autumn Brown",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ying-Sin Chen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rachel Couch",
+    "workbookTier": null
+   },
+   {
+    "answer": "Katrina Dawson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emma DePrez",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sven Dubie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sarah Freehauf",
+    "workbookTier": null
+   },
+   {
+    "answer": "Joseph Fumusa",
+    "workbookTier": null
+   },
+   {
+    "answer": "Laura Gellin",
+    "workbookTier": null
+   },
+   {
+    "answer": "William Griffiths",
+    "workbookTier": null
+   },
+   {
+    "answer": "Francisco Hidalgo",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Hoff",
+    "workbookTier": null
+   },
+   {
+    "answer": "Maxwell Johnson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Inga Kahre",
+    "workbookTier": null
+   },
+   {
+    "answer": "William Kelleher",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bill Langley-Bostick",
+    "workbookTier": null
+   },
+   {
+    "answer": "Scott McDougall",
+    "workbookTier": null
+   },
+   {
+    "answer": "Matthew McGrath",
+    "workbookTier": null
+   },
+   {
+    "answer": "Les McSparrin",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Mossakowski",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jamie Napier",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nisha Padhye",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eric Petenbrink",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fred Pinch",
+    "workbookTier": null
+   },
+   {
+    "answer": "David Pritchard",
+    "workbookTier": null
+   },
+   {
+    "answer": "Seth Risinger",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Ritz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Saridakis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tyra Seldon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jane Sidey",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jessica Siebert",
+    "workbookTier": null
+   },
+   {
+    "answer": "Peter Smith",
+    "workbookTier": null
+   },
+   {
+    "answer": "Spencer Summerville",
+    "workbookTier": null
+   },
+   {
+    "answer": "Carmen Taylor",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nicole Tremblay",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nathan Uhl",
+    "workbookTier": null
+   },
+   {
+    "answer": "Dario Untama",
+    "workbookTier": null
+   },
+   {
+    "answer": "Janice Vote",
+    "workbookTier": null
+   },
+   {
+    "answer": "Madilyn Wincek",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-wellness-and-athletics-staff",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor health and wellness teacher or athletics administrator.",
+  "answers": [
+   {
+    "answer": "Brian Clarke",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jeff Edwards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ann Kizer",
+    "workbookTier": null
+   },
+   {
+    "answer": "A.J. McIntosh",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mitch Poetter",
+    "workbookTier": null
+   },
+   {
+    "answer": "Toby Rogers",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michelle VanderPlaats",
+    "workbookTier": null
+   },
+   {
+    "answer": "Eddy Wagner",
+    "workbookTier": null
+   },
+   {
+    "answer": "Courtney Whitehead",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-world-language-teachers",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor world language teacher in any division.",
+  "answers": [
+   {
+    "answer": "Loïc André",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ying-Sin Chen",
+    "workbookTier": null
+   },
+   {
+    "answer": "Abby Diaz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Francisco Hidalgo",
+    "workbookTier": null
+   },
+   {
+    "answer": "Emily Hoff",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bill Langley-Bostick",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ivone Razzino",
+    "workbookTier": null
+   },
+   {
+    "answer": "Elizabeth Recio-Wentz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Blair Richards",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Saridakis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": null
+   },
+   {
+    "answer": "Janice Vote",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-history-board-directors-and-trustees",
+  "category": "History & Legacy",
+  "text": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
+  "answers": [
+   {
+    "answer": "Carlie Irsay-Gordon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ersal Ozdemir",
+    "workbookTier": null
+   },
+   {
+    "answer": "Aman Brar",
+    "workbookTier": null
+   },
+   {
+    "answer": "Woody Myers Jr.",
+    "workbookTier": null
+   },
+   {
+    "answer": "Anoop Sondhi",
+    "workbookTier": null
+   },
+   {
+    "answer": "Joe Hawkins",
+    "workbookTier": null
+   },
+   {
+    "answer": "Theodore Schenberg",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mary Appel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jessica Benson Cox",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jennifer Detmer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Stephanie Goodrid Lawson",
+    "workbookTier": null
+   },
+   {
+    "answer": "Nikhil Gunale",
+    "workbookTier": null
+   },
+   {
+    "answer": "Kim Staci Harris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Todd Katz",
+    "workbookTier": null
+   },
+   {
+    "answer": "Casey McGaughey",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Nagy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Amir Rashidfarokhi",
+    "workbookTier": null
+   },
+   {
+    "answer": "Adrienne Sims",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael J. Stewart",
+    "workbookTier": null
+   },
+   {
+    "answer": "Evan Bedel",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ryan Drook",
+    "workbookTier": null
+   },
+   {
+    "answer": "Julia Kidder",
+    "workbookTier": null
+   },
+   {
+    "answer": "Alison Maschmeyer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fred Scott",
+    "workbookTier": null
+   },
+   {
+    "answer": "Andrew Thornton",
+    "workbookTier": null
+   }
+  ]
+ }
+]

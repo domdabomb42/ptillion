@@ -1,0 +1,138 @@
+{
+  "pt-65": {
+    "type": "person",
+    "text": "Name a head of Park Tudor or of one of its predecessor schools (Tudor Hall, Park School, Boys Preparatory School, Brooks School). Interim heads count.",
+    "rename": {
+      "William McCluskey": "William A. McCluskey III"
+    },
+    "add": [
+      {
+        "answer": "Fredonia Allen",
+        "tier": "rare",
+        "aliases": []
+      },
+      {
+        "answer": "Nell Farrar",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Florence J. Morgan",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Hazel McKee",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "I. Hilda Stewart",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Patricia J. Fulton",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Alma Whitford",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Wendell Stanton Brooks",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "James T. Barrett",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Clifton O. Page",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "E. Francis Bowditch",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "John Caldow",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Norman Johnson",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Gaither Garrett",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Earl L. Kimber",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Nathaniel H. Batchelder Jr.",
+        "tier": "deepcut",
+        "aliases": []
+      },
+      {
+        "answer": "Richard M. Garten",
+        "tier": "deepcut",
+        "aliases": []
+      }
+    ],
+    "aliases": {
+      "William George Young": [
+        "George Young"
+      ]
+    }
+  },
+  "pt-26": {
+    "type": "donor",
+    "rename": {
+      "Jeff-Amy Risinger": {
+        "to": "Jeff & Amy Risinger",
+        "alias": false
+      },
+      "Sarah OKeeffe": "Sarah O'Keeffe",
+      "Amanda O’Mara": "Amanda O'Mara",
+      "Shirley S Gaughan": "Shirley S. Gaughan",
+      "Thomas G Fisher": "Thomas G. Fisher",
+      "R Christopher Miyamoto": "R. Christopher Miyamoto",
+      "John DePrez Jr": "John DePrez Jr.",
+      "Melanie & Jarred Kingsley (Dr. Melanie & Mr. Jarred Kingsley)": {
+        "to": "Melanie & Jarred Kingsley",
+        "alias": false
+      },
+      "Ms. Katie Chapman": {
+        "to": "Katie Chapman",
+        "alias": false
+      }
+    },
+    "remove": [
+      "Madison & Andrew Quinnette",
+      "Jeff & Calise Mossler",
+      "Laura & Elijah Hammans",
+      "Sharon and Michael Sullivan"
+    ],
+    "aliases": {
+      "CARMEN/Clinton Sharp": [
+        "Clinton Sharp"
+      ],
+      "Josiah K. Lilly Jr.": [
+        "J.K. Lilly"
+      ]
+    }
+  }
+}

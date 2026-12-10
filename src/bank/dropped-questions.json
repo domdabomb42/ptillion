@@ -1,0 +1,302 @@
+{
+  "_comment": "Pack questions removed by hand during integration, with the reason and what was merged into the kept question. The questions are deleted from their pack files; this file is the record. It is not read by the builder. \"keptDespiteOverlap\" lists the pairs src/bank/tools/find-duplicates.mjs still reports above answer Jaccard 0.6 and why both stay.",
+  "date": "2026-12-10",
+  "dropped": [
+    {
+      "dropped": "pt-park-tudor-deep-cuts-college-matriculation-2022-2026",
+      "pack": "park-tudor-deep-cuts.json",
+      "text": "Name a college or university that a Park Tudor graduate from the classes of 2022 to 2026 enrolled at.",
+      "answers": 153,
+      "reason": "Same prompt and the same 153 colleges from the same College Profile PDF. Neither copy comes from a pt3 pack; the colleges-and-academics copy keeps the profile's wording verbatim, was re-checked name by name, and already had its ambiguous aliases fixed.",
+      "kept": "pt-colleges-and-academics-pt-college-matriculation-2022-2026",
+      "aliasesMerged": [
+        "american u -> American University",
+        "berklee music -> Berklee College of Music",
+        "holy cross worcester -> College of the Holy Cross",
+        "gtown -> Georgetown University",
+        "neu -> Northeastern University",
+        "pennsylvania state -> Penn State University",
+        "u of rochester -> University of Rochester",
+        "nova -> Villanova University",
+        "holy cross notre dame -> Holy Cross College",
+        "miami u -> Miami University",
+        "nu -> Northwestern University",
+        "perdue -> Purdue University",
+        "purdue west lafayette -> Purdue University",
+        "purdue ft wayne -> Purdue University Fort Wayne",
+        "art institute -> School of the Art Institute of Chicago",
+        "the ohio state -> The Ohio State University",
+        "tosu -> The Ohio State University",
+        "u of chicago -> University of Chicago",
+        "cincinatti -> University of Cincinnati",
+        "u of cincinnati -> University of Cincinnati",
+        "ue -> University of Evansville",
+        "wisco -> University of Wisconsin",
+        "southern methodist -> Southern Methodist University",
+        "texas christian -> Texas Christian University",
+        "ua -> The University of Alabama",
+        "nc school of the arts -> University of North Carolina School of the Arts",
+        "gamecocks -> University of South Carolina",
+        "tenn -> University of Tennessee",
+        "ut -> University of Texas",
+        "san luis obispo -> California Polytechnic State University (SLO)",
+        "standford -> Stanford University",
+        "uarizona -> University of Arizona",
+        "uc los angeles -> University of California (Los Angeles)",
+        "santa barbara -> University of California (Santa Barbara)",
+        "colorado boulder -> University of Colorado Boulder",
+        "manoa -> University of Hawaii, Manoa",
+        "paris -> The American University of Paris",
+        "dublin -> University College Dublin"
+      ],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-park-tudor-deep-cuts-ap-exam-subjects-2026",
+      "pack": "park-tudor-deep-cuts.json",
+      "text": "Name an AP exam subject that Park Tudor students took in 2026.",
+      "answers": 27,
+      "reason": "Same prompt and the same 27 AP subjects from the same College Profile PDF. The colleges-and-academics copy uses the names the pt2-programs-numbers independent-study question also uses; the long subject names of the dropped copy are now aliases.",
+      "kept": "pt-colleges-and-academics-pt-ap-exams-2026",
+      "aliasesMerged": [
+        "american history -> U.S. History",
+        "calc 1 -> Calculus AB",
+        "calculus i -> Calculus AB",
+        "calc 2 -> Calculus BC",
+        "calculus ii -> Calculus BC",
+        "lang and comp -> English Lang/Comp",
+        "language and composition -> English Lang/Comp",
+        "lit and comp -> English Lit/Comp",
+        "literature and composition -> English Lit/Comp",
+        "literature -> English Lit/Comp",
+        "world -> World History: Modern",
+        "spanish language and culture -> Spanish Language",
+        "cs principles -> Computer Science Principles",
+        "physics mech -> Physics C-Mech",
+        "mech -> Physics C-Mech",
+        "em -> Physics C-EM",
+        "physics em -> Physics C-EM",
+        "french lang -> French Language",
+        "french language and culture -> French Language",
+        "art hist -> Art History",
+        "theory -> Music Theory",
+        "environmental -> Environmental Science",
+        "env sci -> Environmental Science",
+        "macro econ -> Macroeconomics",
+        "micro econ -> Microeconomics",
+        "gov -> U.S. Government",
+        "govt -> U.S. Government",
+        "us government and politics -> U.S. Government",
+        "physics i -> Physics 1",
+        "chinese language and culture -> Chinese Language",
+        "german language and culture -> German"
+      ],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-indy-places-marion-county-other-municipalities",
+      "pack": "indy-places.json",
+      "text": "Name a city or town inside Marion County other than Indianapolis.",
+      "answers": 15,
+      "reason": "Same prompt and the same 15 municipalities from the same Wikipedia page, filed under two categories. The indiana-history-people copy has the fuller alias list.",
+      "kept": "pt-indiana-history-people-marion-county-cities-and-towns",
+      "aliasesMerged": [
+        "Williams Creek Town -> Williams Creek"
+      ],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-pt-history-building-namesakes",
+      "pack": "pt-history.json",
+      "text": "Name a person or family that a Park Tudor building or room is named after.",
+      "answers": 8,
+      "reason": "Same eight namesakes (answer Jaccard 0.78, the only difference is \"Hilbert\" against \"Hilbert family\"). The park-tudor-deep-cuts copy is the reviewed one, cites the school's own Alumni Weekend schedule and carries aliases; the pt-history copy had none.",
+      "kept": "pt-park-tudor-deep-cuts-campus-namesakes",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-pt-athletics-pt-state-title-years",
+      "pack": "pt-athletics.json",
+      "text": "Name a year Park Tudor won a team state championship in any sport.",
+      "answers": 20,
+      "reason": "Same question about team state title years (19 of 20 answers shared). The park-tudor-deep-cuts copy is the reviewed one, limits itself to IHSAA titles and has two-digit aliases.",
+      "kept": "pt-park-tudor-deep-cuts-state-championship-years",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": [
+        {
+          "answer": "2001",
+          "why": "the 2001 boys lacrosse title is outside the IHSAA and rests only on a Wikipedia table that carried a citation-needed tag; the kept question removed it in review and asks for IHSAA titles"
+        }
+      ]
+    },
+    {
+      "dropped": "pt-pt3-student-life-sports-with-middle-school-team",
+      "pack": "pt3-student-life.json",
+      "text": "Name a sport in which Park Tudor fields a Middle School, 7th/8th grade or 6th grade team.",
+      "answers": 13,
+      "reason": "Identical 13 sports from the same team pages on the school site, both in Athletics. The pt3-athletics copy has the shorter prompt and the aliases.",
+      "kept": "pt-pt3-athletics-middle-school-sports",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-pt3-history-school-administration-page",
+      "pack": "pt3-history.json",
+      "text": "Name someone on Park Tudor's School Administration page, the Head of School's leadership team.",
+      "answers": 10,
+      "reason": "Identical 10 people from the same School Administration page. The pt3-history copy says itself that Faculty & Staff suits the question better, so the pt3-faculty copy stays.",
+      "kept": "pt-pt3-faculty-school-administration-page",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-park-tudor-deep-cuts-crossroads-conference-members",
+      "pack": "park-tudor-deep-cuts.json",
+      "text": "Name a school that was in the Indiana Crossroads Conference during Park Tudor's membership from 2005 to 2019.",
+      "answers": 8,
+      "reason": "Near-duplicate (answer Jaccard 0.62): all 8 answers are among the 13 of the kept question, from the same Wikipedia table. The kept question is the more complete one.",
+      "kept": "pt-indiana-hs-sports-indiana-crossroads-conference-members",
+      "aliasesMerged": [
+        "indianapolis cardinal ritter -> Cardinal Ritter",
+        "crhs -> Cardinal Ritter",
+        "indianapolis scecina -> Scecina Memorial",
+        "indy lutheran -> Lutheran",
+        "speedway sparkplugs -> Speedway"
+      ],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-pt-faculty-fine-arts-music-dance-staff",
+      "pack": "pt-faculty.json",
+      "text": "Name a Park Tudor music or dance teacher or a member of the fine arts office.",
+      "answers": 12,
+      "reason": "Near-duplicate of the original question pt-4 \"Name a Park Tudor music teacher.\" (answer Jaccard 0.86: 12 of its 14 answers are the 12 answers of pt-4). The original question cannot be dropped, and the two extra people are served by pt3-faculty questions.",
+      "kept": "pt-4",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": [
+        {
+          "answer": "Heather Teets",
+          "why": "dance and fine arts, not a music teacher; still served in pt-pt3-faculty-art-theatre-dance-staff"
+        },
+        {
+          "answer": "Missy Berny",
+          "why": "dance instructor, not a music teacher; still served in pt-pt3-faculty-art-theatre-dance-staff and pt-pt3-faculty-private-lesson-faculty"
+        }
+      ]
+    },
+    {
+      "dropped": "pt-pt3-history-all-heads-three-schools",
+      "pack": "pt3-history.json",
+      "text": "Name anyone who has led Tudor Hall, Park School or Park Tudor as its head, from 1902 to today. Acting and interim heads count.",
+      "answers": 26,
+      "reason": "The question is the union of two others: its 26 answers are the 17 of pt-pt3-history-pre-merger-heads (answer Jaccard 0.65, same site page) plus 9 of the 10 answers of pt-65, and pt-65 already holds William McCluskey with the alias William A. McCluskey III. No answer or alias is lost.",
+      "kept": "pt-65 and pt-pt3-history-pre-merger-heads",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    },
+    {
+      "dropped": "pt-pt3-history-pre-1971-alumni-on-notable-page",
+      "pack": "pt3-history.json",
+      "text": "Name a Tudor Hall or Park School graduate, from a class before 1971, who is on the school's Notable Alumni page.",
+      "answers": 50,
+      "reason": "Near-duplicate (answer Jaccard 0.64): all 50 answers are Distinguished Alumni Award recipients already in the kept question, read from the same Notable Alumni page. The kept question is the complete list.",
+      "kept": "pt-pt3-history-distinguished-alumni-award",
+      "aliasesMerged": [],
+      "aliasesSkipped": [],
+      "answersNotCarried": []
+    }
+  ],
+  "keptDespiteOverlap": [
+    {
+      "pair": [
+        "pt-7",
+        "pt-11"
+      ],
+      "jaccard": 1.0,
+      "why": "Boys and girls cross country run the same meets, so the 16 answers are identical. Both are original questions in src/ParkTudorQuestions.mjs, which this tooling cannot delete; the owner should merge them into one cross country question or keep them from being scheduled close together."
+    },
+    {
+      "pair": [
+        "pt-23",
+        "pt-pt3-athletics-middle-school-sports"
+      ],
+      "jaccard": 0.87,
+      "why": "Different facts (any Park Tudor sport against sports with a Middle School team) that happen to share 13 sports. pt-23 is an original question."
+    },
+    {
+      "pair": [
+        "pt-4",
+        "pt-pt3-faculty-private-lesson-faculty"
+      ],
+      "jaccard": 0.62,
+      "why": "The pack question is the narrower list of private-lesson and adjunct instructors read from the school's faculty directory; pt-4 is an original question."
+    },
+    {
+      "pair": [
+        "pt-14",
+        "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026"
+      ],
+      "jaccard": 0.62,
+      "why": "Opponents played against opponents shut out: a different fact with a different answer set."
+    },
+    {
+      "pair": [
+        "pt-68",
+        "pt-pt-opponents-baseball-wins-2026"
+      ],
+      "jaccard": 0.63,
+      "why": "Opponents played against opponents beaten in 2026."
+    },
+    {
+      "pair": [
+        "pt-69",
+        "pt-pt-opponents-boys-lacrosse-wins-2026"
+      ],
+      "jaccard": 0.65,
+      "why": "Opponents played against opponents beaten in 2026."
+    },
+    {
+      "pair": [
+        "pt-75",
+        "pt-indiana-history-people-marion-county-cities-and-towns"
+      ],
+      "jaccard": 0.63,
+      "why": "Towns within 30 minutes of school, which include places outside the county, against the closed list of Marion County municipalities."
+    },
+    {
+      "pair": [
+        "pt-indiana-history-people-counties-bordering-marion-county",
+        "pt-indy-places-indianapolis-metro-counties"
+      ],
+      "jaccard": 0.64,
+      "why": "Seven bordering counties against the eleven-county metropolitan area; different rules and different categories."
+    },
+    {
+      "pair": [
+        "pt-pt2-athletics-history-sectional-title-teams",
+        "pt-pt3-athletics-teams-with-jv"
+      ],
+      "jaccard": 0.73,
+      "why": "Teams with a sectional title against teams with a JV squad: unrelated facts that share team names."
+    },
+    {
+      "pair": [
+        "pt-pt3-athletics-middle-school-sports",
+        "pt-pt3-athletics-winter-spring-sports"
+      ],
+      "jaccard": 0.69,
+      "why": "Sports with a Middle School team against winter and spring sports: unrelated facts that share sport names."
+    }
+  ]
+}

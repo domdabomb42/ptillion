@@ -39,28 +39,6 @@ export function distance(a, b, limit = Infinity) {
   }
   return row[b.length];
 }
-export function matchAnswer(input, answers, category = '') {
-  const key = normalize(input);
-  if (!key || key.length > 256) return null;
-  const commonAliases = { mashedpotatoes: ['mashed', 'mash'], frenchfries: ['fries'], bakedpotato: ['baked potato', 'jacket potato'] };
-  const entries = answers.flatMap(a => [a.answer, ...(a.aliases || []), ...(commonAliases[normalize(a.answer)] || [])].map(word => ({ word, a, key: normalize(word) })));
-  const faculty = ['Faculty & Staff', 'First Names', 'Last Names'].includes(category);
-  if (faculty) for (const a of answers) {
-    const parts = a.answer.trim().replace(/,?\s+(?:Esq\.|Jr\.|Sr\.)$/i, '').split(/\s+/);
-    if (parts.length < 2) continue;
-    const surname = normalize(parts.at(-1));
-    if (surname && surname === key) entries.push({ word: parts.at(-1), a, key });
-  }
-  const exact = entries.filter(e => e.key === key);
-  if (exact.length && exact.every(e => e.a.answer === exact[0].a.answer)) return { ...exact[0].a, correction: key !== normalize(exact[0].a.answer) };
-  if (exact.length) return null;
-  // A generic subject must never expand into a particular numbered class.
-  if (category === 'Academics' && /^(english|math|science|history|chinese|french|spanish|latin|art|music|biology|chemistry|physics|algebra|geometry)$/.test(key)) return null;
-  const allowance = key.length < 4 ? 0 : key.length < 8 ? 1 : 2;
-  const candidates = entries.map(e => ({ ...e, d: distance(key, e.key, allowance) })).filter(e => e.d <= allowance).sort((a, b) => a.d - b.d);
-  if (candidates.length && candidates.filter(e => e.d === candidates[0].d).every(e => e.a.answer === candidates[0].a.answer)) return { ...candidates[0].a, correction: true };
-  return null;
-}
 export function shareText(day, results, link = 'http://localhost:3051') {
   const score = results.reduce((s, r) => s + r.score, 0);
   return `PTillion #${day} 🐈‍⬛\n${score}/700 · scene ${Math.min(6,Math.floor(score/SCENE_STEP)+1)}/6\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${link}`;

@@ -1,0 +1,1855 @@
+{
+  "pack": "pt3-student-life",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "site-clubs",
+      "url": "https://www.parktudor.org/student-life/clubs-activities",
+      "title": "Park Tudor School - Clubs & Activities (official Upper School club list, Middle School annual clubs, Lower School activities); saved in research/site/clubs-activities.txt"
+    },
+    {
+      "id": "site-music",
+      "url": "https://www.parktudor.org/arts/music",
+      "title": "Park Tudor School - Music (grades 7-12 classes, programs, performances); saved in research/site/school-pages.txt"
+    },
+    {
+      "id": "site-arts",
+      "url": "https://www.parktudor.org/arts/theatre-speech",
+      "title": "Park Tudor School - arts pages (/arts/theatre-speech, /arts/visual-arts, /arts/dance, /arts/beyond-the-curriculum, /arts/studio-72, /arts/arts-guild); saved in research/site/school-pages.txt"
+    },
+    {
+      "id": "site-visiting",
+      "url": "https://www.parktudor.org/arts/visiting-artist-series",
+      "title": "Park Tudor School - The Janet Flanner Visiting Artist Series (events and speakers); saved in research/site/school-pages.txt"
+    },
+    {
+      "id": "site-teams",
+      "url": "https://www.parktudor.org/athletics/teams-schedules",
+      "title": "Park Tudor School - Teams & Schedules and the team pages (team levels offered); saved in research/site/school-pages.txt"
+    },
+    {
+      "id": "site-fast-facts",
+      "url": "https://www.parktudor.org/about/fast-facts",
+      "title": "Park Tudor School - Fast Facts; saved in research/site/school-pages.txt"
+    }
+  ],
+  "questions": [
+    {
+      "key": "student-unions-and-alliances",
+      "category": "Campus & Student Life",
+      "text": "Name an Upper School club on Park Tudor's official club list with \"Union\" or \"Alliance\" in its name.",
+      "type": "club",
+      "answers": [
+        {
+          "answer": "Black Student Union",
+          "tier": "plankton",
+          "aliases": [
+            "BSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Asian Student Union",
+          "tier": "schooler",
+          "aliases": [
+            "ASU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Gender and Sexualities Alliance",
+          "tier": "schooler",
+          "aliases": [
+            "GSA",
+            "Genders & Sexualities Alliance",
+            "Gender and Sexuality Alliance",
+            "Gender Sexuality Alliance"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Jewish Student Union",
+          "tier": "rare",
+          "aliases": [
+            "JSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Latino Student Union",
+          "tier": "rare",
+          "aliases": [
+            "LSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Muslim Student Union",
+          "tier": "rare",
+          "aliases": [
+            "MSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Indian & Pakistani Student Union",
+          "tier": "deepcut",
+          "aliases": [
+            "IPSU",
+            "Indian Pakistani Student Union"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Christian Student Union",
+          "tier": "krillion",
+          "aliases": [
+            "CSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        }
+      ],
+      "notes": "Complete: the seven Student Unions and the one Alliance on the official list as read 2026-12-10. Women's Empowerment Association is an Association and is out."
+    },
+    {
+      "key": "clubs-without-club-in-name",
+      "category": "Campus & Student Life",
+      "text": "Name an Upper School club on Park Tudor's official club list that does not have the word \"Club\" in its name.",
+      "type": "club",
+      "answers": [
+        {
+          "answer": "DECA",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Model United Nations",
+          "tier": "plankton",
+          "aliases": [
+            "Model UN",
+            "MUN",
+            "PTMUN"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Mock Trial",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Debate Team",
+          "tier": "plankton",
+          "aliases": [
+            "Debate"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Quiz Bowl",
+          "tier": "plankton",
+          "aliases": [
+            "Quiz Bowl Team"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "WRPT",
+          "tier": "schooler",
+          "aliases": [
+            "PT Radio",
+            "WRPT (PT Radio)",
+            "WRPT Student Radio",
+            "Park Tudor Radio"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Black Student Union",
+          "tier": "schooler",
+          "aliases": [
+            "BSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Asian Student Union",
+          "tier": "schooler",
+          "aliases": [
+            "ASU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Science Bowl",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Students for Riley",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Park Tudor Ultimate Frisbee",
+          "tier": "schooler",
+          "aliases": [
+            "PTUF",
+            "PT Ultimate Frisbee",
+            "Ultimate Frisbee",
+            "Ultimate"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "PT Drumline",
+          "tier": "schooler",
+          "aliases": [
+            "The Park Tudor Drumline",
+            "Park Tudor Drumline",
+            "Drumline"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Artisan",
+          "tier": "schooler",
+          "aliases": [
+            "Artisan Magazine"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Studio 72",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Gender and Sexualities Alliance",
+          "tier": "rare",
+          "aliases": [
+            "GSA",
+            "Genders & Sexualities Alliance",
+            "Gender and Sexuality Alliance"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Jewish Student Union",
+          "tier": "rare",
+          "aliases": [
+            "JSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Latino Student Union",
+          "tier": "rare",
+          "aliases": [
+            "LSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Muslim Student Union",
+          "tier": "rare",
+          "aliases": [
+            "MSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Christian Student Union",
+          "tier": "rare",
+          "aliases": [
+            "CSU"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Indian & Pakistani Student Union",
+          "tier": "rare",
+          "aliases": [
+            "IPSU",
+            "Indian Pakistani Student Union"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Democrats",
+          "tier": "rare",
+          "aliases": [
+            "Young Dems"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Republicans",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Investors",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Entrepreneurs",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Women in Business",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Women in Leadership",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Women's Empowerment Association",
+          "tier": "rare",
+          "aliases": [
+            "WEA",
+            "Women's Empowerment"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Bring Change to Mind",
+          "tier": "rare",
+          "aliases": [
+            "BC2M",
+            "Bring Change 2 Mind"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Medical Association",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Unicef",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "REV Racing Team",
+          "tier": "rare",
+          "aliases": [
+            "REV Racing",
+            "PT REV Racing Team",
+            "REV"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Girls for Engineering",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Handwritten Hearts",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Contemporary Legal Issues and Politics",
+          "tier": "deepcut",
+          "aliases": [
+            "CLIP",
+            "Contemporary Legal Issues"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Park Tudor Student Journalism",
+          "tier": "deepcut",
+          "aliases": [
+            "Student Journalism",
+            "PT Student Journalism"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "PT Cubing",
+          "tier": "deepcut",
+          "aliases": [
+            "Cubing",
+            "Park Tudor Cubing"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Part-Time Writers",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "The Claw Crew",
+          "tier": "deepcut",
+          "aliases": [
+            "Claw Crew"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "EC Compass",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        }
+      ],
+      "notes": "Entries on the official Upper School list (read 2026-12-10) whose printed name lacks the word \"Club\". \"PT Drumline\" and \"The Park Tudor Drumline\" are one answer. Answers use the official spellings, with the staged pt-22 names as aliases."
+    },
+    {
+      "key": "business-law-politics-clubs",
+      "category": "Campus & Student Life",
+      "text": "Name an Upper School club on Park Tudor's official club list that is about business, investing, law, politics or leadership.",
+      "type": "club",
+      "answers": [
+        {
+          "answer": "DECA",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Model United Nations",
+          "tier": "plankton",
+          "aliases": [
+            "Model UN",
+            "MUN",
+            "PTMUN"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Mock Trial",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Democrats",
+          "tier": "schooler",
+          "aliases": [
+            "Young Dems"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Republicans",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Finance Club",
+          "tier": "schooler",
+          "aliases": [
+            "Finance"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Investors",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Women in Business",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Young Entrepreneurs",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Women in Leadership",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Contemporary Legal Issues and Politics",
+          "tier": "krillion",
+          "aliases": [
+            "CLIP",
+            "Contemporary Legal Issues"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        }
+      ],
+      "notes": "Editorial grouping of names on the official list (read 2026-12-10): business and finance (DECA, Finance Club, Women in Business, Young Entrepreneurs, Young Investors), law and politics (Contemporary Legal Issues and Politics, Mock Trial, Model United Nations, Young Democrats, Young Republicans) and Women in Leadership. Debate Team and Speech Club are out; the school lists them under the arts."
+    },
+    {
+      "key": "service-and-health-clubs",
+      "category": "Campus & Student Life",
+      "text": "Name an Upper School club on Park Tudor's official club list that is devoted to service, charity, kindness or health.",
+      "type": "club",
+      "answers": [
+        {
+          "answer": "Key Club",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Students for Riley",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "PT American Red Cross Club",
+          "tier": "schooler",
+          "aliases": [
+            "Red Cross Club",
+            "American Red Cross Club",
+            "Red Cross",
+            "American Red Cross"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Unicef",
+          "tier": "rare",
+          "aliases": [
+            "UNICEF Club"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Bring Change to Mind",
+          "tier": "rare",
+          "aliases": [
+            "BC2M",
+            "Bring Change 2 Mind"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Medical Association",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "PT Random Acts of Kindness Club",
+          "tier": "rare",
+          "aliases": [
+            "Random Acts of Kindness",
+            "Random Acts of Kindness Club",
+            "RAK",
+            "RAK Club"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Park Tudor CPR and Emergency Response Club",
+          "tier": "deepcut",
+          "aliases": [
+            "CPR Club",
+            "CPR and Emergency Response Club",
+            "PT CPR Club",
+            "CPR and Emergency Response"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Handwritten Hearts",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "The Caroline Symmes Club",
+          "tier": "krillion",
+          "aliases": [
+            "Caroline Symmes Club",
+            "Caroline Symmes"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        }
+      ],
+      "notes": "Editorial grouping by club name from the official list (read 2026-12-10); the page gives no descriptions. Key Club, Students for Riley, Red Cross, Unicef, Random Acts of Kindness, Handwritten Hearts and The Caroline Symmes Club are counted as service or charity; Bring Change to Mind, Medical Association and the CPR club as health. The owner should confirm Handwritten Hearts and The Caroline Symmes Club belong here."
+    },
+    {
+      "key": "middle-school-clubs-lower-school-activities",
+      "category": "Campus & Student Life",
+      "text": "Name a Middle School annual club or a Lower School activity listed on Park Tudor's Clubs & Activities page.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Robotics",
+          "tier": "plankton",
+          "aliases": [
+            "Robotics Club",
+            "Middle School Robotics"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Field trips",
+          "tier": "plankton",
+          "aliases": [
+            "Field trip"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Halloween Costume Parade",
+          "tier": "schooler",
+          "aliases": [
+            "Halloween Parade",
+            "Costume Parade"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Book Club",
+          "tier": "schooler",
+          "aliases": [
+            "Middle School Book Club"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "MathCounts",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Panther Pals",
+          "tier": "schooler",
+          "aliases": [
+            "MS/US Panther Pals"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Fall Family Festival",
+          "tier": "rare",
+          "aliases": [
+            "Fall Festival",
+            "Family Festival"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Grandparents' morning",
+          "tier": "rare",
+          "aliases": [
+            "Grandparents' Day"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Family style lunch",
+          "tier": "rare",
+          "aliases": [
+            "Grade 3-5 family style lunch",
+            "Family lunch"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Music program performances",
+          "tier": "rare",
+          "aliases": [
+            "Music performances",
+            "Music program"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Community Meetings",
+          "tier": "rare",
+          "aliases": [
+            "Twice monthly Community Meetings",
+            "Community Meeting"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "After School Exploration classes",
+          "tier": "deepcut",
+          "aliases": [
+            "After School Exploration",
+            "Exploration classes"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "Global Exchange Program with Uruguay",
+          "tier": "deepcut",
+          "aliases": [
+            "Uruguay Exchange",
+            "Global Exchange Program",
+            "Uruguay",
+            "Global Exchange"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        },
+        {
+          "answer": "The Learning Curve",
+          "tier": "krillion",
+          "aliases": [
+            "Learning Curve"
+          ],
+          "sourceIds": [
+            "site-clubs"
+          ]
+        }
+      ],
+      "notes": "Middle School annual clubs (MathCounts, Book Club, Robotics, The Learning Curve) and the ten Lower School activities the saved page text shows. The Lower School list is partial: the page text was cut off after \"Co-curricular Classes\"."
+    },
+    {
+      "key": "music-page-ensembles-and-programs",
+      "category": "Academics",
+      "text": "Name a grades 7-12 music class or ensemble, or a music program, listed on the Music page of Park Tudor's website.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Band",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Orchestra",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Choir Ensembles",
+          "tier": "plankton",
+          "aliases": [
+            "Choir",
+            "Chorus",
+            "Choirs"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Jazz Band",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Pep Band",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Upper School Drumline",
+          "tier": "schooler",
+          "aliases": [
+            "Drumline",
+            "PT Drumline",
+            "Park Tudor Drumline"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Applied Musical Theatre",
+          "tier": "rare",
+          "aliases": [
+            "Musical Theatre",
+            "Musical Theater",
+            "Applied Music Theatre"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Private Study in Music",
+          "tier": "rare",
+          "aliases": [
+            "Private Study",
+            "Private lessons",
+            "Private music lessons"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "The Young Strings Program",
+          "tier": "deepcut",
+          "aliases": [
+            "Young Strings"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Music Readiness Program",
+          "tier": "deepcut",
+          "aliases": [
+            "Music Readiness"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Renaissance Ensemble",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site-music"
+          ]
+        }
+      ],
+      "notes": "The seven grades 7-12 classes (Choir Ensembles, Applied Musical Theatre, Band, Orchestra, Jazz Band, Pep Band, Renaissance Ensemble) and the four programs (Music Readiness Program, The Young Strings Program, Private Study in Music, Upper School Drumline) as the Music page listed them on 2026-12-10. Differs from the course-catalogue question pt-academics/music-classes-and-ensembles, which uses catalogue titles."
+    },
+    {
+      "key": "annual-arts-performances",
+      "category": "Campus & Student Life",
+      "text": "Name a performance or production that Park Tudor's arts pages say students put on every year.",
+      "type": "event",
+      "answers": [
+        {
+          "answer": "Upper School Spring Musical",
+          "tier": "plankton",
+          "aliases": [
+            "Spring Musical",
+            "Upper School Musical",
+            "US Spring Musical",
+            "The Musical"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Upper School Fall Play",
+          "tier": "plankton",
+          "aliases": [
+            "Fall Play",
+            "US Fall Play"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Holiday Concerts",
+          "tier": "schooler",
+          "aliases": [
+            "Holiday Concert",
+            "Annual Holiday Concerts",
+            "Winter Concert",
+            "Christmas Concert"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Middle School Spring Musical",
+          "tier": "schooler",
+          "aliases": [
+            "Middle School Musical",
+            "MS Spring Musical",
+            "MS Musical"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Upper School Concerts",
+          "tier": "rare",
+          "aliases": [
+            "Upper School Concert",
+            "US Concert"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Middle School Concerts",
+          "tier": "rare",
+          "aliases": [
+            "Middle School Concert",
+            "MS Concert"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "Student-Led One-Acts",
+          "tier": "deepcut",
+          "aliases": [
+            "One-Acts",
+            "One-Act Plays"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Applied Music Theatre performances at The Cabaret",
+          "tier": "krillion",
+          "aliases": [
+            "The Cabaret",
+            "Cabaret",
+            "Cabaret performance",
+            "Applied Music Theatre at The Cabaret"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        }
+      ],
+      "notes": "From /arts/music (annual holiday concerts, semi-annual Middle and Upper School concerts, Upper School Spring Musical, Applied Music Theatre performances at The Cabaret) and /arts/theatre-speech (Upper School Fall Play, Upper School Spring Musical, Middle School Spring Musical, Student-Led one-acts). The semi-annual Middle and Upper School concerts are two answers."
+    },
+    {
+      "key": "janet-flanner-visiting-artists",
+      "category": "Campus & Student Life",
+      "text": "Name a person who has appeared in Park Tudor's Janet Flanner Visiting Artist Series since 2011.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Sha Collier",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Chris Stack",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Ted Somerville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Eric Esau",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Douglas Haines",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Sarah Urist Green",
+          "tier": "rare",
+          "aliases": [
+            "Sarah Green"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Nicholas Livanos",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Julia Reich",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Marianne Williams Tobias",
+          "tier": "rare",
+          "aliases": [
+            "Marianne Tobias"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Bruce Buchanan",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Tasha Beckwith",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Tim O'Brien",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Sarah Terry",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Jingo M. de la Rosa",
+          "tier": "deepcut",
+          "aliases": [
+            "Jingo de la Rosa"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Beatriz Vásquez",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Jackie Head",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Penelope Dullaghan",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Rosanna Hardin Hall",
+          "tier": "deepcut",
+          "aliases": [
+            "Rosanna Hall"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Dale Bernstein",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Courtland Blade",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Andy J. Miller",
+          "tier": "deepcut",
+          "aliases": [
+            "Andy Miller"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Bruce Armstrong",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Ted Green",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Terry Rhodes",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Susannah Rhodes Stewart",
+          "tier": "deepcut",
+          "aliases": [
+            "Susannah Stewart"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Forrest Formsma",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Cathy Robohm Watkins",
+          "tier": "deepcut",
+          "aliases": [
+            "Cathy Watkins"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Melissa Parrott Quimby",
+          "tier": "deepcut",
+          "aliases": [
+            "Melissa Quimby"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Gautam Rao",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Steve Nyktas",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Freddie Kelvin",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "J.B. Rogers",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "William Snyder",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Tasha Lewis",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Rachel Bleil",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Cassie Jones",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Anila Quayyum Agha",
+          "tier": "deepcut",
+          "aliases": [
+            "Anila Agha"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Lesley Baker",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Emily Clark",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Casey Roberts",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        }
+      ],
+      "notes": "Every individual on the series page's \"Events & speakers\" list, August 2011 (Casey Roberts) to April 2026 (Sha Collier). Paired guests are separate answers. Dayton Contemporary Dance Company (Jan 2023) is a company and is out. Janet Flanner herself is the namesake and is out. No plankton: none of these guests is a household name on campus; the two most recent are schooler."
+    },
+    {
+      "key": "arts-spaces-groups-and-programs",
+      "category": "Campus & Student Life",
+      "text": "Name an arts space, group, series, contest or trip named on the arts pages of Park Tudor's website, leaving out classes and shows.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Frederic M. Ayres, Jr. Auditorium",
+          "tier": "plankton",
+          "aliases": [
+            "Ayres Auditorium",
+            "Ayres",
+            "The Auditorium",
+            "Auditorium"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Black box studio theatre",
+          "tier": "schooler",
+          "aliases": [
+            "Black Box",
+            "Black Box Theatre",
+            "Black Box Theater",
+            "Studio Theatre"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Studio 72",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Speech and Debate Team",
+          "tier": "schooler",
+          "aliases": [
+            "Speech and Debate"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Leffler Gallery",
+          "tier": "rare",
+          "aliases": [
+            "Leffler"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Scholastic Art and Writing",
+          "tier": "rare",
+          "aliases": [
+            "Scholastic Art and Writing competition",
+            "Scholastic",
+            "Scholastic Art & Writing Awards"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Upper School Arts NYC Trip",
+          "tier": "rare",
+          "aliases": [
+            "NYC Trip",
+            "Arts NYC Trip",
+            "New York Trip",
+            "New York City Trip"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "The Janet Flanner Visiting Artist Series",
+          "tier": "rare",
+          "aliases": [
+            "Visiting Artist Series",
+            "Janet Flanner Series",
+            "Visiting Artists",
+            "Janet Flanner Visiting Artist Series"
+          ],
+          "sourceIds": [
+            "site-visiting"
+          ]
+        },
+        {
+          "answer": "Park Tudor Arts Guild",
+          "tier": "deepcut",
+          "aliases": [
+            "Arts Guild",
+            "PTAG"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "The Cabaret",
+          "tier": "deepcut",
+          "aliases": [
+            "Cabaret"
+          ],
+          "sourceIds": [
+            "site-music"
+          ]
+        },
+        {
+          "answer": "ISSMA solo and ensemble contest",
+          "tier": "deepcut",
+          "aliases": [
+            "ISSMA",
+            "Solo and Ensemble",
+            "ISSMA Solo & Ensemble"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Ayres Gallery",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "site-arts"
+          ]
+        },
+        {
+          "answer": "Spoleto Study Abroad",
+          "tier": "krillion",
+          "aliases": [
+            "Spoleto"
+          ],
+          "sourceIds": [
+            "site-arts"
+          ]
+        }
+      ],
+      "notes": "Spaces (Ayres Auditorium, black box studio theatre, Leffler Gallery, Ayres Gallery, The Cabaret downtown), groups and programs (Studio 72, Speech and Debate Team, Park Tudor Arts Guild, Janet Flanner Visiting Artist Series, Spoleto Study Abroad), contests (Scholastic Art and Writing, ISSMA solo and ensemble) and the annual Upper School Arts NYC Trip. Classes, private lessons and the productions in annual-arts-performances are out. The alias \"Ayres\" belongs to the auditorium only; a player must type \"Ayres Gallery\" for the gallery."
+    },
+    {
+      "key": "basketball-team-levels",
+      "category": "Athletics",
+      "text": "Name a basketball team Park Tudor fields, from sixth grade through varsity, by level and by boys or girls.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Varsity Boys",
+          "tier": "plankton",
+          "aliases": [
+            "Boys Varsity",
+            "Boys Varsity Basketball",
+            "Varsity Boys Basketball"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "Varsity Girls",
+          "tier": "plankton",
+          "aliases": [
+            "Girls Varsity",
+            "Girls Varsity Basketball",
+            "Varsity Girls Basketball"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "JV Boys",
+          "tier": "schooler",
+          "aliases": [
+            "Boys JV",
+            "Junior Varsity Boys",
+            "Boys Junior Varsity"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "JV Girls",
+          "tier": "schooler",
+          "aliases": [
+            "Girls JV",
+            "Junior Varsity Girls",
+            "Girls Junior Varsity"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "7th/8th Boys",
+          "tier": "rare",
+          "aliases": [
+            "7th and 8th Grade Boys",
+            "Boys 7th/8th",
+            "7/8 Boys",
+            "7th 8th Grade Boys"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "7th/8th Girls",
+          "tier": "rare",
+          "aliases": [
+            "7th and 8th Grade Girls",
+            "Girls 7th/8th",
+            "7/8 Girls",
+            "7th 8th Grade Girls"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "6th Grade Boys",
+          "tier": "deepcut",
+          "aliases": [
+            "Boys 6th Grade",
+            "6th Boys",
+            "Sixth Grade Boys"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "6th Grade Girls",
+          "tier": "deepcut",
+          "aliases": [
+            "Girls 6th Grade",
+            "6th Girls",
+            "Sixth Grade Girls"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        },
+        {
+          "answer": "JV White Boys",
+          "tier": "krillion",
+          "aliases": [
+            "JV White",
+            "Boys JV White",
+            "Junior Varsity White"
+          ],
+          "sourceIds": [
+            "site-teams"
+          ]
+        }
+      ],
+      "notes": "The nine levels on the school's basketball team page as read 2026-12-10: Varsity, JV and JV White Boys; Varsity and JV Girls; 7th/8th and 6th Grade for both. There is no JV White girls team."
+    },
+    {
+      "key": "fast-facts-numbers",
+      "category": "Academics",
+      "text": "Name a number printed in Park Tudor's Fast Facts, such as its count of clubs.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "9",
+          "tier": "plankton",
+          "aliases": [
+            "9-to-1",
+            "9:1"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "44",
+          "tier": "schooler",
+          "aliases": [
+            "44 clubs"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "80",
+          "tier": "schooler",
+          "aliases": [
+            "80 percent"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "14",
+          "tier": "schooler",
+          "aliases": [
+            "14 students"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "21",
+          "tier": "rare",
+          "aliases": [
+            "21 varsity teams"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "15",
+          "tier": "rare",
+          "aliases": [
+            "15 sports"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "68",
+          "tier": "rare",
+          "aliases": [
+            "68 acres",
+            "68-acre"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "30",
+          "tier": "rare",
+          "aliases": [
+            "30 percent"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "5 million",
+          "tier": "deepcut",
+          "aliases": [
+            "5,000,000"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "20",
+          "tier": "deepcut",
+          "aliases": [
+            "20 percent"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        },
+        {
+          "answer": "41",
+          "tier": "krillion",
+          "aliases": [
+            "41 percent"
+          ],
+          "sourceIds": [
+            "site-fast-facts"
+          ]
+        }
+      ],
+      "notes": "9-to-1 student-teacher ratio; 44 clubs; 80% in fine arts and 80% on a team; average class size 14; 21 varsity athletic teams; 15 Upper and Middle School sports; 68-acre campus; aid to over 30% of students; more than $5 million in financial aid; nearly 20% of Upper School teachers have PhDs; 41% of students from racially and ethnically diverse backgrounds. Grade ranges (4-12) and the three seasons are out."
+    }
+  ]
+}

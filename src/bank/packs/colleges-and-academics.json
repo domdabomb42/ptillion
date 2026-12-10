@@ -1,0 +1,5116 @@
+{
+  "pack": "colleges-and-academics",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://apstudents.collegeboard.org/course-index-page",
+      "title": "AP Courses and Exams - AP Students (College Board course index)"
+    },
+    {
+      "id": "s2",
+      "url": "https://en.wikipedia.org/wiki/Ivy_League",
+      "title": "Ivy League - Wikipedia"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Indiana",
+      "title": "List of colleges and universities in Indiana - Wikipedia"
+    },
+    {
+      "id": "s4",
+      "url": "https://resources.finalsite.net/images/v1784555665/parktudor/bkpo15yclutgaqdc55v1/2026-2027-CollegeProfile_07-15-26_digital_1.pdf",
+      "title": "Park Tudor School 2026-2027 College Profile (PDF dated 07-15-26)"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/SAT",
+      "title": "SAT - Wikipedia"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/wiki/ACT_(test)",
+      "title": "ACT (test) - Wikipedia"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+      "title": "Nobel Prize - Wikipedia"
+    },
+    {
+      "id": "s8",
+      "url": "https://en.wikipedia.org/wiki/Branches_of_science",
+      "title": "Branches of science - Wikipedia"
+    },
+    {
+      "id": "s9",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_education_in_the_United_States",
+      "title": "Mathematics education in the United States - Wikipedia"
+    },
+    {
+      "id": "s10",
+      "url": "https://en.wikipedia.org/wiki/Ivy_Tech_Community_College_of_Indiana",
+      "title": "Ivy Tech Community College of Indiana - Wikipedia"
+    },
+    {
+      "id": "s11",
+      "url": "https://en.wikipedia.org/wiki/Purdue_University_in_Indianapolis",
+      "title": "Purdue University in Indianapolis - Wikipedia"
+    }
+  ],
+  "questions": [
+    {
+      "key": "ap-courses",
+      "category": "Academics",
+      "text": "Name an AP course offered by the College Board.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "AP Biology",
+          "tier": "plankton",
+          "aliases": [
+            "ap bio",
+            "bio",
+            "biology"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Chemistry",
+          "tier": "plankton",
+          "aliases": [
+            "ap chem",
+            "chem",
+            "chemistry"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP United States History",
+          "tier": "plankton",
+          "aliases": [
+            "apush",
+            "ap us history",
+            "ap u.s. history",
+            "us history",
+            "ap ush",
+            "ush"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Calculus BC",
+          "tier": "plankton",
+          "aliases": [
+            "calc bc",
+            "bc calc",
+            "ap calc bc",
+            "bc calculus",
+            "bc"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Calculus AB",
+          "tier": "plankton",
+          "aliases": [
+            "calc ab",
+            "ab calc",
+            "ap calc ab",
+            "ab calculus",
+            "ab"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Statistics",
+          "tier": "plankton",
+          "aliases": [
+            "ap stats",
+            "stats",
+            "ap stat",
+            "statistics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP English Language and Composition",
+          "tier": "plankton",
+          "aliases": [
+            "ap lang",
+            "ap english language",
+            "ap language",
+            "lang",
+            "ap english lang",
+            "english language",
+            "ap lang and comp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP English Literature and Composition",
+          "tier": "plankton",
+          "aliases": [
+            "ap lit",
+            "ap english literature",
+            "ap literature",
+            "lit",
+            "ap english lit",
+            "english literature",
+            "ap lit and comp"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP World History: Modern",
+          "tier": "plankton",
+          "aliases": [
+            "ap world",
+            "ap world history",
+            "world history",
+            "whap",
+            "apwh",
+            "ap world history modern"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Psychology",
+          "tier": "schooler",
+          "aliases": [
+            "ap psych",
+            "psych",
+            "psychology"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Computer Science A",
+          "tier": "schooler",
+          "aliases": [
+            "ap csa",
+            "csa",
+            "ap comp sci a",
+            "apcsa",
+            "ap cs a",
+            "computer science a",
+            "comp sci a"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Computer Science Principles",
+          "tier": "schooler",
+          "aliases": [
+            "ap csp",
+            "csp",
+            "ap comp sci principles",
+            "apcsp",
+            "ap cs principles",
+            "computer science principles"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Spanish Language and Culture",
+          "tier": "schooler",
+          "aliases": [
+            "ap spanish",
+            "ap spanish language",
+            "ap spanish lang",
+            "spanish language",
+            "spanish lang"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP French Language and Culture",
+          "tier": "schooler",
+          "aliases": [
+            "ap french",
+            "french",
+            "ap french language",
+            "french language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Latin",
+          "tier": "schooler",
+          "aliases": [
+            "latin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Art History",
+          "tier": "schooler",
+          "aliases": [
+            "art history",
+            "apah"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Music Theory",
+          "tier": "schooler",
+          "aliases": [
+            "music theory"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Physics 1: Algebra-Based",
+          "tier": "schooler",
+          "aliases": [
+            "ap physics 1",
+            "physics 1",
+            "ap physics i",
+            "ap physics one"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Physics C: Mechanics",
+          "tier": "schooler",
+          "aliases": [
+            "ap physics c mechanics",
+            "physics c mechanics",
+            "physics c mech",
+            "ap physics mech",
+            "ap physics c mech",
+            "mechanics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Environmental Science",
+          "tier": "schooler",
+          "aliases": [
+            "apes",
+            "ap enviro",
+            "ap environmental",
+            "environmental science",
+            "ap env sci"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Macroeconomics",
+          "tier": "schooler",
+          "aliases": [
+            "ap macro",
+            "macro",
+            "macroeconomics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Microeconomics",
+          "tier": "schooler",
+          "aliases": [
+            "ap micro",
+            "micro",
+            "microeconomics"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP United States Government and Politics",
+          "tier": "schooler",
+          "aliases": [
+            "ap gov",
+            "ap us gov",
+            "ap government",
+            "ap us government",
+            "us gov",
+            "us government",
+            "ap us government and politics",
+            "ap gopo"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP European History",
+          "tier": "schooler",
+          "aliases": [
+            "ap euro",
+            "euro",
+            "european history"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Human Geography",
+          "tier": "schooler",
+          "aliases": [
+            "ap human geo",
+            "aphug",
+            "ap hug",
+            "human geography",
+            "human geo",
+            "ap geography"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Precalculus",
+          "tier": "schooler",
+          "aliases": [
+            "ap precalc",
+            "ap pre-calculus",
+            "ap pre calc",
+            "precalculus",
+            "precalc",
+            "pre-calculus"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Physics C: Electricity and Magnetism",
+          "tier": "rare",
+          "aliases": [
+            "ap physics c e&m",
+            "physics c e&m",
+            "ap physics em",
+            "ap physics c em",
+            "physics c em",
+            "e&m",
+            "electricity and magnetism",
+            "ap physics c electricity and magnetism"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Physics 2: Algebra-Based",
+          "tier": "rare",
+          "aliases": [
+            "ap physics 2",
+            "physics 2",
+            "ap physics ii",
+            "ap physics two"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Chinese Language and Culture",
+          "tier": "rare",
+          "aliases": [
+            "ap chinese",
+            "chinese",
+            "ap mandarin",
+            "ap chinese language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP German Language and Culture",
+          "tier": "rare",
+          "aliases": [
+            "ap german",
+            "german",
+            "ap german language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Spanish Literature and Culture",
+          "tier": "rare",
+          "aliases": [
+            "ap spanish lit",
+            "ap spanish literature",
+            "spanish literature",
+            "spanish lit"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Comparative Government and Politics",
+          "tier": "rare",
+          "aliases": [
+            "ap comp gov",
+            "ap comparative government",
+            "comp gov",
+            "ap comparative gov",
+            "comparative government"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Seminar",
+          "tier": "rare",
+          "aliases": [
+            "seminar",
+            "ap capstone seminar"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Research",
+          "tier": "rare",
+          "aliases": [
+            "research",
+            "ap capstone research"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Drawing",
+          "tier": "rare",
+          "aliases": [
+            "drawing",
+            "ap studio art drawing"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP 2-D Art and Design",
+          "tier": "rare",
+          "aliases": [
+            "ap 2d art",
+            "ap 2-d art",
+            "ap 2d art and design",
+            "2d art",
+            "2-d art and design",
+            "ap 2d design",
+            "ap studio art 2d"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP African American Studies",
+          "tier": "rare",
+          "aliases": [
+            "ap african american studies",
+            "apaas",
+            "african american studies",
+            "ap afam"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Japanese Language and Culture",
+          "tier": "deepcut",
+          "aliases": [
+            "ap japanese",
+            "japanese",
+            "ap japanese language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Italian Language and Culture",
+          "tier": "deepcut",
+          "aliases": [
+            "ap italian",
+            "italian",
+            "ap italian language"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Business with Personal Finance",
+          "tier": "deepcut",
+          "aliases": [
+            "ap business",
+            "ap personal finance",
+            "ap business and personal finance",
+            "business with personal finance",
+            "ap finance"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP Cybersecurity",
+          "tier": "deepcut",
+          "aliases": [
+            "cybersecurity",
+            "ap cyber",
+            "ap cyber security"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "AP 3-D Art and Design",
+          "tier": "krillion",
+          "aliases": [
+            "ap 3d art",
+            "ap 3-d art",
+            "ap 3d art and design",
+            "3d art",
+            "3-d art and design",
+            "ap 3d design",
+            "ap studio art 3d"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Complete set of 42 courses on the College Board AP Students course index as retrieved 2026-12-10, including the two AP Career Kickstart courses (AP Business with Personal Finance, AP Cybersecurity). Program-overview links on that page are not courses and are excluded. Canonical names are the College Board names. Bare \"ap physics\", \"ap calc\", \"ap calculus\", \"ap computer science\", \"ap english\", \"ap econ\", \"ap art\" and \"physics c\" are each ambiguous between two or more courses and are deliberately NOT aliases. \"ap gov\" is assigned to United States Government and Politics and \"ap spanish\" to Spanish Language and Culture because that is what a student means by the short form. Bare \"physics c\" is not an alias. Tiers favour the AP courses Park Tudor itself teaches (per its 2026-27 College Profile). Review 2026-12-10: the College Board index was re-read and lists the same 42 courses."
+    },
+    {
+      "key": "ivy-league-schools",
+      "category": "Academics",
+      "text": "Name an Ivy League school.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Yale University",
+          "tier": "plankton",
+          "aliases": [
+            "yale"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Princeton University",
+          "tier": "schooler",
+          "aliases": [
+            "princeton"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Brown University",
+          "tier": "schooler",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "cornell"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "rare",
+          "aliases": [
+            "penn",
+            "upenn",
+            "u penn",
+            "pennsylvania",
+            "u of penn",
+            "wharton"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Dartmouth College",
+          "tier": "rare",
+          "aliases": [
+            "dartmouth",
+            "dartmouth university"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "notes": "Complete closed set: the eight members of the Ivy League athletic conference. No krillion assigned because none of the eight is obscure. \"Penn State\" is not Penn and must not be accepted. MIT, Stanford, Duke and similar are common wrong answers. Review 2026-12-10: the eight members were re-read from the source table."
+    },
+    {
+      "key": "colleges-in-indiana",
+      "category": "Academics",
+      "text": "Name a college or university in Indiana.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub",
+            "indiana university-bloomington",
+            "hoosiers"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue",
+            "purdue west lafayette",
+            "boilermakers"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd",
+            "und"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "plankton",
+          "aliases": [
+            "depauw",
+            "depaw",
+            "de pauw"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Ivy Tech Community College of Indiana",
+          "tier": "schooler",
+          "aliases": [
+            "ivy tech",
+            "ivy tech community college",
+            "ivytech"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "uindy",
+            "u indy",
+            "u of indianapolis"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "schooler",
+          "aliases": [
+            "marian"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana State University",
+          "tier": "schooler",
+          "aliases": [
+            "indiana state",
+            "isu"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose hulman",
+            "rose",
+            "rhit",
+            "rose hullman"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Hanover College",
+          "tier": "schooler",
+          "aliases": [
+            "hanover"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Franklin College",
+          "tier": "schooler",
+          "aliases": [
+            "franklin"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Valparaiso University",
+          "tier": "schooler",
+          "aliases": [
+            "valparaiso",
+            "valpo"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Evansville",
+          "tier": "schooler",
+          "aliases": [
+            "evansville",
+            "ue"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Earlham College",
+          "tier": "rare",
+          "aliases": [
+            "earlham"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Taylor University",
+          "tier": "rare",
+          "aliases": [
+            "taylor"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Anderson University",
+          "tier": "rare",
+          "aliases": [
+            "anderson"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Southern Indiana",
+          "tier": "rare",
+          "aliases": [
+            "usi",
+            "southern indiana"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Wesleyan University",
+          "tier": "rare",
+          "aliases": [
+            "indiana wesleyan",
+            "iwu"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Trine University",
+          "tier": "rare",
+          "aliases": [
+            "trine"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Saint Mary's College",
+          "tier": "rare",
+          "aliases": [
+            "saint mary's",
+            "st mary's",
+            "st. mary's",
+            "st marys",
+            "saint marys",
+            "st. mary's college",
+            "smc"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Purdue University Fort Wayne",
+          "tier": "rare",
+          "aliases": [
+            "purdue fort wayne",
+            "pfw",
+            "ipfw"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Purdue University Northwest",
+          "tier": "rare",
+          "aliases": [
+            "purdue northwest",
+            "pnw"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Purdue University Global",
+          "tier": "rare",
+          "aliases": [
+            "purdue global"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Vincennes University",
+          "tier": "rare",
+          "aliases": [
+            "vincennes"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Manchester University",
+          "tier": "rare",
+          "aliases": [
+            "manchester"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Huntington University",
+          "tier": "rare",
+          "aliases": [
+            "huntington"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Goshen College",
+          "tier": "rare",
+          "aliases": [
+            "goshen"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Holy Cross College",
+          "tier": "rare",
+          "aliases": [
+            "holy cross"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University South Bend",
+          "tier": "rare",
+          "aliases": [
+            "iu south bend",
+            "iusb"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Kokomo",
+          "tier": "rare",
+          "aliases": [
+            "iu kokomo",
+            "iuk"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University East",
+          "tier": "rare",
+          "aliases": [
+            "iu east",
+            "iue"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Southeast",
+          "tier": "rare",
+          "aliases": [
+            "iu southeast",
+            "ius"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Northwest",
+          "tier": "rare",
+          "aliases": [
+            "iu northwest",
+            "iun"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Columbus",
+          "tier": "rare",
+          "aliases": [
+            "iu columbus",
+            "iupuc",
+            "iuc"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Fort Wayne",
+          "tier": "rare",
+          "aliases": [
+            "iu fort wayne",
+            "iufw"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Grace College & Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "grace college",
+            "grace",
+            "grace college and seminary"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Bethel University",
+          "tier": "deepcut",
+          "aliases": [
+            "bethel"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Institute of Technology",
+          "tier": "deepcut",
+          "aliases": [
+            "indiana tech",
+            "indiana institute of tech"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Saint Francis",
+          "tier": "deepcut",
+          "aliases": [
+            "saint francis",
+            "st francis",
+            "st. francis",
+            "university of st. francis",
+            "university of st francis",
+            "usf"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Saint Mary-of-the-Woods College",
+          "tier": "deepcut",
+          "aliases": [
+            "saint mary of the woods",
+            "st mary of the woods",
+            "st. mary-of-the-woods",
+            "smwc",
+            "the woods"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Oakland City University",
+          "tier": "deepcut",
+          "aliases": [
+            "oakland city",
+            "ocu"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Calumet College of St. Joseph",
+          "tier": "deepcut",
+          "aliases": [
+            "calumet college",
+            "calumet",
+            "calumet college of saint joseph",
+            "ccsj"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Christian Theological Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "cts"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Saint Meinrad Seminary and School of Theology",
+          "tier": "deepcut",
+          "aliases": [
+            "saint meinrad",
+            "st meinrad",
+            "st. meinrad",
+            "saint meinrad seminary"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "American College of Education",
+          "tier": "deepcut",
+          "aliases": [
+            "ace"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Lincoln Tech",
+          "tier": "deepcut",
+          "aliases": [
+            "lincoln technical institute",
+            "lincoln college of technology"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Chamberlain University Indiana",
+          "tier": "deepcut",
+          "aliases": [
+            "chamberlain",
+            "chamberlain university"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Fortis College",
+          "tier": "deepcut",
+          "aliases": [
+            "fortis"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Salem University-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "salem university",
+            "salem"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "South College-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "south college"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "International Business College-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "international business college",
+            "ibc"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Bible College",
+          "tier": "deepcut",
+          "aliases": [
+            "indiana bible"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Bishop Simon Bruté College Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "bishop brute",
+            "simon brute",
+            "bishop simon brute",
+            "brute seminary",
+            "bishop simon brute college seminary"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "College of Biblical Studies",
+          "tier": "deepcut",
+          "aliases": [
+            "college of biblical studies indianapolis"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Anabaptist Mennonite Biblical Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "ambs"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Bethany Theological Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "bethany seminary",
+            "bethany"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Concordia Theological Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "concordia",
+            "concordia seminary"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "College of Court Reporting",
+          "tier": "deepcut",
+          "aliases": [
+            "court reporting"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Union Bible College and Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "union bible college",
+            "union bible"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Veritas Baptist College",
+          "tier": "deepcut",
+          "aliases": [
+            "veritas",
+            "veritas baptist"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Mid-America College of Funeral Service",
+          "tier": "krillion",
+          "aliases": [
+            "mid-america college",
+            "mid america college of funeral service",
+            "mid america",
+            "funeral service college"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        }
+      ],
+      "notes": "Complete set of the 65 rows in the current-institutions table of the Wikipedia list as retrieved 2026-12-10. Scope decision: the task brief asked for four-year institutions, but the source table carries a Carnegie type column and no degree column, so \"four-year\" could not be checked row by row. The question therefore covers every listed institution, including the four typed \"Associate's college\" (Ivy Tech, Lincoln Tech, International Business College-Indianapolis, College of Court Reporting) and the graduate seminaries. The list excludes non-independent branch campuses (the source names Purdue University in Indianapolis as an example) and everything under \"Former institutions\" (Martin University, Ancilla College, Saint Joseph's College, Crossroads Bible College, IUPUC under its old name). Alias decisions: bare \"holy cross\" goes to Holy Cross College (the College of the Holy Cross is in Massachusetts); bare \"iu\" and \"indiana university\" go to Bloomington; \"iupui\" goes to Indiana University Indianapolis and \"ipfw\" to Purdue Fort Wayne as the best-known successors of the split campuses; \"ibc\" is ambiguous between International Business College and Indiana Bible College and is given only to the former. Saint Mary's College and Saint Mary-of-the-Woods College are different schools; a typed \"st marys\" resolves to Saint Mary's College. En dashes in the source names are written as hyphens. Review 2026-12-10: all 65 rows re-read against the source table and matched. Bare \"indianapolis\" was removed as an alias of University of Indianapolis because it is equally a short form of Indiana University Indianapolis."
+    },
+    {
+      "key": "colleges-in-indianapolis",
+      "category": "Academics",
+      "text": "Name a college or university with a campus in Indianapolis.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "plankton",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "plankton",
+          "aliases": [
+            "uindy",
+            "u indy",
+            "u of indianapolis"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "schooler",
+          "aliases": [
+            "marian"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Christian Theological Seminary",
+          "tier": "deepcut",
+          "aliases": [
+            "cts"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "American College of Education",
+          "tier": "deepcut",
+          "aliases": [
+            "ace"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Lincoln Tech",
+          "tier": "deepcut",
+          "aliases": [
+            "lincoln technical institute",
+            "lincoln college of technology"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Chamberlain University Indiana",
+          "tier": "deepcut",
+          "aliases": [
+            "chamberlain",
+            "chamberlain university"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Fortis College",
+          "tier": "deepcut",
+          "aliases": [
+            "fortis"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Salem University-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "salem university",
+            "salem"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "South College-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "south college"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "International Business College-Indianapolis",
+          "tier": "deepcut",
+          "aliases": [
+            "international business college",
+            "ibc"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Indiana Bible College",
+          "tier": "deepcut",
+          "aliases": [
+            "indiana bible"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "College of Biblical Studies",
+          "tier": "deepcut",
+          "aliases": [
+            "biblical studies"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Bishop Simon Bruté College Seminary",
+          "tier": "krillion",
+          "aliases": [
+            "bishop brute",
+            "simon brute",
+            "bishop simon brute",
+            "brute seminary",
+            "bishop simon brute college seminary"
+          ],
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "answer": "Ivy Tech Community College of Indiana",
+          "tier": "schooler",
+          "aliases": [
+            "ivy tech",
+            "ivy tech community college",
+            "ivytech"
+          ],
+          "sourceIds": [
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "answer": "Purdue University in Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "purdue",
+            "purdue indianapolis",
+            "purdue indy",
+            "purdue in indianapolis",
+            "purdue university indianapolis"
+          ],
+          "sourceIds": [
+            "s3",
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Membership rule: the 15 institutions whose location in the Wikipedia Indiana list is Indianapolis (College of Biblical Studies is listed as Indianapolis and Fort Wayne), plus two multi-campus cases confirmed separately: Ivy Tech (statewide system with an Indianapolis Campus) and Purdue University in Indianapolis (the Purdue expansion campus created 1 July 2024 when IUPUI split; it is a branch campus, so it is absent from the list table but named in its lead). Retrieved 2026-12-10. \"iupui\" is accepted for Indiana University Indianapolis as the former name. Martin University is excluded because the source lists it under former institutions. Schools in suburbs (for example Union Bible College in Westfield) are excluded. Review 2026-12-10: the 15 Indianapolis rows were re-counted against the source table, and the Ivy Tech \"Indianapolis Campus\" and the Purdue expansion campus (formed 1 July 2024) were re-read on their own pages. Bare \"iu\" was removed as an alias of Indiana University Indianapolis because a student typing it means Bloomington, which is not in Indianapolis. Bare \"purdue\" stays because the Indianapolis site is an integrated campus of Purdue University itself. Satellite learning centers of out-of-town schools are not counted."
+    },
+    {
+      "key": "pt-college-matriculation-2022-2026",
+      "category": "Academics",
+      "text": "Name a college a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "American Musical and Dramatic Academy",
+          "tier": "deepcut",
+          "aliases": [
+            "amda"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "American University",
+          "tier": "schooler",
+          "aliases": [
+            "american",
+            "au",
+            "american u"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Amherst College",
+          "tier": "schooler",
+          "aliases": [
+            "amherst"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Anna Maria College",
+          "tier": "deepcut",
+          "aliases": [
+            "anna maria"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bates College",
+          "tier": "rare",
+          "aliases": [
+            "bates"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Berklee College of Music",
+          "tier": "rare",
+          "aliases": [
+            "berklee",
+            "berklee school of music",
+            "berklee music"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Boston College",
+          "tier": "schooler",
+          "aliases": [
+            "bc"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bowdoin College",
+          "tier": "rare",
+          "aliases": [
+            "bowdoin"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Brown University",
+          "tier": "schooler",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Carnegie Mellon University",
+          "tier": "schooler",
+          "aliases": [
+            "carnegie mellon",
+            "cmu",
+            "carnegie"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "College of the Holy Cross",
+          "tier": "rare",
+          "aliases": [
+            "holy cross massachusetts",
+            "holy cross ma",
+            "college of holy cross",
+            "holy cross worcester"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "cornell"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Drexel University",
+          "tier": "rare",
+          "aliases": [
+            "drexel"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "George Washington University",
+          "tier": "rare",
+          "aliases": [
+            "george washington",
+            "gw",
+            "gwu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Georgetown University",
+          "tier": "schooler",
+          "aliases": [
+            "georgetown",
+            "gtown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Haverford College",
+          "tier": "rare",
+          "aliases": [
+            "haverford"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Howard University",
+          "tier": "rare",
+          "aliases": [
+            "howard"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Johns Hopkins University",
+          "tier": "schooler",
+          "aliases": [
+            "johns hopkins",
+            "john hopkins",
+            "jhu",
+            "hopkins"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lehigh University",
+          "tier": "rare",
+          "aliases": [
+            "lehigh"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Massachusetts Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "mit"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Middlebury College",
+          "tier": "rare",
+          "aliases": [
+            "middlebury"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "schooler",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Niagara University",
+          "tier": "deepcut",
+          "aliases": [
+            "niagara"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Northeastern University",
+          "tier": "rare",
+          "aliases": [
+            "northeastern",
+            "neu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Penn State University",
+          "tier": "rare",
+          "aliases": [
+            "penn state",
+            "psu",
+            "pennsylvania state university",
+            "pennsylvania state"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Princeton University",
+          "tier": "schooler",
+          "aliases": [
+            "princeton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Rochester Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "rit"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Smith College",
+          "tier": "rare",
+          "aliases": [
+            "smith"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Syracuse University",
+          "tier": "rare",
+          "aliases": [
+            "syracuse",
+            "cuse"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "The New School",
+          "tier": "deepcut",
+          "aliases": [
+            "new school",
+            "parsons"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "United States Naval Academy",
+          "tier": "rare",
+          "aliases": [
+            "naval academy",
+            "navy",
+            "usna",
+            "annapolis",
+            "us naval academy"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Maryland",
+          "tier": "rare",
+          "aliases": [
+            "maryland",
+            "umd"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "schooler",
+          "aliases": [
+            "penn",
+            "upenn",
+            "u penn",
+            "wharton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Rochester",
+          "tier": "rare",
+          "aliases": [
+            "rochester",
+            "u of r",
+            "u of rochester"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Villanova University",
+          "tier": "rare",
+          "aliases": [
+            "villanova",
+            "nova"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Yale University",
+          "tier": "schooler",
+          "aliases": [
+            "yale"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Aurora University",
+          "tier": "deepcut",
+          "aliases": [
+            "aurora"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bluffton University",
+          "tier": "deepcut",
+          "aliases": [
+            "bluffton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Bradley University",
+          "tier": "rare",
+          "aliases": [
+            "bradley"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "schooler",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Centre College",
+          "tier": "rare",
+          "aliases": [
+            "centre",
+            "center college"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Denison University",
+          "tier": "schooler",
+          "aliases": [
+            "denison",
+            "dennison"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "plankton",
+          "aliases": [
+            "depauw",
+            "depaw",
+            "de pauw"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Franklin College",
+          "tier": "rare",
+          "aliases": [
+            "franklin"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Goshen College",
+          "tier": "deepcut",
+          "aliases": [
+            "goshen"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Hillsdale College",
+          "tier": "rare",
+          "aliases": [
+            "hillsdale"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Holy Cross College",
+          "tier": "rare",
+          "aliases": [
+            "holy cross indiana",
+            "holy cross college notre dame",
+            "holy cross notre dame"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana State University",
+          "tier": "rare",
+          "aliases": [
+            "indiana state",
+            "isu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University Bloomington",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana university",
+            "indiana",
+            "iu bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University Kokomo",
+          "tier": "rare",
+          "aliases": [
+            "iu kokomo",
+            "iuk"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University Southeast",
+          "tier": "deepcut",
+          "aliases": [
+            "iu southeast",
+            "ius"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Judson University",
+          "tier": "deepcut",
+          "aliases": [
+            "judson"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lake Forest College",
+          "tier": "rare",
+          "aliases": [
+            "lake forest"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Lourdes University",
+          "tier": "krillion",
+          "aliases": [
+            "lourdes"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Marian University",
+          "tier": "rare",
+          "aliases": [
+            "marian"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Miami University",
+          "tier": "schooler",
+          "aliases": [
+            "miami of ohio",
+            "miami ohio",
+            "miami university ohio",
+            "miami oh",
+            "miami university of ohio",
+            "miami u"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern",
+            "nu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue",
+            "perdue",
+            "purdue west lafayette"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Purdue University Fort Wayne",
+          "tier": "deepcut",
+          "aliases": [
+            "purdue fort wayne",
+            "pfw",
+            "ipfw",
+            "purdue ft wayne"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose hulman",
+            "rose",
+            "rhit"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "School of the Art Institute of Chicago",
+          "tier": "rare",
+          "aliases": [
+            "saic",
+            "art institute of chicago",
+            "art institute"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "St. Olaf College",
+          "tier": "rare",
+          "aliases": [
+            "st olaf",
+            "saint olaf",
+            "st. olaf"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Southwestern Illinois College",
+          "tier": "deepcut",
+          "aliases": [
+            "swic",
+            "southwestern illinois"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Taylor University",
+          "tier": "rare",
+          "aliases": [
+            "taylor"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "The College of Wooster",
+          "tier": "rare",
+          "aliases": [
+            "wooster",
+            "college of wooster"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "The Ohio State University",
+          "tier": "schooler",
+          "aliases": [
+            "ohio state",
+            "osu",
+            "ohio state university",
+            "the ohio state",
+            "tosu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Thomas More University",
+          "tier": "deepcut",
+          "aliases": [
+            "thomas more"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Trine University",
+          "tier": "rare",
+          "aliases": [
+            "trine"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Chicago",
+          "tier": "schooler",
+          "aliases": [
+            "uchicago",
+            "u chicago",
+            "chicago",
+            "u of chicago"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Cincinnati",
+          "tier": "schooler",
+          "aliases": [
+            "cincinnati",
+            "cincy",
+            "uc cincinnati",
+            "cincinatti",
+            "u of cincinnati"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Dayton",
+          "tier": "rare",
+          "aliases": [
+            "dayton",
+            "ud"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Evansville",
+          "tier": "rare",
+          "aliases": [
+            "evansville",
+            "ue"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Illinois",
+          "tier": "rare",
+          "aliases": [
+            "illinois",
+            "uiuc",
+            "u of i",
+            "illinois urbana-champaign"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Indianapolis",
+          "tier": "rare",
+          "aliases": [
+            "uindy",
+            "u indy",
+            "u of indianapolis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Kentucky",
+          "tier": "rare",
+          "aliases": [
+            "kentucky",
+            "uk"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Louisville",
+          "tier": "rare",
+          "aliases": [
+            "louisville",
+            "uofl",
+            "u of l"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "plankton",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m",
+            "u mich"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Southern Indiana",
+          "tier": "rare",
+          "aliases": [
+            "usi",
+            "southern indiana"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "university of wisconsin-madison",
+            "wisco"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Valparaiso University",
+          "tier": "rare",
+          "aliases": [
+            "valparaiso",
+            "valpo"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Washington University in St. Louis",
+          "tier": "schooler",
+          "aliases": [
+            "washu",
+            "wash u",
+            "wustl",
+            "washington university",
+            "washington university in saint louis",
+            "washington university st louis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Western Michigan University",
+          "tier": "rare",
+          "aliases": [
+            "western michigan",
+            "wmu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wheaton College (IL)",
+          "tier": "rare",
+          "aliases": [
+            "wheaton",
+            "wheaton college"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wilmington College",
+          "tier": "deepcut",
+          "aliases": [
+            "wilmington"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Xavier University",
+          "tier": "rare",
+          "aliases": [
+            "xavier"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Youngstown State University",
+          "tier": "deepcut",
+          "aliases": [
+            "youngstown state",
+            "ysu",
+            "youngstown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Baylor University",
+          "tier": "rare",
+          "aliases": [
+            "baylor"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Belmont University",
+          "tier": "schooler",
+          "aliases": [
+            "belmont"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "schooler",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "College of Charleston",
+          "tier": "rare",
+          "aliases": [
+            "charleston",
+            "cofc"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "schooler",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Elon University",
+          "tier": "schooler",
+          "aliases": [
+            "elon"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Embry-Riddle Aeronautical University",
+          "tier": "rare",
+          "aliases": [
+            "embry-riddle",
+            "embry riddle",
+            "erau"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Florida Gulf Coast University",
+          "tier": "deepcut",
+          "aliases": [
+            "florida gulf coast",
+            "fgcu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Furman University",
+          "tier": "rare",
+          "aliases": [
+            "furman"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Georgia Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "georgia tech",
+            "gt",
+            "gatech"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Hampton University",
+          "tier": "rare",
+          "aliases": [
+            "hampton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "High Point University",
+          "tier": "rare",
+          "aliases": [
+            "high point",
+            "hpu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Hollins University",
+          "tier": "deepcut",
+          "aliases": [
+            "hollins"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Louisiana State University",
+          "tier": "rare",
+          "aliases": [
+            "lsu",
+            "louisiana state"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Morehouse College",
+          "tier": "rare",
+          "aliases": [
+            "morehouse"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Nova Southeastern University",
+          "tier": "deepcut",
+          "aliases": [
+            "nova southeastern",
+            "nsu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Prairie View A&M University",
+          "tier": "deepcut",
+          "aliases": [
+            "prairie view",
+            "prairie view a&m",
+            "pvamu",
+            "prairie view a and m"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Rollins College",
+          "tier": "rare",
+          "aliases": [
+            "rollins"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Savannah College of Art and Design",
+          "tier": "schooler",
+          "aliases": [
+            "scad"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "schooler",
+          "aliases": [
+            "smu",
+            "southern methodist"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Texas Christian University",
+          "tier": "schooler",
+          "aliases": [
+            "tcu",
+            "texas christian"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "The University of Alabama",
+          "tier": "rare",
+          "aliases": [
+            "alabama",
+            "bama",
+            "university of alabama",
+            "ua"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Tulane University",
+          "tier": "schooler",
+          "aliases": [
+            "tulane",
+            "tulane university of louisiana"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Florida",
+          "tier": "rare",
+          "aliases": [
+            "florida",
+            "uf"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Georgia",
+          "tier": "rare",
+          "aliases": [
+            "georgia",
+            "uga"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "schooler",
+          "aliases": [
+            "umiami",
+            "u miami",
+            "miami florida",
+            "miami fl",
+            "the u"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Chapel Hill",
+          "tier": "schooler",
+          "aliases": [
+            "unc",
+            "north carolina",
+            "unc chapel hill",
+            "chapel hill",
+            "university of north carolina"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of North Carolina at Charlotte",
+          "tier": "deepcut",
+          "aliases": [
+            "unc charlotte",
+            "uncc",
+            "charlotte"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of North Carolina School of the Arts",
+          "tier": "deepcut",
+          "aliases": [
+            "uncsa",
+            "unc school of the arts",
+            "north carolina school of the arts",
+            "nc school of the arts"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Richmond",
+          "tier": "rare",
+          "aliases": [
+            "richmond"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of South Carolina",
+          "tier": "rare",
+          "aliases": [
+            "south carolina",
+            "uofsc",
+            "usc columbia",
+            "gamecocks"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of South Carolina Beaufort",
+          "tier": "deepcut",
+          "aliases": [
+            "usc beaufort",
+            "uscb",
+            "south carolina beaufort"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Tennessee",
+          "tier": "rare",
+          "aliases": [
+            "tennessee",
+            "utk",
+            "ut knoxville",
+            "tenn"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Texas",
+          "tier": "rare",
+          "aliases": [
+            "texas",
+            "ut austin",
+            "university of texas at austin",
+            "ut"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Virginia",
+          "tier": "schooler",
+          "aliases": [
+            "uva",
+            "virginia"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of West Georgia",
+          "tier": "deepcut",
+          "aliases": [
+            "west georgia",
+            "uwg"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "plankton",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "schooler",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Washington and Lee University",
+          "tier": "rare",
+          "aliases": [
+            "washington and lee",
+            "w&l",
+            "washington & lee",
+            "wlu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "West Virginia University",
+          "tier": "rare",
+          "aliases": [
+            "west virginia",
+            "wvu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "William & Mary",
+          "tier": "rare",
+          "aliases": [
+            "william and mary",
+            "w&m",
+            "college of william and mary",
+            "college of william & mary"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "California Institute of Technology",
+          "tier": "rare",
+          "aliases": [
+            "caltech",
+            "cal tech"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "California Polytechnic State University (SLO)",
+          "tier": "rare",
+          "aliases": [
+            "cal poly",
+            "cal poly slo",
+            "california polytechnic state university",
+            "cal poly san luis obispo",
+            "san luis obispo"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chapman University",
+          "tier": "rare",
+          "aliases": [
+            "chapman"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Claremont McKenna College",
+          "tier": "rare",
+          "aliases": [
+            "claremont mckenna",
+            "cmc",
+            "claremont"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Colorado State University",
+          "tier": "rare",
+          "aliases": [
+            "colorado state",
+            "csu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "San Diego State University",
+          "tier": "rare",
+          "aliases": [
+            "san diego state",
+            "sdsu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "schooler",
+          "aliases": [
+            "stanford",
+            "standford"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Arizona",
+          "tier": "rare",
+          "aliases": [
+            "arizona",
+            "uarizona"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of California (Los Angeles)",
+          "tier": "schooler",
+          "aliases": [
+            "ucla",
+            "university of california los angeles",
+            "uc los angeles"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of California (Santa Barbara)",
+          "tier": "rare",
+          "aliases": [
+            "ucsb",
+            "uc santa barbara",
+            "university of california santa barbara",
+            "santa barbara"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Colorado Boulder",
+          "tier": "schooler",
+          "aliases": [
+            "colorado",
+            "cu boulder",
+            "boulder",
+            "cu",
+            "university of colorado",
+            "colorado boulder"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Denver",
+          "tier": "rare",
+          "aliases": [
+            "denver",
+            "du"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Hawaii, Manoa",
+          "tier": "deepcut",
+          "aliases": [
+            "hawaii",
+            "university of hawaii",
+            "uh manoa",
+            "university of hawaii at manoa",
+            "manoa"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Oregon",
+          "tier": "rare",
+          "aliases": [
+            "oregon",
+            "uo"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Washington",
+          "tier": "rare",
+          "aliases": [
+            "uw",
+            "udub",
+            "u dub",
+            "washington"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "The American University of Paris",
+          "tier": "deepcut",
+          "aliases": [
+            "american university of paris",
+            "aup",
+            "paris"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University College Dublin",
+          "tier": "deepcut",
+          "aliases": [
+            "ucd",
+            "uc dublin",
+            "dublin"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Oxford",
+          "tier": "rare",
+          "aliases": [
+            "oxford",
+            "oxford university"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Source is Park Tudor's own 2026-2027 College Profile (PDF dated 07-15-26), section \"College Matriculation by Region\": \"Colleges attended from 2022-2026 are listed... Data represent enrolled students, not simply offers of admission.\" All 153 names are transcribed verbatim from that list (East 38, Midwest 55, South 41, West 16, International 3). The profile also marks Class of 2026 choices in bold; bold could not be recovered from the extracted text, so the question uses the five-year window and makes no per-class claim. Collision decisions that a grader must respect: (1) Miami University (Ohio) and University of Miami (Florida) are both on the list, so bare \"miami\" is an alias of neither; (2) College of the Holy Cross (MA) and Holy Cross College (IN) are both on the list, so bare \"holy cross\" is an alias of neither; (3) \"usc\" goes to University of Southern California, and University of South Carolina needs \"south carolina\"; (4) bare \"ut\" is ambiguous between Texas and Tennessee and is an alias of neither; (5) \"uw\" and bare \"washington\" go to University of Washington, while Wisconsin needs \"wisconsin\" and WashU needs \"washu\"; (6) \"penn\" is University of Pennsylvania, never Penn State; (7) \"unc\" goes to Chapel Hill; (8) \"iu\" goes to Bloomington; (9) bare \"american\" is American University, not The American University of Paris; (10) \"bc\" is Boston College. The profile writes \"University of Wisconsin\", \"University of Texas\" and \"University of Illinois\" without a campus, kept as written. Tiers: in-state and marquee names are plankton, the profile's own \"most popular\" schools are mostly schooler, small or far-flung schools are deepcut. Review 2026-12-10: the PDF was re-extracted and all 153 names matched one for one with nothing left over (East 38, Midwest 55, South 41, West 16, International 3). Aliases removed as ambiguous inside this list: \"nova\" (Villanova or Nova Southeastern), \"ua\" (Alabama or Arizona), \"nu\" (Northwestern or Northeastern). Bare \"rochester\" resolves to University of Rochester; Rochester Institute of Technology needs \"rit\". Household names that were marked rare (MIT, Ohio State, UCLA, Georgetown, Chicago, Johns Hopkins, UNC, Georgia Tech) were moved to schooler. This question shares most of its answers with pt-most-popular-colleges-2022-2026, so the two should not be scheduled close together. Integration 2026-12-10: aliases \"u of sc\" (South Carolina, collides with the \"usc\" family for Southern California) and \"u of a\" (Arizona, collides with Alabama) were removed because the grading engine found them ambiguous. Integration 2026-12-10: pt-park-tudor-deep-cuts-college-matriculation-2022-2026 was dropped as a duplicate of this question and 38 of its aliases were merged in."
+    },
+    {
+      "key": "pt-most-popular-colleges-2022-2026",
+      "category": "Academics",
+      "text": "Name a college that three or more Park Tudor graduates from the classes of 2022 through 2026 attended.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "American University",
+          "tier": "deepcut",
+          "aliases": [
+            "american",
+            "au"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Amherst College",
+          "tier": "deepcut",
+          "aliases": [
+            "amherst"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Ball State University",
+          "tier": "plankton",
+          "aliases": [
+            "ball state",
+            "bsu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Belmont University",
+          "tier": "deepcut",
+          "aliases": [
+            "belmont"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Boston College",
+          "tier": "schooler",
+          "aliases": [
+            "bc"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Brown University",
+          "tier": "schooler",
+          "aliases": [
+            "brown"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Butler University",
+          "tier": "plankton",
+          "aliases": [
+            "butler"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Carnegie Mellon University",
+          "tier": "rare",
+          "aliases": [
+            "carnegie mellon",
+            "cmu",
+            "carnegie"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Case Western Reserve University",
+          "tier": "deepcut",
+          "aliases": [
+            "case western",
+            "case",
+            "cwru",
+            "case western reserve"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Clemson University",
+          "tier": "rare",
+          "aliases": [
+            "clemson"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Columbia University",
+          "tier": "schooler",
+          "aliases": [
+            "columbia"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Cornell University",
+          "tier": "schooler",
+          "aliases": [
+            "cornell"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Denison University",
+          "tier": "rare",
+          "aliases": [
+            "denison",
+            "dennison"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "DePauw University",
+          "tier": "plankton",
+          "aliases": [
+            "depauw",
+            "depaw",
+            "de pauw"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Duke University",
+          "tier": "schooler",
+          "aliases": [
+            "duke"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Elon University",
+          "tier": "krillion",
+          "aliases": [
+            "elon"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Harvard University",
+          "tier": "plankton",
+          "aliases": [
+            "harvard"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University",
+          "tier": "plankton",
+          "aliases": [
+            "iu",
+            "indiana",
+            "iu bloomington",
+            "indiana university bloomington",
+            "iub"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Indiana University Indianapolis",
+          "tier": "schooler",
+          "aliases": [
+            "iu indy",
+            "iu indianapolis",
+            "iui",
+            "iupui"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Miami University",
+          "tier": "schooler",
+          "aliases": [
+            "miami of ohio",
+            "miami ohio",
+            "miami university ohio",
+            "miami oh",
+            "miami university of ohio"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "New York University",
+          "tier": "schooler",
+          "aliases": [
+            "nyu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Northwestern University",
+          "tier": "schooler",
+          "aliases": [
+            "northwestern",
+            "nu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Purdue University",
+          "tier": "plankton",
+          "aliases": [
+            "purdue"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Rose-Hulman Institute of Technology",
+          "tier": "schooler",
+          "aliases": [
+            "rose-hulman",
+            "rose hulman",
+            "rose",
+            "rhit"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Savannah College of Art and Design",
+          "tier": "deepcut",
+          "aliases": [
+            "scad"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Southern Methodist University",
+          "tier": "rare",
+          "aliases": [
+            "smu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Stanford University",
+          "tier": "schooler",
+          "aliases": [
+            "stanford"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Texas Christian University",
+          "tier": "rare",
+          "aliases": [
+            "tcu"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Tulane University of Louisiana",
+          "tier": "rare",
+          "aliases": [
+            "tulane",
+            "tulane university"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Cincinnati",
+          "tier": "rare",
+          "aliases": [
+            "cincinnati",
+            "cincy",
+            "uc"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Colorado, Boulder",
+          "tier": "rare",
+          "aliases": [
+            "colorado",
+            "cu boulder",
+            "boulder",
+            "cu",
+            "university of colorado",
+            "university of colorado boulder"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Miami",
+          "tier": "rare",
+          "aliases": [
+            "umiami",
+            "u miami",
+            "miami florida",
+            "miami fl",
+            "the u"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Michigan",
+          "tier": "plankton",
+          "aliases": [
+            "michigan",
+            "umich",
+            "u of m",
+            "u mich"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Notre Dame",
+          "tier": "plankton",
+          "aliases": [
+            "notre dame",
+            "nd"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Pennsylvania",
+          "tier": "schooler",
+          "aliases": [
+            "penn",
+            "upenn",
+            "u penn",
+            "wharton"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Southern California",
+          "tier": "schooler",
+          "aliases": [
+            "usc",
+            "southern california",
+            "southern cal"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Virginia",
+          "tier": "schooler",
+          "aliases": [
+            "uva",
+            "virginia"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "University of Wisconsin",
+          "tier": "schooler",
+          "aliases": [
+            "wisconsin",
+            "uw madison",
+            "wisconsin madison",
+            "madison",
+            "uw",
+            "university of wisconsin-madison"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Vanderbilt University",
+          "tier": "plankton",
+          "aliases": [
+            "vanderbilt",
+            "vandy"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wabash College",
+          "tier": "schooler",
+          "aliases": [
+            "wabash"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Wake Forest University",
+          "tier": "schooler",
+          "aliases": [
+            "wake forest",
+            "wake"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Washington University in St. Louis",
+          "tier": "schooler",
+          "aliases": [
+            "washu",
+            "wash u",
+            "wustl",
+            "washington university",
+            "washington university in saint louis"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Complete set of the 42 schools in the box \"Most Popular College Choices (three or more students attending 2022-2026)\" in Park Tudor's 2026-2027 College Profile (PDF dated 07-15-26), names verbatim from that box (\"Indiana University\" there means the Bloomington campus, which the regional list on the same page calls Indiana University Bloomington; \"Tulane University of Louisiana\" and \"University of Colorado, Boulder\" are written as the box writes them). Miami University (Ohio) and University of Miami are both in the box, so bare \"miami\" is an alias of neither. University of South Carolina and University of Washington are not in this box, so \"usc\" and \"uw\" are unambiguous here (Southern California and Wisconsin). Tiers: the schools a student would guess first are plankton; schools whose popularity would surprise a student are deepcut. Review 2026-12-10: the PDF was re-extracted and all 42 names in the box matched one for one. Every answer here is also an answer to pt-college-matriculation-2022-2026, so the two should not be scheduled close together."
+    },
+    {
+      "key": "pt-ap-exams-2026",
+      "category": "Academics",
+      "text": "Name an AP exam subject Park Tudor students took in 2026.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Biology",
+          "tier": "plankton",
+          "aliases": [
+            "ap bio",
+            "bio",
+            "ap biology"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "plankton",
+          "aliases": [
+            "ap chem",
+            "chem",
+            "ap chemistry"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "U.S. History",
+          "tier": "plankton",
+          "aliases": [
+            "apush",
+            "ap us history",
+            "us history",
+            "ush",
+            "united states history",
+            "ap united states history",
+            "american history"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Calculus BC",
+          "tier": "plankton",
+          "aliases": [
+            "calc bc",
+            "bc calc",
+            "ap calc bc",
+            "ap calculus bc",
+            "bc",
+            "calc 2",
+            "calculus ii"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Calculus AB",
+          "tier": "plankton",
+          "aliases": [
+            "calc ab",
+            "ab calc",
+            "ap calc ab",
+            "ap calculus ab",
+            "ab",
+            "ap calculus i",
+            "calc 1",
+            "calculus i"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Statistics",
+          "tier": "plankton",
+          "aliases": [
+            "ap stats",
+            "stats",
+            "ap statistics",
+            "stat"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "English Lang/Comp",
+          "tier": "plankton",
+          "aliases": [
+            "ap lang",
+            "lang",
+            "ap english language",
+            "english language",
+            "ap english language and composition",
+            "english language and composition",
+            "english lang",
+            "lang and comp",
+            "language and composition"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "English Lit/Comp",
+          "tier": "plankton",
+          "aliases": [
+            "ap lit",
+            "lit",
+            "ap english literature",
+            "english literature",
+            "ap english literature and composition",
+            "english literature and composition",
+            "english lit",
+            "lit and comp",
+            "literature and composition",
+            "literature"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "World History: Modern",
+          "tier": "schooler",
+          "aliases": [
+            "ap world",
+            "world history",
+            "ap world history",
+            "whap",
+            "ap world history modern",
+            "world"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Spanish Language",
+          "tier": "schooler",
+          "aliases": [
+            "ap spanish",
+            "spanish",
+            "ap spanish language",
+            "spanish lang",
+            "spanish language and culture"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "French Language",
+          "tier": "schooler",
+          "aliases": [
+            "ap french",
+            "french",
+            "ap french language",
+            "french lang",
+            "french language and culture"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Latin",
+          "tier": "schooler",
+          "aliases": [
+            "ap latin"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Computer Science A",
+          "tier": "schooler",
+          "aliases": [
+            "csa",
+            "ap csa",
+            "ap computer science a",
+            "comp sci a",
+            "ap comp sci a"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Computer Science Principles",
+          "tier": "schooler",
+          "aliases": [
+            "csp",
+            "ap csp",
+            "ap computer science principles",
+            "comp sci principles",
+            "ap comp sci principles",
+            "cs principles"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Art History",
+          "tier": "schooler",
+          "aliases": [
+            "ap art history",
+            "apah",
+            "art hist"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Music Theory",
+          "tier": "schooler",
+          "aliases": [
+            "ap music theory",
+            "theory"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Physics C-Mech",
+          "tier": "schooler",
+          "aliases": [
+            "physics c mechanics",
+            "ap physics c mechanics",
+            "physics c mech",
+            "mechanics",
+            "ap physics mech",
+            "ap physics c: mechanics",
+            "physics mech",
+            "mech"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Physics C-EM",
+          "tier": "rare",
+          "aliases": [
+            "physics c e&m",
+            "ap physics c e&m",
+            "physics c em",
+            "e&m",
+            "electricity and magnetism",
+            "ap physics c electricity and magnetism",
+            "physics c electricity and magnetism",
+            "em",
+            "physics em"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Psychology",
+          "tier": "rare",
+          "aliases": [
+            "ap psych",
+            "psych",
+            "ap psychology"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Environmental Science",
+          "tier": "rare",
+          "aliases": [
+            "apes",
+            "ap environmental science",
+            "ap enviro",
+            "enviro",
+            "environmental",
+            "env sci"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Macroeconomics",
+          "tier": "rare",
+          "aliases": [
+            "macro",
+            "ap macro",
+            "ap macroeconomics",
+            "macro econ"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Microeconomics",
+          "tier": "rare",
+          "aliases": [
+            "micro",
+            "ap micro",
+            "ap microeconomics",
+            "micro econ"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "U.S. Government",
+          "tier": "rare",
+          "aliases": [
+            "ap gov",
+            "us gov",
+            "ap us government",
+            "us government",
+            "ap us gov",
+            "government",
+            "ap government",
+            "united states government and politics",
+            "gov",
+            "govt",
+            "us government and politics"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "European History",
+          "tier": "deepcut",
+          "aliases": [
+            "ap euro",
+            "euro",
+            "ap european history"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Physics 1",
+          "tier": "deepcut",
+          "aliases": [
+            "ap physics 1",
+            "physics one",
+            "ap physics i",
+            "physics i"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chinese Language",
+          "tier": "deepcut",
+          "aliases": [
+            "ap chinese",
+            "chinese",
+            "ap chinese language",
+            "mandarin",
+            "chinese language and culture"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "German",
+          "tier": "krillion",
+          "aliases": [
+            "ap german",
+            "german language",
+            "ap german language",
+            "german language and culture"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Complete set of 27 subjects from the \"Advanced Placement\" box of Park Tudor's 2026-2027 College Profile: \"In 2026, 247 students in Grades 9-12 took a total of 704 exams\". Eighteen are listed as course-backed and nine are listed \"By independent study\" (Chinese Language, Environmental Science, European History, German, Macroeconomics, Microeconomics, Physics 1, Psychology, U.S. Government); the independent-study subjects carry the rarer tiers. Names are verbatim from the profile, which omits the \"AP\" prefix. Bare \"physics\", \"calculus\", \"calc\", \"computer science\", \"english\" and \"economics\" are ambiguous between two subjects and are not aliases. Common wrong answers: Human Geography, Physics 2, Spanish Literature, Seminar, Research, Precalculus (none appear in the 2026 list). Review 2026-12-10: all 27 subjects (18 listed plus 9 by independent study) matched the re-extracted PDF. Integration 2026-12-10: pt-park-tudor-deep-cuts-ap-exam-subjects-2026 was dropped as a duplicate of this question and 31 of its aliases were merged in."
+    },
+    {
+      "key": "ap-world-language-exams",
+      "category": "Academics",
+      "text": "Name a language with its own AP course.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Spanish",
+          "tier": "plankton",
+          "aliases": [
+            "ap spanish",
+            "espanol",
+            "español",
+            "spanish language",
+            "spanish literature"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "French",
+          "tier": "plankton",
+          "aliases": [
+            "ap french"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Latin",
+          "tier": "schooler",
+          "aliases": [
+            "ap latin"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Chinese",
+          "tier": "schooler",
+          "aliases": [
+            "ap chinese",
+            "mandarin",
+            "mandarin chinese"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "German",
+          "tier": "rare",
+          "aliases": [
+            "ap german"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Japanese",
+          "tier": "deepcut",
+          "aliases": [
+            "ap japanese"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Italian",
+          "tier": "krillion",
+          "aliases": [
+            "ap italian"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Complete closed set of seven languages under \"AP World Languages and Cultures\" on the College Board course index as retrieved 2026-12-10 (Chinese, French, German, Italian, Japanese, Latin, Spanish; Spanish has two courses). Seven answers is below the usual eight-answer floor because the set is closed. English is excluded: AP English Language and AP English Literature sit under the English heading, not world languages. Tiers follow what Park Tudor teaches (Spanish, French, Latin, Chinese). Review 2026-12-10: the seven languages were re-read from the College Board index. Overlaps ap-courses, so the two should not be scheduled close together."
+    },
+    {
+      "key": "sat-act-sections",
+      "category": "Academics",
+      "text": "Name a section of the SAT or the ACT.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Math",
+          "tier": "plankton",
+          "aliases": [
+            "mathematics",
+            "maths",
+            "sat math",
+            "act math"
+          ],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Reading",
+          "tier": "plankton",
+          "aliases": [
+            "act reading"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "English",
+          "tier": "schooler",
+          "aliases": [
+            "act english"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Science",
+          "tier": "schooler",
+          "aliases": [
+            "act science",
+            "science reasoning"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Reading and Writing",
+          "tier": "rare",
+          "aliases": [
+            "reading & writing",
+            "reading/writing",
+            "evidence-based reading and writing",
+            "evidence based reading and writing",
+            "evidence based reading & writing",
+            "ebrw",
+            "rw",
+            "r&w",
+            "sat reading and writing"
+          ],
+          "sourceIds": [
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Writing",
+          "tier": "deepcut",
+          "aliases": [
+            "act writing",
+            "essay",
+            "act essay",
+            "writing test"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        }
+      ],
+      "notes": "Complete closed set of six, as of the tests given in 2026. SAT (digital): two sections, \"Reading and Writing\" and \"Math\". ACT: English, Mathematics, Reading, plus an optional Science section (the source says it was mandatory until 2024 and became optional for online tests in April 2025 and for all tests in September 2025) and an optional Writing test. Math is one answer shared by both tests. Park Tudor's own profile labels the SAT verbal section \"Evidence Based Reading & Writing\", hence the EBRW aliases. \"Reading\", \"Writing\" and \"Reading and Writing\" are three different answers and must be matched exactly, not by substring or fuzzy distance. Retired pieces (SAT Essay dropped after June 2021, SAT Subject Tests, the old \"Verbal\"/\"Critical Reading\" names) are excluded; \"essay\" is accepted only as the ACT Writing test. Six answers is below the eight-answer floor because the set is closed; no krillion. Review 2026-12-10: both pages were re-read; section names are unchanged for the tests given in 2026."
+    },
+    {
+      "key": "nobel-prize-categories",
+      "category": "Academics",
+      "text": "Name a Nobel Prize category.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Peace",
+          "tier": "plankton",
+          "aliases": [
+            "nobel peace prize",
+            "peace prize",
+            "nobel peace"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Physics",
+          "tier": "schooler",
+          "aliases": [
+            "nobel prize in physics"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "schooler",
+          "aliases": [
+            "chem",
+            "nobel prize in chemistry"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Literature",
+          "tier": "schooler",
+          "aliases": [
+            "lit",
+            "nobel prize in literature"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Physiology or Medicine",
+          "tier": "schooler",
+          "aliases": [
+            "medicine",
+            "physiology",
+            "medicine or physiology",
+            "physiology and medicine",
+            "med",
+            "medical"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        },
+        {
+          "answer": "Economic Sciences",
+          "tier": "rare",
+          "aliases": [
+            "economics",
+            "econ",
+            "economic science",
+            "economy",
+            "nobel memorial prize in economic sciences",
+            "prize in economic sciences"
+          ],
+          "sourceIds": [
+            "s7"
+          ]
+        }
+      ],
+      "notes": "Complete closed set of six. The five original prizes (Physics, Chemistry, Physiology or Medicine, Literature, Peace) were first awarded in 1901; the Prize in Economic Sciences was established by Sveriges Riksbank in 1968 in memory of Alfred Nobel and first awarded in 1969. It is not one of the prizes in Nobel's will, but it is counted here because it is awarded alongside them and a student will expect it to score. Mathematics is the classic wrong answer (there is no Nobel Prize in mathematics). Six answers is below the eight-answer floor because the set is closed; no deepcut or krillion. Review 2026-12-10: the six categories were re-read from the source. The aliases \"biology\" (for Physiology or Medicine) and \"writing\" (for Literature) were removed because neither is a name of the category; a grader that wants to be generous can restore them."
+    },
+    {
+      "key": "branches-of-natural-science",
+      "category": "Academics",
+      "text": "Name a branch of natural science.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "Biology",
+          "tier": "plankton",
+          "aliases": [
+            "bio",
+            "life science",
+            "life sciences"
+          ],
+          "sourceIds": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Chemistry",
+          "tier": "plankton",
+          "aliases": [
+            "chem"
+          ],
+          "sourceIds": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Physics",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Astronomy",
+          "tier": "schooler",
+          "aliases": [
+            "astro",
+            "space science"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Earth science",
+          "tier": "schooler",
+          "aliases": [
+            "earth sciences",
+            "earth and space science"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Geology",
+          "tier": "rare",
+          "aliases": [
+            "geo"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Ecology",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Zoology",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Botany",
+          "tier": "rare",
+          "aliases": [
+            "plant science",
+            "plant biology"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Meteorology",
+          "tier": "deepcut",
+          "aliases": [
+            "weather science"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Oceanography",
+          "tier": "deepcut",
+          "aliases": [
+            "ocean science",
+            "marine science"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Microbiology",
+          "tier": "rare",
+          "aliases": [
+            "micro",
+            "microbio"
+          ],
+          "sourceIds": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Biochemistry",
+          "tier": "rare",
+          "aliases": [
+            "biochem"
+          ],
+          "sourceIds": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Environmental science",
+          "tier": "schooler",
+          "aliases": [
+            "enviro",
+            "environmental",
+            "environmental sciences",
+            "apes"
+          ],
+          "sourceIds": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "answer": "Anatomy and physiology",
+          "tier": "rare",
+          "aliases": [
+            "anatomy",
+            "physiology",
+            "human anatomy",
+            "human anatomy and physiology",
+            "anatomy & physiology",
+            "a&p"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Organic chemistry",
+          "tier": "deepcut",
+          "aliases": [
+            "orgo",
+            "ochem",
+            "o chem",
+            "organic chem",
+            "organic"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "Virology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Immunology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Mycology",
+          "tier": "deepcut",
+          "aliases": [
+            "study of fungi"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Genetics",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Molecular biology",
+          "tier": "rare",
+          "aliases": [
+            "molecular bio",
+            "mol bio"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Cell biology",
+          "tier": "rare",
+          "aliases": [
+            "cell bio",
+            "cellular biology"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Biophysics",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Physical chemistry",
+          "tier": "deepcut",
+          "aliases": [
+            "pchem",
+            "p chem",
+            "physical chem"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Analytical chemistry",
+          "tier": "deepcut",
+          "aliases": [
+            "analytical chem"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Hydrology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Planetary science",
+          "tier": "deepcut",
+          "aliases": [
+            "planetary sciences"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Bacteriology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Parasitology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Entomology",
+          "tier": "deepcut",
+          "aliases": [
+            "study of insects"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Ornithology",
+          "tier": "deepcut",
+          "aliases": [
+            "study of birds"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Herpetology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Ichthyology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Mammalogy",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Primatology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Arachnology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Cetology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Malacology",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Protistology",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s8"
+          ]
+        }
+      ],
+      "notes": "Membership rule: (a) a discipline named in the natural-science part of Wikipedia's \"Branches of science\" outline as retrieved 2026-12-10: physics, chemistry, astronomy and Earth science; the Earth science headings geology, oceanography and meteorology; the biology headings biochemistry, microbiology, botany, zoology and ecology; the six microbiology sub-disciplines the page lists (virology, bacteriology, protistology, mycology, immunology, parasitology); the chemistry sub-disciplines it names (physical and analytical chemistry); fields it names in passing (biophysics, hydrology, planetary science, genetics, molecular biology, cell biology); and nine animal-group branches from its list of branches of zoology (entomology, ornithology, herpetology, ichthyology, mammalogy, primatology, arachnology, cetology, malacology); together with (b) natural-science subjects in the Science department block of Park Tudor's 2025-2026 curriculum (environmental science, human anatomy and physiology, organic chemistry). This is an open-ended set, so the list is a sourced selection and a grader should expect valid answers that are missing (for example marine biology, astrophysics, neuroscience, paleontology). \"Life science\" is an alias of Biology because the source says life science is also known as biology. \"Physical science\" is NOT an alias of Physics: the source uses it as the parent of physics, chemistry, astronomy and Earth science. Excluded on purpose: psychology and computer science, which Park Tudor lists under its Science department but which the outline places in social and formal science; mathematics and statistics (formal sciences); the generic zoology entries pathology, taxonomy, morphology, histology and embryology. Review 2026-12-10: every s8 answer was checked against quoted sentences of the page; 20 sourced answers were added and the single krillion moved from Mycology to Protistology."
+    },
+    {
+      "key": "high-school-math-courses",
+      "category": "Academics",
+      "text": "Name a course in the standard American high school math sequence.",
+      "type": "course",
+      "answers": [
+        {
+          "answer": "Algebra I",
+          "tier": "plankton",
+          "aliases": [
+            "algebra 1",
+            "algebra one",
+            "alg 1",
+            "alg i",
+            "algebra"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Geometry",
+          "tier": "plankton",
+          "aliases": [
+            "geo",
+            "geom"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Algebra II",
+          "tier": "plankton",
+          "aliases": [
+            "algebra 2",
+            "algebra two",
+            "alg 2",
+            "alg ii"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Precalculus",
+          "tier": "plankton",
+          "aliases": [
+            "pre-calculus",
+            "pre calculus",
+            "precalc",
+            "pre-calc",
+            "pre calc",
+            "ap precalculus"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Calculus",
+          "tier": "schooler",
+          "aliases": [
+            "calc",
+            "ap calculus",
+            "ap calc",
+            "calculus ab",
+            "calculus bc",
+            "calc ab",
+            "calc bc",
+            "ap calculus ab",
+            "ap calculus bc"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Statistics",
+          "tier": "schooler",
+          "aliases": [
+            "stats",
+            "stat",
+            "ap statistics",
+            "ap stats"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Trigonometry",
+          "tier": "rare",
+          "aliases": [
+            "trig"
+          ],
+          "sourceIds": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "answer": "Pre-Algebra",
+          "tier": "rare",
+          "aliases": [
+            "pre algebra",
+            "prealgebra",
+            "pre-alg",
+            "pre alg"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Integrated mathematics",
+          "tier": "deepcut",
+          "aliases": [
+            "integrated math",
+            "integrated math 1",
+            "integrated math 2",
+            "integrated math 3",
+            "math 1",
+            "math 2",
+            "math 3"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Multivariable calculus",
+          "tier": "deepcut",
+          "aliases": [
+            "multivariable",
+            "multi",
+            "multivariable calc",
+            "multi variable calculus",
+            "multivar",
+            "calc 3",
+            "calculus 3",
+            "calculus iii"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        },
+        {
+          "answer": "Business math",
+          "tier": "krillion",
+          "aliases": [
+            "business mathematics"
+          ],
+          "sourceIds": [
+            "s9"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a secondary-school course named in Wikipedia's \"Mathematics education in the United States\" as retrieved 2026-12-10: the core sequence Pre-Algebra, Algebra I, Geometry, Algebra II, Pre-calculus (or Trigonometry), then Calculus or Statistics, plus the alternatives it names (integrated mathematics, multivariable calculus at some high schools, business math). AP Calculus AB/BC, AP Statistics and AP Precalculus are folded into Calculus, Statistics and Precalculus as aliases. Bare \"algebra\" resolves to Algebra I. Linear algebra, differential equations and discrete math are excluded because the source does not describe them as high school courses. State-specific blends (Oregon's modelling course, the California compressed Algebra II/Precalculus course) are excluded. This is distinct from the existing bank question \"Name a Park Tudor math class.\", which uses Park Tudor's own course titles. Review 2026-12-10: \"Data science\" was removed because the source names it only as an element folded into one Utah course, never as a course. The alias \"consumer math\" was removed because the source does not mention it."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 408,
+    "answersRemoved": 5,
+    "answersAdded": 20,
+    "method": "Skeptic pass. Re-fetched every source page in this session (College Board AP index, Wikipedia Ivy League, List of colleges and universities in Indiana, SAT, ACT, Nobel Prize, Branches of science, Mathematics education in the United States, Ivy Tech, Purdue University in Indianapolis) and re-extracted the text of the Park Tudor 2026-2027 College Profile PDF. Closed sets were compared whole: AP courses 42/42, Ivy League 8/8, Indiana institutions 65/65, Indianapolis 15 table rows plus 2 confirmed campuses, matriculation 153/153 and most-popular 42/42 by scripted string match against the PDF text with no residue, AP exams 27/27, AP languages 7/7, SAT/ACT 6/6, Nobel 6/6. Open sets (science branches, math courses) were checked answer by answer against quoted sentences. Aliases were scanned by script for collisions inside each question (none) and by hand for short forms that fit two answers. Dropped pt-world-languages: four answers, no tier above schooler, curriculum block dated 2025-2026, and it repeats the existing bank question \"Name a Park Tudor world languages class.\"."
+  }
+}

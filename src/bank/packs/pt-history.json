@@ -1,0 +1,377 @@
+{
+  "pack": "pt-history",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://en.wikipedia.org/wiki/Park_Tudor_School",
+      "title": "Wikipedia: Park Tudor School (current article and its raw wikitext)"
+    },
+    {
+      "id": "s3",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Park_Tudor_School&rvlimit=1&rvstart=2019-06-01T00:00:00Z&rvprop=content%7Cids%7Ctimestamp&format=json&rvslots=main",
+      "title": "Wikipedia: Park Tudor School, revision 898368919 of 2019-05-23"
+    },
+    {
+      "id": "s4",
+      "url": "https://indyencyclopedia.org/park-tudor-school/",
+      "title": "Encyclopedia of Indianapolis: Park Tudor School (Nugent 1994, revised 2021)"
+    },
+    {
+      "id": "s5",
+      "url": "https://en.wikipedia.org/wiki/Category:Park_Tudor_School_alumni",
+      "title": "Wikipedia category: Park Tudor School alumni"
+    },
+    {
+      "id": "s6",
+      "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&exlimit=20&format=json&titles=Anne_Hendricks_Bass%7CTom_Binford%7CDavid_L._Cornwell%7CJanet_Flanner%7CNeil_Funk%7CDouglas_A._Hicks%7CCarlie_Irsay-Gordon%7CRuth_Lilly%7CDavid_McLane%7CJ._B._Rogers%7CJohn_C._Ruckelshaus%7CEli_Simon%7CBernard_Vonnegut%7CMelanie_Wood%7CJake_Lloyd%7CDrew_Elliott",
+      "title": "Wikipedia intro extracts for individual alumni and Lilly family articles"
+    },
+    {
+      "id": "s7",
+      "url": "https://en.wikipedia.org/wiki/Foster_Hall_(Indianapolis,_Indiana)",
+      "title": "Wikipedia: Foster Hall (Indianapolis, Indiana)"
+    },
+    {
+      "id": "s10",
+      "url": "https://boostmyschool.com/orgs/parktudor/events/parktudor-alumni-weekend/schedule",
+      "title": "Park Tudor 2025 Alumni Weekend schedule (school event page)"
+    }
+  ],
+  "questions": [
+    {
+      "key": "notable-alumni",
+      "category": "History & Legacy",
+      "text": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Jaren Jackson Jr.",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Yogi Ferrell",
+          "tier": "plankton",
+          "aliases": [
+            "Kevin Ferrell"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Carlie Irsay-Gordon",
+          "tier": "plankton",
+          "aliases": [
+            "Carlie Irsay",
+            "Carlie Gordon"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Trevon Bluiett",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ed Carpenter",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Ruth Lilly",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Eli Simon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Drew Elliott",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Micah Johnson",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "answer": "Casey Foyt",
+          "tier": "rare",
+          "aliases": [
+            "Casey Irsay"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Kalen Jackson",
+          "tier": "rare",
+          "aliases": [
+            "Kalen Irsay"
+          ],
+          "sourceIds": [
+            "s6"
+          ]
+        },
+        {
+          "answer": "Neil Funk",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Janet Flanner",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Bernard Vonnegut",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Melanie Wood",
+          "tier": "deepcut",
+          "aliases": [
+            "Melanie Matchett Wood"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "J. B. Rogers",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "David McLane",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Tom Binford",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Anne Hendricks Bass",
+          "tier": "deepcut",
+          "aliases": [
+            "Anne Hendricks"
+          ],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "John C. Ruckelshaus",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "David L. Cornwell",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Douglas A. Hicks",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Lucy Bowen McCauley",
+          "tier": "deepcut",
+          "aliases": [
+            "Lucy Bowen"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Bertina Foltz",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Edgar Sarratt",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "Membership rule: an adult public figure named as an alum of Park Tudor, Tudor Hall or Park School in the Wikipedia Park Tudor article, its alumni category, or a Wikipedia biography, and marked verified by the research skeptic pass. Casey Foyt and Kalen Jackson are sourced from the Carlie Irsay-Gordon article, which names both sisters as Park Tudor alumni. Lucy Bowen McCauley, Bertina Foltz and Edgar Sarratt appear only in the article's own alumni list, which Wikipedia flags as possibly unverified (medium confidence). Excluded: Jake Lloyd (refuted, his own article says Carmel High School), Kurt Vonnegut (only his brother Bernard is a sourced alum), and Chris Stack, Keith Kimmel and Robert Black (unverified). Bare 'Jackson' fits two answers and 'Irsay' fits three, so no alias uses either. The verifier flagged 'JJJ', 'Triple J', 'Yogi' and 'Genet' as dangerous or unsourced, so they are not aliases."
+    },
+    {
+      "key": "milestone-years",
+      "category": "History & Legacy",
+      "text": "Name a year when Park Tudor or one of its predecessor schools was founded, renamed, moved, or merged.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "1970",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "1902",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "answer": "1966",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "1929",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "answer": "1914",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "answer": "1959",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s4"
+          ]
+        },
+        {
+          "answer": "1960",
+          "tier": "deepcut",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "1920",
+          "tier": "krillion",
+          "aliases": [],
+          "sourceIds": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "notes": "Membership rule: a year the sources give for a founding, renaming, campus move or merger. 1902 Tudor Hall founded; 1914 Brooks School for Boys founded; 1920 Brooks renamed Boys Preparatory School; 1929 renamed Park School and moved to Cold Spring Road; 1959 (Encyclopedia of Indianapolis) and 1960 (Wikipedia) are both accepted for Tudor Hall's move to Cold Spring Road; 1966 Park School moved to College Avenue; 1970 merger. Not a provably closed set: the year Tudor Hall moved from 16th and Meridian to 32nd and Meridian was not retrieved, and the hyphen in Park-Tudor was dropped 'by 1981' with no exact year. 1964 from the research proposal is left out because it has no verified entity and is neither a founding, renaming, move nor merger. Years must match exactly."
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "pt-pt2-clubs-competitions-dnd-fifth-edition-classes": {
+    "scores": {
+      "Wizard": 5,
+      "Fighter": 4,
+      "Rogue": 4,
+      "Barbarian": 4,
+      "Paladin": 4,
+      "Bard": 3,
+      "Cleric": 3,
+      "Druid": 3,
+      "Ranger": 3,
+      "Sorcerer": 3,
+      "Warlock": 3,
+      "Monk": 2,
+      "Artificer": 1
+    },
+    "gem": "Artificer"
+  },
+  "pt-pt2-clubs-competitions-indiana-state-speech-debate-events": {
+    "scores": {
+      "Lincoln-Douglas Debate": 5,
+      "Policy Debate": 4,
+      "Public Forum Debate": 4,
+      "Congress": 3,
+      "Impromptu": 3,
+      "Original Oratory": 3,
+      "Dramatic Interpretation": 3,
+      "Humorous Interpretation": 3,
+      "Duo Interpretation": 2,
+      "Poetry": 3,
+      "Prose": 2,
+      "World Schools Debate": 2,
+      "United States Extemporaneous": 2,
+      "International Extemporaneous": 2,
+      "Informative": 2,
+      "Programmed Oral Interpretation": 1,
+      "Broadcasting": 1,
+      "Discussion": 1,
+      "Original Performance": 1
+    },
+    "gem": "Broadcasting"
+  },
+  "pt-pt2-clubs-competitions-midwest-prep-hockey-league-schools": {
+    "scores": {
+      "Park Tudor": 5,
+      "Culver Academies": 4,
+      "Lake Forest Academy": 3,
+      "Shady Side Academy": 2,
+      "Gilmour Academy": 2,
+      "Ridley College": 1,
+      "St. Andrew's College": 1,
+      "St. Francis High School": 2,
+      "Orchard Lake St. Mary's": 2,
+      "Stanstead College": 1,
+      "Bishop's College School": 1,
+      "Edge School": 1,
+      "National Sports Academy": 1,
+      "Rice Memorial High School": 1,
+      "Rothesay Netherwood School": 1,
+      "King's-Edgehill School": 1
+    },
+    "gem": "Gilmour Academy"
+  },
+  "pt-pt2-clubs-competitions-national-science-bowl-categories": {
+    "scores": {
+      "Biology": 5,
+      "Chemistry": 5,
+      "Physics": 5,
+      "Mathematics": 4,
+      "Earth and Space Science": 3,
+      "Energy": 2,
+      "Astronomy": 3,
+      "Earth Science": 3,
+      "Computer Science": 2,
+      "General Science": 2,
+      "Current Events": 1
+    },
+    "gem": "Energy"
+  },
+  "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors": {
+    "scores": {
+      "Brain Game": 5,
+      "NAQT Small School National Championship": 2,
+      "Indiana Science Olympiad State Tournament": 4,
+      "International Mathematical Olympiad": 2,
+      "Siemens Competition": 1,
+      "NCTE REALM": 1,
+      "Midwest Prep Hockey League": 2,
+      "National Catapult Contest": 2
+    },
+    "gem": "National Catapult Contest"
+  },
+  "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027": {
+    "scores": {
+      "Astronomy": 5,
+      "Anatomy and Physiology": 4,
+      "Forensics": 4,
+      "Chemistry Lab": 4,
+      "Botany": 2,
+      "Rocks and Minerals": 3,
+      "Thermodynamics": 2,
+      "Circuit Lab": 3,
+      "Electric Vehicle": 3,
+      "Disease Detectives": 3,
+      "Water Quality": 2,
+      "Experimental Design": 3,
+      "Hovercraft": 2,
+      "Codebusters": 3,
+      "Engineering CAD": 1,
+      "Remote Sensing": 1,
+      "Dynamic Planet": 2,
+      "Designer Genes": 2,
+      "Protein Modeling": 2,
+      "Wright Stuff": 2,
+      "Mission Possible": 2,
+      "Ping Pong Parachute": 1,
+      "Boomilever": 2
+    },
+    "gem": "Boomilever"
+  },
+  "pt-pt2-clubs-competitions-un-specialized-agencies": {
+    "scores": {
+      "World Health Organization": 5,
+      "UNESCO": 4,
+      "International Monetary Fund": 4,
+      "World Bank Group": 4,
+      "Food and Agriculture Organization": 2,
+      "International Labour Organization": 2,
+      "UN Tourism": 1,
+      "World Intellectual Property Organization": 1,
+      "International Civil Aviation Organization": 1,
+      "World Meteorological Organization": 1,
+      "International Maritime Organization": 1,
+      "International Telecommunication Union": 1,
+      "Universal Postal Union": 2,
+      "United Nations Industrial Development Organization": 1,
+      "International Fund for Agricultural Development": 1
+    },
+    "gem": "Universal Postal Union"
+  },
+  "pt-pt2-clubs-competitions-world-chess-champions": {
+    "scores": {
+      "Magnus Carlsen": 5,
+      "Bobby Fischer": 5,
+      "Garry Kasparov": 4,
+      "Gukesh Dommaraju": 3,
+      "Ding Liren": 3,
+      "Viswanathan Anand": 3,
+      "Anatoly Karpov": 3,
+      "Javokhir Sindarov": 2,
+      "Vladimir Kramnik": 2,
+      "Boris Spassky": 2,
+      "Mikhail Tal": 2,
+      "José Raúl Capablanca": 2,
+      "Alexander Alekhine": 2,
+      "Emanuel Lasker": 1,
+      "Mikhail Botvinnik": 1,
+      "Tigran Petrosian": 1,
+      "Wilhelm Steinitz": 1,
+      "Vasily Smyslov": 1,
+      "Max Euwe": 1
+    },
+    "gem": "Mikhail Tal"
+  },
+  "pt-pt2-history-deep-catapult-contest-media": {
+    "scores": {
+      "Sports Illustrated": 4,
+      "The Huntley-Brinkley Report": 1,
+      "The New York Times": 5,
+      "To Tell the Truth": 2,
+      "Seventeen": 2,
+      "First Tuesday": 1,
+      "Chronolog": 1,
+      "Campus Life": 1,
+      "Outdoor Indiana": 1,
+      "The Classical Outlook": 1,
+      "Britannica Review of Foreign Language Education": 1,
+      "The Stentor": 1
+    },
+    "gem": "To Tell the Truth"
+  },
+  "pt-pt2-history-deep-former-campus-sites": {
+    "scores": {
+      "College Avenue": 5,
+      "71st Street": 4,
+      "Lilly Orchard": 3,
+      "Meridian Street": 3,
+      "Cold Spring Road": 2,
+      "16th Street": 2,
+      "32nd Street": 2,
+      "Central Avenue": 2,
+      "Knickerbacker Hall": 1,
+      "Sommers estate": 1,
+      "Blossom Heath": 1
+    },
+    "gem": "Cold Spring Road"
+  },
+  "pt-pt2-history-deep-foster-hall-and-orchard-people": {
+    "scores": {
+      "Stephen Foster": 5,
+      "Josiah K. Lilly Sr.": 3,
+      "Eli Lilly": 5,
+      "Josiah K. Lilly Jr.": 2,
+      "Robert Frost Daggett": 2,
+      "H. Roll McLaughlin": 1,
+      "Linda Hamilton McLaughlin": 1,
+      "Thomas Hibben": 1,
+      "George MacDougall": 1,
+      "James Mustard": 1,
+      "Jules Ulrich": 1,
+      "Fletcher Hodges Jr.": 1,
+      "Walter R. Whittlesey": 1,
+      "Marion Foster Welch": 1,
+      "John Tasker Howard": 1,
+      "George M. Robinson Jr.": 1,
+      "Harmon Bradshaw": 1
+    },
+    "gem": "Robert Frost Daggett"
+  },
+  "pt-pt2-history-deep-foster-hall-features": {
+    "scores": {
+      "Fireplace": 5,
+      "Leaded glass windows": 3,
+      "Gables": 2,
+      "Slate roof": 3,
+      "Pipe organ": 3,
+      "Stone bridges": 2,
+      "Pond": 4,
+      "Sunroom": 2,
+      "Inglenook": 1,
+      "Bay window": 3,
+      "Bronze plaque": 2,
+      "Pump house": 1,
+      "Brick entrance piers": 1,
+      "Iron chandeliers": 2,
+      "Half-timbering": 2,
+      "Marble floor": 2,
+      "Copper door hood": 1,
+      "Dumbwaiter": 1,
+      "Limestone fish": 1
+    },
+    "gem": "Half-timbering"
+  },
+  "pt-pt2-history-deep-fredonia-allen-institutions": {
+    "scores": {
+      "Tudor Hall School for Girls": 5,
+      "Cornell University": 2,
+      "University of Chicago": 2,
+      "Shortridge High School": 3,
+      "Indianapolis Public Schools": 2,
+      "Girls' Classical School": 2,
+      "Woodstock Country Club": 2,
+      "Contemporary Club of Indianapolis": 1,
+      "Fortnightly Literary Club": 1,
+      "Allen Apartments": 1,
+      "Lumley Apartment Building": 1
+    },
+    "gem": "Girls' Classical School"
+  },
+  "pt-pt2-history-deep-park-school-alumni": {
+    "scores": {
+      "Allen W. Clowes": 4,
+      "Bernard Vonnegut": 3,
+      "Tom Binford": 2,
+      "Richard M. Fairbanks": 3,
+      "John C. Ruckelshaus": 2,
+      "David L. Cornwell": 1,
+      "Chuck DeVoe": 1,
+      "Paul H. Buchanan Jr.": 1,
+      "Bruz Fletcher": 1
+    },
+    "gem": "Tom Binford"
+  },
+  "pt-pt2-history-deep-trustees-and-benefactors": {
+    "scores": {
+      "Eli Lilly": 5,
+      "Ruth Lilly": 4,
+      "Carlie Irsay-Gordon": 4,
+      "Allen W. Clowes": 3,
+      "Josiah K. Lilly Jr.": 2,
+      "Fredonia Allen": 3,
+      "H. Roll McLaughlin": 1,
+      "Edith Whitehill Clowes": 1,
+      "Charles E. Golden": 1,
+      "Otto N. Frenzel II": 2,
+      "Henry Hallam Hornbrook": 1
+    },
+    "gem": "Otto N. Frenzel II"
+  },
+  "pt-pt2-programs-numbers-acc-on-matriculation-list": {
+    "scores": {
+      "Boston College": 2,
+      "Syracuse University": 2,
+      "University of Louisville": 3,
+      "University of Notre Dame": 4,
+      "Clemson University": 3,
+      "Duke University": 5,
+      "Georgia Institute of Technology": 2,
+      "Southern Methodist University": 1,
+      "University of Miami": 3,
+      "University of North Carolina at Chapel Hill": 4,
+      "University of Virginia": 3,
+      "Wake Forest University": 3,
+      "Stanford University": 2
+    },
+    "gem": "Stanford University"
+  },
+  "pt-pt2-programs-numbers-ap-exams-by-independent-study-2026": {
+    "scores": {
+      "Psychology": 5,
+      "Environmental Science": 4,
+      "U.S. Government": 3,
+      "Macroeconomics": 3,
+      "Microeconomics": 3,
+      "European History": 3,
+      "Physics 1": 2,
+      "Chinese Language": 2,
+      "German": 1
+    },
+    "gem": "Chinese Language"
+  },
+  "pt-pt2-programs-numbers-big-ten-on-matriculation-list": {
+    "scores": {
+      "Penn State University": 3,
+      "University of Maryland": 2,
+      "Indiana University Bloomington": 5,
+      "Northwestern University": 3,
+      "Purdue University": 5,
+      "The Ohio State University": 4,
+      "University of Illinois": 3,
+      "University of Michigan": 4,
+      "University of Wisconsin": 3,
+      "University of California, Los Angeles": 2,
+      "University of Oregon": 1,
+      "University of Southern California": 2,
+      "University of Washington": 1
+    },
+    "gem": "University of California, Los Angeles"
+  }
+}
