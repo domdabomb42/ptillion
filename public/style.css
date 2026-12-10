@@ -252,7 +252,7 @@ body.stage-covered #game *::after{animation-play-state:paused!important}
 /* The controls sit in a bar above the sheet. The bar is the sheet's top border, which lies outside its scrolling
    area, so no control can cover a row. Bar and content share one centred column. */
 :root{--results-bar:54px;--results-column:720px;--results-gutter:max(20px,calc((100% - var(--results-column))/2))}
-.results{inset:0;overflow:hidden auto;border-top:var(--results-bar) solid #050a14;padding:28px var(--results-gutter) 0;background:#050a14fc;box-shadow:inset 0 1px #1b3050}
+.results{inset:0;overflow:hidden auto;border-top:var(--results-bar) solid #050a14;padding:28px var(--results-gutter) 0;background:#050a14d6;box-shadow:inset 0 1px #1b3050}
 .distribution:has(.flat){min-height:0}
 body[data-phase="done"] .menu-btn{top:12px;left:var(--results-gutter)}
 body[data-phase="done"] .utility{top:12px;right:var(--results-gutter);flex-direction:row;gap:8px}
