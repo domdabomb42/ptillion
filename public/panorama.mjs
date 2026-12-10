@@ -5,7 +5,7 @@ export { SCENE_STEP };
 export const SCENE_NAMES=['FOOTBALL FIELD','FITNESS & STUDY','SCHOOL HALLWAY','CLASSROOM','SCHOOL HALLWAY','WOOD LOUNGE'];
 const W=384,H=216;
 const box=(c,x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
-function person(c,x,y,shirt='#bb555e',skin='#dba079',s=1){c.save();c.translate(x,y);c.scale(s,s);box(c,-3,0,6,6,skin);box(c,-4,-2,8,3,'#302b34');box(c,-5,6,10,10,shirt);box(c,-7,7,2,8,skin);box(c,5,7,2,8,skin);box(c,-4,16,3,8,'#293649');box(c,1,16,3,8,'#293649');box(c,-5,24,4,2,'#17202a');box(c,1,24,4,2,'#17202a');c.restore()}
+function person(c,x,y,shirt='#bb555e',skin='#dba079',s=1,longHair=false){c.save();c.translate(x,y);c.scale(s,s);if(longHair){box(c,-5,-2,10,15,'#302b34');box(c,-5,6,2,8,'#302b34');box(c,3,6,2,8,'#302b34')}box(c,-3,0,6,6,skin);box(c,-4,-2,8,3,'#302b34');box(c,-5,6,10,10,shirt);box(c,-7,7,2,8,skin);box(c,5,7,2,8,skin);box(c,-4,16,3,8,'#293649');box(c,1,16,3,8,'#293649');box(c,-5,24,4,2,'#17202a');box(c,1,24,4,2,'#17202a');c.restore()}
 function window(c,x,y,w=30,h=40){box(c,x-2,y-2,w+4,h+4,'#e8e1c8');box(c,x,y,w,h,'#70afbf');box(c,x+2,y+2,w-4,9,'#b8dce0');box(c,x+w/2-1,y,2,h,'#f1e6c8');box(c,x,y+h/2,w,2,'#f1e6c8')}
 function lamp(c,x,y){box(c,x-7,y,14,3,'#fff0b2');box(c,x-12,y+3,24,2,'#f3d99b')}
 function table(c,x,y,w=38){box(c,x,y,w,5,'#82604b');box(c,x+4,y+5,3,13,'#59483f');box(c,x+w-7,y+5,3,13,'#59483f')}
@@ -97,7 +97,7 @@ function gym(c){
   box(c,300,112,84,8,'#9a663d');box(c,300,120,84,12,'#a84347');
   for(let x=307;x<383;x+=26){box(c,x,135,17,18,'#b84044');box(c,x+3,153,2,19,'#383a3a');box(c,x+13,153,2,19,'#383a3a')}
   box(c,302,177,79,4,'#896e58');box(c,305,181,3,20,'#5b4c41');box(c,371,181,3,20,'#5b4c41');
-  person(c,259,120,'#2c6079');person(c,338,119,'#ae584f');
+  person(c,259,120,'#2c6079','#dba079',1,true);person(c,338,119,'#ae584f','#dba079',1,true);
 }
 function ceiling(c){
   box(c,0,0,W,38,'#e9e8de');box(c,0,30,W,3,'#a6a9a3');
@@ -161,14 +161,12 @@ function classroom(c){
   for(let x=258;x<382;x+=41){window(c,x,47,38,72);box(c,x+1,64,36,2,'#ddd8ca');box(c,x+1,85,36,2,'#ddd8ca')}
   box(c,182,56,45,59,'#aaa99f');box(c,186,59,37,51,'#554d40');
   carpet(c,132);box(c,0,128,W,4,'#646963');
-  person(c,42,105,'#9c4e54');person(c,113,102,'#456d86');
   // Narrow wood desks and red chairs, with room for animated writing hands.
   for(let row=0;row<2;row++)for(let col=0;col<4;col++){
     const x=108+col*67-row*18,y=144+row*34;
-    box(c,x-4,y+4,25,23,'#943d47');box(c,x-2,y+6,21,18,'#b94d56');
-    box(c,x,y,43,5,'#98724f');box(c,x+2,y+1,39,2,'#bf9369');
-    box(c,x+4,y+5,2,20,'#343a38');box(c,x+37,y+5,2,20,'#343a38');
-    person(c,x+18,y-24,['#b44c51','#476b86','#857046','#8d5f85'][(row+col)%4],'#d6a07b',.68);
+    box(c,x-3,y+4,21,23,'#943d47');box(c,x-1,y+6,17,18,'#b94d56');
+    box(c,x,y,32,5,'#98724f');box(c,x+2,y+1,28,2,'#bf9369');
+    box(c,x+4,y+5,2,20,'#343a38');box(c,x+26,y+5,2,20,'#343a38');
   }
 }
 function lounge(c){
@@ -186,7 +184,6 @@ function lounge(c){
   // Deep gray couches and a conversation table keep the room informal.
   for(const x of [29,257]){box(c,x,122,99,27,'#4d5355');box(c,x+5,114,89,15,'#62696b');box(c,x+8,128,39,14,'#72797a');box(c,x+52,128,39,14,'#72797a');box(c,x+8,149,5,10,'#383c3b');box(c,x+86,149,5,10,'#383c3b')}
   box(c,140,155,105,6,'#956d48');box(c,145,161,5,23,'#554639');box(c,236,161,5,23,'#554639');
-  for(const [x,y,shirt] of [[51,101,'#4b708a'],[325,101,'#aa594e'],[194,125,'#928153'],[241,116,'#4e7b70']])person(c,x,y,shirt);
 }
 const painters=[field,gym,lockerHallway,classroom,trophyHallway,lounge];
 export const sceneForScore=score=>Math.min(5,Math.max(0,Math.floor(score/SCENE_STEP)));

@@ -55,7 +55,7 @@ async function plunge(result,oldScore){
 }
 function showLanding(result,oldScore=currentScore-result.score){
   setPhase('landed');const tier=TIERS[result.tier];document.body.dataset.tier=result.tier||'miss';document.documentElement.style.setProperty('--tier',tier?.color||'#7d93b8');
-  const icon=$('land-icon');icon.hidden=!tier;icon.src='/assets/'+(iconFor(result.tier)||'plankton.svg');icon.style.visibility=result.tier==='krillion'?'hidden':'visible';
+  const icon=$('land-icon');icon.hidden=false;icon.src='/assets/'+iconFor(result.tier);icon.style.visibility='visible';
   $('land-tier').textContent=tier?.name.toUpperCase()||'Spent Too Much Time at University';$('land-answer').textContent=result.answer?`“${result.answer}”`:'—';$('land-points').innerHTML=`<b>+${result.score} PTS</b>`;
   $('land-quip').textContent=result.quip||tier?.blurb||(result.rawAnswer?'never made it onto the reef.':'the clock beat you to it.');$('next-btn').textContent=game.completed?'SEE RESULTS →':"NEXT QUESTION →";
   if(tier)sound.event(result.tier);scene.target=currentScore*10;scene.roundIndex=game.round;
