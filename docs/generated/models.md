@@ -9,7 +9,7 @@ No generative AI model is available or called by this game. The models.md filena
 - Practice dives
 - Six rarity tiers
 - Typo correction with confirmation
-- Animated ocean descent
+- Horizontal pixel-art campus route
 - Synthesized sound effects
 - Score and depth report
 - Answer review

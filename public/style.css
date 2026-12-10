@@ -207,3 +207,12 @@ body[data-phase="done"] .mascot{z-index:15}
 @keyframes companion-chomp{22%{transform:translateX(-7px) scale(.9) rotate(7deg)}42%{transform:translateX(11px) scale(1.24) rotate(-9deg)}58%{transform:translateX(5px) scale(1.02)}74%{transform:translateX(9px) scale(1.18) rotate(-7deg)}}
 .low-power .mascot:not(.poked):not(.celebrate) img{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.mascot img{animation:none!important}}
+
+/* Horizontal campus route: the answer chip travels to the right. */
+.falling-answer:after{content:"→"}
+.tier-ladder{display:none!important}
+
+.landing{background:#091522e8;padding:16px 20px;border:2px solid color-mix(in srgb,var(--tier) 65%,transparent);box-shadow:0 0 28px #050a14ab}
+.hero .subline{color:#e8f1ff;text-shadow:0 2px 4px #06111f,0 0 8px #06111f}
+
+.mascot img{object-fit:contain}

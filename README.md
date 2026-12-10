@@ -1,8 +1,8 @@
 # PTillion 🐈‍⬛
 
-An independent, open-source daily rare-answer trivia game. Run locally at **http://localhost:3051**.
+An independent, open-source Park Tudor daily rare-answer trivia game. Run locally at **http://localhost:3051**.
 
-Seven prompts, 25 seconds each. Familiar answers float; rare answers descend. This release includes the home scene, all seven rounds, answer correction and rejection, six rarity tiers, animated descent, synthesized audio, surfacing, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
+Seven prompts, 25 seconds each. Rarer answers score more points and move the panther right across a pixel-art campus route. The six scenes are a football field with a cheering crowd, a modern gym with active lifters and study tables, a busy hallway, a classroom with teaching and writing, the hallway again, and a wood lounge with conversations. Every 70 points reaches the next scene, so a first-round Panther Pull moves you into the gym. The supplied panther sits between answers and alternates two running poses while traveling. The game also includes answer correction and rejection, six rarity tiers, synthesized audio, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
 
 **Source:** [Original upstream project](https://github.com/VulcanEon/openkrillion.com-service). Application code and original procedural assets are MIT licensed; the supplied Park Tudor logo is separate. This project is independent of, and not affiliated with, [the original game](https://krillion.io). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party assets and reference data.
 
@@ -26,7 +26,7 @@ The daily dive uses the separate `src/ParkTudorQuestions.mjs` bank, prepared fro
 ## Architecture
 
 ```text
-Browser: canvas ocean + HTML game + Web Audio
+Browser: pixel-art campus canvas + HTML game + Web Audio
                  |
                  v
 Cloudflare Worker: server timing, matching, scoring, ownership

@@ -7,11 +7,11 @@ export const TIERS = {
   krillion: { name: 'One in a PTillion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'The designated gem. Trench floor.' },
 };
 export const BANDS = [
-  { min: 0, max: 150, tier: 'plankton', name: 'Brebeuf Brave Level', text: 'Plenty of ocean left down there.' },
-  { min: 151, max: 250, tier: 'schooler', name: 'Panther', text: 'Swimming with the school.' },
-  { min: 251, max: 350, tier: 'rare', name: 'Panth-rare', text: 'Below the thermocline. Nice.' },
-  { min: 351, max: 449, tier: 'deepcut', name: 'Panther Pull', text: 'Seriously deep dive.' },
-  { min: 450, max: 700, tier: 'krillion', name: 'One in a PTillion', text: 'Trench dweller. Absurd.' },
+  { min: 0, max: 150, tier: 'plankton', name: 'Brebeuf Brave Level', text: 'The campus route has just begun.' },
+  { min: 151, max: 250, tier: 'schooler', name: 'Panther', text: 'Moving through campus.' },
+  { min: 251, max: 350, tier: 'rare', name: 'Panth-rare', text: 'Past the next landmark. Nice.' },
+  { min: 351, max: 449, tier: 'deepcut', name: 'Panther Pull', text: 'A serious campus run.' },
+  { min: 450, max: 700, tier: 'krillion', name: 'One in a PTillion', text: 'Across the whole campus. Absurd.' },
 ];
 export const ROUND_MS = 25000;
 export const PREVIEW_MS = 3000;
@@ -62,5 +62,5 @@ export function matchAnswer(input, answers, category = '') {
 }
 export function shareText(day, results, link = 'http://localhost:3051') {
   const score = results.reduce((s, r) => s + r.score, 0);
-  return `PTillion #${day} 🐈‍⬛\n${score}/700 · ${score * 10}m\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${link}`;
+  return `PTillion #${day} 🐈‍⬛\n${score}/700 · scene ${Math.min(6,Math.floor(score/70)+1)}/6\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\n${link}`;
 }

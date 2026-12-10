@@ -1,8 +1,8 @@
 {
   "name": "PTillion",
-  "words": 2496,
-  "ptillion": 136,
-  "density": 5.448717948717949,
+  "words": 2518,
+  "ptillion": 133,
+  "density": 5.281969817315329,
   "documents": [
     "/llms.txt",
     "/pricing.md",
