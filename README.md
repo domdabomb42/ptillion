@@ -21,7 +21,7 @@ npm run dev
 
 Open `http://localhost:3051`. Wrangler runs a local Worker, SQLite-backed D1, and local R2 emulation. Their data stays in the ignored `.wrangler/` folder. The zero database identifier in `wrangler.jsonc` is deliberately a placeholder; local development works with it.
 
-The included independent sample bank is small and visibly labeled. Production can synchronize the current reference day's publicly exposed prompts and prepared answer tiers; these snapshots and production player records are **not** distributed with this repository. No player answers are sent to the reference service. If the reference is unavailable for a new day, a labeled sample bank keeps the game playable. This dependency can be disabled with `REFERENCE_SYNC=false`.
+The daily dive uses the separate `src/ParkTudorQuestions.mjs` bank, prepared from the workbook's 79 playable questions and ranked answers. It deterministically selects one question from each of seven categories per New York day. Practice retains the original sample/reference bank. The workbook's research-only sheets are not served to players. No player answers are sent to the reference service; its optional synchronization can be disabled with `REFERENCE_SYNC=false`.
 
 ## Architecture
 
@@ -49,12 +49,12 @@ The homepage includes a native, accessible expandable guide with over 1,500 Engl
 This repository can run on Vercel with a persistent [Turso/libSQL](https://docs.turso.tech/) database. The `public/` files are served statically; `api/entry.js` runs the game API and server-rendered pages. Vercel cannot use the local Cloudflare D1 database, so create a Turso database before deploying.
 
 1. Create a Turso database and an auth token. Keep the token private.
-2. Set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in your local environment, then run `npm run db:vercel` once to apply the two migrations. The command is safe to rerun.
+2. Set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in your local environment, then run `npm run db:vercel` once to apply the three migrations. The command is safe to rerun.
 3. Import `domdabomb42/ptillion` into Vercel. The checked-in `vercel.json` runs `npm run build` and routes dynamic pages and `/api/*` to the Node function.
 4. Add `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in Vercel project environment variables. Set `SITE_URL` to the final public origin (for example, `https://ptillion.example`) for canonical links and the sitemap. Without `SITE_URL`, preview deployments use their Vercel URL.
 5. Deploy. `/api/health` should report `ok: true` and `database: true`. The R2 storage flag is false on Vercel; the game and bundled assets do not require R2.
 
-`REFERENCE_SYNC` defaults to `false`, so the included sample bank works immediately. Set it to `true` only if you want the server to fetch and cache the reference day's public puzzle. The Cloudflare instructions below remain available for a separate Worker deployment.
+`REFERENCE_SYNC` defaults to `false`. It affects the normal practice bank only; the Park Tudor daily bank is bundled with the app. The Cloudflare instructions below remain available for a separate Worker deployment.
 
 ### Cloudflare
 

@@ -1,0 +1,1 @@
+ALTER TABLE runs ADD COLUMN question_set TEXT NOT NULL DEFAULT 'normal';
