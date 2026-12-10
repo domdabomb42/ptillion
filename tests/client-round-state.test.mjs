@@ -247,9 +247,11 @@ test('both browser audits fail on console errors and exercise a slow resume', ()
   assert.match(desktop, /route\([^\n]*api\/pause/);
 });
 
-test('the results panel backing is opaque enough that scenery cannot be read through the dive chart', () => {
+// Owner decision 2026-12-10: the campus scene should show, evenly dimmed, behind the results.
+// The floor keeps the backing dark enough for the chart and text to stay readable.
+test('the results panel backing dims the scene enough to keep the dive chart readable', () => {
   const css = source('public/style.css');
-  const MIN_BACKING_ALPHA = 0.95;
+  const MIN_BACKING_ALPHA = 0.8;
   const rules = [...css.matchAll(/(?:^|[}\s])\.results\{[^}]*?background:([^;}]+)/g)].map(match => match[1]);
   assert.ok(rules.length > 0);
   // The last rule wins the cascade; every stop of its gradient must hold the floor.
