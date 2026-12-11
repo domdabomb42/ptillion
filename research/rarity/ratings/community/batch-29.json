@@ -1,0 +1,353 @@
+{
+ "pt-pt4-athletics-baseball-losses-2025-2026": {
+  "scores": {
+   "University": 5,
+   "Guerin Catholic": 4,
+   "Decatur Central": 2,
+   "Greencastle": 1,
+   "North Central": 4,
+   "Covenant Christian": 3,
+   "Triton Central": 2,
+   "Lapel": 2,
+   "Lawrence North": 3,
+   "Wapahani": 1,
+   "Heritage Christian": 4,
+   "Crawfordsville": 1
+  },
+  "gem": "Wapahani"
+ },
+ "pt-pt4-athletics-boys-basketball-losses-2025-26": {
+  "scores": {
+   "North Central": 5,
+   "Pike": 4,
+   "Roncalli": 3,
+   "Lawrence Central": 3,
+   "Lawrence North": 4,
+   "Brebeuf Jesuit": 5,
+   "Bishop Chatard": 4,
+   "Terre Haute North Vigo": 2,
+   "Cardinal Ritter": 3
+  },
+  "gem": "Terre Haute North Vigo"
+ },
+ "pt-pt4-athletics-boys-basketball-regional-and-later-wins": {
+  "scores": {
+   "South Newton": 1,
+   "South Ripley": 1,
+   "Winchester": 2,
+   "Forest Park": 1,
+   "Centerville": 1,
+   "Hammond Bishop Noll": 2,
+   "Union County": 1,
+   "Speedway": 2,
+   "Providence": 2,
+   "Bowman Academy": 2,
+   "Crispus Attucks": 3,
+   "Clarksville": 1,
+   "Westview": 1,
+   "Northeastern": 1,
+   "Linton-Stockton": 2,
+   "Frankton": 2,
+   "Irvington Preparatory Academy": 2
+  },
+  "gem": "Bowman Academy"
+ },
+ "pt-pt4-athletics-boys-basketball-sectional-wins": {
+  "scores": {
+   "Indiana School for the Deaf": 2,
+   "North Central": 4,
+   "Lawrence Central": 3,
+   "Tri": 1,
+   "Clinton Central": 1,
+   "Rossville": 1,
+   "Cardinal Ritter": 4,
+   "Lafayette Central Catholic": 1,
+   "Monrovia": 2,
+   "Heritage Christian": 4,
+   "Triton Central": 2,
+   "Speedway": 3,
+   "Indian Creek": 1,
+   "Guerin Catholic": 3,
+   "Scecina": 3,
+   "George Washington": 2,
+   "Indianapolis Marshall": 2,
+   "Broad Ripple": 3,
+   "Shortridge": 3,
+   "Beech Grove": 2,
+   "Danville": 2,
+   "University": 4,
+   "Covenant Christian": 4
+  },
+  "gem": "Indianapolis Marshall"
+ },
+ "pt-pt4-athletics-boys-basketball-tournament-exits": {
+  "scores": {
+   "Howe": 2,
+   "Indianapolis Manual": 2,
+   "Indiana School for the Deaf": 1,
+   "Crispus Attucks": 3,
+   "Southport": 2,
+   "Lawrence North": 4,
+   "North Central": 4,
+   "Broad Ripple": 3,
+   "Blue River Valley": 1,
+   "Lafayette Central Catholic": 1,
+   "Cardinal Ritter": 4,
+   "Indian Creek": 1,
+   "Speedway": 2,
+   "Shenandoah": 1,
+   "Wheeler": 1,
+   "Brebeuf Jesuit": 5,
+   "Danville": 2,
+   "Heritage Christian": 4,
+   "Covenant Christian": 3,
+   "Scecina": 3,
+   "Brownstown Central": 1
+  },
+  "gem": "Shenandoah"
+ },
+ "pt-pt4-athletics-boys-lacrosse-losses-2025-2026": {
+  "scores": {
+   "Bishop Chatard": 4,
+   "Brebeuf Jesuit": 5,
+   "Brownsburg": 3,
+   "Oak Park-River Forest": 2,
+   "Heritage Christian": 3,
+   "South Bend Saint Joseph": 2,
+   "Noblesville": 4,
+   "Libertyville": 1,
+   "North Central": 4
+  },
+  "gem": "Oak Park-River Forest"
+ },
+ "pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024": {
+  "scores": {
+   "Guerin Catholic": 4,
+   "Tri-West": 2,
+   "Heritage Christian": 4,
+   "Jay County": 1,
+   "West Lafayette": 3,
+   "University": 4,
+   "Scecina": 3,
+   "Muncie Burris": 2,
+   "Argos": 1,
+   "Faith Christian": 1,
+   "Westview": 1,
+   "Greenwood Christian Academy": 2,
+   "Liberty Christian": 1,
+   "Carroll": 1
+  },
+  "gem": "Argos"
+ },
+ "pt-pt4-athletics-boys-soccer-wins-2026": {
+  "scores": {
+   "International School of Indiana": 4,
+   "Covenant Christian": 4,
+   "Hamilton Heights": 2,
+   "Heritage Christian": 4,
+   "Shortridge": 3,
+   "Bishop Chatard": 4,
+   "Bethesda Christian": 2,
+   "Herron": 3,
+   "Greenfield-Central": 2,
+   "Pike": 3
+  },
+  "gem": "Hamilton Heights"
+ },
+ "pt-pt4-athletics-boys-tennis-opponents-2025-2026": {
+  "scores": {
+   "Guerin Catholic": 3,
+   "Center Grove": 3,
+   "Fishers": 4,
+   "Noblesville": 4,
+   "Carmel": 5,
+   "International School of Indiana": 3,
+   "Brebeuf Jesuit": 5,
+   "University": 4,
+   "Herron": 3,
+   "Shortridge": 3
+  },
+  "gem": "Center Grove"
+ },
+ "pt-pt4-athletics-football-tournament-opponents-2020-2026": {
+  "scores": {
+   "Indianapolis Lutheran": 3,
+   "Cardinal Ritter": 4,
+   "Fountain Central": 1,
+   "Clinton Central": 1,
+   "North Vermillion": 1,
+   "North Judson-San Pierre": 1,
+   "Clinton Prairie": 1,
+   "Traders Point Christian": 2,
+   "Sheridan": 2,
+   "Covenant Christian": 4
+  },
+  "gem": "North Judson-San Pierre"
+ },
+ "pt-pt4-athletics-football-wins-2024-2026": {
+  "scores": {
+   "Tindley": 3,
+   "Shortridge": 4,
+   "Union City": 1,
+   "George Washington": 2,
+   "Christel House": 2,
+   "Covenant Christian": 3,
+   "Purdue Polytechnic": 2,
+   "Greenwood Christian Academy": 2,
+   "Fort Wayne Blackhawk Christian": 2,
+   "South Newton": 1,
+   "Edinburgh": 1
+  },
+  "gem": "Fort Wayne Blackhawk Christian"
+ },
+ "pt-pt4-athletics-girls-basketball-head-coaches-since-2000": {
+  "scores": {
+   "Michael Smiley": 4,
+   "J.R. Shelt": 2,
+   "Azjah Bass": 2,
+   "Tangi Jackson-Nibbs": 2,
+   "Rob Albright": 1,
+   "Dave Heffern": 2,
+   "Barb Skinner": 2,
+   "Bill Silvey": 1,
+   "Marc Lickliter": 1
+  },
+  "gem": "Barb Skinner"
+ },
+ "pt-pt4-athletics-girls-basketball-losses-2025-26": {
+  "scores": {
+   "Monrovia": 2,
+   "North Central": 5,
+   "Heritage Christian": 4,
+   "Warren Central": 4,
+   "Ben Davis": 4,
+   "Perry Meridian": 2,
+   "Purdue Polytechnic": 2,
+   "Guerin Catholic": 3,
+   "Shortridge": 3,
+   "Brebeuf Jesuit": 4,
+   "Crispus Attucks": 3
+  },
+  "gem": "Perry Meridian"
+ },
+ "pt-pt4-athletics-girls-basketball-tournament-exits": {
+  "scores": {
+   "Scecina": 3,
+   "Northwest": 2,
+   "Arsenal Tech": 3,
+   "Cardinal Ritter": 3,
+   "Broad Ripple": 2,
+   "Brebeuf Jesuit": 4,
+   "North Central": 4,
+   "Tri": 1,
+   "Clinton Prairie": 1,
+   "Rossville": 1,
+   "North Putnam": 1,
+   "Indian Creek": 1,
+   "Triton Central": 2,
+   "Heritage Christian": 4,
+   "Covenant Christian": 3,
+   "Speedway": 2,
+   "Western Boone": 1,
+   "University": 4,
+   "Sheridan": 1,
+   "Monrovia": 2
+  },
+  "gem": "North Putnam"
+ },
+ "pt-pt4-athletics-girls-basketball-tournament-wins": {
+  "scores": {
+   "Crispus Attucks": 3,
+   "Northwest": 2,
+   "Lapel": 1,
+   "Blue River Valley": 1,
+   "Tri": 1,
+   "Wapahani": 1,
+   "Indian Creek": 1,
+   "Speedway": 2,
+   "Cardinal Ritter": 3,
+   "Scecina": 3,
+   "Guerin Catholic": 3,
+   "Indianapolis Marshall": 2,
+   "Shortridge": 3,
+   "Heritage Christian": 4,
+   "Howe": 2,
+   "Broad Ripple": 2,
+   "Arlington": 2,
+   "Cascade": 1,
+   "Western Boone": 1,
+   "Covenant Christian": 3,
+   "Riverside": 1
+  },
+  "gem": "Cascade"
+ },
+ "pt-pt4-athletics-girls-basketball-wins-2025-26": {
+  "scores": {
+   "Covenant Christian": 4,
+   "Southport": 2,
+   "Herron": 3,
+   "Tindley": 2,
+   "Greenwood": 2,
+   "Richmond": 2,
+   "Beech Grove": 2,
+   "Bethesda Christian": 2,
+   "Anderson Preparatory Academy": 1,
+   "Greenwood Christian Academy": 2,
+   "Arsenal Tech": 3,
+   "Riverside": 1
+  },
+  "gem": "Anderson Preparatory Academy"
+ },
+ "pt-pt4-athletics-girls-lacrosse-losses-2026": {
+  "scores": {
+   "Cathedral": 5,
+   "Zionsville": 4,
+   "Hamilton Southeastern": 4,
+   "Crown Point": 2,
+   "Brownsburg": 3,
+   "Brebeuf Jesuit": 5,
+   "Heritage Christian": 3,
+   "Culver": 2,
+   "Bishop Chatard": 4,
+   "Westfield": 4,
+   "Evansville Memorial": 1,
+   "Carmel": 5
+  },
+  "gem": "Culver"
+ },
+ "pt-pt4-athletics-girls-soccer-losses-2024-2026": {
+  "scores": {
+   "Mt. Vernon": 2,
+   "Lawrence North": 3,
+   "Guerin Catholic": 4,
+   "Brownsburg": 3,
+   "Zionsville": 4,
+   "Cathedral": 5,
+   "Center Grove": 4,
+   "Mishawaka Marian": 1,
+   "Fishers": 4,
+   "Bishop Chatard": 4,
+   "Brebeuf Jesuit": 5
+  },
+  "gem": "Mishawaka Marian"
+ },
+ "pt-pt4-athletics-girls-soccer-title-run-wins": {
+  "scores": {
+   "Lapel": 1,
+   "Heritage Christian": 4,
+   "Muncie Burris": 2,
+   "Bethesda Christian": 2,
+   "Evansville Mater Dei": 2,
+   "Fort Wayne Canterbury": 2,
+   "Scecina": 3,
+   "Greenwood Christian Academy": 2,
+   "Covenant Christian": 3,
+   "Indianapolis Lutheran": 2,
+   "Triton Central": 1,
+   "Southmont": 1,
+   "Evansville Day": 1,
+   "Lafayette Central Catholic": 1
+  },
+  "gem": "Evansville Mater Dei"
+ }
+}

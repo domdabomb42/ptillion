@@ -88,10 +88,14 @@ test('every alias in 98-alias-gaps.json is in the bank, served or retired, and s
 
 test('the alias pass changed no tier and no answer list', () => {
   // Pinned with the promote in tests/game.test.mjs; repeated here so an alias overlay can never move them.
-  assert.equal(PARK_TUDOR_QUESTIONS.length, 217);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 4523);
-  // The 320 questions and 6771 answers pinned before the Park Tudor-specific pass are all still built: 217 served, 103 retired.
-  assert.equal(LIVE_AND_RETIRED.length, 320);
-  assert.equal(RETIRED_QUESTIONS.length, 103);
-  assert.equal(LIVE_AND_RETIRED.reduce((sum, entry) => sum + entry.answers.length, 0), 6771);
+  assert.equal(PARK_TUDOR_QUESTIONS.length, 181);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 4130);
+  // The 320 questions and 6771 answers pinned before the Park Tudor-specific pass are all still built (103 retired);
+  // the pt4 athletics merge added 29 questions, 27 served and 2 disabled by score, and 444 served answers.
+  // The final review (src/bank/data/review-retired.json) retired 61 more, one of them a question that had been
+  // disabled by score, so 348 are built as live or retired; it also added 114 answers to served questions.
+  // The owner's follow-up retired 3 questions with no possible 100-point answer and removed one answer (Kyle Cox).
+  assert.equal(LIVE_AND_RETIRED.length, 348);
+  assert.equal(RETIRED_QUESTIONS.length, 167);
+  assert.equal(LIVE_AND_RETIRED.reduce((sum, entry) => sum + entry.answers.length, 0), 7335);
 });

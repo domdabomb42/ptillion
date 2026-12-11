@@ -1,363 +1,331 @@
 {
-  "pt-pt-athletics-pt-alumni-pro-teams": {
-    "scores": {
-      "Memphis Grizzlies": 5,
-      "Utah Jazz": 2,
-      "Dallas Mavericks": 4,
-      "Brooklyn Nets": 3,
-      "Sacramento Kings": 3,
-      "Cleveland Cavaliers": 2,
-      "LA Clippers": 2,
-      "Chicago White Sox": 2,
-      "New Orleans Pelicans": 2,
-      "Los Angeles Dodgers": 2,
-      "Atlanta Braves": 1,
-      "Westchester Knicks": 1,
-      "Salt Lake City Stars": 1
-    },
-    "gem": "Chicago White Sox"
+ "pt-pt-athletics-pt-alumni-pro-teams": {
+  "scores": {
+   "Memphis Grizzlies": 5,
+   "Utah Jazz": 2,
+   "Dallas Mavericks": 4,
+   "Brooklyn Nets": 3,
+   "Sacramento Kings": 3,
+   "Cleveland Cavaliers": 2,
+   "LA Clippers": 2,
+   "Chicago White Sox": 2,
+   "New Orleans Pelicans": 2,
+   "Los Angeles Dodgers": 2,
+   "Atlanta Braves": 1,
+   "Westchester Knicks": 1,
+   "Salt Lake City Stars": 1
   },
-  "pt-pt-athletics-pt-former-head-coaches": {
-    "scores": {
-      "Tim Adams": 3,
-      "Ed Schilling": 2,
-      "John Simmonds": 2,
-      "Kyle Cox": 4,
-      "Dave Heffern": 2,
-      "Orlando Lowry": 3,
-      "Spencer Fields": 3,
-      "Kevin Gill": 1,
-      "Bill Burgman": 1
-    },
-    "gem": "Ed Schilling"
+  "gem": "Chicago White Sox"
+ },
+ "pt-pt-faculty-director-in-job-title": {
+  "scores": {
+   "Sarah Webster": 4,
+   "Joseph Fumusa": 3,
+   "Lamonte Kuskye": 4,
+   "Carrie Poehlein": 3,
+   "Heather Teets": 3,
+   "José Valencia": 3,
+   "Shari Sutton": 2,
+   "Chris Cowie": 2,
+   "Emma DePrez": 2,
+   "Carrie Bragg": 2,
+   "Nolan Brokamp": 2,
+   "Cathy Chapelle": 2,
+   "Brian Clarke": 2,
+   "Rachel Dabertin": 1,
+   "Jeff Edwards": 2,
+   "Brent England": 1,
+   "Kali Flores": 1,
+   "Chuck Flowers": 2,
+   "Abby Ford": 1,
+   "Emily Groves": 2,
+   "Janine Huber": 1,
+   "Ann Kizer": 1,
+   "Kelin Mark": 2,
+   "Mary McGonagle": 1,
+   "Mitch Poetter": 2,
+   "Toby Rogers": 2,
+   "Eli Salatich": 3,
+   "Jamie Salatich": 2,
+   "Jane Sidey": 1,
+   "Douglas Stotts": 1,
+   "Spencer Summerville": 2,
+   "April Thomas": 1,
+   "Nicole Tremblay": 1,
+   "Beth Whitehead": 1,
+   "Courtney Whitehead": 2,
+   "Camille T. Wiggins": 1,
+   "LiAnn Wolfe": 1
   },
-  "pt-pt-faculty-director-in-job-title": {
-    "scores": {
-      "Sarah Webster": 4,
-      "Joseph Fumusa": 3,
-      "Lamonte Kuskye": 4,
-      "Carrie Poehlein": 3,
-      "Heather Teets": 3,
-      "José Valencia": 3,
-      "Shari Sutton": 2,
-      "Chris Cowie": 2,
-      "Emma DePrez": 2,
-      "Carrie Bragg": 2,
-      "Nolan Brokamp": 2,
-      "Cathy Chapelle": 2,
-      "Brian Clarke": 2,
-      "Rachel Dabertin": 1,
-      "Jeff Edwards": 2,
-      "Brent England": 1,
-      "Kali Flores": 1,
-      "Chuck Flowers": 2,
-      "Abby Ford": 1,
-      "Emily Groves": 2,
-      "Janine Huber": 1,
-      "Ann Kizer": 1,
-      "Kelin Mark": 2,
-      "Mary McGonagle": 1,
-      "Mitch Poetter": 2,
-      "Toby Rogers": 2,
-      "Eli Salatich": 3,
-      "Jamie Salatich": 2,
-      "Jane Sidey": 1,
-      "Douglas Stotts": 1,
-      "Spencer Summerville": 2,
-      "April Thomas": 1,
-      "Nicole Tremblay": 1,
-      "Beth Whitehead": 1,
-      "Courtney Whitehead": 2,
-      "Camille T. Wiggins": 1,
-      "LiAnn Wolfe": 1
-    },
-    "gem": "Chuck Flowers"
+  "gem": "Chuck Flowers"
+ },
+ "pt-pt-faculty-last-name-ends-with-k": {
+  "scores": {
+   "Liz Odmark": 4,
+   "Eric Petenbrink": 4,
+   "Madilyn Wincek": 3,
+   "Allison Flook": 3,
+   "Bill Langley-Bostick": 2,
+   "Emily Schick": 2,
+   "Kelin Mark": 2
   },
-  "pt-pt-faculty-last-name-ends-with-k": {
-    "scores": {
-      "Liz Odmark": 4,
-      "Eric Petenbrink": 4,
-      "Madilyn Wincek": 3,
-      "Allison Flook": 3,
-      "Bill Langley-Bostick": 2,
-      "Emily Schick": 2,
-      "Kelin Mark": 2
-    },
-    "gem": "Bill Langley-Bostick"
+  "gem": "Bill Langley-Bostick"
+ },
+ "pt-pt-faculty-last-name-starts-with-g": {
+  "scores": {
+   "Laura Gellin": 4,
+   "T.J. Gee": 4,
+   "William Griffiths": 3,
+   "Melissa Garcia": 3,
+   "Emily Groves": 2,
+   "Jennifer Gulino": 2,
+   "Stephen Greiner": 2
   },
-  "pt-pt-faculty-last-name-starts-with-g": {
-    "scores": {
-      "Laura Gellin": 4,
-      "T.J. Gee": 4,
-      "William Griffiths": 3,
-      "Melissa Garcia": 3,
-      "Emily Groves": 2,
-      "Jennifer Gulino": 2,
-      "Stephen Greiner": 2
-    },
-    "gem": "Stephen Greiner"
+  "gem": "Stephen Greiner"
+ },
+ "pt-pt-history-milestone-years": {
+  "scores": {
+   "1902": 4,
+   "1914": 2,
+   "1920": 3,
+   "1928": 1,
+   "1929": 1,
+   "1959": 1,
+   "1960": 1,
+   "1966": 2,
+   "1967": 2,
+   "1970": 5
   },
-  "pt-pt-history-milestone-years": {
-    "scores": {
-      "1902": 4,
-      "1914": 2,
-      "1920": 3,
-      "1928": 1,
-      "1929": 1,
-      "1959": 1,
-      "1960": 1,
-      "1966": 2,
-      "1967": 2,
-      "1970": 5
-    },
-    "gem": "1914"
+  "gem": "1914"
+ },
+ "pt-pt-history-notable-alumni": {
+  "scores": {
+   "Jaren Jackson Jr.": 5,
+   "Yogi Ferrell": 5,
+   "Carlie Irsay-Gordon": 4,
+   "Trevon Bluiett": 4,
+   "Ed Carpenter": 3,
+   "Ruth Lilly": 3,
+   "Eli Simon": 2,
+   "Drew Elliott": 1,
+   "Micah Johnson": 3,
+   "Casey Foyt": 2,
+   "Kalen Jackson": 3,
+   "Neil Funk": 1,
+   "Janet Flanner": 2,
+   "Bernard Vonnegut": 2,
+   "Melanie Wood": 2,
+   "J. B. Rogers": 1,
+   "David McLane": 1,
+   "Tom Binford": 1,
+   "Anne Hendricks Bass": 1,
+   "John C. Ruckelshaus": 1,
+   "David L. Cornwell": 1,
+   "Douglas A. Hicks": 1,
+   "Lucy Bowen McCauley": 1,
+   "Bertina Foltz": 1,
+   "Edgar Sarratt": 1
   },
-  "pt-pt-history-notable-alumni": {
-    "scores": {
-      "Jaren Jackson Jr.": 5,
-      "Yogi Ferrell": 5,
-      "Carlie Irsay-Gordon": 4,
-      "Trevon Bluiett": 4,
-      "Ed Carpenter": 3,
-      "Ruth Lilly": 3,
-      "Eli Simon": 2,
-      "Drew Elliott": 1,
-      "Micah Johnson": 3,
-      "Casey Foyt": 2,
-      "Kalen Jackson": 3,
-      "Neil Funk": 1,
-      "Janet Flanner": 2,
-      "Bernard Vonnegut": 2,
-      "Melanie Wood": 2,
-      "J. B. Rogers": 1,
-      "David McLane": 1,
-      "Tom Binford": 1,
-      "Anne Hendricks Bass": 1,
-      "John C. Ruckelshaus": 1,
-      "David L. Cornwell": 1,
-      "Douglas A. Hicks": 1,
-      "Lucy Bowen McCauley": 1,
-      "Bertina Foltz": 1,
-      "Edgar Sarratt": 1
-    },
-    "gem": "Bernard Vonnegut"
+  "gem": "Bernard Vonnegut"
+ },
+ "pt-pt-local-north-side-closed-restaurants": {
+  "scores": {
+   "Chalet": 1,
+   "HopCat": 4,
+   "Condado Tacos": 4,
+   "Sakura": 2,
+   "Public Greens": 2,
+   "Joella's Hot Chicken": 3,
+   "Social Cantina": 2,
+   "Root & Bone": 2,
+   "Gallery Pastry Shop": 2,
+   "MacKenzie River Pizza Co": 1
   },
-  "pt-pt-local-north-side-closed-restaurants": {
-    "scores": {
-      "Chalet": 1,
-      "HopCat": 4,
-      "Condado Tacos": 4,
-      "Sakura": 2,
-      "Public Greens": 2,
-      "Joella's Hot Chicken": 3,
-      "Social Cantina": 2,
-      "Root & Bone": 2,
-      "Gallery Pastry Shop": 2,
-      "MacKenzie River Pizza Co": 1
-    },
-    "gem": "Public Greens"
+  "gem": "Public Greens"
+ },
+ "pt-pt-local-north-side-neighborhoods": {
+  "scores": {
+   "Broad Ripple": 5,
+   "Nora": 4,
+   "Meridian-Kessler": 4,
+   "Castleton": 3,
+   "Keystone at the Crossing": 3,
+   "Butler-Tarkington": 3,
+   "Glendale": 2,
+   "Allisonville": 2,
+   "Ravenswood": 2,
+   "Mapleton-Fall Creek": 1,
+   "Ladywood Estates": 1
   },
-  "pt-pt-local-north-side-neighborhoods": {
-    "scores": {
-      "Broad Ripple": 5,
-      "Nora": 4,
-      "Meridian-Kessler": 4,
-      "Castleton": 3,
-      "Keystone at the Crossing": 3,
-      "Butler-Tarkington": 3,
-      "Glendale": 2,
-      "Allisonville": 2,
-      "Ravenswood": 2,
-      "Mapleton-Fall Creek": 1,
-      "Ladywood Estates": 1
-    },
-    "gem": "Ravenswood"
+  "gem": "Ravenswood"
+ },
+ "pt-pt-local-parks-within-5-miles": {
+  "scores": {
+   "Holliday Park": 5,
+   "Broad Ripple Park": 5,
+   "Marott Park": 2,
+   "Dan Wakefield Park": 1,
+   "Juan Solomon Park": 2,
+   "Tarkington Park": 3,
+   "Town Run Trail Park": 1,
+   "Virginia B. Fairbanks Art & Nature Park": 3,
+   "Friedman Park": 1,
+   "Arsenal Park": 1,
+   "WISH Park": 1,
+   "Canterbury Park": 1
   },
-  "pt-pt-local-parks-within-5-miles": {
-    "scores": {
-      "Holliday Park": 5,
-      "Broad Ripple Park": 5,
-      "Marott Park": 2,
-      "Dan Wakefield Park": 1,
-      "Juan Solomon Park": 2,
-      "Tarkington Park": 3,
-      "Town Run Trail Park": 1,
-      "Virginia B. Fairbanks Art & Nature Park": 3,
-      "Friedman Park": 1,
-      "Arsenal Park": 1,
-      "WISH Park": 1,
-      "Canterbury Park": 1
-    },
-    "gem": "Marott Park"
+  "gem": "Marott Park"
+ },
+ "pt-pt-opponents-baseball-wins-2026": {
+  "scores": {
+   "Herron": 3,
+   "Shortridge": 3,
+   "University": 4,
+   "Brebeuf Jesuit": 5,
+   "Bishop Chatard": 4,
+   "Roncalli": 3,
+   "Scecina": 3,
+   "Bethesda Christian": 2,
+   "Greenwood Christian Academy": 1,
+   "Purdue Polytechnic": 2,
+   "Monrovia": 1,
+   "Speedway": 2,
+   "Lapel": 1,
+   "Wapahani": 1,
+   "Donelson Christian Academy": 1
   },
-  "pt-pt-opponents-baseball-wins-2026": {
-    "scores": {
-      "Herron": 3,
-      "Shortridge": 3,
-      "University": 4,
-      "Brebeuf Jesuit": 5,
-      "Bishop Chatard": 4,
-      "Roncalli": 3,
-      "Scecina": 3,
-      "Bethesda Christian": 2,
-      "Greenwood Christian Academy": 1,
-      "Purdue Polytechnic": 2,
-      "Monrovia": 1,
-      "Speedway": 2,
-      "Lapel": 1,
-      "Wapahani": 1,
-      "Donelson Christian Academy": 1
-    },
-    "gem": "Speedway"
+  "gem": "Speedway"
+ },
+ "pt-pt-opponents-boys-basketball-wins-2025-26": {
+  "scores": {
+   "University": 5,
+   "Herron": 4,
+   "Shortridge": 4,
+   "International School of Indiana": 3,
+   "Heritage Christian": 4,
+   "Bethesda Christian": 2,
+   "Greenwood Christian Academy": 1,
+   "Indianapolis Lutheran": 3,
+   "Franklin Central": 2,
+   "Purdue Polytechnic": 2,
+   "Monrovia": 1,
+   "Indian Creek": 1,
+   "Liberty Christian": 1,
+   "Phalen Leadership Academy": 1
   },
-  "pt-pt-opponents-boys-basketball-wins-2025-26": {
-    "scores": {
-      "University": 5,
-      "Herron": 4,
-      "Shortridge": 4,
-      "International School of Indiana": 3,
-      "Heritage Christian": 4,
-      "Bethesda Christian": 2,
-      "Greenwood Christian Academy": 1,
-      "Indianapolis Lutheran": 3,
-      "Franklin Central": 2,
-      "Purdue Polytechnic": 2,
-      "Monrovia": 1,
-      "Indian Creek": 1,
-      "Liberty Christian": 1,
-      "Phalen Leadership Academy": 1
-    },
-    "gem": "Franklin Central"
+  "gem": "Franklin Central"
+ },
+ "pt-pt-opponents-boys-lacrosse-wins-2026": {
+  "scores": {
+   "North Central": 5,
+   "Noblesville": 3,
+   "Fishers": 4,
+   "Lawrence North": 3,
+   "Roncalli": 3,
+   "Avon": 2,
+   "Carroll": 1,
+   "Argos": 1,
+   "Mishawaka Marian": 1,
+   "Northridge": 1,
+   "Nazareth Academy": 1
   },
-  "pt-pt-opponents-boys-golf-opponents": {
-    "scores": {
-      "University": 4,
-      "North Central": 4,
-      "Cathedral": 5,
-      "Bishop Chatard": 4,
-      "Heritage Christian": 3,
-      "International School of Indiana": 2,
-      "Pike": 2,
-      "Lawrence North": 3,
-      "Lawrence Central": 2,
-      "Warren Central": 1,
-      "Scecina": 2,
-      "Ben Davis": 1,
-      "Arsenal Tech": 1
-    },
-    "gem": "Arsenal Tech"
+  "gem": "Mishawaka Marian"
+ },
+ "pt-pt-opponents-football-sectional": {
+  "scores": {
+   "Heritage Christian": 4,
+   "Cardinal Ritter": 4,
+   "Covenant Christian": 3,
+   "Indianapolis Lutheran": 4,
+   "Scecina": 4,
+   "Christel House": 2,
+   "Eastern Hancock": 1,
+   "Monrovia": 2,
+   "Triton Central": 2
   },
-  "pt-pt-opponents-boys-lacrosse-wins-2026": {
-    "scores": {
-      "North Central": 5,
-      "Noblesville": 3,
-      "Fishers": 4,
-      "Lawrence North": 3,
-      "Roncalli": 3,
-      "Avon": 2,
-      "Carroll": 1,
-      "Argos": 1,
-      "Mishawaka Marian": 1,
-      "Northridge": 1,
-      "Nazareth Academy": 1
-    },
-    "gem": "Mishawaka Marian"
+  "gem": "Triton Central"
+ },
+ "pt-pt-opponents-swimming-sectional": {
+  "scores": {
+   "Herron": 3,
+   "Shortridge": 3,
+   "Brebeuf Jesuit": 5,
+   "Pike": 3,
+   "Cardinal Ritter": 3,
+   "Covenant Christian": 2,
+   "Brownsburg": 2,
+   "Ben Davis": 2,
+   "Arsenal Tech": 1,
+   "George Washington": 1,
+   "Crispus Attucks": 2,
+   "Decatur Central": 1,
+   "Speedway": 1,
+   "Tri-West": 1
   },
-  "pt-pt-opponents-football-sectional": {
-    "scores": {
-      "Heritage Christian": 4,
-      "Cardinal Ritter": 4,
-      "Covenant Christian": 3,
-      "Indianapolis Lutheran": 4,
-      "Scecina": 4,
-      "Christel House": 2,
-      "Eastern Hancock": 1,
-      "Monrovia": 2,
-      "Triton Central": 2
-    },
-    "gem": "Triton Central"
+  "gem": "Crispus Attucks"
+ },
+ "pt-pt-student-life-pt-annual-events-and-traditions": {
+  "scores": {
+   "Homecoming": 5,
+   "Commencement": 4,
+   "Semester Exams": 2,
+   "Senior Serenade": 2,
+   "All-School Spirit Night": 3,
+   "Freshman Retreat": 3,
+   "Senior Retreat": 3,
+   "PSAT Day": 2,
+   "Upper School Awards Day": 2,
+   "Senior Breakfast": 2,
+   "Fall Family Festival": 2,
+   "Alumni Weekend": 2,
+   "ERB Testing": 1
   },
-  "pt-pt-opponents-swimming-sectional": {
-    "scores": {
-      "Herron": 3,
-      "Shortridge": 3,
-      "Brebeuf Jesuit": 5,
-      "Pike": 3,
-      "Cardinal Ritter": 3,
-      "Covenant Christian": 2,
-      "Brownsburg": 2,
-      "Ben Davis": 2,
-      "Arsenal Tech": 1,
-      "George Washington": 1,
-      "Crispus Attucks": 2,
-      "Decatur Central": 1,
-      "Speedway": 1,
-      "Tri-West": 1
-    },
-    "gem": "Crispus Attucks"
+  "gem": "Senior Serenade"
+ },
+ "pt-pt-student-life-pt-building-years": {
+  "scores": {
+   "1927": 2,
+   "1967": 2,
+   "1970": 4,
+   "1976": 1,
+   "1988": 1,
+   "1989": 1,
+   "1997": 2,
+   "2021": 4
   },
-  "pt-pt-student-life-pt-annual-events-and-traditions": {
-    "scores": {
-      "Homecoming": 5,
-      "Commencement": 4,
-      "Semester Exams": 2,
-      "Senior Serenade": 2,
-      "All-School Spirit Night": 3,
-      "Freshman Retreat": 3,
-      "Senior Retreat": 3,
-      "PSAT Day": 2,
-      "Upper School Awards Day": 2,
-      "Senior Breakfast": 2,
-      "Fall Family Festival": 2,
-      "Alumni Weekend": 2,
-      "ERB Testing": 1
-    },
-    "gem": "Senior Serenade"
+  "gem": "1927"
+ },
+ "pt-pt2-alumni-alumni-books": {
+  "scores": {
+   "Saint George and the Dragon": 2,
+   "Paris Was Yesterday": 2,
+   "An American in Paris": 2,
+   "No Touch Monkey!": 2,
+   "Paris Journal": 1,
+   "The Big Rumpus": 1,
+   "Dirty Sugar Cookies": 1,
+   "Job Hopper": 1,
+   "The Zinester's Guide to NYC": 1,
+   "Peanut": 1,
+   "Creative, Not Famous": 1,
+   "Panther City": 1,
+   "Always Lots of Heinies at the Zoo": 1,
+   "The Cubical City": 1,
+   "London Was Yesterday": 1,
+   "Men and Monuments": 1,
+   "Conversation Pieces": 1,
+   "Darlinghissima": 1,
+   "Janet Flanner's World": 1,
+   "Pétain: The Old Man of France": 1,
+   "Merlin and the Making of the King": 1,
+   "What's for Lunch, Charley?": 1,
+   "Money Enough": 1,
+   "With God on All Sides": 1,
+   "Religion and the Workplace": 1,
+   "Inequality and Christian Ethics": 1,
+   "For the Hostess": 1,
+   "Corned Beef and Caviar": 1
   },
-  "pt-pt-student-life-pt-building-years": {
-    "scores": {
-      "1927": 2,
-      "1967": 2,
-      "1970": 4,
-      "1976": 1,
-      "1988": 1,
-      "1989": 1,
-      "1997": 2,
-      "2021": 4
-    },
-    "gem": "1927"
-  },
-  "pt-pt2-alumni-alumni-books": {
-    "scores": {
-      "Saint George and the Dragon": 2,
-      "Paris Was Yesterday": 2,
-      "An American in Paris": 2,
-      "No Touch Monkey!": 2,
-      "Paris Journal": 1,
-      "The Big Rumpus": 1,
-      "Dirty Sugar Cookies": 1,
-      "Job Hopper": 1,
-      "The Zinester's Guide to NYC": 1,
-      "Peanut": 1,
-      "Creative, Not Famous": 1,
-      "Panther City": 1,
-      "Always Lots of Heinies at the Zoo": 1,
-      "The Cubical City": 1,
-      "London Was Yesterday": 1,
-      "Men and Monuments": 1,
-      "Conversation Pieces": 1,
-      "Darlinghissima": 1,
-      "Janet Flanner's World": 1,
-      "Pétain: The Old Man of France": 1,
-      "Merlin and the Making of the King": 1,
-      "What's for Lunch, Charley?": 1,
-      "Money Enough": 1,
-      "With God on All Sides": 1,
-      "Religion and the Workplace": 1,
-      "Inequality and Christian Ethics": 1,
-      "For the Hostess": 1,
-      "Corned Beef and Caviar": 1
-    },
-    "gem": "Paris Was Yesterday"
-  }
+  "gem": "Paris Was Yesterday"
+ }
 }

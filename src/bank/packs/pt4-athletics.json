@@ -1,0 +1,5079 @@
+{
+  "pack": "pt4-athletics",
+  "retrievedOn": "2026-12-10",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/baseball/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor baseball 24-25 schedule"
+    },
+    {
+      "id": "s2",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/baseball/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor baseball 25-26 schedule"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.maxpreps.com/tournament/n3hDByNrZUqc8VG4uTVWTQ/WUH2m8wM8EmP6pcE0JXofw/baseball-26/2025-26-ihsaa-class-2a-baseball-state-tournament-s42-park-tudor.htm",
+      "title": "MaxPreps: WUH2m8wM8EmP6pcE0JXofw baseball-26 2025-26-ihsaa-class-2a-baseball-state-tournament-s42-park-tudor.htm"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/21-22/schedule/",
+      "title": "MaxPreps: Park Tudor softball 21-22 schedule"
+    },
+    {
+      "id": "s5",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/22-23/schedule/",
+      "title": "MaxPreps: Park Tudor softball 22-23 schedule"
+    },
+    {
+      "id": "s6",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/23-24/schedule/",
+      "title": "MaxPreps: Park Tudor softball 23-24 schedule"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor softball 24-25 schedule"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/softball/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor softball 25-26 schedule"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.ihsaa.org/sports/girls/softball/2022-23-tournament?round=sectionals",
+      "title": "IHSAA: softball 2022-23-tournament ?round=sectionals"
+    },
+    {
+      "id": "s10",
+      "url": "https://indianahsbasketball.homestead.com/tny/ParkTudor.htm",
+      "title": "Indiana high school basketball (John Harrell): indianahsbasketball ParkTudor.htm"
+    },
+    {
+      "id": "s11",
+      "url": "http://indianagirlsbasketball.homestead.com/logs/ParkTudor.htm",
+      "title": "Indiana high school basketball (John Harrell): indianagirlsbasketball ParkTudor.htm"
+    },
+    {
+      "id": "s12",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/girls/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor basketball girls 25-26 schedule"
+    },
+    {
+      "id": "s13",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/basketball/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor basketball 25-26 schedule"
+    },
+    {
+      "id": "s14",
+      "url": "http://indianagirlsbasketball.homestead.com/tny/ParkTudor.htm",
+      "title": "Indiana high school basketball (John Harrell): indianagirlsbasketball ParkTudor.htm"
+    },
+    {
+      "id": "s15",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/schedule/",
+      "title": "MaxPreps: Park Tudor football 2026 schedule and results"
+    },
+    {
+      "id": "s16",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor football 2025 schedule and results"
+    },
+    {
+      "id": "s17",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor football 2024 schedule and results"
+    },
+    {
+      "id": "s18",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/21-22/schedule/",
+      "title": "MaxPreps: Park Tudor football 2021 schedule and results"
+    },
+    {
+      "id": "s19",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/23-24/schedule/",
+      "title": "MaxPreps: Park Tudor football 2023 schedule and results"
+    },
+    {
+      "id": "s20",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/22-23/schedule/",
+      "title": "MaxPreps: Park Tudor football 2022 schedule and results"
+    },
+    {
+      "id": "s21",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/football/20-21/schedule/",
+      "title": "MaxPreps: Park Tudor football 2020 schedule and results"
+    },
+    {
+      "id": "s22",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2026 schedule and results"
+    },
+    {
+      "id": "s23",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2024 schedule and results"
+    },
+    {
+      "id": "s24",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/21-22/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2021 schedule and results"
+    },
+    {
+      "id": "s25",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/23-24/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2023 schedule and results"
+    },
+    {
+      "id": "s26",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/22-23/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2022 schedule and results"
+    },
+    {
+      "id": "s27",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/23-24/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2023 schedule and results"
+    },
+    {
+      "id": "s28",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/22-23/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2022 schedule and results"
+    },
+    {
+      "id": "s29",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/19-20/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2019 schedule and results"
+    },
+    {
+      "id": "s30",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2026 schedule and results"
+    },
+    {
+      "id": "s31",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2025 schedule and results"
+    },
+    {
+      "id": "s32",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2024 schedule and results"
+    },
+    {
+      "id": "s33",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/19-20/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2019 schedule and results"
+    },
+    {
+      "id": "s34",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/20-21/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2020 schedule and results"
+    },
+    {
+      "id": "s35",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor boys soccer 2025 schedule and results"
+    },
+    {
+      "id": "s36",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/20-21/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2020 schedule and results"
+    },
+    {
+      "id": "s37",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/soccer/girls/21-22/schedule/",
+      "title": "MaxPreps: Park Tudor girls soccer 2021 schedule and results"
+    },
+    {
+      "id": "s38",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/girls/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse girls 25-26 schedule"
+    },
+    {
+      "id": "s39",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse 25-26 schedule"
+    },
+    {
+      "id": "s40",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/24-25/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse 24-25 schedule"
+    },
+    {
+      "id": "s41",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/21-22/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse 21-22 schedule"
+    },
+    {
+      "id": "s42",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/15-16/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse 15-16 schedule"
+    },
+    {
+      "id": "s43",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/girls/13-14/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse girls 13-14 schedule"
+    },
+    {
+      "id": "s44",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/girls/14-15/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse girls 14-15 schedule"
+    },
+    {
+      "id": "s45",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/lacrosse/22-23/schedule/",
+      "title": "MaxPreps: Park Tudor lacrosse 22-23 schedule"
+    },
+    {
+      "id": "s46",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/0809SectionalBrackets_2.pdf",
+      "title": "IHSAA: documents 0809SectionalBrackets_2.pdf"
+    },
+    {
+      "id": "s47",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/0910SectionalBrackets_2.pdf",
+      "title": "IHSAA: documents 0910SectionalBrackets_2.pdf"
+    },
+    {
+      "id": "s48",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201213SectionalBrackets.pdf",
+      "title": "IHSAA: documents 201213SectionalBrackets.pdf"
+    },
+    {
+      "id": "s49",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201314SectionalBrackets_0.pdf",
+      "title": "IHSAA: documents 201314SectionalBrackets_0.pdf"
+    },
+    {
+      "id": "s50",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201516SectionalBrackets.pdf",
+      "title": "IHSAA: documents 201516SectionalBrackets.pdf"
+    },
+    {
+      "id": "s51",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201617GTeSectionalBrackets.pdf",
+      "title": "IHSAA: documents 201617GTeSectionalBrackets.pdf"
+    },
+    {
+      "id": "s52",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201718GTeSectionalBrackets.pdf",
+      "title": "IHSAA: documents 201718GTeSectionalBrackets.pdf"
+    },
+    {
+      "id": "s53",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201819SectionalBrackets.pdf",
+      "title": "IHSAA: documents 201819SectionalBrackets.pdf"
+    },
+    {
+      "id": "s54",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/202021.SectionalBrackets.pdf",
+      "title": "IHSAA: documents 202021.SectionalBrackets.pdf"
+    },
+    {
+      "id": "s55",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2021-22%20Sectional%20Brackets.pdf",
+      "title": "IHSAA: documents 2021-22 Sectional Brackets.pdf"
+    },
+    {
+      "id": "s56",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2022-23%20Sectional%20Brackets_11.pdf",
+      "title": "IHSAA: documents 2022-23 Sectional Brackets_11.pdf"
+    },
+    {
+      "id": "s57",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2023-24%20GTe%20Sectional%20Brackets.pdf",
+      "title": "IHSAA: documents 2023-24 GTe Sectional Brackets.pdf"
+    },
+    {
+      "id": "s58",
+      "url": "https://myihsaa-prod-ams.azurewebsites.net/api/schools/public-draw/813e822c-c599-46c6-8438-0f80f83eabf9",
+      "title": "IHSAA: public-draw 813e822c-c599-46c6-8438-0f80f83eabf9"
+    },
+    {
+      "id": "s59",
+      "url": "https://myihsaa-prod-ams.azurewebsites.net/api/schools/public-draw/9d700e45-2dd3-4eef-a3a4-a4f1e049cdfa",
+      "title": "IHSAA: public-draw 9d700e45-2dd3-4eef-a3a4-a4f1e049cdfa"
+    },
+    {
+      "id": "s60",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2023-24%20BTe%20Sectional%20Brackets_0.pdf",
+      "title": "IHSAA: documents 2023-24 BTe Sectional Brackets_0.pdf"
+    },
+    {
+      "id": "s61",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/1112SectionalBrackets.pdf",
+      "title": "IHSAA: documents 1112SectionalBrackets.pdf"
+    },
+    {
+      "id": "s62",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/0910RegionalBrackets_1.pdf",
+      "title": "IHSAA: documents 0910RegionalBrackets_1.pdf"
+    },
+    {
+      "id": "s63",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/0910RegionalBrackets_2.pdf",
+      "title": "IHSAA: documents 0910RegionalBrackets_2.pdf"
+    },
+    {
+      "id": "s64",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/0809RegionalBrackets_2.pdf",
+      "title": "IHSAA: documents 0809RegionalBrackets_2.pdf"
+    },
+    {
+      "id": "s65",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/1112RegionalBrackets.pdf",
+      "title": "IHSAA: documents 1112RegionalBrackets.pdf"
+    },
+    {
+      "id": "s66",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201516RegionalBrackets.pdf",
+      "title": "IHSAA: documents 201516RegionalBrackets.pdf"
+    },
+    {
+      "id": "s67",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2022-23%20State%20Championship%20Bracket_11.pdf",
+      "title": "IHSAA: documents 2022-23 State Championship Bracket_11.pdf"
+    },
+    {
+      "id": "s68",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/1213RegionalBrackets.pdf",
+      "title": "IHSAA: documents 1213RegionalBrackets.pdf"
+    },
+    {
+      "id": "s69",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201819StateChampionshipBracket.pdf",
+      "title": "IHSAA: documents 201819StateChampionshipBracket.pdf"
+    },
+    {
+      "id": "s70",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201314RegionalBrackets.pdf",
+      "title": "IHSAA: documents 201314RegionalBrackets.pdf"
+    },
+    {
+      "id": "s71",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201415BTeRegionalBrackets.pdf",
+      "title": "IHSAA: documents 201415BTeRegionalBrackets.pdf"
+    },
+    {
+      "id": "s72",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2021-22%20State%20Championship%20Bracket.pdf",
+      "title": "IHSAA: documents 2021-22 State Championship Bracket.pdf"
+    },
+    {
+      "id": "s73",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201516BTeRegionalBrackets.pdf",
+      "title": "IHSAA: documents 201516BTeRegionalBrackets.pdf"
+    },
+    {
+      "id": "s74",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201314RegionalBrackets_0.pdf",
+      "title": "IHSAA: documents 201314RegionalBrackets_0.pdf"
+    },
+    {
+      "id": "s75",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201617BTeRegionalBrackets.pdf",
+      "title": "IHSAA: documents 201617BTeRegionalBrackets.pdf"
+    },
+    {
+      "id": "s76",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2017-18_Boys%20Tennis%20Tm_Regional_Brackets.pdf",
+      "title": "IHSAA: documents 2017-18_Boys Tennis Tm_Regional_Brackets.pdf"
+    },
+    {
+      "id": "s77",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/202021.StateChampionshipBracket.pdf",
+      "title": "IHSAA: documents 202021.StateChampionshipBracket.pdf"
+    },
+    {
+      "id": "s78",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2023-24%20BTe%20State%20Championship%20Bracket_0.pdf",
+      "title": "IHSAA: documents 2023-24 BTe State Championship Bracket_0.pdf"
+    },
+    {
+      "id": "s79",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/201213RegionalBrackets.pdf",
+      "title": "IHSAA: documents 201213RegionalBrackets.pdf"
+    },
+    {
+      "id": "s80",
+      "url": "https://myihsaa-prod-ams.azurewebsites.net/api/schools/public-draw/fe527d58-6728-466a-8e65-9281abada9af",
+      "title": "IHSAA: public-draw fe527d58-6728-466a-8e65-9281abada9af"
+    },
+    {
+      "id": "s81",
+      "url": "https://websites.eventlink.com/s/guerin-catholic/Team/95aeb5bd-d1be-4dfd-80bd-fdfc7898765a/Tennis%20(Boys%20V)",
+      "title": "websites.eventlink.com/s/guerin-catholic/Team/95aeb5bd-d1be-4dfd-80bd-fdfc7898765a/Tennis (Boys V)"
+    },
+    {
+      "id": "s82",
+      "url": "https://websites.eventlink.com/s/center-grove-high-school/Team/3ad2915d-0bc7-469b-8f4a-ee4b1367d99b/Tennis%20(Boys%20V)",
+      "title": "websites.eventlink.com/s/center-grove-high-school/Team/3ad2915d-0bc7-469b-8f4a-ee4b1367d99b/Tennis (Boys V)"
+    },
+    {
+      "id": "s83",
+      "url": "https://websites.eventlink.com/s/fishers-high-school/Team/9daa8243-b52d-46fe-b935-26e579824861/Tennis%20(Boys%20V)",
+      "title": "websites.eventlink.com/s/fishers-high-school/Team/9daa8243-b52d-46fe-b935-26e579824861/Tennis (Boys V)"
+    },
+    {
+      "id": "s84",
+      "url": "https://websites.eventlink.com/s/noblesville-high-school/Event/2b82339a-2c50-4c02-856f-719d8dd3d9f2",
+      "title": "websites.eventlink.com/s/noblesville-high-school/Event/2b82339a-2c50-4c02-856f-719d8dd3d9f2"
+    },
+    {
+      "id": "s85",
+      "url": "https://www.carmelgreyhounds.com/Event/0ced2b46-8b61-4c88-aaba-aa07e4e8b9be",
+      "title": "www.carmelgreyhounds.com/Event/0ced2b46-8b61-4c88-aaba-aa07e4e8b9be"
+    },
+    {
+      "id": "s86",
+      "url": "https://websites.eventlink.com/s/university-high-school/Article/84287",
+      "title": "websites.eventlink.com/s/university-high-school/Article/84287"
+    },
+    {
+      "id": "s87",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/202526%20gsw%20Decatur%20Central%20Scores.pdf",
+      "title": "IHSAA: documents 202526 gsw Decatur Central Scores.pdf"
+    },
+    {
+      "id": "s88",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2025-26%20GSW%20State%20Results.pdf",
+      "title": "IHSAA: documents 2025-26 GSW State Results.pdf"
+    },
+    {
+      "id": "s89",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/schedule/",
+      "title": "MaxPreps: Park Tudor volleyball schedule"
+    },
+    {
+      "id": "s90",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/volleyball/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor volleyball 25-26 schedule"
+    },
+    {
+      "id": "s91",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/golf/spring/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor golf spring 25-26 schedule"
+    },
+    {
+      "id": "s92",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/golf/girls/schedule/",
+      "title": "MaxPreps: Park Tudor golf girls schedule"
+    },
+    {
+      "id": "s93",
+      "url": "https://www.maxpreps.com/local/contest/default.aspx?contestid=32e103c2-f425-41c1-8cf0-ed637c7b6794&ssid=09681f31-faa0-4e80-aabd-0d48fc621753",
+      "title": "MaxPreps: local contest default.aspx (contest page)"
+    },
+    {
+      "id": "s94",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2026-27%20GGo%20Indianapolis%20Cathedral%20Sectional.pdf",
+      "title": "IHSAA: documents 2026-27 GGo Indianapolis Cathedral Sectional.pdf"
+    },
+    {
+      "id": "s95",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2025-26%20BGO%20Indianapolis%20Cathedral%20Sectional.pdf",
+      "title": "IHSAA: documents 2025-26 BGO Indianapolis Cathedral Sectional.pdf"
+    },
+    {
+      "id": "s96",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2026-27%20GGo%20Lapel%20Regional.pdf",
+      "title": "IHSAA: documents 2026-27 GGo Lapel Regional.pdf"
+    },
+    {
+      "id": "s97",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2025-26%20GGo%20Lapel%20Regional.pdf",
+      "title": "IHSAA: documents 2025-26 GGo Lapel Regional.pdf"
+    },
+    {
+      "id": "s98",
+      "url": "https://www.maxpreps.com/in/indianapolis/park-tudor-panthers/golf/girls/25-26/schedule/",
+      "title": "MaxPreps: Park Tudor golf girls 25-26 schedule"
+    },
+    {
+      "id": "s99",
+      "url": "https://www.maxpreps.com/local/contest/default.aspx?contestid=3b772e75-3508-491e-a4c2-3dd1e33c3b3b&ssid=09681f31-faa0-4e80-aabd-0d48fc621753",
+      "title": "MaxPreps: local contest default.aspx (contest page)"
+    },
+    {
+      "id": "s100",
+      "url": "https://www.maxpreps.com/local/contest/default.aspx?contestid=2dd7f0fe-ab96-46a3-b591-9c1a044f7227&ssid=73294de0-a2f6-4fbb-8b17-8808cc7edd8a",
+      "title": "MaxPreps: local contest default.aspx (contest page)"
+    },
+    {
+      "id": "s101",
+      "url": "https://www.ihsaa.org/sites/default/files/documents/2023-24%20BGo%20Muncie%20Central%20Regional.pdf",
+      "title": "IHSAA: documents 2023-24 BGo Muncie Central Regional.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "key": "baseball-losses-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor baseball team in the 2025 or 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "University",
+          "tier": "plankton",
+          "aliases": [
+            "University High School",
+            "UHS"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "schooler",
+          "aliases": [
+            "Guerin"
+          ],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Decatur Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "Greencastle",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "rare",
+          "aliases": [
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "rare",
+          "aliases": [
+            "TC"
+          ],
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "answer": "Lapel",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "rare",
+          "aliases": [
+            "LN"
+          ],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Wapahani",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "answer": "Crawfordsville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "notes": "All 17 losses across the two seasons (10 in 2025, 7 in 2026) come from these 12 schools. University ended both seasons in the sectional. From baseball-softball-track.json proposedQuestions[5]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "softball-wins-2022-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor softball team beat from 2022 through 2026.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Shortridge",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Providence Cristo Rey",
+          "tier": "schooler",
+          "aliases": [
+            "PCR",
+            "Cristo Rey"
+          ],
+          "sourceIds": [
+            "s5",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "answer": "Horizon Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Liberty Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "rare",
+          "aliases": [
+            "Arsenal Technical",
+            "IATHS",
+            "Indianapolis Arsenal Technical",
+            "Tech"
+          ],
+          "sourceIds": [
+            "s8"
+          ]
+        },
+        {
+          "answer": "Traders Point Christian",
+          "tier": "rare",
+          "aliases": [
+            "Traders Point",
+            "Traders Point Christian Academy",
+            "TPCA"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Riverside",
+          "tier": "rare",
+          "aliases": [
+            "Riverside High School",
+            "Herron-Riverside",
+            "Indianapolis Riverside"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA",
+            "Greenwood Christian"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethesda"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "rare",
+          "aliases": [
+            "ISD",
+            "School for the Deaf"
+          ],
+          "sourceIds": [
+            "s5"
+          ]
+        },
+        {
+          "answer": "Irvington Preparatory Academy",
+          "tier": "rare",
+          "aliases": [
+            "Irvington Prep"
+          ],
+          "sourceIds": [
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "rare",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s4"
+          ]
+        }
+      ],
+      "notes": "20 wins in five seasons over 12 schools; Shortridge was beaten every year. The three opponents printed as abbreviations (ISD, IPA, ICAHS) were decoded from their MaxPreps link slugs by the verifier and are now in the answer list. 'Riverside' is Riverside High School, Indianapolis (MaxPreps link riverside-achaeans, address on N. White River Parkway; IHSAA prints 'Riverside'). The earlier tie to Purdue Polytechnic North had no source and is withdrawn. From baseball-softball-track.json proposedQuestions[9]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-basketball-sectional-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team has beaten in an IHSAA sectional game.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "plankton",
+          "aliases": [
+            "Indiana Deaf",
+            "ISD",
+            "Deaf School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis North Central",
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Tri",
+          "tier": "rare",
+          "aliases": [
+            "Tri High",
+            "Tri High School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Clinton Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Rossville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lafayette Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Central Catholic",
+            "Lafayette CC",
+            "LCC"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indian Creek",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Guerin"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "George Washington",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Washington",
+            "Indianapolis George Washington"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indianapolis Marshall",
+          "tier": "rare",
+          "aliases": [
+            "John Marshall",
+            "Indpls. Marshall"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Broad Ripple",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Broad Ripple",
+            "BR",
+            "BRHS"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Beech Grove",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Danville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "UHS"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "All sectional wins from 1981 through 2026 on the Harrell tourney-history page (the page starts in 1980). Open-ended: add any school beaten in the March 2027 sectional. Bare \"Washington\" and \"Marshall\" are left out of the aliases because other Indiana schools share them; \"North Central\" here is the Indianapolis school (1993). From basketball.json proposedQuestions[0]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-basketball-tournament-exits",
+      "category": "Athletics",
+      "text": "Name a school that has knocked the Park Tudor boys basketball team out of the IHSAA state tournament.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Howe",
+          "tier": "plankton",
+          "aliases": [
+            "Indianapolis Howe",
+            "Thomas Carr Howe",
+            "T.C. Howe"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indianapolis Manual",
+          "tier": "schooler",
+          "aliases": [
+            "Emmerich Manual"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "schooler",
+          "aliases": [
+            "Indiana Deaf",
+            "ISD",
+            "Deaf School"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "rare",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "rare",
+          "aliases": [
+            "LN"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis North Central",
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Broad Ripple",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Broad Ripple"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Blue River Valley",
+          "tier": "rare",
+          "aliases": [
+            "Blue River",
+            "BRV"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Lafayette Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Central Catholic",
+            "Lafayette CC",
+            "LCC"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Indian Creek",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Shenandoah",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Wheeler",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Danville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Brownstown Central",
+          "tier": "rare",
+          "aliases": [
+            "Brownstown"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Every tournament loss 1980-2026 on the Harrell page, one per season, state final included (Wheeler, 2010). Cardinal Ritter leads with eight. Grows by one school at most each March. From basketball.json proposedQuestions[1]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-basketball-regional-and-later-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team has beaten in an IHSAA regional, semi-state or state championship game.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "South Newton",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "South Ripley",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Winchester",
+          "tier": "schooler",
+          "aliases": [
+            "Winchester Community"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Forest Park",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Centerville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Hammond Bishop Noll",
+          "tier": "rare",
+          "aliases": [
+            "Bishop Noll",
+            "Hammond Noll",
+            "Noll"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Union County",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Providence",
+          "tier": "rare",
+          "aliases": [
+            "Our Lady of Providence",
+            "Clarksville Providence"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Bowman Academy",
+          "tier": "rare",
+          "aliases": [
+            "Bowman",
+            "Thea Bowman",
+            "Gary Bowman"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "rare",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Clarksville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Northeastern",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Linton-Stockton",
+          "tier": "rare",
+          "aliases": [
+            "Linton"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Frankton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s10"
+          ]
+        },
+        {
+          "answer": "Irvington Preparatory Academy",
+          "tier": "rare",
+          "aliases": [
+            "Irvington Prep",
+            "IPA"
+          ],
+          "sourceIds": [
+            "s10"
+          ]
+        }
+      ],
+      "notes": "Seventeen schools across 2001, 2010, 2011, 2012, 2014, 2015 and 2024. Unlike pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015 this covers 2011 (Centerville, Hammond Bishop Noll), 2001 (South Newton) and 2024 (Irvington Prep), and counts wins only. State-final scores also match the IHSAA records book. Overlap with the existing question is large; the owner may prefer to widen that one instead (see additions). From basketball.json proposedQuestions[2]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-basketball-head-coaches-since-2000",
+      "category": "Athletics",
+      "text": "Name a head coach of the Park Tudor girls basketball team since 2000.",
+      "type": "person",
+      "answers": [
+        {
+          "answer": "Michael Smiley",
+          "tier": "plankton",
+          "aliases": [
+            "Mike Smiley",
+            "Smiley",
+            "Coach Smiley"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "J.R. Shelt",
+          "tier": "schooler",
+          "aliases": [
+            "Shelt"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Azjah Bass",
+          "tier": "schooler",
+          "aliases": [
+            "Bass"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Tangi Jackson-Nibbs",
+          "tier": "rare",
+          "aliases": [
+            "Tangi Jackson",
+            "Jackson Nibbs"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Rob Albright",
+          "tier": "rare",
+          "aliases": [
+            "Albright"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Dave Heffern",
+          "tier": "rare",
+          "aliases": [
+            "David Heffern",
+            "Heffern"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Barb Skinner",
+          "tier": "rare",
+          "aliases": [
+            "Barbara Skinner",
+            "Skinner"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Bill Silvey",
+          "tier": "rare",
+          "aliases": [
+            "Silvey"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        },
+        {
+          "answer": "Marc Lickliter",
+          "tier": "rare",
+          "aliases": [
+            "Mark Lickliter",
+            "Lickliter"
+          ],
+          "sourceIds": [
+            "s11"
+          ]
+        }
+      ],
+      "notes": "Nine answers from the Harrell girls past-seasons page, which starts in 2000-01. Names are spelled as Harrell prints them, except Smiley, whom MaxPreps lists as Michael. From basketball.json proposedQuestions[5]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-basketball-wins-2025-26",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls basketball team beat in the 2025-26 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Covenant Christian",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Herron"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Tindley",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Greenwood",
+          "tier": "rare",
+          "aliases": [
+            "Greenwood High School"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Richmond",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Beech Grove",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethesda"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Anderson Preparatory Academy",
+          "tier": "rare",
+          "aliases": [
+            "Anderson Prep",
+            "APA"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA",
+            "Greenwood Christian"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "rare",
+          "aliases": [
+            "Tech",
+            "IATHS",
+            "Arsenal Technical",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Riverside",
+          "tier": "rare",
+          "aliases": [
+            "Herron-Riverside",
+            "Indianapolis Riverside"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        }
+      ],
+      "notes": "Twelve wins against twelve schools in the 12-12 season, matching Harrell. Frozen to one season. Greenwood (the public school) and Greenwood Christian Academy are separate answers, so bare \"Greenwood\" must stay with the public school only. From basketball.json proposedQuestions[6]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-basketball-losses-2025-26",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls basketball team in the 2025-26 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Monrovia",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "schooler",
+          "aliases": [
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "rare",
+          "aliases": [
+            "WC"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "rare",
+          "aliases": [
+            "BD"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Perry Meridian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Purdue Polytechnic",
+          "tier": "rare",
+          "aliases": [
+            "Purdue Poly",
+            "Purdue Polytechnic Englewood",
+            "Purdue Englewood"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Guerin"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        },
+        {
+          "answer": "Crispus Attucks",
+          "tier": "rare",
+          "aliases": [
+            "Attucks",
+            "ICAHS",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s12"
+          ]
+        }
+      ],
+      "notes": "Twelve losses to eleven schools; Monrovia won twice, the second time in the sectional semifinal at Park Tudor. Frozen to one season. From basketball.json proposedQuestions[7]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-basketball-losses-2025-26",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor boys basketball team in the 2025-26 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "North Central",
+          "tier": "plankton",
+          "aliases": [
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Roncalli",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Roncalli"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "rare",
+          "aliases": [
+            "LC"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "rare",
+          "aliases": [
+            "LN"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "rare",
+          "aliases": [
+            "Chatard",
+            "IBCHS",
+            "Indianapolis Chatard",
+            "Indianapolis Bishop Chatard"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Terre Haute North Vigo",
+          "tier": "rare",
+          "aliases": [
+            "Terre Haute North",
+            "TH North"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "ICRHS",
+            "Indianapolis Cardinal Ritter"
+          ],
+          "sourceIds": [
+            "s13"
+          ]
+        }
+      ],
+      "notes": "Nine losses to nine schools. Complements pt-pt-opponents-boys-basketball-wins-2025-26. Frozen to one season. From basketball.json proposedQuestions[8]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-basketball-tournament-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls basketball team has beaten in the IHSAA state tournament.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Crispus Attucks",
+          "tier": "plankton",
+          "aliases": [
+            "Attucks",
+            "Indianapolis Attucks",
+            "Indianapolis Crispus Attucks"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Northwest",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Northwest"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Lapel",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Blue River Valley",
+          "tier": "rare",
+          "aliases": [
+            "Blue River",
+            "BRV"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Tri",
+          "tier": "rare",
+          "aliases": [
+            "Tri High",
+            "Tri High School"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Wapahani",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Indian Creek",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Guerin"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Indianapolis Marshall",
+          "tier": "rare",
+          "aliases": [
+            "John Marshall",
+            "Indpls. Marshall"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Howe",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Howe",
+            "Thomas Carr Howe",
+            "T.C. Howe"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Broad Ripple",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Broad Ripple"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Arlington",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Arlington"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Cascade",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Western Boone",
+          "tier": "rare",
+          "aliases": [
+            "WeBo"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Riverside",
+          "tier": "rare",
+          "aliases": [
+            "Herron-Riverside",
+            "Indianapolis Riverside"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        }
+      ],
+      "notes": "Thirty tournament wins 1985-2026 on the Harrell girls page (starts 1982); all are sectional games except the 1999 regional win over Wapahani. Open-ended. From basketball.json proposedQuestions[9]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-basketball-tournament-exits",
+      "category": "Athletics",
+      "text": "Name a school that has knocked the Park Tudor girls basketball team out of the IHSAA state tournament.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Scecina",
+          "tier": "plankton",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina",
+            "ISMHS",
+            "Indianapolis Scecina Memorial"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Northwest",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Northwest"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "schooler",
+          "aliases": [
+            "Tech",
+            "Arsenal Technical",
+            "Indianapolis Arsenal Tech",
+            "IATHS",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Broad Ripple",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Broad Ripple",
+            "BR",
+            "BRHS"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis North Central",
+            "NC",
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Tri",
+          "tier": "rare",
+          "aliases": [
+            "Tri High",
+            "Tri High School"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Clinton Prairie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Rossville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "North Putnam",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Indian Creek",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Western Boone",
+          "tier": "rare",
+          "aliases": [
+            "WeBo"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "UHS"
+          ],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Sheridan",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s14"
+          ]
+        }
+      ],
+      "notes": "Every girls tournament loss 1982-2026 on the Harrell page. Heritage Christian has done it seven times. From basketball.json proposedQuestions[10]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "football-wins-2024-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor football team beat in the 2024, 2025 or 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Tindley",
+          "tier": "plankton",
+          "aliases": [
+            "Charles A. Tindley",
+            "Tindley Accelerated"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Shortridge",
+            "Shortridge High School"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16",
+            "s17"
+          ]
+        },
+        {
+          "answer": "Union City",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "George Washington",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Washington",
+            "Indianapolis George Washington",
+            "GW"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "answer": "Christel House",
+          "tier": "rare",
+          "aliases": [
+            "Christel House Academy"
+          ],
+          "sourceIds": [
+            "s15"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Purdue Polytechnic",
+          "tier": "rare",
+          "aliases": [
+            "Purdue Poly",
+            "Purdue Poly Englewood",
+            "Purdue Polytechnic Englewood"
+          ],
+          "sourceIds": [
+            "s16"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA",
+            "Greenwood Christian"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Blackhawk Christian",
+          "tier": "rare",
+          "aliases": [
+            "Blackhawk Christian",
+            "Blackhawk",
+            "FWBC"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "South Newton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Edinburgh",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s17"
+          ]
+        }
+      ],
+      "notes": "Sixteen wins over three seasons against eleven different schools. MaxPreps prints Greenwood Christian as \"GCA\", Fort Wayne Blackhawk Christian as \"FWBC\" and Purdue Polytechnic as \"Purdue Poly Englewood\" in 2025; the full names come from the link slugs. A 2026-only or 2025-and-2026 version is in tooThin. From football-soccer.json proposedQuestions[0]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "football-tournament-opponents-2020-2026",
+      "category": "Athletics",
+      "text": "Name a school Park Tudor played in the IHSAA football tournament from 2020 through 2026.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Indianapolis Lutheran",
+          "tier": "plankton",
+          "aliases": [
+            "Lutheran",
+            "Indy Lutheran"
+          ],
+          "sourceIds": [
+            "s15",
+            "s16",
+            "s18"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "schooler",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s17"
+          ]
+        },
+        {
+          "answer": "Fountain Central",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s19",
+            "s20"
+          ]
+        },
+        {
+          "answer": "Clinton Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s19"
+          ]
+        },
+        {
+          "answer": "North Vermillion",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s19"
+          ]
+        },
+        {
+          "answer": "North Judson-San Pierre",
+          "tier": "rare",
+          "aliases": [
+            "North Judson",
+            "NJSP"
+          ],
+          "sourceIds": [
+            "s19",
+            "s20"
+          ]
+        },
+        {
+          "answer": "Clinton Prairie",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s20"
+          ]
+        },
+        {
+          "answer": "Traders Point Christian",
+          "tier": "rare",
+          "aliases": [
+            "Traders Point",
+            "Traders Point Academy",
+            "TPCA",
+            "Traders Point Christian Academy"
+          ],
+          "sourceIds": [
+            "s20"
+          ]
+        },
+        {
+          "answer": "Sheridan",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s18"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s21"
+          ]
+        }
+      ],
+      "notes": "Every postseason opponent over seven tournaments, win or lose. Indianapolis Lutheran ended three of them (2021, 2025, 2026) and North Judson-San Pierre two (2022, 2023). From football-soccer.json proposedQuestions[3]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-soccer-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys soccer team beat in the 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "ISI",
+            "International",
+            "International School"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Hamilton Heights",
+          "tier": "schooler",
+          "aliases": [
+            "Heights",
+            "HH"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge",
+            "Shortridge High School"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "rare",
+          "aliases": [
+            "Chatard",
+            "Indianapolis Bishop Chatard",
+            "IBCHS"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethesda"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "rare",
+          "aliases": [
+            "Herron High School"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Greenfield-Central",
+          "tier": "rare",
+          "aliases": [
+            "Greenfield"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "rare",
+          "aliases": [
+            "Pike High School"
+          ],
+          "sourceIds": [
+            "s22"
+          ]
+        }
+      ],
+      "notes": "Eleven wins over ten schools (Heritage Christian twice). Pike is a \"W 2-2\" in the county tournament, so it counts as a win on the page but was level after regulation; drop it if the game wants outright wins only, which leaves nine. Pike is printed W 2-2 (county tournament, level after regulation) and is kept as a win, as MaxPreps prints it. From football-soccer.json proposedQuestions[5]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-soccer-tournament-wins-2021-2024",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys soccer team beat in the IHSAA tournament from 2021 through 2024, the four years it won a regional.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Guerin Catholic",
+          "tier": "plankton",
+          "aliases": [
+            "Guerin",
+            "St. Theodore Guerin"
+          ],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "Tri-West",
+          "tier": "schooler",
+          "aliases": [
+            "Tri-West Hendricks"
+          ],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s23",
+            "s24"
+          ]
+        },
+        {
+          "answer": "Jay County",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "West Lafayette",
+          "tier": "rare",
+          "aliases": [
+            "West Side"
+          ],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "UHS",
+            "University High"
+          ],
+          "sourceIds": [
+            "s25",
+            "s26",
+            "s24"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina"
+          ],
+          "sourceIds": [
+            "s25",
+            "s26"
+          ]
+        },
+        {
+          "answer": "Muncie Burris",
+          "tier": "rare",
+          "aliases": [
+            "Burris",
+            "Burris Laboratory School"
+          ],
+          "sourceIds": [
+            "s25",
+            "s26"
+          ]
+        },
+        {
+          "answer": "Argos",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s25"
+          ]
+        },
+        {
+          "answer": "Faith Christian",
+          "tier": "rare",
+          "aliases": [
+            "Faith",
+            "Lafayette Faith Christian"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA",
+            "Greenwood Christian"
+          ],
+          "sourceIds": [
+            "s26"
+          ]
+        },
+        {
+          "answer": "Liberty Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s24"
+          ]
+        },
+        {
+          "answer": "Carroll",
+          "tier": "rare",
+          "aliases": [
+            "Flora Carroll"
+          ],
+          "sourceIds": [
+            "s24"
+          ]
+        }
+      ],
+      "notes": "Postseason wins only. Three of them were level after overtime and are printed as wins (Heritage Christian 2021, Muncie Burris 2023, West Lafayette 2024). The 2022 run ended with the 9-0 state final over Greenwood Christian. From football-soccer.json proposedQuestions[7]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-soccer-title-run-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls soccer team beat in the IHSAA tournament in a state championship season (2019, 2022 or 2023).",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Lapel",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s27"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s27",
+            "s28",
+            "s29"
+          ]
+        },
+        {
+          "answer": "Muncie Burris",
+          "tier": "schooler",
+          "aliases": [
+            "Burris",
+            "Burris Laboratory School"
+          ],
+          "sourceIds": [
+            "s27",
+            "s28"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethesda"
+          ],
+          "sourceIds": [
+            "s27",
+            "s29"
+          ]
+        },
+        {
+          "answer": "Evansville Mater Dei",
+          "tier": "rare",
+          "aliases": [
+            "Mater Dei"
+          ],
+          "sourceIds": [
+            "s27",
+            "s28"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Canterbury",
+          "tier": "rare",
+          "aliases": [
+            "Canterbury",
+            "FW Canterbury"
+          ],
+          "sourceIds": [
+            "s27",
+            "s28"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Scecina Memorial",
+            "Indianapolis Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina"
+          ],
+          "sourceIds": [
+            "s28"
+          ]
+        },
+        {
+          "answer": "Greenwood Christian Academy",
+          "tier": "rare",
+          "aliases": [
+            "GCA",
+            "Greenwood Christian"
+          ],
+          "sourceIds": [
+            "s28"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s28"
+          ]
+        },
+        {
+          "answer": "Indianapolis Lutheran",
+          "tier": "rare",
+          "aliases": [
+            "Lutheran",
+            "Indy Lutheran"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "Triton Central",
+          "tier": "rare",
+          "aliases": [
+            "TC"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "Southmont",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "Evansville Day",
+          "tier": "rare",
+          "aliases": [
+            "Evansville Day School"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        },
+        {
+          "answer": "Lafayette Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Central Catholic",
+            "LCC",
+            "Lafayette CC"
+          ],
+          "sourceIds": [
+            "s29"
+          ]
+        }
+      ],
+      "notes": "Twenty postseason wins over fourteen schools. Heritage Christian lost to Park Tudor in all three runs. Fort Wayne Canterbury lost the 2022 and 2023 finals and Lafayette Central Catholic the 2019 final. From football-soccer.json proposedQuestions[8]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-soccer-losses-2024-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls soccer team in the 2024, 2025 or 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Mt. Vernon",
+          "tier": "plankton",
+          "aliases": [
+            "Mount Vernon"
+          ],
+          "sourceIds": [
+            "s30"
+          ]
+        },
+        {
+          "answer": "Lawrence North",
+          "tier": "schooler",
+          "aliases": [
+            "LN"
+          ],
+          "sourceIds": [
+            "s30",
+            "s31"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "schooler",
+          "aliases": [
+            "Guerin",
+            "St. Theodore Guerin"
+          ],
+          "sourceIds": [
+            "s30"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s31",
+            "s32"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "rare",
+          "aliases": [
+            "Zville"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "answer": "Cathedral",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Cathedral",
+            "Cathedral High School"
+          ],
+          "sourceIds": [
+            "s31",
+            "s32"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "rare",
+          "aliases": [
+            "CG"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "answer": "Mishawaka Marian",
+          "tier": "rare",
+          "aliases": [
+            "Marian"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "rare",
+          "aliases": [
+            "FHS"
+          ],
+          "sourceIds": [
+            "s32"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "rare",
+          "aliases": [
+            "Chatard",
+            "Indianapolis Bishop Chatard",
+            "IBCHS"
+          ],
+          "sourceIds": [
+            "s32"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit Preparatory",
+            "BJPHS",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s32"
+          ]
+        }
+      ],
+      "notes": "Fourteen losses in three seasons. Guerin Catholic appears only through the 2026 sectional final shootout (0-0, 4-2 on penalties per the IHSAA bracket), and one of the two Lawrence North losses in 2026 is also a level score. From football-soccer.json proposedQuestions[9]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "soccer-tournament-exits-2019-2026",
+      "category": "Athletics",
+      "text": "Name a school that knocked a Park Tudor soccer team, boys or girls, out of the IHSAA tournament from 2019 through 2026.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Lakewood Park Christian",
+          "tier": "plankton",
+          "aliases": [
+            "Lakewood Park"
+          ],
+          "sourceIds": [
+            "s33"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s34"
+          ]
+        },
+        {
+          "answer": "Westview",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s24"
+          ]
+        },
+        {
+          "answer": "Bethany Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethany"
+          ],
+          "sourceIds": [
+            "s25"
+          ]
+        },
+        {
+          "answer": "Fort Wayne Concordia Lutheran",
+          "tier": "rare",
+          "aliases": [
+            "Concordia Lutheran",
+            "Concordia",
+            "Fort Wayne Concordia",
+            "FWCL"
+          ],
+          "sourceIds": [
+            "s23"
+          ]
+        },
+        {
+          "answer": "Guerin Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Guerin",
+            "St. Theodore Guerin"
+          ],
+          "sourceIds": [
+            "s35",
+            "s22",
+            "s30"
+          ]
+        },
+        {
+          "answer": "Lafayette Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Central Catholic",
+            "LCC",
+            "Lafayette CC"
+          ],
+          "sourceIds": [
+            "s36"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit Preparatory",
+            "BJPHS",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s37",
+            "s32"
+          ]
+        },
+        {
+          "answer": "Mishawaka Marian",
+          "tier": "rare",
+          "aliases": [
+            "Marian"
+          ],
+          "sourceIds": [
+            "s31"
+          ]
+        }
+      ],
+      "notes": "Twelve eliminations (seven boys, five girls) by nine schools. The three state-title teams (girls 2019, 2022, 2023; boys 2022) were not eliminated. Overlaps the existing postseason-exits question only for Guerin Catholic and Mishawaka Marian. From football-soccer.json proposedQuestions[12]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-lacrosse-losses-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls lacrosse team in the 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Cathedral",
+          "tier": "plankton",
+          "aliases": [
+            "Cathedral High School",
+            "Cathedral HS",
+            "Indianapolis Cathedral",
+            "Indy Cathedral",
+            "Cathedral Irish",
+            "Catherdral"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "schooler",
+          "aliases": [
+            "Zionsville High School",
+            "Zionsville HS",
+            "ZHS",
+            "Z-ville",
+            "Zionsville Community",
+            "Zionsvile",
+            "Zionville",
+            "Zionsville Eagles"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Hamilton Southeastern",
+          "tier": "schooler",
+          "aliases": [
+            "Hamilton Southeastern High School",
+            "Hamilton Southeastern HS",
+            "HSE",
+            "HSE High School",
+            "HSEHS",
+            "Hamilton SE",
+            "Hamilton Southeastren"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Crown Point",
+          "tier": "rare",
+          "aliases": [
+            "Crown Point High School",
+            "Crown Point HS",
+            "CP"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "rare",
+          "aliases": [
+            "Brownsburg High School",
+            "Brownsburg HS",
+            "Brownsberg",
+            "Brownburg",
+            "Brownsburgh",
+            "Brownsburg Bulldogs"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf High School",
+            "Brebeuf HS",
+            "Brebeuf Jesuit High School",
+            "Brebeuf Jesuit HS",
+            "BJPHS",
+            "BJP",
+            "BJPS",
+            "Brebeuf Jesuit Prep",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [
+            "Heritage Christian High School",
+            "Heritage Christian HS",
+            "Heritage Christian School",
+            "Indianapolis Heritage Christian",
+            "Heritage Chrisitan"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Culver",
+          "tier": "rare",
+          "aliases": [
+            "Culver Academy",
+            "Culver Military",
+            "Culver Military Academy",
+            "CMA",
+            "Culver Girls Academy",
+            "CGA",
+            "The Culver Academies",
+            "Culver Eagles",
+            "Colver",
+            "Culver Academies"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "rare",
+          "aliases": [
+            "Chatard",
+            "Chatard High School",
+            "Chatard HS",
+            "Bishop Chatard High School",
+            "Bishop Chatard HS",
+            "IBCHS",
+            "Indianapolis Bishop Chatard",
+            "Indianapolis Chatard",
+            "Bishop Chatard Trojans"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Westfield",
+          "tier": "rare",
+          "aliases": [
+            "Westfield High School",
+            "Westfield HS",
+            "WHS",
+            "Westfeild",
+            "Westfield Shamrocks"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Evansville Memorial",
+          "tier": "rare",
+          "aliases": [
+            "Evansville Memorial High School",
+            "Evansville Memorial HS",
+            "Reitz Memorial",
+            "Reitz Memorial High School",
+            "Reitz Memorial HS",
+            "Evansville Reitz Memorial"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        },
+        {
+          "answer": "Carmel",
+          "tier": "rare",
+          "aliases": [
+            "Carmel High School",
+            "Carmel HS",
+            "Carmel Greyhounds",
+            "Carmal",
+            "Carmell"
+          ],
+          "sourceIds": [
+            "s38"
+          ]
+        }
+      ],
+      "notes": "Closed set of 12 from the 4-12 spring 2026 season on MaxPreps. Carmel is the playoff loss (17-6). Crown Point won 11-10 in overtime. From lacrosse-hockey-crew-other.json proposedQuestions[1]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-lacrosse-losses-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor boys lacrosse team in the 2025 or 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Bishop Chatard",
+          "tier": "plankton",
+          "aliases": [
+            "Chatard",
+            "Chatard High School",
+            "Chatard HS",
+            "Bishop Chatard High School",
+            "Bishop Chatard HS",
+            "IBCHS",
+            "Indianapolis Bishop Chatard",
+            "Indianapolis Chatard",
+            "Bishop Chatard Trojans"
+          ],
+          "sourceIds": [
+            "s39",
+            "s40"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "schooler",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf High School",
+            "Brebeuf HS",
+            "Brebeuf Jesuit High School",
+            "Brebeuf Jesuit HS",
+            "BJPHS",
+            "BJP",
+            "BJPS",
+            "Brebeuf Jesuit Prep",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s39",
+            "s40"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "schooler",
+          "aliases": [
+            "Brownsburg High School",
+            "Brownsburg HS",
+            "Brownsberg",
+            "Brownburg",
+            "Brownsburgh",
+            "Brownsburg Bulldogs"
+          ],
+          "sourceIds": [
+            "s39",
+            "s40"
+          ]
+        },
+        {
+          "answer": "Oak Park-River Forest",
+          "tier": "rare",
+          "aliases": [
+            "OPRF",
+            "Oak Park",
+            "Oak Park & River Forest",
+            "OPRFHS"
+          ],
+          "sourceIds": [
+            "s39"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [
+            "Heritage Christian High School",
+            "Heritage Christian HS",
+            "Heritage Christian School",
+            "Indianapolis Heritage Christian",
+            "Heritage Chrisitan"
+          ],
+          "sourceIds": [
+            "s39"
+          ]
+        },
+        {
+          "answer": "South Bend Saint Joseph",
+          "tier": "rare",
+          "aliases": [
+            "St Joseph",
+            "St Joseph High School",
+            "St Joseph HS",
+            "Saint Joseph",
+            "Saint Joseph High School",
+            "Saint Joseph HS",
+            "St. Joe",
+            "St. Joseph's High School",
+            "South Bend St. Joe"
+          ],
+          "sourceIds": [
+            "s39"
+          ]
+        },
+        {
+          "answer": "Noblesville",
+          "tier": "rare",
+          "aliases": [
+            "Noblesville High School",
+            "Noblesville HS",
+            "Nobelsville",
+            "Noblesvile",
+            "Nobleville",
+            "Noblesville Millers"
+          ],
+          "sourceIds": [
+            "s40"
+          ]
+        },
+        {
+          "answer": "Libertyville",
+          "tier": "rare",
+          "aliases": [
+            "Libertyville High School"
+          ],
+          "sourceIds": [
+            "s40"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "rare",
+          "aliases": [
+            "North Central High School",
+            "North Central HS",
+            "NC",
+            "North Central Indianapolis",
+            "Indianapolis North Central",
+            "North Central Indy",
+            "North Centrel"
+          ],
+          "sourceIds": [
+            "s40"
+          ]
+        }
+      ],
+      "notes": "Closed set of 9 across 13 losses (6 in 2026, 7 in 2025). Chatard beat Park Tudor three times in the span, the last in the 2025 playoffs. Saint Joseph ended the 2026 season. From lacrosse-hockey-crew-other.json proposedQuestions[2]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "lacrosse-out-of-state-opponents",
+      "category": "Athletics",
+      "text": "Name an out-of-state school a Park Tudor lacrosse team, boys or girls, has played.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Oak Park-River Forest",
+          "tier": "plankton",
+          "aliases": [
+            "OPRF",
+            "Oak Park",
+            "Oak Park & River Forest",
+            "OPRFHS"
+          ],
+          "sourceIds": [
+            "s39"
+          ]
+        },
+        {
+          "answer": "Nazareth Academy",
+          "tier": "schooler",
+          "aliases": [
+            "Nazareth",
+            "Naz",
+            "Nazareth HS",
+            "Nazereth",
+            "Nazarath"
+          ],
+          "sourceIds": [
+            "s39"
+          ]
+        },
+        {
+          "answer": "Libertyville",
+          "tier": "schooler",
+          "aliases": [
+            "Libertyville High School"
+          ],
+          "sourceIds": [
+            "s40"
+          ]
+        },
+        {
+          "answer": "Lane Tech",
+          "tier": "rare",
+          "aliases": [
+            "Lane Tech College Prep",
+            "Lane"
+          ],
+          "sourceIds": [
+            "s41"
+          ]
+        },
+        {
+          "answer": "Maine South",
+          "tier": "rare",
+          "aliases": [
+            "Maine South High School"
+          ],
+          "sourceIds": [
+            "s42"
+          ]
+        },
+        {
+          "answer": "Ravenwood",
+          "tier": "rare",
+          "aliases": [
+            "Ravenwood High School"
+          ],
+          "sourceIds": [
+            "s43"
+          ]
+        },
+        {
+          "answer": "Franklin",
+          "tier": "rare",
+          "aliases": [
+            "Franklin TN",
+            "Franklin Tennessee"
+          ],
+          "sourceIds": [
+            "s43",
+            "s44"
+          ]
+        },
+        {
+          "answer": "Harpeth Hall",
+          "tier": "rare",
+          "aliases": [
+            "Harpeth Hall School"
+          ],
+          "sourceIds": [
+            "s44"
+          ]
+        },
+        {
+          "answer": "St. Ursula Academy",
+          "tier": "rare",
+          "aliases": [
+            "St. Ursula",
+            "Saint Ursula",
+            "SUA"
+          ],
+          "sourceIds": [
+            "s44"
+          ]
+        },
+        {
+          "answer": "Bloomington Central Catholic",
+          "tier": "rare",
+          "aliases": [
+            "Central Catholic",
+            "BCCHS",
+            "Central Catholic High School"
+          ],
+          "sourceIds": [
+            "s45"
+          ]
+        }
+      ],
+      "notes": "Ten verified from the seasons read on MaxPreps (boys 2016, 2018, 2021-2026; girls 2013-2015, 2019, 2021-2026); every state and city was confirmed from the opponent link slug: Oak Park IL, LaGrange Park IL, Libertyville IL, Chicago IL, Park Ridge IL (Maine South), Brentwood TN (Ravenwood), Franklin TN, Nashville TN (Harpeth Hall), Cincinnati OH (St. Ursula Academy), Bloomington IL. Open set: seasons not read may hold more. \"KU (CO-OP)\" of Kalamazoo, MI (2025) is Kalamazoo United, a two-school co-op, and stays out of a school list. \"Franklin\" here is the Tennessee school; Franklin Community (Indiana) is a different opponent, so bare \"Franklin\" is risky if both questions run. Franklin is Franklin High School in Franklin, Tennessee, and Bloomington Central Catholic is in Bloomington, Illinois; their display names drop the parentheses the research used. From lacrosse-hockey-crew-other.json proposedQuestions[4]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-tennis-sectional-years-2009-2026",
+      "category": "Athletics",
+      "text": "Name a year from 2009 through 2026 in which the Park Tudor girls tennis team won an IHSAA sectional title.",
+      "type": "generic",
+      "answers": [
+        {
+          "answer": "2009",
+          "tier": "plankton",
+          "aliases": [
+            "'09"
+          ],
+          "sourceIds": [
+            "s46"
+          ]
+        },
+        {
+          "answer": "2010",
+          "tier": "schooler",
+          "aliases": [
+            "'10"
+          ],
+          "sourceIds": [
+            "s47"
+          ]
+        },
+        {
+          "answer": "2013",
+          "tier": "schooler",
+          "aliases": [
+            "'13"
+          ],
+          "sourceIds": [
+            "s48"
+          ]
+        },
+        {
+          "answer": "2014",
+          "tier": "rare",
+          "aliases": [
+            "'14"
+          ],
+          "sourceIds": [
+            "s49"
+          ]
+        },
+        {
+          "answer": "2016",
+          "tier": "rare",
+          "aliases": [
+            "'16"
+          ],
+          "sourceIds": [
+            "s50"
+          ]
+        },
+        {
+          "answer": "2017",
+          "tier": "rare",
+          "aliases": [
+            "'17"
+          ],
+          "sourceIds": [
+            "s51"
+          ]
+        },
+        {
+          "answer": "2018",
+          "tier": "rare",
+          "aliases": [
+            "'18"
+          ],
+          "sourceIds": [
+            "s52"
+          ]
+        },
+        {
+          "answer": "2019",
+          "tier": "rare",
+          "aliases": [
+            "'19"
+          ],
+          "sourceIds": [
+            "s53"
+          ]
+        },
+        {
+          "answer": "2021",
+          "tier": "rare",
+          "aliases": [
+            "'21"
+          ],
+          "sourceIds": [
+            "s54"
+          ]
+        },
+        {
+          "answer": "2022",
+          "tier": "rare",
+          "aliases": [
+            "'22"
+          ],
+          "sourceIds": [
+            "s55"
+          ]
+        },
+        {
+          "answer": "2023",
+          "tier": "rare",
+          "aliases": [
+            "'23"
+          ],
+          "sourceIds": [
+            "s56"
+          ]
+        },
+        {
+          "answer": "2024",
+          "tier": "rare",
+          "aliases": [
+            "'24"
+          ],
+          "sourceIds": [
+            "s57"
+          ]
+        },
+        {
+          "answer": "2026",
+          "tier": "rare",
+          "aliases": [
+            "'26"
+          ],
+          "sourceIds": [
+            "s58"
+          ]
+        }
+      ],
+      "notes": "Thirteen titles. Not 2011, 2012, 2015 or 2025 (lost to Brebeuf Jesuit each time) and not 2020 (no tournament). The boys version of this question was not shipped: its answers sit almost entirely inside pt-pt2-athletics-history-boys-tennis-state-finals-years. From tennis-swim-wrestling.json proposedQuestions[1]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "tennis-postseason-wins-2009-2026",
+      "category": "Athletics",
+      "text": "Name a school a Park Tudor tennis team, boys or girls, beat in an IHSAA sectional, regional or semi-state match from 2009 through 2026.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "International",
+            "ISI"
+          ],
+          "sourceIds": [
+            "s59",
+            "s58"
+          ]
+        },
+        {
+          "answer": "Pike",
+          "tier": "schooler",
+          "aliases": [
+            "Pike High School"
+          ],
+          "sourceIds": [
+            "s60",
+            "s57"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "schooler",
+          "aliases": [
+            "Brebeuf",
+            "Brebeuf Jesuit Preparatory",
+            "BJPHS",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s60",
+            "s58"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "rare",
+          "aliases": [
+            "Arsenal Technical",
+            "Indianapolis Tech",
+            "Tech",
+            "IATHS",
+            "Indianapolis Arsenal Technical"
+          ],
+          "sourceIds": [
+            "s61",
+            "s52"
+          ]
+        },
+        {
+          "answer": "Perry Meridian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s62",
+            "s63"
+          ]
+        },
+        {
+          "answer": "Plainfield",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s62",
+            "s64"
+          ]
+        },
+        {
+          "answer": "Brownsburg",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s65",
+            "s66"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s65",
+            "s67"
+          ]
+        },
+        {
+          "answer": "Lebanon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s68"
+          ]
+        },
+        {
+          "answer": "Terre Haute South",
+          "tier": "rare",
+          "aliases": [
+            "TH South",
+            "Terre Haute South Vigo"
+          ],
+          "sourceIds": [
+            "s65",
+            "s69"
+          ]
+        },
+        {
+          "answer": "Ben Davis",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s70",
+            "s66"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s70",
+            "s67"
+          ]
+        },
+        {
+          "answer": "Avon",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s71",
+            "s72"
+          ]
+        },
+        {
+          "answer": "Terre Haute North Vigo",
+          "tier": "rare",
+          "aliases": [
+            "TH North",
+            "Terre Haute North"
+          ],
+          "sourceIds": [
+            "s71"
+          ]
+        },
+        {
+          "answer": "Richmond",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s73",
+            "s74"
+          ]
+        },
+        {
+          "answer": "Franklin Community",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s75",
+            "s64"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "rare",
+          "aliases": [
+            "CG"
+          ],
+          "sourceIds": [
+            "s76",
+            "s77"
+          ]
+        },
+        {
+          "answer": "Fountain Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s78"
+          ]
+        },
+        {
+          "answer": "Centerville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s62"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s74"
+          ]
+        },
+        {
+          "answer": "East Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s79"
+          ]
+        },
+        {
+          "answer": "South Vermillion",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s80"
+          ]
+        }
+      ],
+      "notes": "Nineteen schools. State finals opponents are left out because pt-pt2-athletics-history-tennis-state-finals-opponents covers them. Centerville (2009 semi-state) was added at verification from the 2009-10 regional and semi-state bracket. Accepting a bare \"Franklin\" for Franklin Community is a judgement call: Franklin Central (Indianapolis) and Franklin County (Brookville) are different schools. Eighteen schools. Franklin Community (2009 semi-state, 5-0) was added at verification from the 2008-09 regional and semi-state bracket. State finals opponents are left out; the existing state finals question covers them. Merged from the boys and girls proposals in research/athletics2/tennis-swim-wrestling.json (answer Jaccard 0.68 between them), so one question serves both teams. From tennis-swim-wrestling.json proposedQuestions[4] + tennis-swim-wrestling.json proposedQuestions[5]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "boys-tennis-opponents-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school Park Tudor faced in boys tennis in the 2025 or 2026 season, in a dual match, the PAAC tournament or the sectional.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Guerin Catholic",
+          "tier": "plankton",
+          "aliases": [
+            "Guerin"
+          ],
+          "sourceIds": [
+            "s81"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "schooler",
+          "aliases": [
+            "CG"
+          ],
+          "sourceIds": [
+            "s82"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s83"
+          ]
+        },
+        {
+          "answer": "Noblesville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s84"
+          ]
+        },
+        {
+          "answer": "Carmel",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s85"
+          ]
+        },
+        {
+          "answer": "International School of Indiana",
+          "tier": "rare",
+          "aliases": [
+            "International",
+            "ISI"
+          ],
+          "sourceIds": [
+            "s59"
+          ]
+        },
+        {
+          "answer": "Brebeuf Jesuit",
+          "tier": "rare",
+          "aliases": [
+            "Brebeuf",
+            "BJPHS",
+            "Brebeuf Jesuit Preparatory",
+            "Brebeuf Prep"
+          ],
+          "sourceIds": [
+            "s59"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "UHS"
+          ],
+          "sourceIds": [
+            "s86"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s86"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s86"
+          ]
+        }
+      ],
+      "notes": "Ten verified. This is the verified list for the earlier proposal \"Name a school Park Tudor plays in boys tennis.\" Pike is in the sectional field both years but did not meet Park Tudor; accept it only if the wording says \"in Park Tudor's sectional\". Fishers has no posted score in either year. Muncie Burris is named as an opponent on two schools' PAAC tournament event pages but is not in the published team scores, so it is left out. The Shirley Invitational field (Aug 30, 2025) is unknown, so more schools may be correct. Verification: the 2025 dual rows were confirmed on the opponents' event pages for that season; the cited team pages now show only 2026-27. From tennis-swim-wrestling.json proposedQuestions[6]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-swimming-sectional-2026-behind",
+      "category": "Athletics",
+      "text": "Name a school that finished behind Park Tudor in the team scores at the 2026 IHSAA girls swimming and diving sectional.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Ben Davis",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Tri-West",
+          "tier": "schooler",
+          "aliases": [
+            "Tri-West Hendricks"
+          ],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "rare",
+          "aliases": [
+            "Ritter",
+            "Indianapolis Cardinal Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s87"
+          ]
+        },
+        {
+          "answer": "Decatur Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s87"
+          ]
+        }
+      ],
+      "notes": "Exactly eight scoring teams finished behind Park Tudor, which was fourth with 257 points at Decatur Central on Feb 7, 2026. Arsenal Tech, Crispus Attucks and George Washington were assigned to the sectional but do not appear in the team scores; decide whether to accept them. From tennis-swim-wrestling.json proposedQuestions[7]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-swimming-state-finals-2026-ahead",
+      "category": "Athletics",
+      "text": "Name a school that finished ahead of Park Tudor at the 2026 IHSAA girls swimming and diving state finals.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Carmel",
+          "tier": "plankton",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Carroll",
+          "tier": "schooler",
+          "aliases": [
+            "Fort Wayne Carroll"
+          ],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Fishers",
+          "tier": "schooler",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Zionsville",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Penn",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Hamilton Southeastern",
+          "tier": "rare",
+          "aliases": [
+            "HSE"
+          ],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Chesterton",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Valparaiso",
+          "tier": "rare",
+          "aliases": [
+            "Valpo"
+          ],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Center Grove",
+          "tier": "rare",
+          "aliases": [
+            "CG"
+          ],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Munster",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "North Central",
+          "tier": "rare",
+          "aliases": [
+            "North Central Indianapolis"
+          ],
+          "sourceIds": [
+            "s88"
+          ]
+        },
+        {
+          "answer": "Homestead",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s88"
+          ]
+        }
+      ],
+      "notes": "Park Tudor was 13th with 61.5 points on Feb 13-14, 2026 at the IU Natatorium. Twelve schools finished ahead; Carroll and Fishers tied for second with 227. From tennis-swim-wrestling.json proposedQuestions[8]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-volleyball-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls volleyball team beat in the 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "International School of Indiana",
+          "tier": "plankton",
+          "aliases": [
+            "International",
+            "ISI",
+            "International School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Providence Cristo Rey",
+          "tier": "schooler",
+          "aliases": [
+            "Cristo Rey",
+            "PCR",
+            "Providence Cristo Rey High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Speedway",
+          "tier": "schooler",
+          "aliases": [
+            "Speedway High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Bethesda Christian",
+          "tier": "rare",
+          "aliases": [
+            "Bethesda"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "rare",
+          "aliases": [
+            "Herron High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Phalen Leadership Academy",
+          "tier": "rare",
+          "aliases": [
+            "Phalen",
+            "PLA"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Arsenal Tech",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Arsenal Technical",
+            "Tech",
+            "Arsenal Technical",
+            "IATHS"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Anderson Preparatory Academy",
+          "tier": "rare",
+          "aliases": [
+            "Anderson Prep",
+            "Anderson Prep Academy",
+            "APA"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "University High"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Clinton Central",
+          "tier": "rare",
+          "aliases": [
+            "Clinton Central High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Indiana School for the Deaf",
+          "tier": "rare",
+          "aliases": [
+            "ISD",
+            "School for the Deaf"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "rare",
+          "aliases": [
+            "Warren Central High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Victory College Prep",
+          "tier": "rare",
+          "aliases": [
+            "Victory",
+            "VCP",
+            "Victory College Prep Academy"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Riverside",
+          "tier": "rare",
+          "aliases": [
+            "Herron-Riverside",
+            "Indianapolis Riverside",
+            "Riverside High School"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        }
+      ],
+      "notes": "Closed set of 15 from the finished 2026 MaxPreps schedule (15-10). Victory College Prep is a forfeit win printed 'W 0-0 (FF)'; keep it or drop it, but say which in the question notes. Shortridge counts for the 3-0 conference win on Sept 12 even though Park Tudor lost the rematch on Sept 26. Riverside is the sectional win. Overlaps with pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026, which only counts 3-0 scores. Victory College Prep is a forfeit win printed W 0-0 (FF) and is kept: the forfeit is a win on the record. From volleyball-xc-golf.json proposedQuestions[0]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "girls-volleyball-losses-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls volleyball team in the 2025 or 2026 season.",
+      "type": "school",
+      "answers": [
+        {
+          "answer": "Sheridan",
+          "tier": "plankton",
+          "aliases": [
+            "Sheridan High School"
+          ],
+          "sourceIds": [
+            "s89",
+            "s90"
+          ]
+        },
+        {
+          "answer": "Cardinal Ritter",
+          "tier": "schooler",
+          "aliases": [
+            "Indianapolis Cardinal Ritter",
+            "Ritter",
+            "ICRHS"
+          ],
+          "sourceIds": [
+            "s89",
+            "s90"
+          ]
+        },
+        {
+          "answer": "Union County",
+          "tier": "schooler",
+          "aliases": [
+            "Union County High School"
+          ],
+          "sourceIds": [
+            "s89",
+            "s90"
+          ]
+        },
+        {
+          "answer": "Scecina",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Scecina Memorial",
+            "Scecina Memorial",
+            "ISMHS",
+            "Indianapolis Scecina"
+          ],
+          "sourceIds": [
+            "s89",
+            "s90"
+          ]
+        },
+        {
+          "answer": "Horizon Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Covenant Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Shortridge",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Shortridge"
+          ],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Decatur Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Lawrence Central",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s89",
+            "s90"
+          ]
+        },
+        {
+          "answer": "Heritage Christian",
+          "tier": "rare",
+          "aliases": [],
+          "sourceIds": [
+            "s89"
+          ]
+        },
+        {
+          "answer": "Herron",
+          "tier": "rare",
+          "aliases": [
+            "Herron High School"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        },
+        {
+          "answer": "University",
+          "tier": "rare",
+          "aliases": [
+            "University High School",
+            "University High"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        },
+        {
+          "answer": "Warren Central",
+          "tier": "rare",
+          "aliases": [
+            "Warren Central High School"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        },
+        {
+          "answer": "Bishop Chatard",
+          "tier": "rare",
+          "aliases": [
+            "Indianapolis Bishop Chatard",
+            "Chatard",
+            "IBCHS"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        },
+        {
+          "answer": "Southport",
+          "tier": "rare",
+          "aliases": [
+            "Southport High School"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        },
+        {
+          "answer": "Monrovia",
+          "tier": "rare",
+          "aliases": [
+            "Monrovia High School"
+          ],
+          "sourceIds": [
+            "s90"
+          ]
+        }
+      ],
+      "notes": "Closed set of 16. 2026 losses: Sheridan, Cardinal Ritter, Union County, Scecina, Horizon Christian, Covenant Christian, Shortridge, Decatur Central, Lawrence Central, Heritage Christian. 2025 losses: Sheridan, Cardinal Ritter, Union County, Herron (twice), Scecina, University, Warren Central, Bishop Chatard, Southport, Lawrence Central, Monrovia. Four of them (Shortridge, Herron, University, Warren Central) also lost to Park Tudor in the same two seasons, so they are right answers to this and to a 'beat' question. From volleyball-xc-golf.json proposedQuestions[2]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    },
+    {
+      "key": "golf-courses-2024-2026",
+      "category": "Athletics",
+      "text": "Name a golf course on a Park Tudor golf schedule, boys or girls, from 2024 through 2026.",
+      "type": "place",
+      "answers": [
+        {
+          "answer": "Coffin Golf Club",
+          "tier": "plankton",
+          "aliases": [
+            "Coffin",
+            "Coffin Golf Course"
+          ],
+          "sourceIds": [
+            "s91",
+            "s92",
+            "s93"
+          ]
+        },
+        {
+          "answer": "Maple Creek Golf Club",
+          "tier": "schooler",
+          "aliases": [
+            "Maple Creek",
+            "Maple Creek Golf Course",
+            "Maple Creek Country Club"
+          ],
+          "sourceIds": [
+            "s94",
+            "s95"
+          ]
+        },
+        {
+          "answer": "Edgewood Golf Club",
+          "tier": "schooler",
+          "aliases": [
+            "Edgewood",
+            "Edgewood GC"
+          ],
+          "sourceIds": [
+            "s96",
+            "s97"
+          ]
+        },
+        {
+          "answer": "Eagle Creek Golf Club",
+          "tier": "rare",
+          "aliases": [
+            "Eagle Creek"
+          ],
+          "sourceIds": [
+            "s92"
+          ]
+        },
+        {
+          "answer": "Smock Golf Club",
+          "tier": "rare",
+          "aliases": [
+            "Smock",
+            "Smock Golf Course"
+          ],
+          "sourceIds": [
+            "s98"
+          ]
+        },
+        {
+          "answer": "South Grove Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "South Grove"
+          ],
+          "sourceIds": [
+            "s99"
+          ]
+        },
+        {
+          "answer": "Saddlebrook Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "Saddlebrook",
+            "Saddlebrook Golf Club"
+          ],
+          "sourceIds": [
+            "s91"
+          ]
+        },
+        {
+          "answer": "Wood Wind Golf Club",
+          "tier": "rare",
+          "aliases": [
+            "Woodwind"
+          ],
+          "sourceIds": [
+            "s91"
+          ]
+        },
+        {
+          "answer": "Sarah Shank Golf Course",
+          "tier": "rare",
+          "aliases": [
+            "Sarah Shank"
+          ],
+          "sourceIds": [
+            "s100"
+          ]
+        },
+        {
+          "answer": "The Players Club",
+          "tier": "rare",
+          "aliases": [
+            "Players Club"
+          ],
+          "sourceIds": [
+            "s101"
+          ]
+        }
+      ],
+      "notes": "10 named courses. Coffin: North Central duals and invitational. Maple Creek: every sectional. Edgewood: Lapel regional (MaxPreps and one older IHSAA sheet call the Anderson course 'The Edge'; whether that is the same course was not confirmed, so it is not an alias). Eagle Creek: 2026 girls dual at Cardinal Ritter. Smock: 2025 girls Marion County Championship. South Grove: 2026 Marion County Invitational. Saddlebrook: 2026 tri-match. Wood Wind: University duals and the PAAC tournament. Sarah Shank: 2025 Marion County Invite. Players Club: 2024 boys regional. The Richmond Invitational course is not named for 2026. VERIFIER 2026-12-10: the original wording said \"played\". Seven courses have a posted result (Coffin, Maple Creek, Edgewood, Eagle Creek, South Grove, Sarah Shank, The Players Club). Smock, Saddlebrook and Wood Wind are schedule entries with no result posted (resultPosted:false), so the text was changed from \"played\" to \"on a schedule\". If the owner wants the stricter \"played\" wording, only seven answers are supported and the question belongs in tooThin. From volleyball-xc-golf.json proposedQuestions[11]. Tiers here are placeholders; research/rarity/scripts/set-tiers.mjs sets the served tiers."
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-10",
+    "answersChecked": 3463,
+    "answersRemoved": 13,
+    "answersAdded": 0,
+    "method": "Every question and answer here is copied from the proposedQuestions of research/athletics2/*.json after each file's own verification pass (its \"verification\" block), which re-loaded every cited MaxPreps, IHSAA, John Harrell, MileSplit, IHSLA and Eventlink page on 2026-12-10 and removed or corrected what did not hold. Only entries that verification left in place are used, and each answer keeps the source URLs the research cites. School names follow the spelling the bank already uses for that school (src/bank answers first, then research/school-aliases.json); aliases are the research aliases plus those the served opponent questions already accept, less any alias research/school-alias-safety.json marks unsafe, any shared bare word, and any alias another answer of the same question could claim. parktudor.org was not fetched. No current student is named: every person answer is an adult coach.",
+    "owner_rule": "Each question names Park Tudor and is about Park Tudor teams themselves: their results, opponents, tournament runs, titles, coaches and venues. No conference-membership, generic IHSAA, pro or college question.",
+    "notShipped": [
+      {
+        "source": "baseball-softball-track.json proposedQuestions[0]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[1]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[2]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; all 14 answers are already in pt-73"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[3]",
+        "why": "every answer is in pt-73 after this merge (its new schools were added there)"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[4]",
+        "why": "a single-season win list for 2025; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next (pt-pt-opponents-baseball-wins-2026); 10 of its 11 answers are in pt-68"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[6]",
+        "why": "a single-season win list for 2024; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[7]",
+        "why": "a single-season win list for 2023; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[8]",
+        "why": "incomplete for the years it names: sectional and regional opponents for 1999 and 2011-2013 are on no page read, so a correct answer could score zero; limited to 2022-2026 it has five answers"
+      },
+      {
+        "source": "baseball-softball-track.json proposedQuestions[10]",
+        "why": "answer Jaccard 0.67 with pt-72: all 10 answers are among the 15 of pt-72"
+      },
+      {
+        "source": "basketball.json proposedQuestions[3]",
+        "why": "a list of host sites, not opponents or results"
+      },
+      {
+        "source": "basketball.json proposedQuestions[4]",
+        "why": "the complete list includes Kyle Cox, whom the bank leaves out by the owner-to-confirm decision recorded in packs/pt2-athletics-history.json; a list without him would mark a correct answer wrong"
+      },
+      {
+        "source": "basketball.json proposedQuestions[11]",
+        "why": "a single-season win list for 2023-24; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next (pt-pt-opponents-boys-basketball-wins-2025-26)"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[1]",
+        "why": "answer Jaccard 0.62 with pt-9: its 8 answers are 8 of the 13 answers of pt-9"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[2]",
+        "why": "a single-season win list for 2023; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next; football-wins-2024-2026 ships"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[4]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; football-tournament-opponents-2020-2026 covers the games played"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[6]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; same list as program-wide proposedQuestions[8]"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[10]",
+        "why": "answer Jaccard 0.89 with pt-pt2-athletics-history-girls-soccer-sectional-years"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[11]",
+        "why": "answer Jaccard 0.73 with pt-pt2-athletics-history-girls-soccer-sectional-years (8 of its 10 years); identical to program-wide proposedQuestions[4]; of the two regional-year proposals neither ships"
+      },
+      {
+        "source": "football-soccer.json proposedQuestions[13]",
+        "why": "its seven former coaches are added to pt-pt-athletics-pt-former-head-coaches and its three current coaches are answers of pt-24 and pt-pt3-athletics-fall-head-coaches; the MaxPreps history tables behind it have blank years"
+      },
+      {
+        "source": "lacrosse-hockey-crew-other.json proposedQuestions[0]",
+        "why": "class membership, not Park Tudor results"
+      },
+      {
+        "source": "lacrosse-hockey-crew-other.json proposedQuestions[3]",
+        "why": "a single-season win list for 2025; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next (pt-pt-opponents-boys-lacrosse-wins-2026)"
+      },
+      {
+        "source": "lacrosse-hockey-crew-other.json proposedQuestions[5]",
+        "why": "a single-season win list for 2014; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next"
+      },
+      {
+        "source": "lacrosse-hockey-crew-other.json proposedQuestions[6]",
+        "why": "membership of the larger IHSLA class; not about Park Tudor"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[0]",
+        "why": "contains all 15 answers of pt-pt2-athletics-history-boys-tennis-state-finals-years"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[1]",
+        "why": "the 2009-2026 version (girls-tennis-sectional-years-2009-2026) ships instead; the all-time list has 25 of about 45 years, so almost any year scores"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[2]",
+        "why": "contains all 15 answers of pt-pt2-athletics-history-boys-tennis-state-finals-years"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[3]",
+        "why": "all 20 years are inside the girls sectional-year list"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[4]",
+        "why": "identical to football-soccer proposedQuestions[11]; see there"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[5]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; 16 of 17 answers are in pt-7 and pt-11"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[6]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; merged into pt-12 and pt-pt-opponents-boys-golf-opponents"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[7]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; 13 of 15 answers are in pt-73"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[8]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[9]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[10]",
+        "why": "conference membership"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[11]",
+        "why": "host sites of IHSAA sectionals, not Park Tudor results"
+      },
+      {
+        "source": "program-wide.json proposedQuestions[12]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "tennis-swim-wrestling.json proposedQuestions[0]",
+        "why": "9 of its 10 years are in pt-pt2-athletics-history-boys-tennis-state-finals-years"
+      },
+      {
+        "source": "tennis-swim-wrestling.json proposedQuestions[2]",
+        "why": "all 8 years are inside the shipped girls sectional-year question"
+      },
+      {
+        "source": "tennis-swim-wrestling.json proposedQuestions[3]",
+        "why": "all 9 years are in pt-pt2-athletics-history-boys-tennis-state-finals-years"
+      },
+      {
+        "source": "tennis-swim-wrestling.json proposedQuestions[9]",
+        "why": "answer Jaccard 0.64 with the shipped girls sectional question (7 of its 8 schools); one swimming sectional question ships"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[1]",
+        "why": "a single-season win list for 2025; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next; girls-volleyball-wins-2026 ships and pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026 is served"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[3]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[4]",
+        "why": "a single-season win list for 2022; the latest season of the sport is already served, and a player in grades 9 to 12 cannot tell one season's list from the next"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[5]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind; its one new school (Scecina) is added to pt-12"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[6]",
+        "why": "14 of 15 answers are in pt-12; Centerville is added there"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[7]",
+        "why": "all 8 answers are in pt-12"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[8]",
+        "why": "the IHSAA records books are its only source and may not list every Park Tudor state finals qualifier, so a correct year could score zero"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[9]",
+        "why": "merged into pt-pt-opponents-boys-golf-opponents"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[10]",
+        "why": "merged into pt-pt-opponents-boys-golf-opponents"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[12]",
+        "why": "a sectional field or assignment list, not games Park Tudor played; the retired questions pt-pt-opponents-football-sectional and pt-pt-opponents-swimming-sectional were of this kind, from 2021 and 2022"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[13]",
+        "why": "merged into pt-11"
+      },
+      {
+        "source": "volleyball-xc-golf.json proposedQuestions[14]",
+        "why": "all 9 answers are in pt-7"
+      }
+    ],
+    "additionsNotApplied": [
+      {
+        "target": "pt-68",
+        "item": "Indianapolis Lutheran, Cardinal Ritter",
+        "why": "Lutheran was played in 2024 only and Ritter shares the sectional without a game; the prompt is in the present tense"
+      },
+      {
+        "target": "pt-72",
+        "item": "Triton Central, Monrovia; removal of Brebeuf Jesuit",
+        "why": "no game in 2025 or 2026 for the first two; Brebeuf Jesuit (last played 2023) is an original answer and is kept"
+      },
+      {
+        "target": "pt-12",
+        "item": "removal of Brebeuf Jesuit",
+        "why": "the owner's original answer (plankton in the workbook); research found no 2021-2026 match, which is absence of evidence. Left for the owner"
+      },
+      {
+        "target": "pt-11",
+        "item": "removal of Riverside",
+        "why": "in the girls sectional in 2023 only; original answer kept"
+      },
+      {
+        "target": "pt-7",
+        "item": "Traders Point Christian, Indianapolis Metropolitan",
+        "why": "in the boys sectional in 2023-2024 only"
+      },
+      {
+        "target": "pt-15",
+        "item": "23 opponents from 2021-2024",
+        "why": "the research itself notes the prompt is in the present tense and all 32 answers are 2025 or 2026 opponents"
+      },
+      {
+        "target": "pt-69",
+        "item": "Westfield, Crown Point, Center Grove",
+        "why": "last played before 2025"
+      },
+      {
+        "target": "pt-13",
+        "item": "Center Grove, Evansville North",
+        "why": "last played before 2025"
+      },
+      {
+        "target": "pt-71",
+        "item": "Indianapolis Lutheran",
+        "why": "a scheduled county match with no posted score"
+      },
+      {
+        "target": "pt-6",
+        "item": "Mission Christian",
+        "why": "unresolved schedule conflict in the research"
+      },
+      {
+        "target": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
+        "item": "widening to 2011 (Centerville, Hammond Bishop Noll)",
+        "why": "the prompt names its years and is correct as worded; both schools are answers of the new regional-and-later wins question"
+      },
+      {
+        "target": "pt-pt2-athletics-history-state-final-head-coaches",
+        "item": "Kyle Cox",
+        "why": "left out by the recorded owner-to-confirm decision in packs/pt2-athletics-history.json"
+      },
+      {
+        "target": "pt-pt2-athletics-history-individual-state-champions",
+        "item": "Shanon Fields; the two class-of-2023 girls track champions",
+        "why": "the prompt covers tennis and girls track only, and the research records no names for the 2023 champions"
+      },
+      {
+        "target": "pt-pt-opponents-swimming-sectional",
+        "item": "International School of Indiana, Scecina Memorial",
+        "why": "the question is retired and is not re-enabled"
+      },
+      {
+        "target": "pt-indiana-hs-sports-paac-mascots",
+        "item": "removal of Owls",
+        "why": "the question is retired"
+      }
+    ]
+  }
+}

@@ -59,49 +59,6 @@
   ]
  },
  {
-  "id": "pt-pt-athletics-pt-former-head-coaches",
-  "category": "Athletics",
-  "text": "Name a former Park Tudor varsity head coach.",
-  "answers": [
-   {
-    "answer": "Tim Adams",
-    "workbookTier": null
-   },
-   {
-    "answer": "Ed Schilling",
-    "workbookTier": null
-   },
-   {
-    "answer": "John Simmonds",
-    "workbookTier": null
-   },
-   {
-    "answer": "Kyle Cox",
-    "workbookTier": null
-   },
-   {
-    "answer": "Dave Heffern",
-    "workbookTier": null
-   },
-   {
-    "answer": "Orlando Lowry",
-    "workbookTier": null
-   },
-   {
-    "answer": "Spencer Fields",
-    "workbookTier": null
-   },
-   {
-    "answer": "Kevin Gill",
-    "workbookTier": null
-   },
-   {
-    "answer": "Bill Burgman",
-    "workbookTier": null
-   }
-  ]
- },
- {
   "id": "pt-pt-faculty-director-in-job-title",
   "category": "Faculty & Staff",
   "text": "Name a Park Tudor employee with \"Director\" in their job title.",
@@ -759,65 +716,6 @@
    },
    {
     "answer": "Phalen Leadership Academy",
-    "workbookTier": null
-   }
-  ]
- },
- {
-  "id": "pt-pt-opponents-boys-golf-opponents",
-  "category": "Athletics",
-  "text": "Name a school Park Tudor faces in boys golf.",
-  "answers": [
-   {
-    "answer": "University",
-    "workbookTier": null
-   },
-   {
-    "answer": "North Central",
-    "workbookTier": null
-   },
-   {
-    "answer": "Cathedral",
-    "workbookTier": null
-   },
-   {
-    "answer": "Bishop Chatard",
-    "workbookTier": null
-   },
-   {
-    "answer": "Heritage Christian",
-    "workbookTier": null
-   },
-   {
-    "answer": "International School of Indiana",
-    "workbookTier": null
-   },
-   {
-    "answer": "Pike",
-    "workbookTier": null
-   },
-   {
-    "answer": "Lawrence North",
-    "workbookTier": null
-   },
-   {
-    "answer": "Lawrence Central",
-    "workbookTier": null
-   },
-   {
-    "answer": "Warren Central",
-    "workbookTier": null
-   },
-   {
-    "answer": "Scecina",
-    "workbookTier": null
-   },
-   {
-    "answer": "Ben Davis",
-    "workbookTier": null
-   },
-   {
-    "answer": "Arsenal Tech",
     "workbookTier": null
    }
   ]

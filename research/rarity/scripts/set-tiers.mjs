@@ -5,7 +5,8 @@
 // Writes
 //   src/bank/overlays/95-rarity.json   the only source of tiers
 //   src/bank/exclude.json              the "questions" list: the questions the scores disable plus the
-//                                      recorded decisions of src/bank/data/disabled-questions.json; "packs" is kept as it is
+//                                      recorded decisions of src/bank/data/disabled-questions.json and
+//                                      src/bank/data/review-retired.json; "packs" is kept as it is
 //   research/rarity/report.json        every score behind every tier
 //   research/rarity/report.md          the same for a reader, with the hand corrections of 97-hand-tiers.json listed
 // The same inputs always give the same bytes.
@@ -63,6 +64,7 @@ function loadRows(staged, batches, ratings, renames, roles) {
       const role = question.type === PERSON_TYPE ? directoryPerson(roles, [display, answer.answer, ...(answer.aliases ?? [])]) : null;
       return {
         questionId: question.id,
+        category: question.category,
         type: question.type,
         position,
         answer: answer.answer,
@@ -152,10 +154,10 @@ function buildReport(results, staged, baseline, roles) {
       raw: 'mean of the three raters\' scores and, when the answer has a workbook tier, that tier\'s score as a fourth rater',
       divisionAdjustment: method.DIVISION_ADJUSTMENT,
       q: `raw plus the division adjustment of the person's group in src/bank/data/faculty-roles.json (answers of type person only; 0 in a question whose prompt is about that person's own division), kept between ${method.SCORE_FLOOR} and ${method.SCORE_CEILING}`,
-      g: 'mean of q over every question the same entity appears in (same answer type; same name, or the name of one is an alias of the other)',
+      g: 'mean of q over every question the same entity appears in (same answer type; same name, or the name of one is an alias of the other; a generic answer only by the same name in the same category, a school through an alias only within one category)',
       final: `${method.OWN_WEIGHT} * q + ${method.ENTITY_WEIGHT} * g when the entity appears in ${method.SMOOTHING_MIN_QUESTIONS} or more questions, else q`,
       cutOffs: [...method.CUT_OFFS.map(([floor, tier]) => ({ finalAtLeast: floor, tier })), { finalAtLeast: null, tier: 'deepcut' }],
-      shape: `at least ${method.MIN_PLANKTON} plankton and ${method.MIN_COMMON} plankton-or-schooler per question; at most ${method.PLANKTON_FLOOR} plankton or ${method.PLANKTON_SHARE * 100}% of the answers (rounded down), whichever is larger`,
+      shape: `at least ${method.MIN_PLANKTON} plankton and ${method.MIN_COMMON} plankton-or-schooler per question, the second only when its final is ${method.PROMOTE_MIN_FINAL} or more; at most ${method.PLANKTON_FLOOR} plankton or ${method.PLANKTON_SHARE * 100}% of the answers (rounded down), whichever is larger`,
       krillion: `candidates: lowest ${method.CANDIDATE_SHARE * 100}% of the question by final (rounded up, at least ${method.MIN_CANDIDATES}, ties with the last one included), q <= ${method.KRILLION_MAX_Q}, g <= ${method.KRILLION_MAX_G}, ${method.KRILLION_MIN_LENGTH}+ characters, not a donor named twice, entity not already the krillion of ${method.KRILLION_MAX_PER_ENTITY} questions; pick: most gem nominations, then lowest final, then not a krillion elsewhere, then alphabetical; Upper School leadership and coaches only when nobody outside the Upper School groups qualifies, an Upper School teacher only when no other candidate qualifies and then the lowest final; questions in id order`,
       disabled: `a decision recorded in src/bank/data/disabled-questions.json, or best final below ${method.SERVABLE_BEST_FINAL}, or ${method.CLOSED_SET_SIZE} or fewer answers that all have q >= ${method.CLOSED_SET_MIN_Q}`,
     },
@@ -207,7 +209,7 @@ function buildOverlay(results) {
 function buildExclude(results) {
   const current = JSON.parse(readFileSync(EXCLUDE_FILE, 'utf8'));
   return {
-    _comment: 'Left out of the build. "packs": pack files that are not read at all; pt-rosters.json holds current students\' names and stays out until the owner decides to serve the roster questions. "questions": single questions that stay in their files but are not served, each with the reason; this list is written by research/rarity/scripts/set-tiers.mjs from the scores and from the recorded decisions in src/bank/data/disabled-questions.json, so add a decision there and not here. See README.md.',
+    _comment: 'Left out of the build. "packs": pack files that are not read at all; pt-rosters.json holds current students\' names and stays out until the owner decides to serve the roster questions. "questions": single questions that stay in their files but are not served, each with the reason; this list is written by research/rarity/scripts/set-tiers.mjs from the scores and from the recorded decisions in src/bank/data/disabled-questions.json and src/bank/data/review-retired.json, so add a decision there and not here. See README.md.',
     packs: Array.isArray(current) ? current : current.packs ?? [],
     questions: results.filter(question => question.disabled).map(question => ({ id: question.id, reason: question.disabled.reason })).sort((a, b) => compareText(a.id, b.id)),
   };
@@ -222,7 +224,7 @@ function main() {
   const roles = facultyRoles();
   const editorial = editorialDisabled();
   const unknown = [...editorial.keys()].filter(id => !staged.some(question => question.id === id));
-  if (unknown.length) throw new Error(`src/bank/data/disabled-questions.json names ${unknown.length} question(s) the staged bank does not have; first: ${unknown[0]}`);
+  if (unknown.length) throw new Error(`src/bank/data/disabled-questions.json or review-retired.json names ${unknown.length} question(s) the staged bank does not have; first: ${unknown[0]}`);
   const loaded = loadRows(staged, batches, ratings, displayRenames(), roles);
   const run = division => {
     const rowsOf = new Map();

@@ -1,0 +1,213 @@
+{
+ "pt-10": {
+  "scores": {
+   "University": 5,
+   "Sheridan": 2
+  }
+ },
+ "pt-13": {
+  "scores": {
+   "Center Grove": 3,
+   "Evansville North": 1
+  }
+ },
+ "pt-14": {
+  "scores": {
+   "Greenwood Christian Academy": 2,
+   "Muncie Burris": 2,
+   "Fort Wayne Canterbury": 3,
+   "Scecina": 4,
+   "Covenant Christian": 3,
+   "Lawrence Central": 3,
+   "Evansville Mater Dei": 2,
+   "Lafayette Central Catholic": 2,
+   "Triton Central": 3,
+   "Lapel": 2
+  }
+ },
+ "pt-17": {
+  "scores": {
+   "Choir": 5,
+   "Jazz Band": 4,
+   "Pep Band": 3,
+   "Renaissance Ensemble": 2
+  }
+ },
+ "pt-25": {
+  "scores": {
+   "Gymnasium": 2
+  }
+ },
+ "pt-5": {
+  "scores": {
+   "Ryan Ritz": 2
+  }
+ },
+ "pt-6": {
+  "scores": {
+   "Brownstown Central": 2,
+   "Irvington Preparatory Academy": 2
+  }
+ },
+ "pt-68": {
+  "scores": {
+   "Indianapolis Lutheran": 1,
+   "Beech Grove": 1,
+   "Ben Davis": 2,
+   "Horizon Christian": 2,
+   "Sheridan": 2,
+   "Traders Point Christian": 2
+  }
+ },
+ "pt-69": {
+  "scores": {
+   "Westfield": 3,
+   "Crown Point": 2,
+   "Center Grove": 3
+  }
+ },
+ "pt-72": {
+  "scores": {
+   "Crispus Attucks": 3,
+   "Traders Point Christian": 2,
+   "Riverside": 2,
+   "Indiana School for the Deaf": 2,
+   "Irvington Preparatory Academy": 2,
+   "Triton Central": 3,
+   "Warren Central": 2,
+   "Beech Grove": 1,
+   "Elwood": 1
+  }
+ },
+ "pt-76": {
+  "scores": {
+   "Evergreen Avenue": 1,
+   "49th Street": 2
+  }
+ },
+ "pt-8": {
+  "scores": {
+   "Greenwood Christian Academy": 2,
+   "Scecina": 4,
+   "Muncie Burris": 2,
+   "Decatur Central": 2,
+   "Jay County": 2,
+   "West Lafayette": 2,
+   "Fort Wayne Concordia Lutheran": 2,
+   "Lebanon": 2
+  }
+ },
+ "pt-9": {
+  "scores": {
+   "Cardinal Ritter": 4,
+   "Greenwood Christian Academy": 2,
+   "Edinburgh": 2,
+   "South Newton": 2,
+   "Fort Wayne Blackhawk Christian": 2,
+   "Fountain Central": 2,
+   "Clinton Central": 2,
+   "North Vermillion": 2,
+   "North Judson-San Pierre": 1,
+   "Clinton Prairie": 2,
+   "Traders Point Christian": 2,
+   "Sheridan": 2,
+   "Fremont": 1
+  }
+ },
+ "pt-pt-academics-visual-arts-classes": {
+  "scores": {
+   "Graphic Design": 3,
+   "Advanced Graphic Design": 1,
+   "Drawing I": 3,
+   "Drawing II": 2,
+   "Painting I": 3,
+   "Painting II": 2
+  }
+ },
+ "pt-pt-athletics-pt-former-head-coaches": {
+  "scores": {
+   "Andrea Calvert-Sanders": 1,
+   "J.R. Shelt": 3,
+   "Azjah Bass": 2,
+   "Tangi Jackson-Nibbs": 2,
+   "Rob Albright": 2,
+   "Barb Skinner": 3,
+   "Bill Silvey": 2,
+   "Marc Lickliter": 2,
+   "Michael Shelton": 1,
+   "Jim Melton": 1,
+   "Michael Hasch": 1,
+   "Brad Lennon": 1,
+   "Darnell Archey": 1,
+   "Ed Kelly": 1
+  }
+ },
+ "pt-pt-history-milestone-years": {
+  "scores": {
+   "1923": 1
+  }
+ },
+ "pt-pt-history-notable-alumni": {
+  "scores": {
+   "Margaret Hillis": 2,
+   "Ruth Page": 2,
+   "Margaret Hodges": 2,
+   "Bruz Fletcher": 1,
+   "Mia Riverton": 1,
+   "Ayun Halliday": 1,
+   "Allen W. Clowes": 4,
+   "Richard M. Fairbanks": 3,
+   "Paul H. Buchanan Jr.": 1,
+   "Chuck DeVoe": 1,
+   "Gertrude Sawyer": 1,
+   "Katharine F. Pantzer": 1,
+   "Allison Brashear": 2,
+   "Bryce Moore": 2,
+   "Brandon Tiassum": 1,
+   "Isaiah Rice": 1,
+   "Midwxst": 5
+  }
+ },
+ "pt-pt-student-life-pt-annual-events-and-traditions": {
+  "scores": {
+   "Upper School Spring Musical": 5,
+   "Upper School Fall Play": 5,
+   "Holiday Concerts": 4,
+   "18 Red Roses": 1,
+   "Upper School Arts NYC Trip": 2
+  }
+ },
+ "pt-pt-student-life-pt-building-years": {
+  "scores": {
+   "1992": 1,
+   "2000": 2
+  }
+ },
+ "pt-pt2-alumni-arts-and-entertainment-alumni": {
+  "scores": {
+   "Chris Stack": 1
+  }
+ },
+ "pt-pt2-arts-publications-school-publications": {
+  "scores": {
+   "Panther Post": 3
+  }
+ },
+ "pt-pt3-faculty-employees-who-coach": {
+  "scores": {
+   "Drew Bogan": 2,
+   "Charlie Stewart": 2,
+   "Maxwell Johnson": 5
+  }
+ },
+ "pt-pt3-faculty-first-name-three-letters-or-fewer": {
+  "scores": {
+   "Max Johnson": 5
+  }
+ },
+ "pt-pt3-faculty-same-initials": {
+  "scores": {
+   "Cassie Nelson Craig": 3
+  }
+ }
+}

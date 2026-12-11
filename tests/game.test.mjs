@@ -57,8 +57,8 @@ test('reference import validates date, question identity and tier whitelist',()=
   reveal.prompts[0].text='Different question';assert.throws(()=>validateReference(today,reveal,date));
 });
 test('Park Tudor daily chooses one question per category and keeps practice separate',async()=>{
-  assert.equal(PARK_TUDOR_QUESTIONS.length,217);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),4523);
+  assert.equal(PARK_TUDOR_QUESTIONS.length,181);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),4130);
   const s=service();const today=(await s.call('/api/today')).body;
   const puzzle=parkTudorPuzzle(today.date);
   assert.deepEqual(puzzle.prompts.map(p=>p.category),PARK_CATEGORIES);

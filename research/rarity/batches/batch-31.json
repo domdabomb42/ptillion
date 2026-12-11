@@ -1,0 +1,630 @@
+[
+ {
+  "id": "pt-10",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in girls basketball.",
+  "answers": [
+   {
+    "answer": "University",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sheridan",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-13",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in girls lacrosse.",
+  "answers": [
+   {
+    "answer": "Center Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Evansville North",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-14",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in girls soccer.",
+  "answers": [
+   {
+    "answer": "Greenwood Christian Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muncie Burris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Canterbury",
+    "workbookTier": null
+   },
+   {
+    "answer": "Scecina",
+    "workbookTier": null
+   },
+   {
+    "answer": "Covenant Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lawrence Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Evansville Mater Dei",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lafayette Central Catholic",
+    "workbookTier": null
+   },
+   {
+    "answer": "Triton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lapel",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-17",
+  "category": "Academics",
+  "text": "Name a Park Tudor fine arts class.",
+  "answers": [
+   {
+    "answer": "Choir",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jazz Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Pep Band",
+    "workbookTier": null
+   },
+   {
+    "answer": "Renaissance Ensemble",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-25",
+  "category": "Campus & Student Life",
+  "text": "Name a Park Tudor building.",
+  "answers": [
+   {
+    "answer": "Gymnasium",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-5",
+  "category": "Faculty & Staff",
+  "text": "Name a Park Tudor science teacher.",
+  "answers": [
+   {
+    "answer": "Ryan Ritz",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-6",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in boys basketball.",
+  "answers": [
+   {
+    "answer": "Brownstown Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-68",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in baseball.",
+  "answers": [
+   {
+    "answer": "Indianapolis Lutheran",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beech Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ben Davis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Horizon Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sheridan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Traders Point Christian",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-69",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in boys lacrosse.",
+  "answers": [
+   {
+    "answer": "Westfield",
+    "workbookTier": null
+   },
+   {
+    "answer": "Crown Point",
+    "workbookTier": null
+   },
+   {
+    "answer": "Center Grove",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-72",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in softball.",
+  "answers": [
+   {
+    "answer": "Crispus Attucks",
+    "workbookTier": null
+   },
+   {
+    "answer": "Traders Point Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Riverside",
+    "workbookTier": null
+   },
+   {
+    "answer": "Indiana School for the Deaf",
+    "workbookTier": null
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Triton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Warren Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Beech Grove",
+    "workbookTier": null
+   },
+   {
+    "answer": "Elwood",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-76",
+  "category": "Campus & Student Life",
+  "text": "Name a street within 3 miles of Park Tudor.",
+  "answers": [
+   {
+    "answer": "Evergreen Avenue",
+    "workbookTier": null
+   },
+   {
+    "answer": "49th Street",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-8",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in boys soccer.",
+  "answers": [
+   {
+    "answer": "Greenwood Christian Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Scecina",
+    "workbookTier": null
+   },
+   {
+    "answer": "Muncie Burris",
+    "workbookTier": null
+   },
+   {
+    "answer": "Decatur Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jay County",
+    "workbookTier": null
+   },
+   {
+    "answer": "West Lafayette",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Concordia Lutheran",
+    "workbookTier": null
+   },
+   {
+    "answer": "Lebanon",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-9",
+  "category": "Athletics",
+  "text": "Name a school Park Tudor plays in football.",
+  "answers": [
+   {
+    "answer": "Cardinal Ritter",
+    "workbookTier": null
+   },
+   {
+    "answer": "Greenwood Christian Academy",
+    "workbookTier": null
+   },
+   {
+    "answer": "Edinburgh",
+    "workbookTier": null
+   },
+   {
+    "answer": "South Newton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fort Wayne Blackhawk Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fountain Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clinton Central",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Vermillion",
+    "workbookTier": null
+   },
+   {
+    "answer": "North Judson-San Pierre",
+    "workbookTier": null
+   },
+   {
+    "answer": "Clinton Prairie",
+    "workbookTier": null
+   },
+   {
+    "answer": "Traders Point Christian",
+    "workbookTier": null
+   },
+   {
+    "answer": "Sheridan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Fremont",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-academics-visual-arts-classes",
+  "category": "Academics",
+  "text": "Name a Park Tudor visual arts class.",
+  "answers": [
+   {
+    "answer": "Graphic Design",
+    "workbookTier": null
+   },
+   {
+    "answer": "Advanced Graphic Design",
+    "workbookTier": null
+   },
+   {
+    "answer": "Drawing I",
+    "workbookTier": null
+   },
+   {
+    "answer": "Drawing II",
+    "workbookTier": null
+   },
+   {
+    "answer": "Painting I",
+    "workbookTier": null
+   },
+   {
+    "answer": "Painting II",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-athletics-pt-former-head-coaches",
+  "category": "Athletics",
+  "text": "Name a former Park Tudor varsity head coach.",
+  "answers": [
+   {
+    "answer": "Andrea Calvert-Sanders",
+    "workbookTier": null
+   },
+   {
+    "answer": "J.R. Shelt",
+    "workbookTier": null
+   },
+   {
+    "answer": "Azjah Bass",
+    "workbookTier": null
+   },
+   {
+    "answer": "Tangi Jackson-Nibbs",
+    "workbookTier": null
+   },
+   {
+    "answer": "Rob Albright",
+    "workbookTier": null
+   },
+   {
+    "answer": "Barb Skinner",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bill Silvey",
+    "workbookTier": null
+   },
+   {
+    "answer": "Marc Lickliter",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Shelton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Jim Melton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Michael Hasch",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brad Lennon",
+    "workbookTier": null
+   },
+   {
+    "answer": "Darnell Archey",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ed Kelly",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-history-milestone-years",
+  "category": "History & Legacy",
+  "text": "Name a year when Park Tudor or one of its predecessor schools was founded, renamed, moved, or merged.",
+  "answers": [
+   {
+    "answer": "1923",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-history-notable-alumni",
+  "category": "History & Legacy",
+  "text": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
+  "answers": [
+   {
+    "answer": "Margaret Hillis",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ruth Page",
+    "workbookTier": null
+   },
+   {
+    "answer": "Margaret Hodges",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bruz Fletcher",
+    "workbookTier": null
+   },
+   {
+    "answer": "Mia Riverton",
+    "workbookTier": null
+   },
+   {
+    "answer": "Ayun Halliday",
+    "workbookTier": null
+   },
+   {
+    "answer": "Allen W. Clowes",
+    "workbookTier": null
+   },
+   {
+    "answer": "Richard M. Fairbanks",
+    "workbookTier": null
+   },
+   {
+    "answer": "Paul H. Buchanan Jr.",
+    "workbookTier": null
+   },
+   {
+    "answer": "Chuck DeVoe",
+    "workbookTier": null
+   },
+   {
+    "answer": "Gertrude Sawyer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Katharine F. Pantzer",
+    "workbookTier": null
+   },
+   {
+    "answer": "Allison Brashear",
+    "workbookTier": null
+   },
+   {
+    "answer": "Bryce Moore",
+    "workbookTier": null
+   },
+   {
+    "answer": "Brandon Tiassum",
+    "workbookTier": null
+   },
+   {
+    "answer": "Isaiah Rice",
+    "workbookTier": null
+   },
+   {
+    "answer": "Midwxst",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-student-life-pt-annual-events-and-traditions",
+  "category": "Campus & Student Life",
+  "text": "Name an annual Park Tudor event or tradition that is not a break or day off.",
+  "answers": [
+   {
+    "answer": "Upper School Spring Musical",
+    "workbookTier": null
+   },
+   {
+    "answer": "Upper School Fall Play",
+    "workbookTier": null
+   },
+   {
+    "answer": "Holiday Concerts",
+    "workbookTier": null
+   },
+   {
+    "answer": "18 Red Roses",
+    "workbookTier": null
+   },
+   {
+    "answer": "Upper School Arts NYC Trip",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt-student-life-pt-building-years",
+  "category": "Campus & Student Life",
+  "text": "Name a year in which a current Park Tudor campus building was built.",
+  "answers": [
+   {
+    "answer": "1992",
+    "workbookTier": null
+   },
+   {
+    "answer": "2000",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt2-alumni-arts-and-entertainment-alumni",
+  "category": "History & Legacy",
+  "text": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
+  "answers": [
+   {
+    "answer": "Chris Stack",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt2-arts-publications-school-publications",
+  "category": "History & Legacy",
+  "text": "Name a publication put out by Park Tudor, its students or its predecessor schools, past or present.",
+  "answers": [
+   {
+    "answer": "Panther Post",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-employees-who-coach",
+  "category": "Athletics",
+  "text": "Name a current Park Tudor faculty or staff member who is also a coach or a past Booster Club Coach of the Year.",
+  "answers": [
+   {
+    "answer": "Drew Bogan",
+    "workbookTier": null
+   },
+   {
+    "answer": "Charlie Stewart",
+    "workbookTier": null
+   },
+   {
+    "answer": "Maxwell Johnson",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-first-name-three-letters-or-fewer",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty or staff member whose first name has three letters or fewer.",
+  "answers": [
+   {
+    "answer": "Max Johnson",
+    "workbookTier": null
+   }
+  ]
+ },
+ {
+  "id": "pt-pt3-faculty-same-initials",
+  "category": "First Names",
+  "text": "Name a Park Tudor faculty or staff member whose first name and last name begin with the same letter.",
+  "answers": [
+   {
+    "answer": "Cassie Nelson Craig",
+    "workbookTier": null
+   }
+  ]
+ }
+]

@@ -40,12 +40,17 @@ const PROMPT_DIVISIONS = Object.freeze([
 ]);
 // Step 3: smoothing toward the entity's average over all its questions.
 export const SMOOTHING_MIN_QUESTIONS = 3;
+const GENERIC_TYPE = 'generic';
+const SAME_CATEGORY_ALIAS_TYPES = Object.freeze(['school']);
 export const OWN_WEIGHT = 0.75;
 export const ENTITY_WEIGHT = 0.25;
 // Step 4: fixed cut-offs and the shape every question must have.
 export const CUT_OFFS = Object.freeze([[4.2, 'plankton'], [3.2, 'schooler'], [2.2, 'rare']]);
 export const MIN_PLANKTON = 1;
 export const MIN_COMMON = 2;
+// The second common answer is only made by promotion when its final score is at least this; an
+// obscure answer (a back-office person, a head of school from 1950) is not passed off as common.
+export const PROMOTE_MIN_FINAL = 2.7;
 export const PLANKTON_FLOOR = 8;
 export const PLANKTON_SHARE = 0.15;
 // Step 5: who may be the krillion.
@@ -109,11 +114,18 @@ export function ownScore(row, { division = true } = {}) {
  * an alias ("Smith") are not joined. Two answers of one question are different things by
  * definition, so a join that would put them in one group is refused ("Boys Golf" and "Girls Golf"
  * both carry the alias "Golf" somewhere, and stay apart).
+ * Answers of type generic (numbers, years, publications) are joined only to the same name in the
+ * same category and never through an alias: the year 2021 of a building and the year 2021 of a
+ * tennis title are different facts, and "21" is not "2021". A school is joined through an alias
+ * only to a school answer of the same category, so the college "Herron School of Art" (alias
+ * "Herron") stays apart from the high school Herron.
  * Joins run in a fixed order: equal names first, then aliases sorted by type, alias and question.
  * -> Map(row -> entity id); the id is the type and the smallest name key of the group.
  */
 export function groupEntities(rows) {
-  const nameKey = row => `${row.type}\u0000${normalizeKey(row.display)}`;
+  const nameKey = row => (row.type === GENERIC_TYPE
+    ? `${row.type}\u0000${row.category ?? ''}\u0000${normalizeKey(row.display)}`
+    : `${row.type}\u0000${normalizeKey(row.display)}`);
   const groups = new Map(); // name key -> { rows, questions }
   for (const row of rows) {
     const group = groups.get(nameKey(row)) ?? { rows: [], questions: new Set() };
@@ -121,8 +133,10 @@ export function groupEntities(rows) {
   }
   const groupOf = new Map([...groups.values()].flatMap(group => group.rows.map(row => [row, group])));
   const links = rows
+    .filter(row => row.type !== GENERIC_TYPE)
     .flatMap(row => row.aliases.map(alias => ({ row, key: `${row.type}\u0000${normalizeKey(alias)}` })))
     .filter(link => groups.has(link.key))
+    .filter(link => !SAME_CATEGORY_ALIAS_TYPES.includes(link.row.type) || groups.get(link.key).rows.some(row => row.category === link.row.category))
     .sort((a, b) => compareText(a.key, b.key) || compareText(a.row.questionId, b.row.questionId) || compareText(a.row.answer, b.row.answer));
   for (const link of links) {
     const left = groupOf.get(link.row);
@@ -133,7 +147,9 @@ export function groupEntities(rows) {
   }
   const ids = new Map();
   for (const group of new Set(groupOf.values())) {
-    const id = `${group.rows[0].type}:${group.rows.map(row => normalizeKey(row.display)).sort(compareText)[0]}`;
+    const first = group.rows[0];
+    const scope = first.type === GENERIC_TYPE ? `${first.category ?? ''}:` : ''; // one year in two categories is two entities
+    const id = `${first.type}:${scope}${group.rows.map(row => normalizeKey(row.display)).sort(compareText)[0]}`;
     for (const row of group.rows) ids.set(row, id);
   }
   return ids;
@@ -174,7 +190,8 @@ export function tierRows(rows) {
     if (ordered[index].tier !== 'plankton') move(index, 'plankton', 'no plankton: the highest-scoring answer was promoted');
   }
   for (let index = 0; index < MIN_COMMON && index < ordered.length; index++) {
-    if (!isCommon(ordered[index].tier)) move(index, 'schooler', 'fewer than two common answers: the next highest-scoring answer was promoted');
+    if (isCommon(ordered[index].tier) || ordered[index].final < PROMOTE_MIN_FINAL) continue;
+    move(index, 'schooler', 'fewer than two common answers: the next highest-scoring answer was promoted');
   }
   const cap = planktonCap(ordered.length);
   const planktons = ordered.filter(row => row.tier === 'plankton').length;

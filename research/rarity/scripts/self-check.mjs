@@ -18,6 +18,7 @@ import { GENERATED_BANK, REPORT_JSON, EXCLUDE_FILE, ROOT, HAND_OVERLAY_NAME, han
 const TIERS = ['plankton', 'schooler', 'rare', 'deepcut', 'krillion'];
 const WORKBOOK = { plankton: 5, schooler: 4, rare: 2.5, deepcut: 1.5, krillion: 1 };
 const MIN_PER_CATEGORY = 12;
+const PROMOTE_MIN_FINAL = 2.7; // step 4 promotes a second common answer only from this final score up
 const ADJUSTMENT = { 'upper-school-teacher': 0.6, 'upper-school-leadership': 0.4, 'upper-school-coach': 0.3, 'middle-school': -0.6, 'lower-school': -1.0, staff: -0.5, none: 0 };
 const UPPER_GROUPS = ['upper-school-teacher', 'upper-school-leadership', 'upper-school-coach'];
 const ABOUT_UPPER = /\bUpper School\b/i;
@@ -78,7 +79,7 @@ if (JSON.stringify(bank.map(question => question.id).sort()) !== JSON.stringify(
 if (JSON.stringify(excluded.questions.map(entry => entry.id).sort()) !== JSON.stringify([...disabledIds].sort())) fail('exclude.json does not list exactly the disabled questions of the report');
 if (!excluded.packs.includes('pt-rosters.json')) fail('pt-rosters.json is no longer excluded');
 const decided = editorialDisabled();
-for (const id of decided.keys()) if (!disabledIds.includes(id)) fail(`${id} is in src/bank/data/disabled-questions.json and is not disabled in the report`);
+for (const id of decided.keys()) if (!disabledIds.includes(id)) fail(`${id} is retired in src/bank/data/disabled-questions.json or review-retired.json and is not disabled in the report`);
 for (const id of disabledIds) if (ORIGINAL.test(id)) fail(`${id} is one of the original questions and is disabled`);
 
 // Hand corrections: each must name an answer of a served question and a tier that differs from the report's.
@@ -144,7 +145,9 @@ for (const question of questions) {
   const count = tier => question.rows.filter(row => row.tier === tier).length;
   const cap = Math.max(8, Math.floor(question.rows.length * 0.15));
   if (count('plankton') < 1) shape.push(`${question.id}: no plankton`);
-  if (count('plankton') + count('schooler') < 2) shape.push(`${question.id}: fewer than two common answers`);
+  // One common answer is allowed only when the next answer's final score is below the promotion floor of step 4.
+  const secondFinal = [...question.rows].map(row => row.final).sort((a, b) => b - a)[1] ?? 0;
+  if (count('plankton') + count('schooler') < 2 && secondFinal >= PROMOTE_MIN_FINAL - EPSILON) shape.push(`${question.id}: fewer than two common answers`);
   if (count('plankton') > cap) shape.push(`${question.id}: ${count('plankton')} plankton, cap ${cap}`);
   if (count('krillion') > 1) shape.push(`${question.id}: ${count('krillion')} krillions`);
   const krillion = question.rows.find(row => row.tier === 'krillion');

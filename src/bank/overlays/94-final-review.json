@@ -1,0 +1,1149 @@
+{
+ "_note": "The final review (research/final-pass/): prompt rewrites that keep every answer valid, one category move, answers added with their source in research/ or the bank, generic answers removed and two merges. Written by research/final-pass/_overlay.mjs. Every added answer carries the placeholder tier \"rare\", which 95-rarity.json replaces; its scores are in research/rarity/ratings/*/batch-31.json.",
+ "pt-pt2-athletics-history-sectional-title-teams": {
+  "text": "Name a Park Tudor team that has won an IHSAA sectional title."
+ },
+ "pt-pt3-athletics-varsity-teams": {
+  "text": "Name one of Park Tudor's 21 varsity teams, boys or girls."
+ },
+ "pt-pt3-athletics-teams-with-jv": {
+  "text": "Name a Park Tudor team that also fields a JV squad."
+ },
+ "pt-pt2-athletics-history-statewide-honors-through-2022": {
+  "text": "Name a Park Tudor athlete (class of 2022 or earlier) who won Mental Attitude, Gatorade Player of the Year, McDonald's All-American or Parade All-American."
+ },
+ "pt-pt2-alumni-division-i-athletes": {
+  "text": "Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports."
+ },
+ "pt-pt2-alumni-arts-and-entertainment-alumni": {
+  "text": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
+  "add": [
+   {
+    "answer": "Chris Stack",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt3-student-life-arts-spaces-groups-and-programs": {
+  "text": "Name a Park Tudor arts space, group, series, contest or trip (not a class or a show)."
+ },
+ "pt-pt2-programs-numbers-states-on-matriculation-list": {
+  "text": "Name a U.S. state (or D.C.) where a Park Tudor graduate from the classes of 2022-2026 went to college."
+ },
+ "pt-67": {
+  "text": "Name a school in Park Tudor's athletic conference, the PAAC."
+ },
+ "pt-29": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with A."
+ },
+ "pt-30": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with B."
+ },
+ "pt-31": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with C."
+ },
+ "pt-32": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with E."
+ },
+ "pt-33": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with J."
+ },
+ "pt-34": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with K."
+ },
+ "pt-35": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with L."
+ },
+ "pt-36": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with M."
+ },
+ "pt-37": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with S."
+ },
+ "pt-38": {
+  "text": "Name a Park Tudor faculty or staff member whose first name starts with T."
+ },
+ "pt-39": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with B."
+ },
+ "pt-40": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with C."
+ },
+ "pt-41": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with D."
+ },
+ "pt-42": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with F."
+ },
+ "pt-43": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with K."
+ },
+ "pt-44": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with M."
+ },
+ "pt-45": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with P."
+ },
+ "pt-46": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with R."
+ },
+ "pt-47": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with S."
+ },
+ "pt-48": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with W."
+ },
+ "pt-49": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with A."
+ },
+ "pt-50": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with E."
+ },
+ "pt-51": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with H."
+ },
+ "pt-52": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with I."
+ },
+ "pt-53": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with L."
+ },
+ "pt-54": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with N."
+ },
+ "pt-55": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with R."
+ },
+ "pt-56": {
+  "text": "Name a Park Tudor faculty or staff member whose first name ends with Y."
+ },
+ "pt-57": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with D."
+ },
+ "pt-58": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with E."
+ },
+ "pt-59": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with H."
+ },
+ "pt-60": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with N."
+ },
+ "pt-61": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with R."
+ },
+ "pt-62": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with S."
+ },
+ "pt-63": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with T."
+ },
+ "pt-64": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with Y."
+ },
+ "pt-77": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with L."
+ },
+ "pt-78": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with A."
+ },
+ "pt-79": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with L."
+ },
+ "pt-pt-faculty-last-name-ends-with-k": {
+  "text": "Name a Park Tudor faculty or staff member whose last name ends with K."
+ },
+ "pt-pt-faculty-last-name-starts-with-g": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with G."
+ },
+ "pt-pt3-faculty-first-name-double-letter": {
+  "text": "Name a Park Tudor faculty or staff member whose first name has a double letter."
+ },
+ "pt-pt3-faculty-first-name-eight-letters-or-more": {
+  "text": "Name a Park Tudor faculty or staff member whose first name has eight or more letters."
+ },
+ "pt-pt3-faculty-first-name-three-letters-or-fewer": {
+  "text": "Name a Park Tudor faculty or staff member whose first name has three letters or fewer.",
+  "add": [
+   {
+    "answer": "Max Johnson",
+    "tier": "rare",
+    "aliases": [
+     "Maxwell Johnson"
+    ]
+   }
+  ]
+ },
+ "pt-pt3-faculty-hyphenated-or-two-word-names": {
+  "text": "Name a Park Tudor faculty or staff member with a hyphenated first name, a hyphenated last name or a two-word last name."
+ },
+ "pt-pt3-faculty-last-name-double-letter": {
+  "text": "Name a Park Tudor faculty or staff member whose last name has a double letter."
+ },
+ "pt-pt3-faculty-last-name-four-letters-or-fewer": {
+  "text": "Name a Park Tudor faculty or staff member whose last name has four letters or fewer."
+ },
+ "pt-pt3-faculty-last-name-starts-with-h": {
+  "text": "Name a Park Tudor faculty or staff member whose last name starts with H."
+ },
+ "pt-pt3-faculty-last-name-starts-with-vowel": {
+  "text": "Name a Park Tudor faculty or staff member whose last name begins with a vowel."
+ },
+ "pt-pt3-faculty-last-name-ten-letters-or-more": {
+  "text": "Name a Park Tudor faculty or staff member whose last name has ten or more letters."
+ },
+ "pt-pt3-faculty-same-initials": {
+  "text": "Name a Park Tudor faculty or staff member whose first name and last name begin with the same letter.",
+  "add": [
+   {
+    "answer": "Cassie Nelson Craig",
+    "tier": "rare",
+    "aliases": [
+     "Cassie Craig"
+    ]
+   }
+  ]
+ },
+ "pt-66": {
+  "text": "Name a first name shared by at least two Park Tudor faculty or staff members."
+ },
+ "pt-pt2-programs-numbers-big-ten-on-matriculation-list": {
+  "category": "Academics"
+ },
+ "pt-pt-history-notable-alumni": {
+  "rename": {
+   "Edgar Sarratt": "Midwxst"
+  },
+  "add": [
+   {
+    "answer": "Margaret Hillis",
+    "tier": "rare"
+   },
+   {
+    "answer": "Ruth Page",
+    "tier": "rare"
+   },
+   {
+    "answer": "Margaret Hodges",
+    "tier": "rare"
+   },
+   {
+    "answer": "Bruz Fletcher",
+    "tier": "rare"
+   },
+   {
+    "answer": "Mia Riverton",
+    "tier": "rare"
+   },
+   {
+    "answer": "Ayun Halliday",
+    "tier": "rare"
+   },
+   {
+    "answer": "Allen W. Clowes",
+    "tier": "rare",
+    "aliases": [
+     "Allen Clowes",
+     "Allen Whitehill Clowes",
+     "allen clowes",
+     "clowes",
+     "clowes family",
+     "clows"
+    ]
+   },
+   {
+    "answer": "Richard M. Fairbanks",
+    "tier": "rare",
+    "aliases": [
+     "Richard Fairbanks"
+    ]
+   },
+   {
+    "answer": "Paul H. Buchanan Jr.",
+    "tier": "rare",
+    "aliases": [
+     "Paul Buchanan"
+    ]
+   },
+   {
+    "answer": "Chuck DeVoe",
+    "tier": "rare"
+   },
+   {
+    "answer": "Gertrude Sawyer",
+    "tier": "rare"
+   },
+   {
+    "answer": "Katharine F. Pantzer",
+    "tier": "rare",
+    "aliases": [
+     "Katharine Pantzer"
+    ]
+   },
+   {
+    "answer": "Allison Brashear",
+    "tier": "rare"
+   },
+   {
+    "answer": "Bryce Moore",
+    "tier": "rare"
+   },
+   {
+    "answer": "Brandon Tiassum",
+    "tier": "rare"
+   },
+   {
+    "answer": "Isaiah Rice",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-27": {
+  "rename": {
+   "February 12 School Closure": "Presidents Day"
+  }
+ },
+ "pt-pt2-arts-publications-school-publications": {
+  "remove": [
+   "Annual Report",
+   "Curriculum Guide",
+   "Viewbook"
+  ],
+  "add": [
+   {
+    "answer": "Panther Post",
+    "tier": "rare",
+    "aliases": [
+     "The Panther Post",
+     "School Newspaper",
+     "School Paper"
+    ]
+   }
+  ]
+ },
+ "pt-17": {
+  "add": [
+   {
+    "answer": "Choir",
+    "tier": "rare",
+    "aliases": [
+     "Choir Ensembles",
+     "Choirs",
+     "Chorus"
+    ]
+   },
+   {
+    "answer": "Jazz Band",
+    "tier": "rare"
+   },
+   {
+    "answer": "Pep Band",
+    "tier": "rare"
+   },
+   {
+    "answer": "Renaissance Ensemble",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt-academics-visual-arts-classes": {
+  "add": [
+   {
+    "answer": "Graphic Design",
+    "tier": "rare",
+    "aliases": [
+     "Intro to Graphic Design"
+    ]
+   },
+   {
+    "answer": "Advanced Graphic Design",
+    "tier": "rare"
+   },
+   {
+    "answer": "Drawing I",
+    "tier": "rare"
+   },
+   {
+    "answer": "Drawing II",
+    "tier": "rare"
+   },
+   {
+    "answer": "Painting I",
+    "tier": "rare"
+   },
+   {
+    "answer": "Painting II",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt-student-life-pt-annual-events-and-traditions": {
+  "add": [
+   {
+    "answer": "Upper School Spring Musical",
+    "tier": "rare",
+    "aliases": [
+     "Spring Musical",
+     "The Musical",
+     "US Spring Musical",
+     "Upper School Musical",
+     "us musical"
+    ]
+   },
+   {
+    "answer": "Upper School Fall Play",
+    "tier": "rare",
+    "aliases": [
+     "Fall Play",
+     "US Fall Play"
+    ]
+   },
+   {
+    "answer": "Holiday Concerts",
+    "tier": "rare",
+    "aliases": [
+     "Holiday Concert",
+     "Annual Holiday Concerts",
+     "Christmas Concert",
+     "Winter Concert"
+    ]
+   },
+   {
+    "answer": "18 Red Roses",
+    "tier": "rare",
+    "aliases": [
+     "Red Roses",
+     "Eighteen Red Roses"
+    ]
+   },
+   {
+    "answer": "Upper School Arts NYC Trip",
+    "tier": "rare",
+    "aliases": [
+     "Arts NYC Trip",
+     "NYC Trip",
+     "New York City Trip",
+     "New York Trip"
+    ]
+   }
+  ]
+ },
+ "pt-25": {
+  "add": [
+   {
+    "answer": "Gymnasium",
+    "tier": "rare",
+    "aliases": [
+     "Gym",
+     "The Gym",
+     "Gymnasium Complex",
+     "Expanded Gymnasium Complex",
+     "Small Gymnasium"
+    ]
+   }
+  ]
+ },
+ "pt-pt-history-milestone-years": {
+  "add": [
+   {
+    "answer": "1923",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt-student-life-pt-building-years": {
+  "add": [
+   {
+    "answer": "1992",
+    "tier": "rare"
+   },
+   {
+    "answer": "2000",
+    "tier": "rare",
+    "aliases": [
+     "'00"
+    ]
+   }
+  ]
+ },
+ "pt-pt3-faculty-employees-who-coach": {
+  "add": [
+   {
+    "answer": "Drew Bogan",
+    "tier": "rare"
+   },
+   {
+    "answer": "Charlie Stewart",
+    "tier": "rare"
+   },
+   {
+    "answer": "Maxwell Johnson",
+    "tier": "rare",
+    "aliases": [
+     "Max Johnson"
+    ]
+   }
+  ]
+ },
+ "pt-pt-athletics-pt-former-head-coaches": {
+  "add": [
+   {
+    "answer": "Andrea Calvert-Sanders",
+    "tier": "rare",
+    "aliases": [
+     "Andrea Calvert Sanders",
+     "Andrea Calvert",
+     "Andrea Sanders",
+     "Calvert-Sanders"
+    ]
+   },
+   {
+    "answer": "J.R. Shelt",
+    "tier": "rare",
+    "aliases": [
+     "Shelt"
+    ]
+   },
+   {
+    "answer": "Azjah Bass",
+    "tier": "rare",
+    "aliases": [
+     "Bass"
+    ]
+   },
+   {
+    "answer": "Tangi Jackson-Nibbs",
+    "tier": "rare",
+    "aliases": [
+     "Jackson Nibbs",
+     "Tangi Jackson"
+    ]
+   },
+   {
+    "answer": "Rob Albright",
+    "tier": "rare",
+    "aliases": [
+     "Albright"
+    ]
+   },
+   {
+    "answer": "Barb Skinner",
+    "tier": "rare",
+    "aliases": [
+     "Barbara Skinner",
+     "Skinner"
+    ]
+   },
+   {
+    "answer": "Bill Silvey",
+    "tier": "rare",
+    "aliases": [
+     "Silvey"
+    ]
+   },
+   {
+    "answer": "Marc Lickliter",
+    "tier": "rare",
+    "aliases": [
+     "Lickliter",
+     "Mark Lickliter"
+    ]
+   },
+   {
+    "answer": "Michael Shelton",
+    "tier": "rare"
+   },
+   {
+    "answer": "Jim Melton",
+    "tier": "rare"
+   },
+   {
+    "answer": "Michael Hasch",
+    "tier": "rare"
+   },
+   {
+    "answer": "Brad Lennon",
+    "tier": "rare"
+   },
+   {
+    "answer": "Darnell Archey",
+    "tier": "rare"
+   },
+   {
+    "answer": "Ed Kelly",
+    "tier": "rare",
+    "aliases": [
+     "Ed Kelley"
+    ]
+   }
+  ]
+ },
+ "pt-5": {
+  "add": [
+   {
+    "answer": "Ryan Ritz",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-76": {
+  "add": [
+   {
+    "answer": "Evergreen Avenue",
+    "tier": "rare",
+    "aliases": [
+     "Evergreen Ave",
+     "N Evergreen Ave",
+     "North Evergreen Avenue"
+    ]
+   },
+   {
+    "answer": "49th Street",
+    "tier": "rare",
+    "aliases": [
+     "49th St",
+     "E 49th St",
+     "W 49th St"
+    ]
+   }
+  ]
+ },
+ "pt-8": {
+  "add": [
+   {
+    "answer": "Greenwood Christian Academy",
+    "tier": "rare",
+    "aliases": [
+     "GC Academy",
+     "GCA",
+     "GCA Cougars",
+     "Greenwood Christian",
+     "Greenwood Christian Acad"
+    ]
+   },
+   {
+    "answer": "Scecina",
+    "tier": "rare",
+    "aliases": [
+     "Father Scecina",
+     "ISMHS",
+     "Indianapolis Scecina",
+     "Indianapolis Scecina Memorial",
+     "Scecina Crusaders",
+     "Scecina Memorial",
+     "Sessina"
+    ]
+   },
+   {
+    "answer": "Muncie Burris",
+    "tier": "rare",
+    "aliases": [
+     "Burris",
+     "Burris Lab",
+     "Burris Lab School",
+     "Burris Laboratory School",
+     "Burris Owls",
+     "Muncie Burris Laboratory"
+    ]
+   },
+   {
+    "answer": "Decatur Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "Jay County",
+    "tier": "rare"
+   },
+   {
+    "answer": "West Lafayette",
+    "tier": "rare",
+    "aliases": [
+     "West Side"
+    ]
+   },
+   {
+    "answer": "Fort Wayne Concordia Lutheran",
+    "tier": "rare",
+    "aliases": [
+     "Concordia",
+     "Concordia Lutheran",
+     "FWCL",
+     "Fort Wayne Concordia"
+    ]
+   },
+   {
+    "answer": "Lebanon",
+    "tier": "rare",
+    "aliases": [
+     "Lebanon High School",
+     "lebanon tigers"
+    ]
+   }
+  ]
+ },
+ "pt-14": {
+  "add": [
+   {
+    "answer": "Greenwood Christian Academy",
+    "tier": "rare",
+    "aliases": [
+     "GC Academy",
+     "GCA",
+     "GCA Cougars",
+     "Greenwood Christian",
+     "Greenwood Christian Acad"
+    ]
+   },
+   {
+    "answer": "Muncie Burris",
+    "tier": "rare",
+    "aliases": [
+     "Burris",
+     "Burris Lab",
+     "Burris Lab School",
+     "Burris Laboratory School",
+     "Burris Owls",
+     "Muncie Burris Laboratory"
+    ]
+   },
+   {
+    "answer": "Fort Wayne Canterbury",
+    "tier": "rare",
+    "aliases": [
+     "Canterbury",
+     "FW Canterbury",
+     "canterbury",
+     "ft wayne canterbury",
+     "fw canterbury"
+    ]
+   },
+   {
+    "answer": "Scecina",
+    "tier": "rare",
+    "aliases": [
+     "Father Scecina",
+     "ISMHS",
+     "Indianapolis Scecina",
+     "Indianapolis Scecina Memorial",
+     "Scecina Crusaders",
+     "Scecina Memorial",
+     "Sessina"
+    ]
+   },
+   {
+    "answer": "Covenant Christian",
+    "tier": "rare",
+    "aliases": [
+     "Covenant",
+     "Covenant Christian High School",
+     "covenant warriors"
+    ]
+   },
+   {
+    "answer": "Lawrence Central",
+    "tier": "rare",
+    "aliases": [
+     "LC",
+     "LC Bears",
+     "Lawrence Central High School",
+     "l central",
+     "lc"
+    ]
+   },
+   {
+    "answer": "Evansville Mater Dei",
+    "tier": "rare",
+    "aliases": [
+     "Mater Dei"
+    ]
+   },
+   {
+    "answer": "Lafayette Central Catholic",
+    "tier": "rare",
+    "aliases": [
+     "Central Catholic",
+     "LCC",
+     "Lafayette CC",
+     "central catholic",
+     "lafayette cc",
+     "lcc"
+    ]
+   },
+   {
+    "answer": "Triton Central",
+    "tier": "rare",
+    "aliases": [
+     "TC",
+     "Triton",
+     "Triton Tigers"
+    ]
+   },
+   {
+    "answer": "Lapel",
+    "tier": "rare",
+    "aliases": [
+     "Lapel Bulldogs",
+     "Lapel High School"
+    ]
+   }
+  ]
+ },
+ "pt-9": {
+  "add": [
+   {
+    "answer": "Cardinal Ritter",
+    "tier": "rare",
+    "aliases": [
+     "Card Ritter",
+     "Cardinal Ritter High School",
+     "ICRHS",
+     "Indianapolis Cardinal Ritter",
+     "Indianapolis Ritter",
+     "Ritter",
+     "Ritter Raiders",
+     "crhs",
+     "indianapolis cardinal ritter"
+    ]
+   },
+   {
+    "answer": "Greenwood Christian Academy",
+    "tier": "rare",
+    "aliases": [
+     "GC Academy",
+     "GCA",
+     "GCA Cougars",
+     "Greenwood Christian",
+     "Greenwood Christian Acad"
+    ]
+   },
+   {
+    "answer": "Edinburgh",
+    "tier": "rare"
+   },
+   {
+    "answer": "South Newton",
+    "tier": "rare"
+   },
+   {
+    "answer": "Fort Wayne Blackhawk Christian",
+    "tier": "rare",
+    "aliases": [
+     "Blackhawk",
+     "Blackhawk Christian",
+     "FW Blackhawk",
+     "FWBC"
+    ]
+   },
+   {
+    "answer": "Fountain Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "Clinton Central",
+    "tier": "rare",
+    "aliases": [
+     "Clinton Central High School",
+     "Michigantown"
+    ]
+   },
+   {
+    "answer": "North Vermillion",
+    "tier": "rare"
+   },
+   {
+    "answer": "North Judson-San Pierre",
+    "tier": "rare",
+    "aliases": [
+     "NJSP",
+     "North Judson"
+    ]
+   },
+   {
+    "answer": "Clinton Prairie",
+    "tier": "rare"
+   },
+   {
+    "answer": "Traders Point Christian",
+    "tier": "rare",
+    "aliases": [
+     "TP",
+     "TPCA",
+     "TPCS",
+     "Traders Point",
+     "Traders Point Academy",
+     "Traders Point Christian Academy",
+     "Traders Point Christian Schools",
+     "Traders Point Knights",
+     "traders pt"
+    ]
+   },
+   {
+    "answer": "Sheridan",
+    "tier": "rare",
+    "aliases": [
+     "Sheridan High School",
+     "sheridan blackhawks"
+    ]
+   },
+   {
+    "answer": "Fremont",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-10": {
+  "add": [
+   {
+    "answer": "University",
+    "tier": "rare",
+    "aliases": [
+     "Carmel University",
+     "UHS",
+     "Univ",
+     "University Carmel",
+     "University HS Carmel",
+     "University High",
+     "University High School",
+     "University High School of Indiana",
+     "u high",
+     "uhs"
+    ]
+   },
+   {
+    "answer": "Sheridan",
+    "tier": "rare",
+    "aliases": [
+     "Sheridan High School",
+     "sheridan blackhawks"
+    ]
+   }
+  ]
+ },
+ "pt-6": {
+  "add": [
+   {
+    "answer": "Brownstown Central",
+    "tier": "rare",
+    "aliases": [
+     "Brownstown"
+    ]
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "tier": "rare",
+    "aliases": [
+     "IPA",
+     "Irvington",
+     "Irvington Prep"
+    ]
+   }
+  ]
+ },
+ "pt-72": {
+  "add": [
+   {
+    "answer": "Crispus Attucks",
+    "tier": "rare",
+    "aliases": [
+     "Attucks",
+     "Attucks Tigers",
+     "Crispus Attucks High School",
+     "Crispus Attucks Medical Magnet",
+     "ICAHS",
+     "Indianapolis Attucks",
+     "Indianapolis Crispus Attucks"
+    ]
+   },
+   {
+    "answer": "Traders Point Christian",
+    "tier": "rare",
+    "aliases": [
+     "TP",
+     "TPCA",
+     "TPCS",
+     "Traders Point",
+     "Traders Point Academy",
+     "Traders Point Christian Academy",
+     "Traders Point Christian Schools",
+     "Traders Point Knights",
+     "traders pt"
+    ]
+   },
+   {
+    "answer": "Riverside",
+    "tier": "rare",
+    "aliases": [
+     "Herron-Riverside",
+     "Indianapolis Riverside",
+     "Riverside Argonauts",
+     "Riverside High School"
+    ]
+   },
+   {
+    "answer": "Indiana School for the Deaf",
+    "tier": "rare",
+    "aliases": [
+     "Deaf Hoosiers",
+     "Deaf School",
+     "ISD",
+     "Indiana Deaf",
+     "School for the Deaf"
+    ]
+   },
+   {
+    "answer": "Irvington Preparatory Academy",
+    "tier": "rare",
+    "aliases": [
+     "IPA",
+     "Irvington",
+     "Irvington Prep"
+    ]
+   },
+   {
+    "answer": "Triton Central",
+    "tier": "rare",
+    "aliases": [
+     "TC",
+     "Triton",
+     "Triton Tigers"
+    ]
+   },
+   {
+    "answer": "Warren Central",
+    "tier": "rare",
+    "aliases": [
+     "WC",
+     "WC Warriors",
+     "Warren",
+     "Warren Central High School",
+     "wc"
+    ]
+   },
+   {
+    "answer": "Beech Grove",
+    "tier": "rare",
+    "aliases": [
+     "BG",
+     "Beech Grove High School"
+    ]
+   },
+   {
+    "answer": "Elwood",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-68": {
+  "add": [
+   {
+    "answer": "Indianapolis Lutheran",
+    "tier": "rare",
+    "aliases": [
+     "Lutheran",
+     "Indy Lutheran",
+     "LHSI",
+     "Lutheran Saints"
+    ]
+   },
+   {
+    "answer": "Beech Grove",
+    "tier": "rare",
+    "aliases": [
+     "BG",
+     "Beech Grove High School"
+    ]
+   },
+   {
+    "answer": "Ben Davis",
+    "tier": "rare",
+    "aliases": [
+     "BD",
+     "BD Giants",
+     "Ben Davis High School",
+     "bd"
+    ]
+   },
+   {
+    "answer": "Horizon Christian",
+    "tier": "rare"
+   },
+   {
+    "answer": "Sheridan",
+    "tier": "rare",
+    "aliases": [
+     "Sheridan High School",
+     "sheridan blackhawks"
+    ]
+   },
+   {
+    "answer": "Traders Point Christian",
+    "tier": "rare",
+    "aliases": [
+     "TP",
+     "TPCA",
+     "TPCS",
+     "Traders Point",
+     "Traders Point Academy",
+     "Traders Point Christian Academy",
+     "Traders Point Christian Schools",
+     "Traders Point Knights",
+     "traders pt"
+    ]
+   }
+  ]
+ },
+ "pt-69": {
+  "add": [
+   {
+    "answer": "Westfield",
+    "tier": "rare",
+    "aliases": [
+     "WHS",
+     "Westfeild",
+     "Westfield HS",
+     "Westfield High School",
+     "Westfield Shamrocks"
+    ]
+   },
+   {
+    "answer": "Crown Point",
+    "tier": "rare",
+    "aliases": [
+     "CP",
+     "Crown Point HS",
+     "Crown Point High School"
+    ]
+   },
+   {
+    "answer": "Center Grove",
+    "tier": "rare",
+    "aliases": [
+     "CG",
+     "Center Grove High School",
+     "Center Grove Trojans",
+     "centre grove",
+     "cg"
+    ]
+   }
+  ]
+ },
+ "pt-13": {
+  "add": [
+   {
+    "answer": "Center Grove",
+    "tier": "rare",
+    "aliases": [
+     "CG",
+     "Center Grove High School",
+     "Center Grove Trojans",
+     "centre grove",
+     "cg"
+    ]
+   },
+   {
+    "answer": "Evansville North",
+    "tier": "rare"
+   }
+  ]
+ }
+}

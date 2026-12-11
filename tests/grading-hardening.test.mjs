@@ -166,3 +166,20 @@ test('grading the largest question stays well under 5 ms once compiled', () => {
     assert.ok(fastest < LIMIT_MS, `${input.slice(0, 20)} took ${fastest.toFixed(2)} ms`);
   }
 });
+
+test('a lone letter left after stop words names nothing: "U of A" is not "The U"', () => {
+  const colleges = {
+    text: 'Name a college a Park Tudor graduate attends.',
+    type: 'school',
+    answers: [
+      { answer: 'University of Miami', tier: 'rare', aliases: ['U', 'The U'] },
+      { answer: 'University of Arizona', tier: 'rare' },
+      { answer: 'Indiana University', tier: 'rare' },
+    ],
+  };
+  assert.notEqual(answer('U of A', colleges), 'University of Miami');
+  assert.notEqual(answer('u of a', colleges), 'University of Miami');
+  assert.equal(answer('The U', colleges), 'University of Miami');
+  assert.equal(answer('U', colleges), 'University of Miami');
+  assert.equal(answer('University of Arizona', colleges), 'University of Arizona');
+});
