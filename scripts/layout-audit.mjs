@@ -54,8 +54,8 @@ export async function checkResultsChrome(page, label) {
 }
 
 /**
- * Starts a practice round in a fresh context and presses a key the moment the answer box opens, while the dock
- * is still rising. The stage must not scroll: a scrolled stage clips the scene and the score HUD for the round.
+ * Starts a practice round in a fresh touch context, taps the answer, and types immediately.
+ * The dock must stay still and the root document must not scroll.
  */
 export async function checkInstantTyping(browser, base, viewport, errors) {
   const label = `${viewport.width}x${viewport.height}`;
@@ -70,7 +70,9 @@ export async function checkInstantTyping(browser, base, viewport, errors) {
     await phaseIs(page, 'preview');
     if (base.includes('localhost')) await page.evaluate(ms => window.advanceTime(ms), PREVIEW_SKIP_MS);
     await phaseIs(page, 'answering');
-    // No wait here: the first key lands at 0 ms.
+    assert.notEqual(await page.evaluate(() => document.activeElement?.id), 'answer', `${label}: touch rounds do not autofocus`);
+    await page.locator('#answer').tap();
+    // No wait here: the first key lands as soon as the tap focuses the answer.
     await page.keyboard.type('ab');
     await page.waitForTimeout(SETTLE_MS);
     const stage = await page.evaluate(() => {

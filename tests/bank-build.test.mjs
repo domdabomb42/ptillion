@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, dirname } from 'node:path';
+import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CATEGORIES } from '../src/bank/constants.mjs';
 import { applyOverlay, buildBank } from '../src/bank/merge.mjs';
@@ -19,12 +19,12 @@ const QUESTIONS_PER_CATEGORY = 5;
 
 const treeAnswers = () => TREES.map((answer, index) => ({ answer, tier: TREE_TIERS[index] }));
 
-/** 35 base questions in the shape of src/ParkTudorQuestions.mjs: five per category. */
+/** Five per category, plus two more history questions to meet its seven-question minimum. */
 function baseBank() {
   const total = CATEGORIES.length * QUESTIONS_PER_CATEGORY;
-  return Array.from({ length: total }, (_, index) => ({
+  return Array.from({ length: total + 2 }, (_, index) => ({
     id: `pt-${index + 1}`,
-    category: CATEGORIES[index % CATEGORIES.length],
+    category: index >= total ? 'History & Legacy' : CATEGORIES[index % CATEGORIES.length],
     text: `Name a building in group ${index + 1}.`,
     answers: treeAnswers(),
   }));
@@ -368,9 +368,9 @@ test('the report counts questions, answers and aliases per category and type', (
     answers: sourced(treeAnswers().map((answer, index) => (index === 0 ? { ...answer, aliases: ['Alder'] } : answer))),
   });
   const { report } = build({ packs: [pack('alpha', [question])] });
-  assert.deepEqual(report.totals, { questions: 36, answers: 36 * TREES.length, aliases: 1 });
+  assert.deepEqual(report.totals, { questions: 38, answers: 38 * TREES.length, aliases: 1 });
   assert.deepEqual(report.perCategory.Athletics, { questions: 6, answers: 36 });
-  assert.deepEqual(report.perType, { place: { questions: 35, answers: 210 }, school: { questions: 1, answers: 6 } });
+  assert.deepEqual(report.perType, { place: { questions: 37, answers: 222 }, school: { questions: 1, answers: 6 } });
   assert.equal(report.added.aliases, 1);
 });
 
@@ -384,11 +384,18 @@ test('validation: category must be one of the seven', () => {
   assert.ok(codes(validateWith(question => ({ ...question, category: 'Sports' })).errors).includes('category-invalid'));
 });
 
-test('validation: every category keeps at least five questions', () => {
+test('validation: every non-history category keeps at least five questions', () => {
   const questions = servedBank().filter(question => question.id !== 'pt-1');
   const { errors } = validateBank(questions);
   assert.deepEqual(codes(errors), ['category-min']);
   assert.match(errors[0].message, new RegExp(CATEGORIES[0].replace('&', '\\&')));
+});
+
+test('validation: History & Legacy keeps at least seven questions', () => {
+  const questions = servedBank().filter(question => question.id !== 'pt-36');
+  const { errors } = validateBank(questions);
+  assert.deepEqual(codes(errors), ['category-min']);
+  assert.match(errors[0].message, /History & Legacy has 6 questions; at least 7 required/);
 });
 
 test('validation: ids are unique', () => {
@@ -499,7 +506,7 @@ test('grading check passes when every canonical and alias grades to its own answ
   const result = checkGrading(aliased(), { status: 'ok', grade: stubGrade() });
   assert.deepEqual(result.errors, []);
   assert.deepEqual(result.warnings, []);
-  assert.equal(result.checked, 35 * TREES.length + 1);
+  assert.equal(result.checked, 37 * TREES.length + 1);
 });
 
 test('grading check reports an alias the engine does not accept as an error', () => {
@@ -589,9 +596,9 @@ test('a build writes the generated bank and report and leaves the live bank alon
   assert.equal(readFileSync(paths.live, 'utf8'), LIVE_SOURCE);
   assert.equal(readFileSync(paths.base, 'utf8'), baseSource());
   const generated = parseBankSource(readFileSync(paths.bankOut, 'utf8'));
-  assert.equal(generated.length, 36);
+  assert.equal(generated.length, 38);
   const report = JSON.parse(readFileSync(paths.reportOut, 'utf8'));
-  assert.equal(report.totals.questions, 36);
+  assert.equal(report.totals.questions, 38);
   assert.deepEqual(report.validation.errors, []);
 }));
 
@@ -640,7 +647,7 @@ test('runCheck validates the generated bank and fails cleanly when there is none
   await runBuild({ root, grader: NO_GRADER });
   const checked = await runCheck({ root, grader: NO_GRADER });
   assert.equal(checked.ok, true);
-  assert.equal(checked.questions, 36);
+  assert.equal(checked.questions, 38);
 }));
 
 // --------------------------------------------------------------------- CLI
@@ -654,7 +661,7 @@ test('CLI: build exits 0, writes only under generated/, and check agrees', () =>
   assert.equal(readFileSync(paths.live, 'utf8'), LIVE_SOURCE);
   assert.equal(readFileSync(paths.base, 'utf8'), baseSource());
   assert.ok(existsSync(paths.bankOut));
-  assert.match(built.stdout, /36 questions/);
+  assert.match(built.stdout, /38 questions/);
 
   const checked = runScript('check-bank.mjs', ['--root', root, '--no-grading']);
   assert.equal(checked.status, 0, checked.stderr + checked.stdout);
@@ -685,7 +692,7 @@ test('a question listed in excludedQuestions is left out, reported with its reas
   const { questions, report } = buildBank(deepFreeze({ base: baseBank(), overlays: [typesOverlay()], packs: hallsPack(), excludedQuestions: DISABLED }));
   assert.equal(find(questions, 'pt-alpha-halls'), undefined);
   assert.ok(find(questions, 'pt-alpha-lawns'));
-  assert.equal(report.totals.questions, 36);
+  assert.equal(report.totals.questions, 38);
   assert.deepEqual(report.inputs.excludedQuestions, ['pt-alpha-halls']);
   assert.equal(report.disabledQuestions.length, 1);
   assert.equal(report.disabledQuestions[0].reason, DISABLED[0].reason);
@@ -785,9 +792,9 @@ test('a tier set after a rename-merge is the tier the merged answer is served wi
 const RENAME_OVERLAY = { name: '10-rename.json', data: { 'pt-1': { rename: { 'Alder Hall': 'Alder House' } } } };
 
 test('the builder reads the frozen base under src/bank/base, never the live bank', () => {
-  const paths = bankPaths('/repo');
-  assert.equal(paths.base, join('/repo', 'src', 'bank', 'base', 'ParkTudorQuestions.base.mjs'));
-  assert.equal(paths.live, join('/repo', 'src', 'ParkTudorQuestions.mjs'));
+  const root = resolve('/repo'), paths = bankPaths(root);
+  assert.equal(paths.base, join(root, 'src', 'bank', 'base', 'ParkTudorQuestions.base.mjs'));
+  assert.equal(paths.live, join(root, 'src', 'ParkTudorQuestions.mjs'));
 });
 
 test('a rebuild after a promote is clean and byte-identical even when an overlay renames an answer', () => withRoot({ overlays: [typesOverlay(), RENAME_OVERLAY] }, async ({ root, paths }) => {
@@ -806,7 +813,7 @@ test('CLI: check --live validates the served bank, not the base', () => withRoot
   runScript('build-bank.mjs', ['--root', root, '--no-grading', '--promote']);
   const checked = runScript('check-bank.mjs', ['--root', root, '--no-grading', '--live']);
   assert.equal(checked.status, 0, checked.stderr + checked.stdout);
-  assert.match(checked.stdout, /src\/ParkTudorQuestions\.mjs: 36 questions/);
+  assert.match(checked.stdout, /src[\\/]ParkTudorQuestions\.mjs: 38 questions/);
 }));
 
 test('a build without exclude.json fails, writes nothing and never promotes', () => withRoot({}, async ({ root, paths }) => {
@@ -850,7 +857,7 @@ test('sanity sweep: without any roster source it warns that names were not check
   const plain = sweep(root);
   assert.equal(plain.status, 0, plain.stderr + plain.stdout);
   assert.match(plain.stderr, /WARNING: student names were NOT checked/);
-  assert.match(plain.stderr, /research\/rosters\.json/);
+  assert.match(plain.stderr, /research[\\/]rosters\.json/);
   assert.match(plain.stderr, /pt-rosters\.json/);
   assert.doesNotMatch(plain.stdout, /roster names checked/);
   const strict = sweep(root, ['--strict']);
@@ -874,5 +881,5 @@ test('sanity sweep: falls back to the excluded roster pack for the names', () =>
   const found = sweep(root, ['--strict']);
   assert.equal(found.status, 1);
   assert.match(found.stdout, /\[roster-name-outside-roster-pack\] pt-1: Alder Hall/);
-  assert.match(found.stdout, /1 roster names checked \(from src\/bank\/packs\/pt-rosters\.json\)/);
+  assert.match(found.stdout, /1 roster names checked \(from src[\\/]bank[\\/]packs[\\/]pt-rosters\.json\)/);
 }));

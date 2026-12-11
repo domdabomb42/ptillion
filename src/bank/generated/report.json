@@ -1,8 +1,8 @@
 {
   "totals": {
-    "questions": 181,
-    "answers": 4130,
-    "aliases": 4614
+    "questions": 163,
+    "answers": 3837,
+    "aliases": 4389
   },
   "base": {
     "questions": 79,
@@ -10,9 +10,9 @@
     "aliases": 0
   },
   "added": {
-    "questions": 102,
-    "answers": 2062,
-    "aliases": 4614,
+    "questions": 84,
+    "answers": 1769,
+    "aliases": 4389,
     "questionIds": [
       "pt-colleges-and-academics-pt-college-matriculation-2022-2026",
       "pt-colleges-and-academics-pt-most-popular-colleges-2022-2026",
@@ -29,15 +29,8 @@
       "pt-pt-faculty-last-name-ends-with-k",
       "pt-pt-faculty-last-name-starts-with-g",
       "pt-pt-history-milestone-years",
-      "pt-pt-history-notable-alumni",
-      "pt-pt-local-parks-within-5-miles",
       "pt-pt-opponents-boys-golf-opponents",
       "pt-pt-student-life-pt-annual-events-and-traditions",
-      "pt-pt-student-life-pt-building-years",
-      "pt-pt2-alumni-arts-and-entertainment-alumni",
-      "pt-pt2-alumni-division-i-athletes",
-      "pt-pt2-alumni-scholars-leaders-alumni",
-      "pt-pt2-alumni-tudor-hall-alumnae",
       "pt-pt2-arts-publications-arts-events-2022-2026",
       "pt-pt2-arts-publications-school-publications",
       "pt-pt2-athletics-history-boys-basketball-sectional-years",
@@ -47,15 +40,10 @@
       "pt-pt2-athletics-history-boys-tennis-state-finals-years",
       "pt-pt2-athletics-history-girls-soccer-sectional-years",
       "pt-pt2-athletics-history-girls-tennis-state-finals-years",
-      "pt-pt2-athletics-history-individual-state-champions",
       "pt-pt2-athletics-history-sectional-title-teams",
-      "pt-pt2-athletics-history-state-final-head-coaches",
       "pt-pt2-athletics-history-statewide-honors-through-2022",
       "pt-pt2-athletics-history-tennis-individual-state-runners-up",
       "pt-pt2-athletics-history-tennis-state-finals-opponents",
-      "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
-      "pt-pt2-history-deep-former-campus-sites",
-      "pt-pt2-history-deep-foster-hall-and-orchard-people",
       "pt-pt2-history-deep-park-school-alumni",
       "pt-pt2-programs-numbers-ap-exams-by-independent-study-2026",
       "pt-pt2-programs-numbers-big-ten-on-matriculation-list",
@@ -67,7 +55,6 @@
       "pt-pt2-programs-numbers-colleges-in-ohio-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-with-compass-direction-in-name",
       "pt-pt2-programs-numbers-states-on-matriculation-list",
-      "pt-pt3-athletics-coach-of-the-year",
       "pt-pt3-athletics-fall-head-coaches",
       "pt-pt3-athletics-fall-sports",
       "pt-pt3-athletics-teams-with-jv",
@@ -92,13 +79,8 @@
       "pt-pt3-faculty-technology-staff",
       "pt-pt3-faculty-wellness-and-athletics-staff",
       "pt-pt3-faculty-world-language-teachers",
-      "pt-pt3-history-board-directors-and-trustees",
       "pt-pt3-history-distinguished-alumni-award",
-      "pt-pt3-history-pre-merger-heads",
-      "pt-pt3-history-young-alumni-and-phoenix-features",
       "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026",
-      "pt-pt3-student-life-annual-arts-performances",
-      "pt-pt3-student-life-arts-spaces-groups-and-programs",
       "pt-pt3-student-life-business-law-politics-clubs",
       "pt-pt3-student-life-clubs-without-club-in-name",
       "pt-pt3-student-life-service-and-health-clubs",
@@ -124,20 +106,20 @@
       "answers": 189
     },
     "Athletics": {
-      "questions": 57,
-      "answers": 1071
+      "questions": 53,
+      "answers": 1013
     },
     "Academics": {
       "questions": 23,
       "answers": 545
     },
     "Campus & Student Life": {
-      "questions": 16,
-      "answers": 425
+      "questions": 12,
+      "answers": 382
     },
     "History & Legacy": {
-      "questions": 17,
-      "answers": 1009
+      "questions": 7,
+      "answers": 817
     },
     "First Names": {
       "questions": 23,
@@ -170,24 +152,24 @@
       "answers": 689
     },
     "event": {
-      "questions": 5,
-      "answers": 57
+      "questions": 3,
+      "answers": 41
     },
     "firstName": {
       "questions": 1,
       "answers": 23
     },
     "generic": {
-      "questions": 12,
-      "answers": 142
+      "questions": 10,
+      "answers": 119
     },
     "person": {
-      "questions": 90,
-      "answers": 1534
+      "questions": 78,
+      "answers": 1303
     },
     "place": {
-      "questions": 5,
-      "answers": 78
+      "questions": 3,
+      "answers": 55
     },
     "school": {
       "questions": 42,
@@ -282,12 +264,12 @@
       {
         "file": "pt-history.json",
         "questionsRead": 2,
-        "questionsServed": 2
+        "questionsServed": 1
       },
       {
         "file": "pt-local.json",
         "questionsRead": 3,
-        "questionsServed": 1
+        "questionsServed": 0
       },
       {
         "file": "pt-opponents.json",
@@ -297,12 +279,12 @@
       {
         "file": "pt-student-life.json",
         "questionsRead": 2,
-        "questionsServed": 2
+        "questionsServed": 1
       },
       {
         "file": "pt2-alumni.json",
         "questionsRead": 17,
-        "questionsServed": 4
+        "questionsServed": 0
       },
       {
         "file": "pt2-arts-publications.json",
@@ -312,17 +294,17 @@
       {
         "file": "pt2-athletics-history.json",
         "questionsRead": 15,
-        "questionsServed": 13
+        "questionsServed": 11
       },
       {
         "file": "pt2-clubs-competitions.json",
         "questionsRead": 9,
-        "questionsServed": 1
+        "questionsServed": 0
       },
       {
         "file": "pt2-history-deep.json",
         "questionsRead": 7,
-        "questionsServed": 3
+        "questionsServed": 1
       },
       {
         "file": "pt2-programs-numbers.json",
@@ -332,7 +314,7 @@
       {
         "file": "pt3-athletics.json",
         "questionsRead": 8,
-        "questionsServed": 5
+        "questionsServed": 4
       },
       {
         "file": "pt3-faculty.json",
@@ -342,7 +324,7 @@
       {
         "file": "pt3-history.json",
         "questionsRead": 7,
-        "questionsServed": 4
+        "questionsServed": 1
       },
       {
         "file": "pt3-maxpreps.json",
@@ -352,7 +334,7 @@
       {
         "file": "pt3-student-life.json",
         "questionsRead": 11,
-        "questionsServed": 6
+        "questionsServed": 4
       },
       {
         "file": "pt4-athletics.json",
@@ -444,39 +426,51 @@
       "pt-pt-academics-music-classes-and-ensembles",
       "pt-pt-academics-upper-level-language-classes",
       "pt-pt-athletics-pt-alumni-pro-teams",
+      "pt-pt-history-notable-alumni",
       "pt-pt-local-north-side-closed-restaurants",
       "pt-pt-local-north-side-neighborhoods",
+      "pt-pt-local-parks-within-5-miles",
       "pt-pt-opponents-baseball-wins-2026",
       "pt-pt-opponents-boys-basketball-wins-2025-26",
       "pt-pt-opponents-boys-lacrosse-wins-2026",
       "pt-pt-opponents-football-sectional",
       "pt-pt-opponents-swimming-sectional",
+      "pt-pt-student-life-pt-building-years",
       "pt-pt2-alumni-alumni-books",
       "pt-pt2-alumni-alumni-born-1980-or-later",
       "pt-pt2-alumni-alumni-colleges",
       "pt-pt2-alumni-alumni-led-organizations",
       "pt-pt2-alumni-alumni-major-honors",
       "pt-pt2-alumni-alumni-screen-credits",
+      "pt-pt2-alumni-arts-and-entertainment-alumni",
+      "pt-pt2-alumni-division-i-athletes",
       "pt-pt2-alumni-division-i-colleges",
       "pt-pt2-alumni-ed-carpenter-racing-teams",
       "pt-pt2-alumni-ferrell-bluiett-minor-and-overseas-clubs",
       "pt-pt2-alumni-micah-johnson-teams",
       "pt-pt2-alumni-midwxst-releases",
       "pt-pt2-alumni-ruth-lilly-colleges",
+      "pt-pt2-alumni-scholars-leaders-alumni",
       "pt-pt2-alumni-sports-figures-alumni",
+      "pt-pt2-alumni-tudor-hall-alumnae",
       "pt-pt2-arts-publications-student-stage-productions",
       "pt-pt2-arts-publications-summer-stock-stage-shows",
       "pt-pt2-athletics-history-boys-basketball-state-finals-coaches",
       "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
+      "pt-pt2-athletics-history-individual-state-champions",
+      "pt-pt2-athletics-history-state-final-head-coaches",
       "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
       "pt-pt2-clubs-competitions-dnd-fifth-edition-classes",
       "pt-pt2-clubs-competitions-indiana-state-speech-debate-events",
       "pt-pt2-clubs-competitions-midwest-prep-hockey-league-schools",
       "pt-pt2-clubs-competitions-national-science-bowl-categories",
+      "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
       "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
       "pt-pt2-clubs-competitions-un-specialized-agencies",
       "pt-pt2-clubs-competitions-world-chess-champions",
       "pt-pt2-history-deep-catapult-contest-media",
+      "pt-pt2-history-deep-former-campus-sites",
+      "pt-pt2-history-deep-foster-hall-and-orchard-people",
       "pt-pt2-history-deep-foster-hall-features",
       "pt-pt2-history-deep-fredonia-allen-institutions",
       "pt-pt2-history-deep-trustees-and-benefactors",
@@ -494,6 +488,7 @@
       "pt-pt2-programs-numbers-sec-on-matriculation-list",
       "pt-pt2-programs-numbers-theatre-and-speech-classes",
       "pt-pt3-athletics-athletics-department-staff",
+      "pt-pt3-athletics-coach-of-the-year",
       "pt-pt3-athletics-middle-school-sports",
       "pt-pt3-athletics-winter-spring-sports",
       "pt-pt3-faculty-admissions-and-development-staff",
@@ -508,14 +503,19 @@
       "pt-pt3-faculty-private-lesson-faculty",
       "pt-pt3-faculty-specialists-and-officers",
       "pt-pt3-faculty-upper-school-teachers",
+      "pt-pt3-history-board-directors-and-trustees",
       "pt-pt3-history-history-page-buildings",
       "pt-pt3-history-history-page-milestone-years",
       "pt-pt3-history-history-page-people",
+      "pt-pt3-history-pre-merger-heads",
+      "pt-pt3-history-young-alumni-and-phoenix-features",
       "pt-pt3-maxpreps-assistant-coaches",
       "pt-pt3-maxpreps-basketball-wins-by-20-2025-26",
       "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026",
       "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026",
       "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
+      "pt-pt3-student-life-annual-arts-performances",
+      "pt-pt3-student-life-arts-spaces-groups-and-programs",
       "pt-pt3-student-life-basketball-team-levels",
       "pt-pt3-student-life-fast-facts-numbers",
       "pt-pt3-student-life-janet-flanner-visiting-artists",
@@ -1101,6 +1101,13 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (13), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt-history-notable-alumni",
+      "category": "History & Legacy",
+      "text": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
+      "answers": 41,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt-local-north-side-closed-restaurants",
       "category": "Campus & Student Life",
       "text": "Name a restaurant on the north side of Indianapolis that has closed since 2022.",
@@ -1113,6 +1120,13 @@
       "text": "Name a neighborhood on the north side of Indianapolis.",
       "answers": 11,
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
+    },
+    {
+      "id": "pt-pt-local-parks-within-5-miles",
+      "category": "Campus & Student Life",
+      "text": "Name a park within 5 miles of Park Tudor.",
+      "answers": 12,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt-opponents-baseball-wins-2026",
@@ -1148,6 +1162,13 @@
       "text": "Name a school in Park Tudor's swimming and diving sectional.",
       "answers": 14,
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (14), not from a Park Tudor source."
+    },
+    {
+      "id": "pt-pt-student-life-pt-building-years",
+      "category": "Campus & Student Life",
+      "text": "Name a year in which a current Park Tudor campus building was built.",
+      "answers": 10,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt2-alumni-alumni-books",
@@ -1192,6 +1213,20 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (18), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt2-alumni-arts-and-entertainment-alumni",
+      "category": "History & Legacy",
+      "text": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
+      "answers": 16,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "id": "pt-pt2-alumni-division-i-athletes",
+      "category": "Athletics",
+      "text": "Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports.",
+      "answers": 8,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt2-alumni-division-i-colleges",
       "category": "Athletics",
       "text": "Name a university where a Park Tudor alum has played or signed to play a Division I sport, according to Wikipedia.",
@@ -1234,11 +1269,25 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt2-alumni-scholars-leaders-alumni",
+      "category": "History & Legacy",
+      "text": "Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count).",
+      "answers": 14,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt2-alumni-sports-figures-alumni",
       "category": "Athletics",
       "text": "Name a Park Tudor alum who became a pro athlete, a pro sports broadcaster, or an owner or top executive of a pro team (Park School alumni count).",
       "answers": 11,
       "reason": "Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+    },
+    {
+      "id": "pt-pt2-alumni-tudor-hall-alumnae",
+      "category": "History & Legacy",
+      "text": "Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970.",
+      "answers": 9,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt2-arts-publications-student-stage-productions",
@@ -1267,6 +1316,20 @@
       "text": "Name a school the Park Tudor boys basketball team played in the IHSAA state tournament in 2010, 2012, 2014 or 2015.",
       "answers": 21,
       "reason": "Third all-time boys basketball tournament question; the tournament-exits question is kept."
+    },
+    {
+      "id": "pt-pt2-athletics-history-individual-state-champions",
+      "category": "Athletics",
+      "text": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
+      "answers": 14,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "id": "pt-pt2-athletics-history-state-final-head-coaches",
+      "category": "Athletics",
+      "text": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
+      "answers": 10,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
@@ -1304,6 +1367,13 @@
       "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
     },
     {
+      "id": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
+      "category": "History & Legacy",
+      "text": "Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament.",
+      "answers": 8,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
       "category": "Academics",
       "text": "Name a high school (Division C) Science Olympiad event for the 2027 season.",
@@ -1330,6 +1400,20 @@
       "text": "Name a TV programme, magazine or newspaper that covered the National Catapult Contest, which began at Park School in 1966.",
       "answers": 12,
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
+    },
+    {
+      "id": "pt-pt2-history-deep-former-campus-sites",
+      "category": "History & Legacy",
+      "text": "Name a street, estate or building where Park Tudor or one of its predecessor schools has been located.",
+      "answers": 11,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "id": "pt-pt2-history-deep-foster-hall-and-orchard-people",
+      "category": "History & Legacy",
+      "text": "Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus.",
+      "answers": 17,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt2-history-deep-foster-hall-features",
@@ -1451,6 +1535,13 @@
       "reason": "Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy."
     },
     {
+      "id": "pt-pt3-athletics-coach-of-the-year",
+      "category": "Athletics",
+      "text": "Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023.",
+      "answers": 26,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt3-athletics-middle-school-sports",
       "category": "Athletics",
       "text": "Name a sport with a Park Tudor Middle School team.",
@@ -1549,6 +1640,13 @@
       "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
     },
     {
+      "id": "pt-pt3-history-board-directors-and-trustees",
+      "category": "History & Legacy",
+      "text": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
+      "answers": 25,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
       "id": "pt-pt3-history-history-page-buildings",
       "category": "History & Legacy",
       "text": "Name a campus building or facility whose opening, construction or renovation is dated on Park Tudor's history page.",
@@ -1568,6 +1666,20 @@
       "text": "Name a person whose full name appears in the story on Park Tudor's history page as a founder, donor, visitor or building namesake. The lists of heads do not count.",
       "answers": 10,
       "reason": "The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+    },
+    {
+      "id": "pt-pt3-history-pre-merger-heads",
+      "category": "History & Legacy",
+      "text": "Name a head of Tudor Hall or Park School before the 1970 merger.",
+      "answers": 17,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "id": "pt-pt3-history-young-alumni-and-phoenix-features",
+      "category": "History & Legacy",
+      "text": "Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page.",
+      "answers": 34,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt3-maxpreps-assistant-coaches",
@@ -1603,6 +1715,20 @@
       "text": "Name a school the Park Tudor girls volleyball team swept 3-0 in the 2025 or 2026 season.",
       "answers": 12,
       "reason": "Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "id": "pt-pt3-student-life-annual-arts-performances",
+      "category": "Campus & Student Life",
+      "text": "Name a performance or production that Park Tudor's arts pages say students put on every year.",
+      "answers": 8,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "id": "pt-pt3-student-life-arts-spaces-groups-and-programs",
+      "category": "Campus & Student Life",
+      "text": "Name a Park Tudor arts space, group, series, contest or trip (not a class or a show).",
+      "answers": 13,
+      "reason": "Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "id": "pt-pt3-student-life-basketball-team-levels",
@@ -2996,6 +3122,12 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt-history-notable-alumni",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt-local-north-side-closed-restaurants",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from ibj.com (10), visitindiana.in.gov (1), wrtv.com (1), not from a Park Tudor source."
     },
@@ -3004,6 +3136,12 @@
       "source": "exclude.json",
       "questionId": "pt-pt-local-north-side-neighborhoods",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-local-parks-within-5-miles",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3034,6 +3172,12 @@
       "source": "exclude.json",
       "questionId": "pt-pt-opponents-swimming-sectional",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (14), not from a Park Tudor source."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-student-life-pt-building-years",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3074,6 +3218,18 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-arts-and-entertainment-alumni",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-division-i-athletes",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt2-alumni-division-i-colleges",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (9), not from a Park Tudor source."
     },
@@ -3110,8 +3266,20 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-scholars-leaders-alumni",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt2-alumni-sports-figures-alumni",
       "reason": "disabled in src/bank/exclude.json: Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-tudor-hall-alumnae",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3136,6 +3304,18 @@
       "source": "exclude.json",
       "questionId": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
       "reason": "disabled in src/bank/exclude.json: Third all-time boys basketball tournament question; the tournament-exits question is kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-athletics-history-individual-state-champions",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-athletics-history-state-final-head-coaches",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3170,6 +3350,12 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
       "reason": "disabled in src/bank/exclude.json: Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
     },
@@ -3190,6 +3376,18 @@
       "source": "exclude.json",
       "questionId": "pt-pt2-history-deep-catapult-contest-media",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-history-deep-former-campus-sites",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-history-deep-foster-hall-and-orchard-people",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3296,6 +3494,12 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt3-athletics-coach-of-the-year",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt3-athletics-middle-school-sports",
       "reason": "disabled in src/bank/exclude.json: Lower or Middle School only: the players are Upper School students. Its sports are the same as pt-23 (Name a Park Tudor sport), so a student only repeats them."
     },
@@ -3380,6 +3584,12 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt3-history-board-directors-and-trustees",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt3-history-history-page-buildings",
       "reason": "disabled in src/bank/exclude.json: Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check."
     },
@@ -3394,6 +3604,18 @@
       "source": "exclude.json",
       "questionId": "pt-pt3-history-history-page-people",
       "reason": "disabled in src/bank/exclude.json: The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-history-pre-merger-heads",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-history-young-alumni-and-phoenix-features",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -3424,6 +3646,18 @@
       "source": "exclude.json",
       "questionId": "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
       "reason": "disabled in src/bank/exclude.json: Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-annual-arts-performances",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-arts-spaces-groups-and-programs",
+      "reason": "disabled in src/bank/exclude.json: Retired at the owner?s request; preserve source research without serving this question."
     },
     {
       "kind": "question",
@@ -4210,7 +4444,7 @@
     "warnings": [],
     "grading": {
       "status": "ok",
-      "checked": 8744
+      "checked": 8226
     }
   }
 }

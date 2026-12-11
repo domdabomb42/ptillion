@@ -176,14 +176,6 @@
    "Women in Business": "rare"
   }
  },
- "pt-pt3-student-life-arts-spaces-groups-and-programs": {
-  "_reasons": {
-   "Studio 72": "Final review: a student sports-media program students know by name, rare in pt-22."
-  },
-  "tiers": {
-   "Studio 72": "rare"
-  }
- },
  "pt-pt-faculty-last-name-starts-with-g": {
   "_reasons": {
    "T.J. Gee": "Final review: a Middle School history teacher; he sat a tier above Jennifer Gulino, whom Upper Schoolers deal with for AP testing."
@@ -242,6 +234,14 @@
    "tiers": {
     "Hilbert Early Education Center": "rare",
     "Gymnasium": "krillion"
+   }
+  },
+  "pt-pt3-student-life-arts-spaces-groups-and-programs": {
+   "_reasons": {
+    "Studio 72": "Final review: a student sports-media program students know by name, rare in pt-22."
+   },
+   "tiers": {
+    "Studio 72": "rare"
    }
   }
  }

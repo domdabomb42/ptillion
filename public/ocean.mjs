@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion16';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion16';
+import { easeInOut } from './presentation.mjs?v=ptillion17';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion17';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;
@@ -166,7 +166,6 @@ export class Ocean {
   }
 
   resize() {
-    const oldWidth = this.w, oldHeight = this.h;
     this.w = this.canvas.clientWidth;
     this.h = this.canvas.clientHeight;
     this.canvas.width = Math.ceil(this.w * CANVAS_SCALE);
@@ -174,10 +173,7 @@ export class Ocean {
     this.ctx.setTransform(CANVAS_SCALE, 0, 0, CANVAS_SCALE, 0, 0);
     this.ctx.imageSmoothingEnabled = false;
     this.shade = null;
-    if (oldHeight && (oldHeight !== this.h || oldWidth !== this.w) && ['preview', 'answering'].includes(this.phase)) {
-      this.cameraDepth = this.cameraTarget = this.roundBase || 0;
-      this.cameraJob = null;
-    }
+    // Browser toolbar, keyboard and orientation changes resize the canvas, not the campus journey.
     this.draw();
   }
 

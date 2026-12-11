@@ -50,25 +50,25 @@
  },
  "totals": {
   "stagedQuestions": 354,
-  "questionsServed": 181,
-  "questionsDisabled": 173,
-  "answersServed": 4130,
+  "questionsServed": 163,
+  "questionsDisabled": 191,
+  "answersServed": 3837,
   "answersWithWorkbookTier": 2068,
   "entities": 4105,
   "entitiesSmoothed": 625,
-  "servedQuestionsWithKrillion": 181,
+  "servedQuestionsWithKrillion": 163,
   "servedQuestionsWithoutKrillion": 0,
-  "shapeRepairs": 20
+  "shapeRepairs": 16
  },
  "distribution": {
   "overall": {
-   "questions": 181,
-   "answers": 4130,
-   "plankton": 426,
-   "schooler": 519,
-   "rare": 604,
-   "deepcut": 2400,
-   "krillion": 181
+   "questions": 163,
+   "answers": 3837,
+   "plankton": 401,
+   "schooler": 497,
+   "rare": 575,
+   "deepcut": 2201,
+   "krillion": 163
   },
   "perCategory": {
    "Academics": {
@@ -81,22 +81,22 @@
     "krillion": 23
    },
    "Athletics": {
-    "questions": 57,
-    "answers": 1071,
-    "plankton": 113,
-    "schooler": 187,
-    "rare": 233,
-    "deepcut": 481,
-    "krillion": 57
+    "questions": 53,
+    "answers": 1013,
+    "plankton": 107,
+    "schooler": 181,
+    "rare": 227,
+    "deepcut": 445,
+    "krillion": 53
    },
    "Campus & Student Life": {
-    "questions": 16,
-    "answers": 425,
-    "plankton": 56,
-    "schooler": 52,
-    "rare": 88,
-    "deepcut": 213,
-    "krillion": 16
+    "questions": 12,
+    "answers": 382,
+    "plankton": 50,
+    "schooler": 49,
+    "rare": 78,
+    "deepcut": 193,
+    "krillion": 12
    },
    "Faculty & Staff": {
     "questions": 15,
@@ -117,13 +117,13 @@
     "krillion": 23
    },
    "History & Legacy": {
-    "questions": 17,
-    "answers": 1009,
-    "plankton": 24,
-    "schooler": 25,
-    "rare": 53,
-    "deepcut": 890,
-    "krillion": 17
+    "questions": 7,
+    "answers": 817,
+    "plankton": 11,
+    "schooler": 12,
+    "rare": 40,
+    "deepcut": 747,
+    "krillion": 7
    },
    "Last Names": {
     "questions": 30,
@@ -138,24 +138,24 @@
  },
  "divisionEffect": {
   "peopleMatched": 199,
-  "answersMatched": 1073,
-  "answersWhoseTierChanged": 254,
+  "answersMatched": 1068,
+  "answersWhoseTierChanged": 252,
   "perGroup": {
    "upper-school-teacher": {
     "adjustment": 0.6,
     "people": 42,
-    "answers": 234,
+    "answers": 231,
     "before": {
-     "plankton": 66,
-     "schooler": 125,
-     "rare": 38,
+     "plankton": 65,
+     "schooler": 124,
+     "rare": 37,
      "deepcut": 5,
      "krillion": 0
     },
     "after": {
-     "plankton": 112,
-     "schooler": 112,
-     "rare": 9,
+     "plankton": 111,
+     "schooler": 111,
+     "rare": 8,
      "deepcut": 1,
      "krillion": 0
     }
@@ -163,16 +163,16 @@
    "upper-school-leadership": {
     "adjustment": 0.4,
     "people": 10,
-    "answers": 64,
+    "answers": 63,
     "before": {
      "plankton": 30,
-     "schooler": 20,
+     "schooler": 19,
      "rare": 12,
      "deepcut": 2,
      "krillion": 0
     },
     "after": {
-     "plankton": 41,
+     "plankton": 40,
      "schooler": 17,
      "rare": 6,
      "deepcut": 0,
@@ -201,11 +201,11 @@
    "middle-school": {
     "adjustment": -0.6,
     "people": 24,
-    "answers": 128,
+    "answers": 127,
     "before": {
      "plankton": 1,
      "schooler": 10,
-     "rare": 48,
+     "rare": 47,
      "deepcut": 65,
      "krillion": 4
     },
@@ -213,7 +213,7 @@
      "plankton": 0,
      "schooler": 2,
      "rare": 17,
-     "deepcut": 102,
+     "deepcut": 101,
      "krillion": 7
     }
    },
@@ -727,31 +727,6 @@
     }
    },
    {
-    "person": "Courtney Whitehead",
-    "title": "Director of Athletics",
-    "divisionGroup": "upper-school-leadership",
-    "adjustment": 0.4,
-    "questions": 10,
-    "moreCommon": 3,
-    "rarer": 0,
-    "netSteps": -3,
-    "totalSteps": 3,
-    "before": {
-     "plankton": 7,
-     "schooler": 2,
-     "rare": 1,
-     "deepcut": 0,
-     "krillion": 0
-    },
-    "after": {
-     "plankton": 9,
-     "schooler": 1,
-     "rare": 0,
-     "deepcut": 0,
-     "krillion": 0
-    }
-   },
-   {
     "person": "Bill Langley-Bostick",
     "title": "Teacher - Upper School Spanish",
     "divisionGroup": "upper-school-teacher",
@@ -772,31 +747,6 @@
      "plankton": 4,
      "schooler": 3,
      "rare": 1,
-     "deepcut": 0,
-     "krillion": 0
-    }
-   },
-   {
-    "person": "Ryan Ritz",
-    "title": "Teacher - Upper School Computer Science",
-    "divisionGroup": "upper-school-teacher",
-    "adjustment": 0.6,
-    "questions": 8,
-    "moreCommon": 3,
-    "rarer": 0,
-    "netSteps": -3,
-    "totalSteps": 3,
-    "before": {
-     "plankton": 3,
-     "schooler": 4,
-     "rare": 1,
-     "deepcut": 0,
-     "krillion": 0
-    },
-    "after": {
-     "plankton": 5,
-     "schooler": 3,
-     "rare": 0,
      "deepcut": 0,
      "krillion": 0
     }
@@ -824,6 +774,31 @@
      "rare": 0,
      "deepcut": 6,
      "krillion": 1
+    }
+   },
+   {
+    "person": "Ryan Ritz",
+    "title": "Teacher - Upper School Computer Science",
+    "divisionGroup": "upper-school-teacher",
+    "adjustment": 0.6,
+    "questions": 7,
+    "moreCommon": 3,
+    "rarer": 0,
+    "netSteps": -3,
+    "totalSteps": 3,
+    "before": {
+     "plankton": 3,
+     "schooler": 3,
+     "rare": 1,
+     "deepcut": 0,
+     "krillion": 0
+    },
+    "after": {
+     "plankton": 5,
+     "schooler": 2,
+     "rare": 0,
+     "deepcut": 0,
+     "krillion": 0
     }
    },
    {
@@ -1145,6 +1120,31 @@
     },
     "after": {
      "plankton": 3,
+     "schooler": 1,
+     "rare": 0,
+     "deepcut": 0,
+     "krillion": 0
+    }
+   },
+   {
+    "person": "Courtney Whitehead",
+    "title": "Director of Athletics",
+    "divisionGroup": "upper-school-leadership",
+    "adjustment": 0.4,
+    "questions": 9,
+    "moreCommon": 2,
+    "rarer": 0,
+    "netSteps": -2,
+    "totalSteps": 2,
+    "before": {
+     "plankton": 7,
+     "schooler": 1,
+     "rare": 1,
+     "deepcut": 0,
+     "krillion": 0
+    },
+    "after": {
+     "plankton": 8,
      "schooler": 1,
      "rare": 0,
      "deepcut": 0,
@@ -5455,6 +5455,58 @@
    ]
   },
   {
+   "questionId": "pt-pt-history-notable-alumni",
+   "category": "History & Legacy",
+   "question": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
+   "answers": 41,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Jaren Jackson Jr.",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 5,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Midwxst",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4.67,
+     "appearances": 3,
+     "final": 4.92,
+     "nominations": 0
+    },
+    {
+     "answer": "Yogi Ferrell",
+     "scores": {
+      "student": 4,
+      "community": 5,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4.33,
+     "g": 4.83,
+     "appearances": 6,
+     "final": 4.46,
+     "nominations": 0
+    }
+   ]
+  },
+  {
    "questionId": "pt-pt-local-north-side-closed-restaurants",
    "category": "Campus & Student Life",
    "question": "Name a restaurant on the north side of Indianapolis that has closed since 2022.",
@@ -5554,6 +5606,58 @@
      "g": 3.83,
      "appearances": 2,
      "final": 4,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt-local-parks-within-5-miles",
+   "category": "Campus & Student Life",
+   "question": "Name a park within 5 miles of Park Tudor.",
+   "answers": 12,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Holliday Park",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 2,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Broad Ripple Park",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4.67,
+     "g": 4.93,
+     "appearances": 5,
+     "final": 4.73,
+     "nominations": 0
+    },
+    {
+     "answer": "Tarkington Park",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3,
+     "g": 3,
+     "appearances": 2,
+     "final": 3,
      "nominations": 0
     }
    ]
@@ -5814,6 +5918,58 @@
      "g": 3.72,
      "appearances": 26,
      "final": 3.43,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt-student-life-pt-building-years",
+   "category": "Campus & Student Life",
+   "question": "Name a year in which a current Park Tudor campus building was built.",
+   "answers": 10,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "2021",
+     "scores": {
+      "student": 5,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4.33,
+     "g": 4.33,
+     "appearances": 1,
+     "final": 4.33,
+     "nominations": 0
+    },
+    {
+     "answer": "1970",
+     "scores": {
+      "student": 3,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 3.67,
+     "g": 3.67,
+     "appearances": 1,
+     "final": 3.67,
+     "nominations": 0
+    },
+    {
+     "answer": "1967",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 2.33,
+     "g": 2.33,
+     "appearances": 1,
+     "final": 2.33,
      "nominations": 0
     }
    ]
@@ -6131,6 +6287,110 @@
    ]
   },
   {
+   "questionId": "pt-pt2-alumni-arts-and-entertainment-alumni",
+   "category": "History & Legacy",
+   "question": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
+   "answers": 16,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Midwxst",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4.67,
+     "appearances": 3,
+     "final": 4.92,
+     "nominations": 0
+    },
+    {
+     "answer": "Micah Johnson",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2.67,
+     "g": 2.5,
+     "appearances": 6,
+     "final": 2.63,
+     "nominations": 0
+    },
+    {
+     "answer": "Drew Elliott",
+     "scores": {
+      "student": 2,
+      "community": 3,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2.33,
+     "g": 1.5,
+     "appearances": 4,
+     "final": 2.13,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-alumni-division-i-athletes",
+   "category": "Athletics",
+   "question": "Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports.",
+   "answers": 8,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Jaren Jackson Jr.",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 5,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Yogi Ferrell",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4.83,
+     "appearances": 6,
+     "final": 4.96,
+     "nominations": 0
+    },
+    {
+     "answer": "Trevon Bluiett",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 3.78,
+     "appearances": 6,
+     "final": 3.94,
+     "nominations": 0
+    }
+   ]
+  },
+  {
    "questionId": "pt-pt2-alumni-division-i-colleges",
    "category": "Athletics",
    "question": "Name a university where a Park Tudor alum has played or signed to play a Division I sport, according to Wikipedia.",
@@ -6443,6 +6703,58 @@
    ]
   },
   {
+   "questionId": "pt-pt2-alumni-scholars-leaders-alumni",
+   "category": "History & Legacy",
+   "question": "Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count).",
+   "answers": 14,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Ruth Lilly",
+     "scores": {
+      "student": 4,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 4.67,
+     "g": 4.29,
+     "appearances": 8,
+     "final": 4.57,
+     "nominations": 0
+    },
+    {
+     "answer": "Carlie Irsay-Gordon",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 4,
+     "appearances": 6,
+     "final": 4,
+     "nominations": 0
+    },
+    {
+     "answer": "Eli Simon",
+     "scores": {
+      "student": 4,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.33,
+     "g": 2.44,
+     "appearances": 3,
+     "final": 3.11,
+     "nominations": 0
+    }
+   ]
+  },
+  {
    "questionId": "pt-pt2-alumni-sports-figures-alumni",
    "category": "Athletics",
    "question": "Name a Park Tudor alum who became a pro athlete, a pro sports broadcaster, or an owner or top executive of a pro team (Park School alumni count).",
@@ -6491,6 +6803,58 @@
      "appearances": 6,
      "final": 4,
      "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-alumni-tudor-hall-alumnae",
+   "category": "History & Legacy",
+   "question": "Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970.",
+   "answers": 9,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Ruth Lilly",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4.29,
+     "appearances": 8,
+     "final": 4.82,
+     "nominations": 0
+    },
+    {
+     "answer": "Janet Flanner",
+     "scores": {
+      "student": 2,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 2.67,
+     "g": 2.2,
+     "appearances": 5,
+     "final": 2.55,
+     "nominations": 1
+    },
+    {
+     "answer": "Margaret Hodges",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2,
+     "g": 1.78,
+     "appearances": 3,
+     "final": 1.94,
+     "nominations": 1
     }
    ]
   },
@@ -6698,6 +7062,110 @@
      "g": 3.3,
      "appearances": 23,
      "final": 3.82,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-athletics-history-individual-state-champions",
+   "category": "Athletics",
+   "question": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
+   "answers": 14,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Katie Martzolf",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.67,
+     "g": 3.67,
+     "appearances": 1,
+     "final": 3.67,
+     "nominations": 0
+    },
+    {
+     "answer": "Hannah Farley",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3,
+     "g": 2.5,
+     "appearances": 2,
+     "final": 3,
+     "nominations": 0
+    },
+    {
+     "answer": "Danny Rayl",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2.67,
+     "g": 2.83,
+     "appearances": 2,
+     "final": 2.67,
+     "nominations": 1
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-athletics-history-state-final-head-coaches",
+   "category": "Athletics",
+   "question": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
+   "answers": 10,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Ed Schilling",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 3.58,
+     "appearances": 4,
+     "final": 3.9,
+     "nominations": 0
+    },
+    {
+     "answer": "Andrew Kiernan",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.67,
+     "g": 3.42,
+     "appearances": 4,
+     "final": 3.6,
+     "nominations": 0
+    },
+    {
+     "answer": "Abbie Markey",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.67,
+     "g": 3.22,
+     "appearances": 3,
+     "final": 3.56,
      "nominations": 0
     }
    ]
@@ -6963,6 +7431,58 @@
    ]
   },
   {
+   "questionId": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
+   "category": "History & Legacy",
+   "question": "Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament.",
+   "answers": 8,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Brain Game",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 1,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Indiana Science Olympiad State Tournament",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 4,
+     "appearances": 1,
+     "final": 4,
+     "nominations": 0
+    },
+    {
+     "answer": "International Mathematical Olympiad",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2,
+     "g": 2,
+     "appearances": 1,
+     "final": 2,
+     "nominations": 0
+    }
+   ]
+  },
+  {
    "questionId": "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
    "category": "Academics",
    "question": "Name a high school (Division C) Science Olympiad event for the 2027 season.",
@@ -7166,6 +7686,110 @@
      "g": 2,
      "appearances": 1,
      "final": 2,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-history-deep-former-campus-sites",
+   "category": "History & Legacy",
+   "question": "Name a street, estate or building where Park Tudor or one of its predecessor schools has been located.",
+   "answers": 11,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "College Avenue",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 1,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "71st Street",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 4,
+     "appearances": 1,
+     "final": 4,
+     "nominations": 0
+    },
+    {
+     "answer": "Lilly Orchard",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.67,
+     "g": 3.67,
+     "appearances": 1,
+     "final": 3.67,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt2-history-deep-foster-hall-and-orchard-people",
+   "category": "History & Legacy",
+   "question": "Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus.",
+   "answers": 17,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Eli Lilly",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 3,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Stephen Foster",
+     "scores": {
+      "student": 4,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 4.67,
+     "g": 3.33,
+     "appearances": 2,
+     "final": 4.67,
+     "nominations": 0
+    },
+    {
+     "answer": "Josiah K. Lilly Sr.",
+     "scores": {
+      "student": 3,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.33,
+     "g": 2.67,
+     "appearances": 2,
+     "final": 3.33,
      "nominations": 0
     }
    ]
@@ -8060,6 +8684,73 @@
      "g": 3,
      "appearances": 1,
      "final": 3,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt3-athletics-coach-of-the-year",
+   "category": "Athletics",
+   "question": "Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023.",
+   "answers": 26,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Spencer Summerville",
+     "scores": {
+      "student": 5,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "person": "Spencer Summerville",
+     "divisionGroup": "upper-school-teacher",
+     "divisionExempt": false,
+     "raw": 4.33,
+     "adjustment": 0.6,
+     "q": 4.93,
+     "g": 4.69,
+     "appearances": 17,
+     "final": 4.87,
+     "nominations": 0
+    },
+    {
+     "answer": "Courtney Whitehead",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "person": "Courtney Whitehead",
+     "divisionGroup": "upper-school-leadership",
+     "divisionExempt": false,
+     "raw": 4,
+     "adjustment": 0.4,
+     "q": 4.4,
+     "g": 4.67,
+     "appearances": 11,
+     "final": 4.47,
+     "nominations": 0
+    },
+    {
+     "answer": "Ryan Ritz",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "person": "Ryan Ritz",
+     "divisionGroup": "upper-school-teacher",
+     "divisionExempt": false,
+     "raw": 3,
+     "adjustment": 0.6,
+     "q": 3.6,
+     "g": 4.36,
+     "appearances": 9,
+     "final": 3.79,
      "nominations": 0
     }
    ]
@@ -8973,6 +9664,58 @@
    ]
   },
   {
+   "questionId": "pt-pt3-history-board-directors-and-trustees",
+   "category": "History & Legacy",
+   "question": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
+   "answers": 25,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Carlie Irsay-Gordon",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4,
+     "appearances": 6,
+     "final": 4.75,
+     "nominations": 0
+    },
+    {
+     "answer": "Ersal Ozdemir",
+     "scores": {
+      "student": 2,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3,
+     "g": 3,
+     "appearances": 1,
+     "final": 3,
+     "nominations": 1
+    },
+    {
+     "answer": "Aman Brar",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2,
+     "g": 2,
+     "appearances": 1,
+     "final": 2,
+     "nominations": 0
+    }
+   ]
+  },
+  {
    "questionId": "pt-pt3-history-history-page-buildings",
    "category": "History & Legacy",
    "question": "Name a campus building or facility whose opening, construction or renovation is dated on Park Tudor's history page.",
@@ -9124,6 +9867,110 @@
      "g": 3.33,
      "appearances": 2,
      "final": 4.33,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt3-history-pre-merger-heads",
+   "category": "History & Legacy",
+   "question": "Name a head of Tudor Hall or Park School before the 1970 merger.",
+   "answers": 17,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Fredonia Allen",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 4.22,
+     "appearances": 3,
+     "final": 4.81,
+     "nominations": 0
+    },
+    {
+     "answer": "I. Hilda Stewart",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2,
+     "g": 2,
+     "appearances": 1,
+     "final": 2,
+     "nominations": 3
+    },
+    {
+     "answer": "Nathaniel H. Batchelder, Jr.",
+     "scores": {
+      "student": 2,
+      "community": 2,
+      "timer": 2
+     },
+     "workbookTier": null,
+     "q": 2,
+     "g": 2,
+     "appearances": 1,
+     "final": 2,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt3-history-young-alumni-and-phoenix-features",
+   "category": "History & Legacy",
+   "question": "Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page.",
+   "answers": 34,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Kalen Irsay Jackson",
+     "scores": {
+      "student": 4,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 4.67,
+     "g": 4.67,
+     "appearances": 1,
+     "final": 4.67,
+     "nominations": 0
+    },
+    {
+     "answer": "Micah Johnson",
+     "scores": {
+      "student": 5,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 2.5,
+     "appearances": 6,
+     "final": 3.63,
+     "nominations": 0
+    },
+    {
+     "answer": "Matt Lanter",
+     "scores": {
+      "student": 3,
+      "community": 4,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3.33,
+     "g": 3.33,
+     "appearances": 1,
+     "final": 3.33,
      "nominations": 0
     }
    ]
@@ -9384,6 +10231,110 @@
      "g": 3.71,
      "appearances": 19,
      "final": 3.93,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt3-student-life-annual-arts-performances",
+   "category": "Campus & Student Life",
+   "question": "Name a performance or production that Park Tudor's arts pages say students put on every year.",
+   "answers": 8,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Upper School Fall Play",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 3,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Upper School Spring Musical",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 3,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Holiday Concerts",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 4,
+     "appearances": 2,
+     "final": 4,
+     "nominations": 0
+    }
+   ]
+  },
+  {
+   "questionId": "pt-pt3-student-life-arts-spaces-groups-and-programs",
+   "category": "Campus & Student Life",
+   "question": "Name a Park Tudor arts space, group, series, contest or trip (not a class or a show).",
+   "answers": 13,
+   "rule": "final-review",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question.",
+   "best": [
+    {
+     "answer": "Frederic M. Ayres, Jr. Auditorium",
+     "scores": {
+      "student": 5,
+      "community": 5,
+      "timer": 5
+     },
+     "workbookTier": null,
+     "q": 5,
+     "g": 5,
+     "appearances": 1,
+     "final": 5,
+     "nominations": 0
+    },
+    {
+     "answer": "Speech and Debate Team",
+     "scores": {
+      "student": 4,
+      "community": 4,
+      "timer": 4
+     },
+     "workbookTier": null,
+     "q": 4,
+     "g": 4,
+     "appearances": 1,
+     "final": 4,
+     "nominations": 0
+    },
+    {
+     "answer": "Black box studio theatre",
+     "scores": {
+      "student": 3,
+      "community": 3,
+      "timer": 3
+     },
+     "workbookTier": null,
+     "q": 3,
+     "g": 3,
+     "appearances": 1,
+     "final": 3,
      "nominations": 0
     }
    ]
@@ -12609,46 +13560,6 @@
    "nominations": 0
   },
   {
-   "questionId": "pt-pt-history-notable-alumni",
-   "category": "History & Legacy",
-   "question": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
-   "answer": "Ayun Halliday",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 11,
-   "entity": "person:ayunhalliday",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 2,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt-local-parks-within-5-miles",
-   "category": "Campus & Student Life",
-   "question": "Name a park within 5 miles of Park Tudor.",
-   "answer": "Arsenal Park",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 4,
-   "entity": "place:arsenalpark",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1.33,
-   "appearances": 2,
-   "final": 1,
-   "nominations": 0
-  },
-  {
    "questionId": "pt-pt-opponents-boys-golf-opponents",
    "category": "Athletics",
    "question": "Name a school Park Tudor faces in boys golf.",
@@ -12687,106 +13598,6 @@
    "appearances": 1,
    "final": 2,
    "nominations": 1
-  },
-  {
-   "questionId": "pt-pt-student-life-pt-building-years",
-   "category": "Campus & Student Life",
-   "question": "Name a year in which a current Park Tudor campus building was built.",
-   "answer": "1976",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 4,
-   "entity": "generic:Campus & Student Life:1976",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt2-alumni-arts-and-entertainment-alumni",
-   "category": "History & Legacy",
-   "question": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
-   "answer": "Bertina Foltz",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 6,
-   "entity": "person:bertinafoltz",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 3,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt2-alumni-division-i-athletes",
-   "category": "Athletics",
-   "question": "Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports.",
-   "answer": "Brandon Tiassum",
-   "how": "named as the gem by 1 of 3 raters",
-   "candidates": 3,
-   "entity": "person:brandontiassum",
-   "scores": {
-    "student": 1,
-    "community": 2,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1.33,
-   "g": 1.22,
-   "appearances": 3,
-   "final": 1.31,
-   "nominations": 1
-  },
-  {
-   "questionId": "pt-pt2-alumni-scholars-leaders-alumni",
-   "category": "History & Legacy",
-   "question": "Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count).",
-   "answer": "David L. Cornwell",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 4,
-   "entity": "person:davidlcornwell",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 3,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt2-alumni-tudor-hall-alumnae",
-   "category": "History & Legacy",
-   "question": "Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970.",
-   "answer": "Gertrude Sawyer",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 3,
-   "entity": "person:gertrudesawyer",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 3,
-   "final": 1,
-   "nominations": 0
   },
   {
    "questionId": "pt-pt2-arts-publications-arts-events-2022-2026",
@@ -12969,26 +13780,6 @@
    "nominations": 1
   },
   {
-   "questionId": "pt-pt2-athletics-history-individual-state-champions",
-   "category": "Athletics",
-   "question": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
-   "answer": "Brooke Sagalowsky",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 7,
-   "entity": "person:brookesagalowsky",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
    "questionId": "pt-pt2-athletics-history-sectional-title-teams",
    "category": "Athletics",
    "question": "Name a Park Tudor team that has won an IHSAA sectional title.",
@@ -13007,26 +13798,6 @@
    "appearances": 2,
    "final": 1.67,
    "nominations": 3
-  },
-  {
-   "questionId": "pt-pt2-athletics-history-state-final-head-coaches",
-   "category": "Athletics",
-   "question": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
-   "answer": "Bill Burgman",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 3,
-   "entity": "person:billburgman",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1.5,
-   "appearances": 2,
-   "final": 1,
-   "nominations": 0
   },
   {
    "questionId": "pt-pt2-athletics-history-statewide-honors-through-2022",
@@ -13076,66 +13847,6 @@
    "how": "no rater's gem qualified: lowest score among the candidates",
    "candidates": 5,
    "entity": "school:castle",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
-   "category": "History & Legacy",
-   "question": "Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament.",
-   "answer": "National Catapult Contest",
-   "how": "named as the gem by 3 of 3 raters",
-   "candidates": 3,
-   "entity": "event:nationalcatapultcontest",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 2
-   },
-   "workbookTier": null,
-   "q": 1.33,
-   "g": 1.33,
-   "appearances": 1,
-   "final": 1.33,
-   "nominations": 3
-  },
-  {
-   "questionId": "pt-pt2-history-deep-former-campus-sites",
-   "category": "History & Legacy",
-   "question": "Name a street, estate or building where Park Tudor or one of its predecessor schools has been located.",
-   "answer": "Blossom Heath",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 3,
-   "entity": "place:blossomheath",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt2-history-deep-foster-hall-and-orchard-people",
-   "category": "History & Legacy",
-   "question": "Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus.",
-   "answer": "Fletcher Hodges Jr.",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 12,
-   "entity": "person:fletcherhodgesjr",
    "scores": {
     "student": 1,
     "community": 1,
@@ -13367,26 +14078,6 @@
    "appearances": 1,
    "final": 1,
    "nominations": 2
-  },
-  {
-   "questionId": "pt-pt3-athletics-coach-of-the-year",
-   "category": "Athletics",
-   "question": "Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023.",
-   "answer": "Candi Parry",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 11,
-   "entity": "person:candiparry",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
   },
   {
    "questionId": "pt-pt3-athletics-fall-head-coaches",
@@ -13964,26 +14655,6 @@
    "nominations": 2
   },
   {
-   "questionId": "pt-pt3-history-board-directors-and-trustees",
-   "category": "History & Legacy",
-   "question": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
-   "answer": "Adrienne Sims",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 18,
-   "entity": "person:adriennesims",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
    "questionId": "pt-pt3-history-distinguished-alumni-award",
    "category": "History & Legacy",
    "question": "Name a recipient of Park Tudor's Distinguished Alumni Award.",
@@ -13991,46 +14662,6 @@
    "how": "no rater's gem qualified: lowest score among the candidates",
    "candidates": 54,
    "entity": "person:alankeller",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt3-history-pre-merger-heads",
-   "category": "History & Legacy",
-   "question": "Name a head of Tudor Hall or Park School before the 1970 merger.",
-   "answer": "Clifton O. Page",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 10,
-   "entity": "person:cliftonopage",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
-  },
-  {
-   "questionId": "pt-pt3-history-young-alumni-and-phoenix-features",
-   "category": "History & Legacy",
-   "question": "Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page.",
-   "answer": "Bob Markley",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 13,
-   "entity": "person:bobmarkley",
    "scores": {
     "student": 1,
     "community": 1,
@@ -14062,46 +14693,6 @@
    "appearances": 6,
    "final": 1.32,
    "nominations": 2
-  },
-  {
-   "questionId": "pt-pt3-student-life-annual-arts-performances",
-   "category": "Campus & Student Life",
-   "question": "Name a performance or production that Park Tudor's arts pages say students put on every year.",
-   "answer": "Student-Led One-Acts",
-   "how": "named as the gem by 3 of 3 raters",
-   "candidates": 3,
-   "entity": "event:studentledoneacts",
-   "scores": {
-    "student": 2,
-    "community": 2,
-    "timer": 2
-   },
-   "workbookTier": null,
-   "q": 2,
-   "g": 2,
-   "appearances": 1,
-   "final": 2,
-   "nominations": 3
-  },
-  {
-   "questionId": "pt-pt3-student-life-arts-spaces-groups-and-programs",
-   "category": "Campus & Student Life",
-   "question": "Name a Park Tudor arts space, group, series, contest or trip (not a class or a show).",
-   "answer": "Spoleto Study Abroad",
-   "how": "no rater's gem qualified: lowest score among the candidates",
-   "candidates": 4,
-   "entity": "generic:Campus & Student Life:spoletostudyabroad",
-   "scores": {
-    "student": 1,
-    "community": 1,
-    "timer": 1
-   },
-   "workbookTier": null,
-   "q": 1,
-   "g": 1,
-   "appearances": 1,
-   "final": 1,
-   "nominations": 0
   },
   {
    "questionId": "pt-pt3-student-life-business-law-politics-clubs",
@@ -15000,36 +15591,6 @@
    "reason": "no plankton: the highest-scoring answer was promoted"
   },
   {
-   "questionId": "pt-pt2-athletics-history-individual-state-champions",
-   "category": "Athletics",
-   "question": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
-   "answer": "Katie Martzolf",
-   "from": "schooler",
-   "to": "plankton",
-   "final": 3.67,
-   "reason": "no plankton: the highest-scoring answer was promoted"
-  },
-  {
-   "questionId": "pt-pt2-athletics-history-individual-state-champions",
-   "category": "Athletics",
-   "question": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
-   "answer": "Hannah Farley",
-   "from": "rare",
-   "to": "schooler",
-   "final": 3,
-   "reason": "fewer than two common answers: the next highest-scoring answer was promoted"
-  },
-  {
-   "questionId": "pt-pt2-athletics-history-state-final-head-coaches",
-   "category": "Athletics",
-   "question": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
-   "answer": "Ed Schilling",
-   "from": "schooler",
-   "to": "plankton",
-   "final": 3.9,
-   "reason": "no plankton: the highest-scoring answer was promoted"
-  },
-  {
    "questionId": "pt-pt2-athletics-history-tennis-individual-state-runners-up",
    "category": "Athletics",
    "question": "Name a Park Tudor tennis player who finished as IHSAA state runner-up in singles or doubles.",
@@ -15078,16 +15639,6 @@
    "to": "plankton",
    "final": 3.7,
    "reason": "no plankton: the highest-scoring answer was promoted"
-  },
-  {
-   "questionId": "pt-pt3-history-board-directors-and-trustees",
-   "category": "History & Legacy",
-   "question": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
-   "answer": "Ersal Ozdemir",
-   "from": "rare",
-   "to": "schooler",
-   "final": 3,
-   "reason": "fewer than two common answers: the next highest-scoring answer was promoted"
   },
   {
    "questionId": "pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024",
@@ -101268,8 +101819,8 @@
    "category": "History & Legacy",
    "text": "Name a notable Park Tudor alum (Tudor Hall and Park School alumni count).",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Jaren Jackson Jr.",
@@ -101783,7 +102334,7 @@
     },
     {
      "answer": "Ayun Halliday",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:ayunhalliday",
      "scores": {
@@ -102352,8 +102903,8 @@
    "category": "Campus & Student Life",
    "text": "Name a park within 5 miles of Park Tudor.",
    "type": "place",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Holliday Park",
@@ -102493,7 +103044,7 @@
     },
     {
      "answer": "Arsenal Park",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "place:arsenalpark",
      "scores": {
@@ -104642,8 +105193,8 @@
    "category": "Campus & Student Life",
    "text": "Name a year in which a current Park Tudor campus building was built.",
    "type": "generic",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "2021",
@@ -104749,7 +105300,7 @@
     },
     {
      "answer": "1976",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "generic:Campus & Student Life:1976",
      "scores": {
@@ -107024,8 +107575,8 @@
    "category": "History & Legacy",
    "text": "Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count).",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Midwxst",
@@ -107216,7 +107767,7 @@
     },
     {
      "answer": "Bertina Foltz",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:bertinafoltz",
      "scores": {
@@ -107306,8 +107857,8 @@
    "category": "Athletics",
    "text": "Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Jaren Jackson Jr.",
@@ -107396,7 +107947,7 @@
     },
     {
      "answer": "Brandon Tiassum",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:brandontiassum",
      "scores": {
@@ -108617,8 +109168,8 @@
    "category": "History & Legacy",
    "text": "Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count).",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Ruth Lilly",
@@ -108792,7 +109343,7 @@
     },
     {
      "answer": "David L. Cornwell",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:davidlcornwell",
      "scores": {
@@ -109062,8 +109613,8 @@
    "category": "History & Legacy",
    "text": "Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Ruth Lilly",
@@ -109186,7 +109737,7 @@
     },
     {
      "answer": "Gertrude Sawyer",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:gertrudesawyer",
      "scores": {
@@ -112624,8 +113175,8 @@
    "category": "Athletics",
    "text": "Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Katie Martzolf",
@@ -112748,7 +113299,7 @@
     },
     {
      "answer": "Brooke Sagalowsky",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:brookesagalowsky",
      "scores": {
@@ -113069,8 +113620,8 @@
    "category": "Athletics",
    "text": "Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Ed Schilling",
@@ -113210,7 +113761,7 @@
     },
     {
      "answer": "Bill Burgman",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:billburgman",
      "scores": {
@@ -115335,8 +115886,8 @@
    "category": "History & Legacy",
    "text": "Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament.",
    "type": "event",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Brain Game",
@@ -115442,7 +115993,7 @@
     },
     {
      "answer": "National Catapult Contest",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "event:nationalcatapultcontest",
      "scores": {
@@ -116694,8 +117245,8 @@
    "category": "History & Legacy",
    "text": "Name a street, estate or building where Park Tudor or one of its predecessor schools has been located.",
    "type": "place",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "College Avenue",
@@ -116835,7 +117386,7 @@
     },
     {
      "answer": "Blossom Heath",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "place:blossomheath",
      "scores": {
@@ -116891,8 +117442,8 @@
    "category": "History & Legacy",
    "text": "Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Eli Lilly",
@@ -116981,7 +117532,7 @@
     },
     {
      "answer": "Fletcher Hodges Jr.",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:fletcherhodgesjr",
      "scores": {
@@ -125966,8 +126517,8 @@
    "category": "Athletics",
    "text": "Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Spencer Summerville",
@@ -126246,7 +126797,7 @@
     },
     {
      "answer": "Candi Parry",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:candiparry",
      "scores": {
@@ -138553,8 +139104,8 @@
    "category": "History & Legacy",
    "text": "Name a member of Park Tudor's Board of Directors or Board of Trustees.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Carlie Irsay-Gordon",
@@ -138677,7 +139228,7 @@
     },
     {
      "answer": "Adrienne Sims",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:adriennesims",
      "scores": {
@@ -140949,8 +141500,8 @@
    "category": "History & Legacy",
    "text": "Name a head of Tudor Hall or Park School before the 1970 merger.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Fredonia Allen",
@@ -141073,7 +141624,7 @@
     },
     {
      "answer": "Clifton O. Page",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:cliftonopage",
      "scores": {
@@ -141248,8 +141799,8 @@
    "category": "History & Legacy",
    "text": "Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page.",
    "type": "person",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Kalen Irsay Jackson",
@@ -141615,7 +142166,7 @@
     },
     {
      "answer": "Bob Markley",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "person:bobmarkley",
      "scores": {
@@ -143062,8 +143613,8 @@
    "category": "Campus & Student Life",
    "text": "Name a performance or production that Park Tudor's arts pages say students put on every year.",
    "type": "event",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Upper School Fall Play",
@@ -143169,7 +143720,7 @@
     },
     {
      "answer": "Student-Led One-Acts",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "event:studentledoneacts",
      "scores": {
@@ -143208,8 +143759,8 @@
    "category": "Campus & Student Life",
    "text": "Name a Park Tudor arts space, group, series, contest or trip (not a class or a show).",
    "type": "generic",
-   "served": true,
-   "disabledReason": null,
+   "served": false,
+   "disabledReason": "Retired at the owner?s request; preserve source research without serving this question.",
    "answers": [
     {
      "answer": "Frederic M. Ayres, Jr. Auditorium",
@@ -143383,7 +143934,7 @@
     },
     {
      "answer": "Spoleto Study Abroad",
-     "tier": "krillion",
+     "tier": "deepcut",
      "cutOffTier": "deepcut",
      "entity": "generic:Campus & Student Life:spoletostudyabroad",
      "scores": {

@@ -1,12 +1,11 @@
 // Mobile acceptance run: seven practice rounds at 390×844, with a long question checked at 390×480.
-// Before the run, a key is typed the moment the answer box opens at 390×844 and 375×667; the stage must not scroll.
+// Before the run, the answer box is tapped and typed at 390×844 and 375×667; the stage must not scroll.
 // Usage: node scripts/mobile-flow-audit.mjs [base URL] [output folder]
-// Practice mode serves the demo bank in src/demo.mjs. The answers typed here are looked up in that bank and the
-// expected score is added up from its tiers, so editing the bank does not strand this script on stale answers.
+// Answers are looked up from the selected Park Tudor questions after the practice run starts.
 import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { DEMO } from '../src/demo.mjs';
+import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
 import { TIERS, ROUNDS, PREVIEW_MS } from '../public/rules.mjs';
 import { checkInstantTyping, checkResultsChrome } from './layout-audit.mjs';
 
@@ -30,11 +29,9 @@ const ANSWER_INDEX = [0, 3, 5, 5, 4, 2, 1];
 /** The answer for one round, typed through an alias when the bank has one so a "did you mean" step is exercised. */
 function planRound(prompt, round) {
   const listed = prompt.answers[Math.min(ANSWER_INDEX[round], prompt.answers.length - 1)];
-  return { prompt: prompt.text, typed: listed.aliases[0] || listed.answer, answer: listed.answer, score: TIERS[listed.tier].score };
+  return { prompt: prompt.text, typed: listed.aliases?.[0] || listed.answer, answer: listed.answer, score: TIERS[listed.tier].score };
 }
-const plan = DEMO.prompts.slice(0, ROUNDS).map(planRound);
-const expectedScore = plan.reduce((sum, round) => sum + round.score, 0);
-assert.equal(plan.length, ROUNDS, 'the demo bank covers every round');
+const bank = new Map(PARK_TUDOR_QUESTIONS.map(question => [question.id, question]));
 
 const gameState = page => page.evaluate(() => JSON.parse(window.render_game_to_text()));
 const waitForPhase = (page, phase, timeout = 20000) => page.waitForFunction(wanted => JSON.parse(window.render_game_to_text()).phase === wanted, phase, { timeout });
@@ -64,6 +61,7 @@ async function typeDuringSlowResume(page, text) {
   page.on('response', onResponse);
   await page.route('**/api/pause', slow);
   await page.getByRole('button', { name: 'Close menu', exact: true }).tap();
+  await page.locator('#answer').tap();
   await page.keyboard.type(text, { delay: TYPE_DELAY_MS });
   const state = await gameState(page);
   assert.equal(state.gate, 'resuming', 'the resume is still in flight while the answer is typed');
@@ -100,6 +98,7 @@ async function answerRound(page, round, { slowResume = false } = {}) {
 }
 
 async function checkLongQuestion(page) {
+  const before = await gameState(page);
   await page.setViewportSize(SHORT_VIEWPORT);
   await page.waitForTimeout(550);
   const card = await page.locator('#prompt-card').boundingBox(), hud = await page.locator('.hud').boundingBox(), dock = await page.locator('#answer-form').boundingBox();
@@ -109,6 +108,9 @@ async function checkLongQuestion(page) {
   await page.screenshot({ path: out + '/long-question-short-viewport.png' });
   await page.setViewportSize(VIEWPORT);
   await page.waitForTimeout(400);
+  const after = await gameState(page);
+  assert.ok(before.cameraDepth > 0, 'earlier rounds moved the campus camera');
+  assert.ok(Math.abs(after.cameraDepth - before.cameraDepth) < 2, 'keyboard-sized resizes preserve campus camera progress');
 }
 
 await mkdir(out, { recursive: true });
@@ -122,13 +124,17 @@ try {
   for (const viewport of INSTANT_TYPING_VIEWPORTS) instantTyping.push(await checkInstantTyping(browser, base, viewport, errors));
   await page.goto(base + '/?test=1');
   await page.waitForFunction(() => window.render_game_to_text);
-  await page.locator('#practice-btn').click();
+  const [started] = await Promise.all([page.waitForResponse(response => response.url().includes('/api/start')), page.locator('#practice-btn').click()]);
+  const run = await started.json();
+  const plan = run.prompts.map(({ id }, i) => planRound(bank.get(id), i));
+  const expectedScore = plan.reduce((sum, round) => sum + round.score, 0);
+  assert.equal(plan.length, ROUNDS, 'the Park Tudor practice bank covers every round');
   let confirmed = 0;
   for (let i = 0; i < ROUNDS; i++) {
     await waitForPhase(page, 'preview');
     if (local) await page.evaluate(ms => window.advanceTime(ms), PREVIEW_SKIP_MS);
     await waitForPhase(page, 'answering');
-    assert.equal((await gameState(page)).prompt, plan[i].prompt, `round ${i + 1} serves the demo bank prompt; this audit only knows src/demo.mjs`);
+    assert.equal((await gameState(page)).prompt, plan[i].prompt, `round ${i + 1} serves the selected Park Tudor prompt`);
     await page.waitForTimeout(700);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     await page.screenshot({ path: out + `/round-${i + 1}.png` });

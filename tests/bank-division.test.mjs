@@ -225,7 +225,7 @@ test('in the served bank Upper School teachers are the common answers and the yo
   assert.deepEqual(peopleAnswers.filter(answer => answer.group === 'upper-school-teacher' && answer.tier === 'krillion'), []);
 });
 
-test('no served question is on the decision list, no original is disabled, every category keeps 12', () => {
+test('no served question is on the decision list, no original is disabled, history keeps seven and other categories keep twelve', () => {
   const served = new Set(PARK_TUDOR_QUESTIONS.map(question => question.id));
   const excluded = new Set(EXCLUDE.questions.map(entry => entry.id));
   assert.equal(DECISIONS.questions.length, 103);
@@ -240,7 +240,7 @@ test('no served question is on the decision list, no original is disabled, every
   const perCategory = {};
   for (const question of PARK_TUDOR_QUESTIONS) perCategory[question.category] = (perCategory[question.category] ?? 0) + 1;
   assert.equal(Object.keys(perCategory).length, 7);
-  for (const [category, count] of Object.entries(perCategory)) assert.ok(count >= 12, `${category}: ${count}`);
+  for (const [category, count] of Object.entries(perCategory)) assert.ok(count >= (category === 'History & Legacy' ? 7 : 12), `${category}: ${count}`);
   for (const text of ['Name a course in the standard American high school math sequence.', 'Name a Lilly family member or a president or CEO of Eli Lilly and Company.']) {
     assert.equal(PARK_TUDOR_QUESTIONS.some(question => question.text === text), false, text);
   }

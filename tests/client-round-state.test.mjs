@@ -324,13 +324,16 @@ test('the results sheet covers the whole stage, so the companion is hidden there
   assert.equal(companionSpot({ phase: 'answering', width: 390, height: 800, score: 0, size: 115 }).y, 800 * .69);
 });
 
-test('the stage cannot be scrolled by the browser bringing the answer box into view', () => {
+test('the stage follows the visual viewport without fighting native focus scrolling', () => {
   const css = source('public/style.css');
   const stage = [...css.matchAll(/(?:^|[}\s])#game\{([^}]*)\}/g)].map(match => match[1]).join(';');
-  // overflow:hidden still lets the browser scroll the stage to reveal a focused caret; clip does not.
   assert.match(stage, /overflow:hidden;overflow:clip/, 'hidden stays as the fallback for browsers without clip');
+  assert.match(stage, /top:var\(--visual-top\);left:var\(--visual-left\);width:var\(--vw\);height:var\(--vh\)/);
   const app = source('public/app.mjs');
-  assert.match(app, /\$\('game'\)\.addEventListener\('scroll',pinStage/, 'a stage that scrolls anyway is put back');
+  assert.doesNotMatch(app, /pinStage|scrollTo\(0,0\)/);
+  assert.match(app, /visualViewport\?\.addEventListener\('resize',viewport\)/);
+  assert.match(app, /visualViewport\?\.addEventListener\('scroll',viewport\)/);
+  assert.match(app, /if\(!touchDevice&&phase==='answering'/);
   for (const call of app.match(/\$\('answer'\)\.focus\([^)]*\)/g)) assert.equal(call, "$('answer').focus({preventScroll:true})");
 });
 

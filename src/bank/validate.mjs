@@ -174,8 +174,8 @@ function idIssues(questions) {
 function categoryIssues(questions) {
   return CATEGORIES
     .map(category => [category, questions.filter(question => question?.category === category).length])
-    .filter(([, total]) => total < MIN_QUESTIONS_PER_CATEGORY)
-    .map(([category, total]) => issue('category-min', null, `${category} has ${total} questions; at least ${MIN_QUESTIONS_PER_CATEGORY} required`));
+    .filter(([category, total]) => total < (category === 'History & Legacy' ? 7 : MIN_QUESTIONS_PER_CATEGORY))
+    .map(([category, total]) => issue('category-min', null, `${category} has ${total} questions; at least ${category === 'History & Legacy' ? 7 : MIN_QUESTIONS_PER_CATEGORY} required`));
 }
 
 /** validateBank(questions) -> { errors, warnings }. */

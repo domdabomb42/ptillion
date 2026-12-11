@@ -56,12 +56,12 @@ test('reference import validates date, question identity and tier whitelist',()=
   assert.throws(()=>validateReference(today,{...reveal,date:'2026-10-18'},date));
   reveal.prompts[0].text='Different question';assert.throws(()=>validateReference(today,reveal,date));
 });
-test('Park Tudor daily chooses one question per category and keeps practice separate',async()=>{
-  assert.equal(PARK_TUDOR_QUESTIONS.length,181);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),4130);
+test('Park Tudor daily chooses seven questions with scheduled categories and keeps practice separate',async()=>{
+  assert.equal(PARK_TUDOR_QUESTIONS.length,163);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),3837);
   const s=service();const today=(await s.call('/api/today')).body;
   const puzzle=parkTudorPuzzle(today.date);
-  assert.deepEqual(puzzle.prompts.map(p=>p.category),PARK_CATEGORIES);
+  assert.equal(puzzle.prompts.length,7);for(const category of PARK_CATEGORIES.filter(c=>c!=='History & Legacy'))assert.ok(puzzle.prompts.some(p=>p.category===category));
   assert.deepEqual(today.prompts.map(p=>p.text),puzzle.prompts.map(p=>p.text));
   assert.deepEqual(parkTudorPuzzle(today.date).prompts.map(p=>p.id),puzzle.prompts.map(p=>p.id));
   const daily=(await s.call('/api/start',{})).body;
@@ -74,14 +74,14 @@ test('Park Tudor daily chooses one question per category and keeps practice sepa
   const reference=(await s.call('/api/start',{practice:true})).body;
   assert.equal(reference.prompts[0].text,DEMO.prompts[0].text,'PRACTICE_QUESTIONS=reference keeps the reference puzzle');
   assert.notEqual(daily.runId,reference.runId);
-  // By default practice plays Park Tudor questions, one per category, none of them today's daily questions.
+  // By default practice plays Park Tudor questions, seven scheduled categories, none of them today's daily questions.
   delete s.env.PRACTICE_QUESTIONS;
   const bank=new Map(PARK_TUDOR_QUESTIONS.map(q=>[q.id,q])),todayIds=new Set(puzzle.prompts.map(p=>p.id));
   const practices=[];
   for(let i=0;i<12;i++)practices.push((await s.call('/api/start',{practice:true})).body);
   for(const practice of practices){
     assert.equal(practice.mode,'practice');assert.equal(practice.questionSet,'park_practice');
-    assert.deepEqual(practice.prompts.map(p=>bank.get(p.id)?.category),PARK_CATEGORIES);
+    assert.deepEqual(practice.prompts.map(p=>bank.get(p.id)?.category),puzzle.prompts.map(p=>p.category));
     assert.ok(practice.prompts.every(p=>!todayIds.has(p.id)),'practice leaves out the daily questions');
     const again=(await s.call('/api/state?run='+practice.runId)).body;
     assert.deepEqual(again.prompts.map(p=>p.id),practice.prompts.map(p=>p.id),'a run keeps its questions');

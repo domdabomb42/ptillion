@@ -37,6 +37,16 @@
    "reason": "Every answer is also an answer to pt-21 (Name a Park Tudor world languages class)."
   },
   {
+   "id": "pt-pt-history-notable-alumni",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt-local-parks-within-5-miles",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt-opponents-baseball-wins-2026",
    "rule": "final-review",
    "reason": "Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin."
@@ -52,14 +62,39 @@
    "reason": "Season results that are a subset of pt-69 (boys lacrosse opponents)."
   },
   {
+   "id": "pt-pt-student-life-pt-building-years",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt2-alumni-alumni-born-1980-or-later",
    "rule": "final-review",
    "reason": "Duplicate: every answer but Midwxst is in pt-pt-history-notable-alumni, where Midwxst was added."
   },
   {
+   "id": "pt-pt2-alumni-arts-and-entertainment-alumni",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-alumni-division-i-athletes",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-alumni-scholars-leaders-alumni",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt2-alumni-sports-figures-alumni",
    "rule": "final-review",
    "reason": "Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+  },
+  {
+   "id": "pt-pt2-alumni-tudor-hall-alumnae",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-arts-publications-student-stage-productions",
@@ -75,6 +110,31 @@
    "id": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
    "rule": "final-review",
    "reason": "Third all-time boys basketball tournament question; the tournament-exits question is kept."
+  },
+  {
+   "id": "pt-pt2-athletics-history-individual-state-champions",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-athletics-history-state-final-head-coaches",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-history-deep-former-campus-sites",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-history-deep-foster-hall-and-orchard-people",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-history-deep-foster-hall-features",
@@ -132,6 +192,11 @@
    "reason": "Not about Park Tudor: the standard plus/minus 4.0 scale used at almost every US school."
   },
   {
+   "id": "pt-pt2-programs-numbers-graduation-required-courses",
+   "rule": "final-review",
+   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one."
+  },
+  {
    "id": "pt-pt2-programs-numbers-profile-honors-and-recognitions",
    "rule": "final-review",
    "reason": "Not about Park Tudor: national programs (National Merit, AP Scholar) every school profile lists."
@@ -150,6 +215,11 @@
    "id": "pt-pt3-athletics-athletics-department-staff",
    "rule": "final-review",
    "reason": "Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy."
+  },
+  {
+   "id": "pt-pt3-athletics-coach-of-the-year",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt3-athletics-middle-school-sports",
@@ -182,6 +252,16 @@
    "reason": "Eight of its ten answers are back-office people Upper Schoolers do not know; its second common answer (the CFO) was only common by the shape rule."
   },
   {
+   "id": "pt-pt3-faculty-upper-school-teachers",
+   "rule": "final-review",
+   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
+  },
+  {
+   "id": "pt-pt3-history-board-directors-and-trustees",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt3-history-history-page-buildings",
    "rule": "final-review",
    "reason": "Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check."
@@ -195,6 +275,16 @@
    "id": "pt-pt3-history-history-page-people",
    "rule": "final-review",
    "reason": "The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+  },
+  {
+   "id": "pt-pt3-history-pre-merger-heads",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt3-history-young-alumni-and-phoenix-features",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt3-maxpreps-assistant-coaches",
@@ -220,6 +310,16 @@
    "id": "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
    "rule": "final-review",
    "reason": "Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+  },
+  {
+   "id": "pt-pt3-student-life-annual-arts-performances",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt3-student-life-arts-spaces-groups-and-programs",
+   "rule": "final-review",
+   "reason": "Retired at the owner's request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt3-student-life-basketball-team-levels",
@@ -267,6 +367,11 @@
    "reason": "Season results that repeat pt-8; pt-8 and the tournament-wins question are kept."
   },
   {
+   "id": "pt-pt4-athletics-boys-tennis-opponents-2025-2026",
+   "rule": "final-review",
+   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; pt-71 and the tennis questions cover these schools."
+  },
+  {
    "id": "pt-pt4-athletics-football-wins-2024-2026",
    "rule": "final-review",
    "reason": "Overlaps pt-9 (football opponents); pt-9 and the tournament question are kept."
@@ -305,21 +410,6 @@
    "id": "pt-pt4-athletics-softball-wins-2022-2026",
    "rule": "final-review",
    "reason": "Overlaps pt-72 (softball opponents) on 10 of 12 answers."
-  },
-  {
-   "id": "pt-pt2-programs-numbers-graduation-required-courses",
-   "rule": "final-review",
-   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one."
-  },
-  {
-   "id": "pt-pt3-faculty-upper-school-teachers",
-   "rule": "final-review",
-   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
-  },
-  {
-   "id": "pt-pt4-athletics-boys-tennis-opponents-2025-2026",
-   "rule": "final-review",
-   "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; pt-71 and the tennis questions cover these schools."
   }
  ]
 }

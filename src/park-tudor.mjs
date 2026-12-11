@@ -2,12 +2,12 @@ import { PARK_TUDOR_QUESTIONS } from './ParkTudorQuestions.mjs';
 
 export const PARK_CATEGORIES = ['Faculty & Staff', 'Athletics', 'Academics', 'Campus & Student Life', 'History & Legacy', 'First Names', 'Last Names'];
 
-/** Day 1 of the game, and day 0 of every category's rotation. */
+/** Day 1 of the game, and the start of each category's selection rotation. */
 export const ROTATION_EPOCH = '2026-07-16';
-/** The shortest no-repeat window any category with room for it gets, in days. */
+/** The shortest no-repeat window any category with room for it gets, in selections. */
 export const NO_REPEAT_DAYS = 21;
 /**
- * Days during which a question of an n-question category is not shown again:
+ * Selections during which a question of an n-question category is not shown again:
  * two thirds of the cycle, at least NO_REPEAT_DAYS, and never more than the
  * n-1 days a pool of n can sustain. The remaining third is the room each new
  * cycle has to differ from the last.
@@ -20,10 +20,10 @@ const DAY_MS = 86400000;
  * The daily pick is a rotation, computed from the date and the bank alone:
  * nothing is stored, so every server gives the same puzzle for the same date.
  *
- * Per category, the questions are walked one a day in a seeded order. When
+ * Per category, the questions are walked once per selection in a seeded order. When
  * the walk has shown all n of them, a new order is drawn with a new seed, so
  * every question appears exactly once in each n-day cycle. A new order may
- * not place a question on a day within the no-repeat window of its last
+ * not place a question on a selection within the no-repeat window of its last
  * showing, which is the only limit on how far a cycle can differ from the one
  * before it: a category of 22 questions or fewer keeps one fixed order, and
  * the larger the category the freer the reshuffle.
@@ -55,9 +55,20 @@ function dayIndex(date) {
 
 const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
-/** The category's pools over time: [{ start, pool }], each pool sorted by id, the first starting on day 0. */
-function erasOf(questions) {
-  const joins = questions.map(question => ({ question, day: question.since === undefined ? 0 : Math.max(0, dayIndex(question.since)) }));
+const HISTORY = 'History & Legacy';
+const OTHER_CATEGORIES = PARK_CATEGORIES.filter(category => category !== HISTORY);
+const extraSlot = day => ((Math.floor(day / 2) % OTHER_CATEGORIES.length) + OTHER_CATEGORIES.length) % OTHER_CATEGORIES.length;
+const extraCountBefore = (day, slot) => {
+  const count = Math.floor(day / 2);
+  return Math.floor((count + OTHER_CATEGORIES.length - 1 - slot) / OTHER_CATEGORIES.length);
+};
+const firstOccurrence = (category, day) => category === HISTORY
+  ? Math.ceil(day / 2)
+  : day + extraCountBefore(day, OTHER_CATEGORIES.indexOf(category));
+
+/** The category's pools over time, indexed by its actual selections rather than calendar days. */
+function erasOf(category, questions) {
+  const joins = questions.map(question => ({ question, day: question.since === undefined ? 0 : firstOccurrence(category, Math.max(0, dayIndex(question.since))) }));
   const starts = [...new Set([0, ...joins.map(join => join.day)])].sort((a, b) => a - b);
   return starts.map(start => ({ start, pool: joins.filter(join => join.day <= start).map(join => join.question).sort(byId) }));
 }
@@ -82,10 +93,10 @@ function arrange(pool, seed, start, lastShown) {
   return order;
 }
 
-/** day index -> question, for one category. Cycles are derived in order from day 0 and remembered. */
+/** selection index -> question, for one category. Cycles are derived in order and remembered. */
 function createRotation(category, questions) {
   if (!questions.length) throw new Error(`Missing Park Tudor category: ${category}`);
-  const eras = erasOf(questions);
+  const eras = erasOf(category, questions);
   if (!eras[0].pool.length) throw new Error(`Missing Park Tudor category: ${category} (no question without a later \`since\` date)`);
   const cycles = [], lastShown = new Map();
   let nextStart = 0, era = 0;
@@ -119,13 +130,24 @@ function createRotation(category, questions) {
   };
 }
 
-/** A picker over `bank`: date -> one question per category, in PARK_CATEGORIES order. */
+/** Six categories appear daily. History occupies the seventh slot on even days;
+ * on odd days that slot rotates fairly through the other six categories. */
 export function createDailyPicker(bank) {
   let rotations = null;
   return date => {
     const day = dayIndex(date);
     rotations ??= PARK_CATEGORIES.map(category => createRotation(category, bank.filter(q => q.category === category)));
-    return rotations.map(rotation => rotation(day));
+    const prompts = PARK_CATEGORIES.map((category, slot) => {
+      if (category === HISTORY) {
+        if (day % 2 === 0) return rotations[slot](Math.floor(day / 2));
+        const extraCategory = OTHER_CATEGORIES[extraSlot(day)];
+        const extraIndex = PARK_CATEGORIES.indexOf(extraCategory);
+        return rotations[extraIndex](firstOccurrence(extraCategory, day) + Number(extraIndex < slot));
+      }
+      const extraBeforeBase = day % 2 !== 0 && category === OTHER_CATEGORIES[extraSlot(day)] && slot > PARK_CATEGORIES.indexOf(HISTORY);
+      return rotations[slot](firstOccurrence(category, day) + Number(extraBeforeBase));
+    });
+    return prompts;
   };
 }
 
@@ -146,17 +168,24 @@ export const PRACTICE_SET = 'park_practice';
 const PRACTICE_POOLS = new Map(PARK_CATEGORIES.map(category => [category, PARK_TUDOR_QUESTIONS.filter(q => q.category === category).sort(byId)]));
 
 /**
- * A practice dive: one Park Tudor question per category, drawn from `seed`
+ * A practice dive with the same category schedule as the daily dive, drawn from `seed`
  * (the run id), so a run always gets the same questions back. Today's daily
  * questions are left out, so practice never gives away the daily answers.
  */
 export function parkTudorPracticePuzzle(date, seed) {
   const daily = new Set(pickDaily(date).map(q => q.id));
-  const prompts = PARK_CATEGORIES.map(category => {
+  const day = dayIndex(date);
+  const categories = PARK_CATEGORIES.map(category => category === HISTORY && day % 2 !== 0 ? OTHER_CATEGORIES[extraSlot(day)] : category);
+  const picked = new Set();
+  const prompts = categories.map((category, slot) => {
     const all = PRACTICE_POOLS.get(category);
-    const pool = all.filter(q => !daily.has(q.id));
-    const from = pool.length ? pool : all;
-    return from[hash(`${seed}:${category}`) % from.length];
+    const eligible = all.filter(q => !picked.has(q.id) && (!q.since || dayIndex(q.since) <= day));
+    const pool = eligible.filter(q => !daily.has(q.id));
+    const from = pool.length ? pool : eligible;
+    if (!from.length) throw new Error(`Not enough eligible practice questions in ${category}`);
+    const question = from[hash(`${seed}:${category}:${slot}`) % from.length];
+    picked.add(question.id);
+    return question;
   });
   return { ...parkTudorPuzzle(date), source: 'ParkTudorPractice', prompts };
 }

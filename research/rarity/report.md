@@ -51,31 +51,31 @@ An Upper School teacher is the last choice for the 100 points. If anyone else pa
 
 ## Tier distribution
 
-Served questions only. 181 questions and 4130 answers are served; 173 questions are disabled.
+Served questions only. 163 questions and 3837 answers are served; 191 questions are disabled.
 
 | Category | Questions | Answers | plankton | schooler | rare | deepcut | krillion |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Academics | 23 | 545 | 59 (10.8%) | 79 (14.5%) | 124 (22.8%) | 260 (47.7%) | 23 (4.2%) |
-| Athletics | 57 | 1071 | 113 (10.6%) | 187 (17.5%) | 233 (21.8%) | 481 (44.9%) | 57 (5.3%) |
-| Campus & Student Life | 16 | 425 | 56 (13.2%) | 52 (12.2%) | 88 (20.7%) | 213 (50.1%) | 16 (3.8%) |
+| Athletics | 53 | 1013 | 107 (10.6%) | 181 (17.9%) | 227 (22.4%) | 445 (43.9%) | 53 (5.2%) |
+| Campus & Student Life | 12 | 382 | 50 (13.1%) | 49 (12.8%) | 78 (20.4%) | 193 (50.5%) | 12 (3.1%) |
 | Faculty & Staff | 15 | 189 | 31 (16.4%) | 49 (25.9%) | 22 (11.6%) | 72 (38.1%) | 15 (7.9%) |
 | First Names | 23 | 445 | 67 (15.1%) | 60 (13.5%) | 46 (10.3%) | 249 (56.0%) | 23 (5.2%) |
-| History & Legacy | 17 | 1009 | 24 (2.4%) | 25 (2.5%) | 53 (5.3%) | 890 (88.2%) | 17 (1.7%) |
+| History & Legacy | 7 | 817 | 11 (1.3%) | 12 (1.5%) | 40 (4.9%) | 747 (91.4%) | 7 (0.9%) |
 | Last Names | 30 | 446 | 76 (17.0%) | 67 (15.0%) | 38 (8.5%) | 235 (52.7%) | 30 (6.7%) |
-| **All** | 181 | 4130 | 426 (10.3%) | 519 (12.6%) | 604 (14.6%) | 2400 (58.1%) | 181 (4.4%) |
+| **All** | 163 | 3837 | 401 (10.5%) | 497 (13.0%) | 575 (15.0%) | 2201 (57.4%) | 163 (4.2%) |
 
-181 served questions have a krillion and 0 do not. 20 answers were moved by the shape rules of step 4 (listed at the end). 625 of the 4105 distinct people, schools, places and other things appear in three or more questions and were smoothed in step 3.
+163 served questions have a krillion and 0 do not. 16 answers were moved by the shape rules of step 4 (listed at the end). 625 of the 4105 distinct people, schools, places and other things appear in three or more questions and were smoothed in step 3.
 
 ## What the division step changed
 
-The same method was run twice, with step 2 and without it, and compared on the served questions. 199 people of the faculty directory are answers in served questions, 1073 times in all. 254 of those answers have a different tier because of the step. Tier counts are written plankton / schooler / rare / deepcut / krillion; "common" is the share that is plankton or schooler.
+The same method was run twice, with step 2 and without it, and compared on the served questions. 199 people of the faculty directory are answers in served questions, 1068 times in all. 252 of those answers have a different tier because of the step. Tier counts are written plankton / schooler / rare / deepcut / krillion; "common" is the share that is plankton or schooler.
 
 | Who | Change | People | Answers | Tiers without the step | Tiers with the step | Common without | Common with |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Upper School teacher | +0.6 | 42 | 234 | 66 / 125 / 38 / 5 / 0 | 112 / 112 / 9 / 1 / 0 | 81.6% | 95.7% |
-| Leadership and counselling an Upper School student deals with | +0.4 | 10 | 64 | 30 / 20 / 12 / 2 / 0 | 41 / 17 / 6 / 0 / 0 | 78.1% | 90.6% |
+| Upper School teacher | +0.6 | 42 | 231 | 65 / 124 / 37 / 5 / 0 | 111 / 111 / 8 / 1 / 0 | 81.8% | 96.1% |
+| Leadership and counselling an Upper School student deals with | +0.4 | 10 | 63 | 30 / 19 / 12 / 2 / 0 | 40 / 17 / 6 / 0 / 0 | 77.8% | 90.5% |
 | Varsity coach who is also faculty | +0.3 | 2 | 18 | 6 / 8 / 4 / 0 / 0 | 6 / 9 / 3 / 0 / 0 | 77.8% | 83.3% |
-| Middle School | −0.6 | 24 | 128 | 1 / 10 / 48 / 65 / 4 | 0 / 2 / 17 / 102 / 7 | 8.6% | 1.6% |
+| Middle School | −0.6 | 24 | 127 | 1 / 10 / 47 / 65 / 4 | 0 / 2 / 17 / 101 / 7 | 8.7% | 1.6% |
 | Lower School and Hilbert Early Education | −1 | 59 | 293 | 0 / 2 / 16 / 247 / 28 | 0 / 0 / 3 / 254 / 36 | 0.7% | 0.0% |
 | Staff and administration, no student-facing Upper School role | −0.5 | 29 | 150 | 0 / 1 / 21 / 105 / 23 | 0 / 0 / 11 / 115 / 24 | 0.7% | 0.0% |
 | No division stated, or an all-school role not named above | 0 | 33 | 186 | 25 / 32 / 48 / 71 / 10 | 25 / 32 / 48 / 80 / 1 | 30.6% | 30.6% |
@@ -104,10 +104,9 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 | Barb Laughner | Help Desk Coordinator | Staff and administration, no student-facing Upper School role | 5 | 0 | 4 | 0 / 0 / 5 / 0 / 0 | 0 / 0 / 1 / 4 / 0 |
 | Liz Odmark | Teacher - Middle School English | Middle School | 5 | 0 | 4 | 0 / 0 / 5 / 0 / 0 | 0 / 0 / 1 / 4 / 0 |
 | Madilyn Wincek | Teacher - Upper School Science | Upper School teacher | 5 | 4 | 0 | 0 / 1 / 4 / 0 / 0 | 0 / 5 / 0 / 0 / 0 |
-| Courtney Whitehead | Director of Athletics | Leadership and counselling an Upper School student deals with | 10 | 3 | 0 | 7 / 2 / 1 / 0 / 0 | 9 / 1 / 0 / 0 / 0 |
 | Bill Langley-Bostick | Teacher - Upper School Spanish | Upper School teacher | 8 | 3 | 0 | 2 / 4 / 2 / 0 / 0 | 4 / 3 / 1 / 0 / 0 |
-| Ryan Ritz | Teacher - Upper School Computer Science | Upper School teacher | 8 | 3 | 0 | 3 / 4 / 1 / 0 / 0 | 5 / 3 / 0 / 0 / 0 |
 | Katy Gentry McCord | Lower School Instructional Assistant | Lower School and Hilbert Early Education | 7 | 2 | 1 | 0 / 0 / 0 / 5 / 2 | 0 / 0 / 0 / 6 / 1 |
+| Ryan Ritz | Teacher - Upper School Computer Science | Upper School teacher | 7 | 3 | 0 | 3 / 3 / 1 / 0 / 0 | 5 / 2 / 0 / 0 / 0 |
 | Chris Cowie | Associate Director of College Counseling | Leadership and counselling an Upper School student deals with | 6 | 3 | 0 | 3 / 1 / 2 / 0 / 0 | 4 / 2 / 0 / 0 / 0 |
 | Scott McDougall | Teacher - Upper School Science | Upper School teacher | 6 | 3 | 0 | 0 / 3 / 3 / 0 / 0 | 1 / 4 / 1 / 0 / 0 |
 | Ying-Sin Chen | Teacher – Upper School Chinese | Upper School teacher | 6 | 3 | 0 | 0 / 3 / 3 / 0 / 0 | 0 / 6 / 0 / 0 / 0 |
@@ -121,6 +120,7 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 | Loïc André | Middle School French Teacher | Middle School | 4 | 0 | 3 | 0 / 1 / 3 / 0 / 0 | 0 / 0 / 2 / 2 / 0 |
 | Nisha Padhye | Teacher - Upper School Chemistry | Upper School teacher | 4 | 3 | 0 | 0 / 1 / 2 / 1 / 0 | 0 / 3 / 1 / 0 / 0 |
 | Peter Smith | Teacher - Upper School Social Studies, Model UN Advisor | Upper School teacher | 4 | 3 | 0 | 0 / 4 / 0 / 0 / 0 | 3 / 1 / 0 / 0 / 0 |
+| Courtney Whitehead | Director of Athletics | Leadership and counselling an Upper School student deals with | 9 | 2 | 0 | 7 / 1 / 1 / 0 / 0 | 8 / 1 / 0 / 0 / 0 |
 | Jennifer Hufford | Adjunct Faculty - Piano | No division stated, or an all-school role not named above | 8 | 2 | 0 | 0 / 0 / 0 / 6 / 2 | 0 / 0 / 0 / 8 / 0 |
 | Carrie Poehlein | Director of College Counseling | Leadership and counselling an Upper School student deals with | 7 | 2 | 0 | 3 / 4 / 0 / 0 / 0 | 5 / 2 / 0 / 0 / 0 |
 | Jessica Siebert | Teacher – Upper School Math | Upper School teacher | 7 | 2 | 0 | 0 / 6 / 1 / 0 / 0 | 1 / 6 / 0 / 0 / 0 |
@@ -129,7 +129,7 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 
 ## Questions disabled and why
 
-173 questions are disabled. 103 of them are out by a recorded decision (not about Park Tudor, or a list of Lower School or Middle School people only); each is listed with the judges' votes in `research/pt-specific/decisions.md`. 64 were retired by the final review and are listed below with the reason kept in `src/bank/data/review-retired.json`. The other 6 are out because of their scores:
+191 questions are disabled. 103 of them are out by a recorded decision (not about Park Tudor, or a list of Lower School or Middle School people only); each is listed with the judges' votes in `research/pt-specific/decisions.md`. 82 were retired by the final review and are listed below with the reason kept in `src/bank/data/review-retired.json`. The other 6 are out because of their scores:
 
 | Question id | Prompt | Category | Answers | Why | Its three best answers and their final scores |
 | --- | --- | --- | --- | --- | --- |
@@ -151,14 +151,26 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 | pt-park-tudor-deep-cuts-upper-school-curriculum-areas | Name one of the ten subject-area headings in Park Tudor's Upper School curriculum. | Academics | 10 | Mostly generic department names (English, Mathematics, Science) that repeat pt-16 to pt-21. |
 | pt-pt-academics-music-classes-and-ensembles | Name a Park Tudor music class or ensemble. | Academics | 8 | Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class), where the missing ensembles were added. |
 | pt-pt-academics-upper-level-language-classes | Name a Park Tudor world language class at level IV or higher. | Academics | 8 | Every answer is also an answer to pt-21 (Name a Park Tudor world languages class). |
+| pt-pt-history-notable-alumni | Name a notable Park Tudor alum (Tudor Hall and Park School alumni count). | History & Legacy | 41 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt-local-parks-within-5-miles | Name a park within 5 miles of Park Tudor. | Campus & Student Life | 12 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt-opponents-baseball-wins-2026 | Name a school the Park Tudor baseball team beat in the 2026 season. | Athletics | 15 | Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin. |
 | pt-pt-opponents-boys-basketball-wins-2025-26 | Name a school the Park Tudor boys basketball team beat in the 2025-26 season. | Athletics | 14 | Season results are a subset of pt-6 (boys basketball opponents); pt-6 and the tournament-exits question are kept. |
 | pt-pt-opponents-boys-lacrosse-wins-2026 | Name a school the Park Tudor boys lacrosse team beat in the 2026 season. | Athletics | 11 | Season results that are a subset of pt-69 (boys lacrosse opponents). |
+| pt-pt-student-life-pt-building-years | Name a year in which a current Park Tudor campus building was built. | Campus & Student Life | 10 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt2-alumni-alumni-born-1980-or-later | Name a Park Tudor alum born in 1980 or later who has a Wikipedia article. | History & Legacy | 12 | Duplicate: every answer but Midwxst is in pt-pt-history-notable-alumni, where Midwxst was added. |
+| pt-pt2-alumni-arts-and-entertainment-alumni | Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count). | History & Legacy | 16 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-alumni-division-i-athletes | Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports. | Athletics | 8 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-alumni-scholars-leaders-alumni | Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count). | History & Legacy | 14 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt2-alumni-sports-figures-alumni | Name a Park Tudor alum who became a pro athlete, a pro sports broadcaster, or an owner or top executive of a pro team (Park School alumni count). | Athletics | 11 | Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes. |
+| pt-pt2-alumni-tudor-hall-alumnae | Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970. | History & Legacy | 9 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt2-arts-publications-student-stage-productions | Name a play or musical that Park Tudor Upper School or Middle School students have staged since 2011. | Campus & Student Life | 9 | Incomplete: its own notes say most fall plays and several spring musicals were not found, so a student in an unlisted show is marked wrong. pt-pt3-student-life-annual-arts-performances covers the shows. |
 | pt-pt2-athletics-history-boys-basketball-state-finals-coaches | Name an assistant coach, or the 2010 and 2012 head coach, on the Park Tudor boys basketball staff at the 2010, 2012, 2014 or 2015 state finals. | Athletics | 11 | Obscure assistant coaches from a decade ago, and the prompt cannot be shortened without changing the answer set. |
 | pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015 | Name a school the Park Tudor boys basketball team played in the IHSAA state tournament in 2010, 2012, 2014 or 2015. | Athletics | 21 | Third all-time boys basketball tournament question; the tournament-exits question is kept. |
+| pt-pt2-athletics-history-individual-state-champions | Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event. | Athletics | 14 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-athletics-history-state-final-head-coaches | Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose. | Athletics | 10 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors | Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament. | History & Legacy | 8 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-history-deep-former-campus-sites | Name a street, estate or building where Park Tudor or one of its predecessor schools has been located. | History & Legacy | 11 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt2-history-deep-foster-hall-and-orchard-people | Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus. | History & Legacy | 17 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt2-history-deep-foster-hall-features | Name an architectural or landscape feature of Foster Hall and its original grounds that is described in the building's National Register nomination. | Campus & Student Life | 19 | Generic building vocabulary from a federal nomination form; students guess words without knowing anything about Park Tudor. |
 | pt-pt2-history-deep-trustees-and-benefactors | Name a trustee, board member or major benefactor of Park Tudor, Park School or Tudor Hall who has a Wikipedia or Encyclopedia of Indianapolis biography. | History & Legacy | 11 | Duplicate of campus-namesakes and the board question, and membership depends on a Wikipedia or Encyclopedia biography. |
 | pt-pt2-programs-numbers-acc-on-matriculation-list | Name an Atlantic Coast Conference (ACC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at. | Athletics | 13 | One of four extra college-list questions; the Big Ten question is kept as the conference question. |
@@ -175,6 +187,7 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 | pt-pt2-programs-numbers-sec-on-matriculation-list | Name a Southeastern Conference (SEC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at. | Athletics | 9 | One of four extra college-list questions; the Big Ten question is kept as the conference question. |
 | pt-pt2-programs-numbers-theatre-and-speech-classes | Name a class under the Theatre & Speech heading of Park Tudor's Upper School curriculum. | Academics | 8 | Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class). |
 | pt-pt3-athletics-athletics-department-staff | Name a Park Tudor athletic director or assistant athletic director, the team doctor, the athletic trainer or the strength and conditioning teacher. | Athletics | 8 | Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy. |
+| pt-pt3-athletics-coach-of-the-year | Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023. | Athletics | 26 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt3-athletics-middle-school-sports | Name a sport with a Park Tudor Middle School team. | Athletics | 13 | Lower or Middle School only: the players are Upper School students. Its sports are the same as pt-23 (Name a Park Tudor sport), so a student only repeats them. |
 | pt-pt3-athletics-winter-spring-sports | Name a sport Park Tudor plays in the winter or spring season. | Athletics | 9 | With the fall-sports question it equals pt-23 (Name a Park Tudor sport). |
 | pt-pt3-faculty-assistant-and-associate-directors | Name a Park Tudor employee whose job title says Assistant Director, Associate Director, Assistant Athletic Director or Assistant Head of School. | Faculty & Staff | 15 | Duplicate: every answer but the two Assistant Heads of School is in pt-pt-faculty-director-in-job-title; the prompt lists four title patterns. |
@@ -182,14 +195,19 @@ Ranked by the number of tier steps moved over all their served questions. "More 
 | pt-pt3-faculty-private-lesson-faculty | Name a Park Tudor private-lesson or adjunct music or dance instructor. | Faculty & Staff | 9 | Duplicate: 8 of 9 answers are in pt-4 (music teacher); adjunct people Upper Schoolers barely know. |
 | pt-pt3-faculty-specialists-and-officers | Name a Park Tudor employee with "Specialist" or "Officer" in their job title. | Faculty & Staff | 10 | Eight of its ten answers are back-office people Upper Schoolers do not know; its second common answer (the CFO) was only common by the shape rule. |
 | pt-pt3-faculty-upper-school-teachers | Name a Park Tudor Upper School teacher. | Faculty & Staff | 42 | No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people. |
+| pt-pt3-history-board-directors-and-trustees | Name a member of Park Tudor's Board of Directors or Board of Trustees. | History & Legacy | 25 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt3-history-history-page-buildings | Name a campus building or facility whose opening, construction or renovation is dated on Park Tudor's history page. | History & Legacy | 10 | Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check. |
 | pt-pt3-history-history-page-milestone-years | Name a year that Park Tudor's own history page gives for a founding, purchase, move, renaming, gift, merger or building opening. | History & Legacy | 15 | Duplicate: nearly every answer is in pt-pt-history-milestone-years or pt-pt-student-life-pt-building-years, and the prompt is too long for the timer. |
 | pt-pt3-history-history-page-people | Name a person whose full name appears in the story on Park Tudor's history page as a founder, donor, visitor or building namesake. The lists of heads do not count. | History & Legacy | 10 | The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school. |
+| pt-pt3-history-pre-merger-heads | Name a head of Tudor Hall or Park School before the 1970 merger. | History & Legacy | 17 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt3-history-young-alumni-and-phoenix-features | Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page. | History & Legacy | 34 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt3-maxpreps-assistant-coaches | Name an assistant coach listed on a Park Tudor varsity team's MaxPreps staff page. | Athletics | 11 | Membership depends on MaxPreps staff pages students never see, and every name is also in pt-24 (Name a current Park Tudor coach). It was out on its scores; the coach answers added in the final review lifted one name over the line, and it stays out on purpose. |
 | pt-pt3-maxpreps-basketball-wins-by-20-2025-26 | Name a school a Park Tudor varsity basketball team, boys or girls, beat by 20 or more points in the 2025-26 season. | Athletics | 8 | Season results that repeat pt-6 and pt-10. |
 | pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026 | Name a school the Park Tudor boys soccer team shut out in a win in the 2025 or 2026 season. | Athletics | 10 | Season results that repeat pt-8; pt-8 and the tournament-wins question are kept. |
 | pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026 | Name a school the Park Tudor girls soccer team shut out in a win in the 2025 or 2026 season. | Athletics | 16 | Season results that are a subset of pt-14; pt-14 and the title-run question are kept. |
 | pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026 | Name a school the Park Tudor girls volleyball team swept 3-0 in the 2025 or 2026 season. | Athletics | 12 | Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept. |
+| pt-pt3-student-life-annual-arts-performances | Name a performance or production that Park Tudor's arts pages say students put on every year. | Campus & Student Life | 8 | Retired at the owner?s request; preserve source research without serving this question. |
+| pt-pt3-student-life-arts-spaces-groups-and-programs | Name a Park Tudor arts space, group, series, contest or trip (not a class or a show). | Campus & Student Life | 13 | Retired at the owner?s request; preserve source research without serving this question. |
 | pt-pt3-student-life-basketball-team-levels | Name a basketball team Park Tudor fields, from sixth grade through varsity, by level and by boys or girls. | Athletics | 9 | Half the answers are Middle School levels, the answer format ("JV White Boys") is not what a student types, and it overlaps the JV-teams question. |
 | pt-pt3-student-life-fast-facts-numbers | Name a number printed in Park Tudor's Fast Facts, such as its count of clubs. | Academics | 11 | Bare numbers with no context; a student guesses integers, and most repeat other questions (21 varsity teams, 15 sports). |
 | pt-pt3-student-life-middle-school-clubs-lower-school-activities | Name a Middle School annual club or a Lower School activity listed on Park Tudor's Clubs & Activities page. | Campus & Student Life | 14 | Lower or Middle School only: the players are Upper School students. Every answer comes from the Middle School and Lower School sections of the Clubs & Activities page. |
@@ -249,7 +267,7 @@ None.
 
 ## Every krillion
 
-181 krillions. 10 were named as the gem by all three raters, 32 by two, 52 by one, and 87 are the lowest-scoring candidate because no rater's gem passed the tests. The highest own score of any krillion is 2.00.
+163 krillions. 8 were named as the gem by all three raters, 32 by two, 51 by one, and 72 are the lowest-scoring candidate because no rater's gem passed the tests. The highest own score of any krillion is 2.00.
 
 | Question id | Prompt | Krillion | Raters (student, community, timer) | Workbook tier | Own score | Average everywhere (questions) | Final score | Gem votes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,15 +365,8 @@ None.
 | pt-pt-faculty-last-name-ends-with-k | Name a Park Tudor faculty or staff member whose last name ends with K. | Emily Schick | 2, 2, 3 | none | 1.33 | 1.28 (6) | 1.32 | 0 |
 | pt-pt-faculty-last-name-starts-with-g | Name a Park Tudor faculty or staff member whose last name starts with G. | Stephen Greiner | 1, 2, 3 | none | 1.00 | 1.58 (5) | 1.15 | 1 |
 | pt-pt-history-milestone-years | Name a year when Park Tudor or one of its predecessor schools was founded, renamed, moved, or merged. | 1923 | 1, 1, 1 | none | 1.00 | 1.00 (2) | 1.00 | 0 |
-| pt-pt-history-notable-alumni | Name a notable Park Tudor alum (Tudor Hall and Park School alumni count). | Ayun Halliday | 1, 1, 1 | none | 1.00 | 1.00 (2) | 1.00 | 0 |
-| pt-pt-local-parks-within-5-miles | Name a park within 5 miles of Park Tudor. | Arsenal Park | 1, 1, 1 | none | 1.00 | 1.33 (2) | 1.00 | 0 |
 | pt-pt-opponents-boys-golf-opponents | Name a school Park Tudor faces in boys golf. | Union County | 1, 1, 2 | none | 1.33 | 1.23 (6) | 1.31 | 1 |
 | pt-pt-student-life-pt-annual-events-and-traditions | Name an annual Park Tudor event or tradition that is not a break or day off. | Fall Family Festival | 2, 2, 2 | none | 2.00 | 2.00 (1) | 2.00 | 1 |
-| pt-pt-student-life-pt-building-years | Name a year in which a current Park Tudor campus building was built. | 1976 | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
-| pt-pt2-alumni-arts-and-entertainment-alumni | Name a Park Tudor alum known in the arts, entertainment or fashion (Tudor Hall, Park School and Brooks School count). | Bertina Foltz | 1, 1, 1 | none | 1.00 | 1.00 (3) | 1.00 | 0 |
-| pt-pt2-alumni-division-i-athletes | Name a Park Tudor alum (class of 2017 or earlier) with a Wikipedia page who played or signed to play Division I college sports. | Brandon Tiassum | 1, 2, 1 | none | 1.33 | 1.22 (3) | 1.31 | 1 |
-| pt-pt2-alumni-scholars-leaders-alumni | Name a Park Tudor alum known in science, medicine, scholarship, architecture, business, politics or philanthropy (Tudor Hall and Park School alumni count). | David L. Cornwell | 1, 1, 1 | none | 1.00 | 1.00 (3) | 1.00 | 0 |
-| pt-pt2-alumni-tudor-hall-alumnae | Name a notable woman who attended Tudor Hall School for Girls before it merged with Park School in 1970. | Gertrude Sawyer | 1, 1, 1 | none | 1.00 | 1.00 (3) | 1.00 | 0 |
 | pt-pt2-arts-publications-arts-events-2022-2026 | Name a concert, show or other arts event that Park Tudor students or the fine arts program took part in between 2022 and 2026. | Applied Music at The Cabaret | 2, 2, 1 | none | 1.67 | 1.67 (1) | 1.67 | 2 |
 | pt-pt2-arts-publications-school-publications | Name a publication put out by Park Tudor, its students or its predecessor schools, past or present. | PT2020 | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt2-athletics-history-boys-basketball-sectional-years | Name a year the Park Tudor boys basketball team won an IHSAA sectional title. | 2001 | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 1 |
@@ -365,15 +376,10 @@ None.
 | pt-pt2-athletics-history-boys-tennis-state-finals-years | Name a year the Park Tudor boys tennis team played in the IHSAA team state finals. | 1990 | 1, 1, 1 | none | 1.00 | 1.00 (2) | 1.00 | 1 |
 | pt-pt2-athletics-history-girls-soccer-sectional-years | Name a year through 2026 in which the Park Tudor girls soccer team won an IHSAA sectional title. | 2012 | 1, 1, 2 | none | 1.33 | 2.33 (5) | 1.58 | 1 |
 | pt-pt2-athletics-history-girls-tennis-state-finals-years | Name a year the Park Tudor girls tennis team played in the IHSAA team state finals. | 1980 | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 1 |
-| pt-pt2-athletics-history-individual-state-champions | Name a Park Tudor athlete from the class of 2022 or earlier who won an IHSAA state title in tennis singles or doubles or in a girls track and field event. | Brooke Sagalowsky | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt2-athletics-history-sectional-title-teams | Name a Park Tudor team that has won an IHSAA sectional title. | Girls Golf | 2, 1, 2 | none | 1.67 | 1.67 (2) | 1.67 | 3 |
-| pt-pt2-athletics-history-state-final-head-coaches | Name a head coach who led a Park Tudor team to an IHSAA state championship game or match, win or lose. | Bill Burgman | 1, 1, 1 | none | 1.00 | 1.50 (2) | 1.00 | 0 |
 | pt-pt2-athletics-history-statewide-honors-through-2022 | Name a Park Tudor athlete (class of 2022 or earlier) who won Mental Attitude, Gatorade Player of the Year, McDonald's All-American or Parade All-American. | Ashley Walker | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt2-athletics-history-tennis-individual-state-runners-up | Name a Park Tudor tennis player who finished as IHSAA state runner-up in singles or doubles. | Ali Lebovits | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt2-athletics-history-tennis-state-finals-opponents | Name a school a Park Tudor tennis team, boys or girls, has played in a match at the IHSAA team state finals. | Castle | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
-| pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors | Name a competition outside IHSAA sports in which Park Tudor or a Park Tudor student has won a title or top award, or reached the state tournament. | National Catapult Contest | 1, 1, 2 | none | 1.33 | 1.33 (1) | 1.33 | 3 |
-| pt-pt2-history-deep-former-campus-sites | Name a street, estate or building where Park Tudor or one of its predecessor schools has been located. | Blossom Heath | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
-| pt-pt2-history-deep-foster-hall-and-orchard-people | Name a person in the history of Foster Hall or of the Lilly orchard land that became Park Tudor's campus. | Fletcher Hodges Jr. | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt2-history-deep-park-school-alumni | Name a man with a published biography who attended Park School or the Brooks School for Boys before the 1970 merger. | Bruz Fletcher | 1, 1, 1 | none | 1.00 | 1.00 (3) | 1.00 | 0 |
 | pt-pt2-programs-numbers-ap-exams-by-independent-study-2026 | Name an AP exam that Park Tudor students took in 2026 by independent study, with no AP class for it at school. | Chinese Language | 2, 2, 2 | none | 2.00 | 1.83 (2) | 2.00 | 3 |
 | pt-pt2-programs-numbers-big-ten-on-matriculation-list | Name a Big Ten school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at. | University of Maryland | 2, 2, 2 | none | 2.00 | 1.67 (4) | 1.92 | 1 |
@@ -385,7 +391,6 @@ None.
 | pt-pt2-programs-numbers-colleges-in-ohio-on-matriculation-list | Name a college in Ohio that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at. | Bluffton University | 1, 1, 1 | none | 1.00 | 1.00 (3) | 1.00 | 0 |
 | pt-pt2-programs-numbers-colleges-with-compass-direction-in-name | Name a college with north, south, east or west in its name that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at. | Indiana University Southeast | 1, 1, 1 | none | 1.00 | 1.00 (5) | 1.00 | 0 |
 | pt-pt2-programs-numbers-states-on-matriculation-list | Name a U.S. state (or D.C.) where a Park Tudor graduate from the classes of 2022-2026 went to college. | Rhode Island | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 2 |
-| pt-pt3-athletics-coach-of-the-year | Name a winner of the Park Tudor Booster Club's Coach of the Year award from 2004 through 2023. | Candi Parry | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt3-athletics-fall-head-coaches | Name the head coach of a Park Tudor fall sport in 2026. | Steve Lebovits | 2, 2, 2 | none | 2.00 | 2.38 (2) | 2.00 | 1 |
 | pt-pt3-athletics-fall-sports | Name a sport Park Tudor students compete in during the fall season. | Crew | 1, 1, 1 | none | 1.00 | 1.31 (2) | 1.00 | 2 |
 | pt-pt3-athletics-teams-with-jv | Name a Park Tudor team that also fields a JV squad. | Boys Golf | 1, 1, 1 | none | 1.00 | 2.32 (8) | 1.33 | 3 |
@@ -410,13 +415,8 @@ None.
 | pt-pt3-faculty-technology-staff | Name a member of Park Tudor's technology staff or its computer science teacher. | Mallory Jurkash | 1, 2, 2 | none | 1.00 | 1.11 (6) | 1.03 | 1 |
 | pt-pt3-faculty-wellness-and-athletics-staff | Name a Park Tudor health and wellness teacher or athletics administrator. | Ann Kizer | 2, 2, 1 | none | 1.67 | 2.42 (10) | 1.85 | 1 |
 | pt-pt3-faculty-world-language-teachers | Name a Park Tudor world language teacher in any division. | Charlie Stewart | 2, 2, 2 | none | 1.00 | 1.53 (10) | 1.13 | 2 |
-| pt-pt3-history-board-directors-and-trustees | Name a member of Park Tudor's Board of Directors or Board of Trustees. | Adrienne Sims | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt3-history-distinguished-alumni-award | Name a recipient of Park Tudor's Distinguished Alumni Award. | Alan Keller | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
-| pt-pt3-history-pre-merger-heads | Name a head of Tudor Hall or Park School before the 1970 merger. | Clifton O. Page | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
-| pt-pt3-history-young-alumni-and-phoenix-features | Name an alum who has won Park Tudor's Young Alumni Impact Award or has a Phoenix magazine feature on the school's Notable Alumni page. | Bob Markley | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026 | Name a school that knocked a Park Tudor varsity team out of the postseason in the 2025-26 school year or fall 2026. | Mishawaka Marian | 1, 1, 2 | none | 1.33 | 1.28 (6) | 1.32 | 2 |
-| pt-pt3-student-life-annual-arts-performances | Name a performance or production that Park Tudor's arts pages say students put on every year. | Student-Led One-Acts | 2, 2, 2 | none | 2.00 | 2.00 (1) | 2.00 | 3 |
-| pt-pt3-student-life-arts-spaces-groups-and-programs | Name a Park Tudor arts space, group, series, contest or trip (not a class or a show). | Spoleto Study Abroad | 1, 1, 1 | none | 1.00 | 1.00 (1) | 1.00 | 0 |
 | pt-pt3-student-life-business-law-politics-clubs | Name an Upper School club on Park Tudor's official club list that is about business, investing, law, politics or leadership. | Contemporary Legal Issues and Politics | 1, 1, 1 | none | 1.00 | 1.13 (3) | 1.03 | 0 |
 | pt-pt3-student-life-clubs-without-club-in-name | Name an Upper School club on Park Tudor's official club list that does not have the word "Club" in its name. | EC Compass | 1, 1, 1 | none | 1.00 | 1.00 (2) | 1.00 | 0 |
 | pt-pt3-student-life-service-and-health-clubs | Name an Upper School club on Park Tudor's official club list that is devoted to service, charity, kindness or health. | The Caroline Symmes Club | 2, 2, 1 | none | 1.67 | 1.50 (2) | 1.67 | 2 |
@@ -443,15 +443,11 @@ None.
 | pt-pt-athletics-pt-former-head-coaches | Ed Schilling | 3.40 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt2-athletics-history-boys-golf-sectional-years | 2019 | 4.04 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt2-athletics-history-boys-tennis-state-finals-years | 2018 | 4.04 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
-| pt-pt2-athletics-history-individual-state-champions | Katie Martzolf | 3.67 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
-| pt-pt2-athletics-history-individual-state-champions | Hannah Farley | 3.00 | rare | schooler | fewer than two common answers: the next highest-scoring answer was promoted |
-| pt-pt2-athletics-history-state-final-head-coaches | Ed Schilling | 3.90 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt2-athletics-history-tennis-individual-state-runners-up | Aidan Harris | 3.33 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt2-athletics-history-tennis-individual-state-runners-up | Danny Rayl | 3.00 | rare | schooler | fewer than two common answers: the next highest-scoring answer was promoted |
 | pt-pt2-history-deep-park-school-alumni | Allen W. Clowes | 3.95 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt2-history-deep-park-school-alumni | Richard M. Fairbanks | 3.00 | rare | schooler | fewer than two common answers: the next highest-scoring answer was promoted |
 | pt-pt3-faculty-coordinators-and-managers | Jennifer Gulino | 3.70 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
-| pt-pt3-history-board-directors-and-trustees | Ersal Ozdemir | 3.00 | rare | schooler | fewer than two common answers: the next highest-scoring answer was promoted |
 | pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024 | University | 4.15 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt4-athletics-football-tournament-opponents-2020-2026 | Covenant Christian | 3.81 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
 | pt-pt4-athletics-girls-basketball-tournament-exits | Heritage Christian | 3.98 | schooler | plankton | no plankton: the highest-scoring answer was promoted |
@@ -462,7 +458,7 @@ None.
 
 ## Hand corrections
 
-52 tiers in 18 questions were changed by hand after the script ran. A sceptical read of the result found them: a name students know that was scored too rare for one prompt, or a krillion that was moved or dropped. The hand corrections for well-known Upper School faculty that an earlier version needed are gone: step 2 now gives those people the more common tier by rule. They are kept in `src/bank/overlays/97-hand-tiers.json`, which applies last, sets tiers only and gives a reason for every entry. The tables above show the script's result before these changes. `self-check.mjs` expects the hand tier for these answers and leaves them out of the "lower score never has a more common tier" count.
+51 tiers in 17 questions were changed by hand after the script ran. A sceptical read of the result found them: a name students know that was scored too rare for one prompt, or a krillion that was moved or dropped. The hand corrections for well-known Upper School faculty that an earlier version needed are gone: step 2 now gives those people the more common tier by rule. They are kept in `src/bank/overlays/97-hand-tiers.json`, which applies last, sets tiers only and gives a reason for every entry. The tables above show the script's result before these changes. `self-check.mjs` expects the hand tier for these answers and leaves them out of the "lower score never has a more common tier" count.
 
 | Question id | Answer | Final score | Tier by script | Tier by hand | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -512,7 +508,6 @@ None.
 | pt-pt3-student-life-clubs-without-club-in-name | Young Republicans | 2.09 | deepcut | rare | Final review: Young Republicans is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too. |
 | pt-pt3-student-life-clubs-without-club-in-name | Women in Business | 1.45 | deepcut | rare | Final review: Women in Business is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too. |
 | pt-pt3-student-life-business-law-politics-clubs | Women in Business | 1.95 | deepcut | rare | Final review: a club students know by name, rare in the other club questions. |
-| pt-pt3-student-life-arts-spaces-groups-and-programs | Studio 72 | 2.00 | deepcut | rare | Final review: a student sports-media program students know by name, rare in pt-22. |
 | pt-pt-faculty-last-name-starts-with-g | T.J. Gee | 3.38 | schooler | rare | Final review: a Middle School history teacher; he sat a tier above Jennifer Gulino, whom Upper Schoolers deal with for AP testing. |
 | pt-26 | Ted & Debbie Lilly | 4.13 | schooler | rare | Final review: the owner's workbook tier; students naming a donor say Lilly or Irsay, and naming this couple is a lucky guess. |
 | pt-26 | Sven Dubie | 3.38 | schooler | rare | Final review: the owner's workbook tier; naming a particular teacher as a donor is a lucky guess. |

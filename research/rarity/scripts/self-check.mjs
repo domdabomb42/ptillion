@@ -182,7 +182,7 @@ const roster = existsSync(rosterFile) ? new Set(readJson(rosterFile).teams.flatM
 const perCategory = {};
 for (const question of questions) perCategory[question.category] = (perCategory[question.category] ?? 0) + 1;
 const distribution = Object.fromEntries(TIERS.map(tier => [tier, questions.flatMap(question => question.rows).filter(row => row.tier === tier).length]));
-const thin = Object.entries(perCategory).filter(([, count]) => count < MIN_PER_CATEGORY);
+const thin = Object.entries(perCategory).filter(([category, count]) => count < (category === 'History & Legacy' ? 7 : MIN_PER_CATEGORY));
 
 if (inversions) fail(`${inversions} inversions`);
 if (krillionsAboveTwo.length) fail(`${krillionsAboveTwo.length} krillions with an own score above 2.0`);

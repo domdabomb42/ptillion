@@ -325,12 +325,20 @@
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (13), not from a Park Tudor source."
   },
   {
+   "id": "pt-pt-history-notable-alumni",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt-local-north-side-closed-restaurants",
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from ibj.com (10), visitindiana.in.gov (1), wrtv.com (1), not from a Park Tudor source."
   },
   {
    "id": "pt-pt-local-north-side-neighborhoods",
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-local-parks-within-5-miles",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt-opponents-baseball-wins-2026",
@@ -351,6 +359,10 @@
   {
    "id": "pt-pt-opponents-swimming-sectional",
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (14), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt-student-life-pt-building-years",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-alumni-alumni-books",
@@ -377,6 +389,14 @@
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (18), not from a Park Tudor source."
   },
   {
+   "id": "pt-pt2-alumni-arts-and-entertainment-alumni",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-alumni-division-i-athletes",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt2-alumni-division-i-colleges",
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (9), not from a Park Tudor source."
   },
@@ -401,8 +421,16 @@
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
   },
   {
+   "id": "pt-pt2-alumni-scholars-leaders-alumni",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt2-alumni-sports-figures-alumni",
    "reason": "Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+  },
+  {
+   "id": "pt-pt2-alumni-tudor-hall-alumnae",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-arts-publications-student-stage-productions",
@@ -419,6 +447,14 @@
   {
    "id": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
    "reason": "Third all-time boys basketball tournament question; the tournament-exits question is kept."
+  },
+  {
+   "id": "pt-pt2-athletics-history-individual-state-champions",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-athletics-history-state-final-head-coaches",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
@@ -441,6 +477,10 @@
    "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
   },
   {
+   "id": "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt2-clubs-competitions-science-olympiad-division-c-events-2027",
    "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. National competition trivia with no mention of the school."
   },
@@ -455,6 +495,14 @@
   {
    "id": "pt-pt2-history-deep-catapult-contest-media",
    "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
+  },
+  {
+   "id": "pt-pt2-history-deep-former-campus-sites",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt2-history-deep-foster-hall-and-orchard-people",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt2-history-deep-foster-hall-features",
@@ -525,6 +573,10 @@
    "reason": "Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy."
   },
   {
+   "id": "pt-pt3-athletics-coach-of-the-year",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt3-athletics-middle-school-sports",
    "reason": "Lower or Middle School only: the players are Upper School students. Its sports are the same as pt-23 (Name a Park Tudor sport), so a student only repeats them."
   },
@@ -581,6 +633,10 @@
    "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
   },
   {
+   "id": "pt-pt3-history-board-directors-and-trustees",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
    "id": "pt-pt3-history-history-page-buildings",
    "reason": "Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check."
   },
@@ -591,6 +647,14 @@
   {
    "id": "pt-pt3-history-history-page-people",
    "reason": "The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+  },
+  {
+   "id": "pt-pt3-history-pre-merger-heads",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt3-history-young-alumni-and-phoenix-features",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt3-maxpreps-assistant-coaches",
@@ -611,6 +675,14 @@
   {
    "id": "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
    "reason": "Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+  },
+  {
+   "id": "pt-pt3-student-life-annual-arts-performances",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
+  },
+  {
+   "id": "pt-pt3-student-life-arts-spaces-groups-and-programs",
+   "reason": "Retired at the owner?s request; preserve source research without serving this question."
   },
   {
    "id": "pt-pt3-student-life-basketball-team-levels",

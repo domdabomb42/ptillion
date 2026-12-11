@@ -88,14 +88,25 @@ test('every alias in 98-alias-gaps.json is in the bank, served or retired, and s
 
 test('the alias pass changed no tier and no answer list', () => {
   // Pinned with the promote in tests/game.test.mjs; repeated here so an alias overlay can never move them.
-  assert.equal(PARK_TUDOR_QUESTIONS.length, 181);
-  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 4130);
+  assert.equal(PARK_TUDOR_QUESTIONS.length, 163);
+  assert.equal(PARK_TUDOR_QUESTIONS.reduce((sum, entry) => sum + entry.answers.length, 0), 3837);
   // The 320 questions and 6771 answers pinned before the Park Tudor-specific pass are all still built (103 retired);
   // the pt4 athletics merge added 29 questions, 27 served and 2 disabled by score, and 444 served answers.
   // The final review (src/bank/data/review-retired.json) retired 61 more, one of them a question that had been
   // disabled by score, so 348 are built as live or retired; it also added 114 answers to served questions.
   // The owner's follow-up retired 3 questions with no possible 100-point answer and removed one answer (Kyle Cox).
   assert.equal(LIVE_AND_RETIRED.length, 348);
-  assert.equal(RETIRED_QUESTIONS.length, 167);
+  assert.equal(RETIRED_QUESTIONS.length, 185);
   assert.equal(LIVE_AND_RETIRED.reduce((sum, entry) => sum + entry.answers.length, 0), 7335);
+});
+
+test('the 18 owner-retired questions stay in source records but never reach the live bank', () => {
+  const ids = `pt-pt-history-notable-alumni pt-pt-local-parks-within-5-miles pt-pt-student-life-pt-building-years pt-pt2-alumni-arts-and-entertainment-alumni pt-pt2-alumni-division-i-athletes pt-pt2-alumni-scholars-leaders-alumni pt-pt2-alumni-tudor-hall-alumnae pt-pt2-athletics-history-individual-state-champions pt-pt2-athletics-history-state-final-head-coaches pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors pt-pt2-history-deep-foster-hall-and-orchard-people pt-pt2-history-deep-former-campus-sites pt-pt3-athletics-coach-of-the-year pt-pt3-history-board-directors-and-trustees pt-pt3-history-pre-merger-heads pt-pt3-history-young-alumni-and-phoenix-features pt-pt3-student-life-annual-arts-performances pt-pt3-student-life-arts-spaces-groups-and-programs`.split(' ');
+  const served = new Set(PARK_TUDOR_QUESTIONS.map(q => q.id));
+  const retired = new Set(RETIRED_QUESTIONS.map(q => q.id));
+  assert.equal(ids.length, 18);
+  for (const id of ids) {
+    assert.ok(retired.has(id), `${id} remains in the research bank`);
+    assert.ok(!served.has(id), `${id} is absent from live questions`);
+  }
 });
