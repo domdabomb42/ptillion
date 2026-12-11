@@ -2,7 +2,7 @@
 
 An independent, open-source Park Tudor daily rare-answer trivia game. Run locally at **http://localhost:3051**.
 
-Seven prompts, 25 seconds each. Rarer answers score more points and move the panther right across a pixel-art campus route. The six scenes are a football field with a cheering crowd, a modern gym with active lifters and study tables, a busy hallway, a classroom with teaching and writing, the hallway again, and a wood lounge with conversations. Every 70 points reaches the next scene, so a first-round Panther Pull moves you into the gym. The supplied panther sits between answers and alternates two running poses while traveling. The game also includes answer correction and rejection, six rarity tiers, synthesized audio, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
+Seven prompts, 25 seconds each. Rarer answers score more points and move the panther right across a pixel-art campus route. The eight scenes are Football Field, Wellness Center, School Hallway, School Classroom, School Hallway, Wood Room, Ayres Auditorium, and The Commons. Every 65 points reaches the next scene, so a first-round Panther Pull moves you into the Wellness Center. The supplied panther sits between answers and alternates two running poses while traveling. The game also includes answer correction and rejection, six rarity tiers, synthesized audio, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
 
 The field has a central stand with a parking lot behind it, trees on the left, a path on the right, and a red sideline team led by Mr. Summerville. Glowing labels identify the named teachers and coaches in each indoor scene.
 

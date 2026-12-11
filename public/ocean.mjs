@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion22';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion22';
+import { easeInOut } from './presentation.mjs?v=ptillion24';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneAtScreenX } from './panorama.mjs?v=ptillion24';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;
@@ -14,9 +14,9 @@ const DEFAULT_STEP_SECONDS = .016;
 const DEFAULT_CARD_HEIGHT = 180;
 const PANTHER_BUDDIES = ['panther', 'evil'];
 // The run cycle speeds up with the camera: frames per second at rest and at full sprint.
-const RUN_FRAME_RATE_MIN = 5;
-const RUN_FRAME_RATE_MAX = 11;
-const RUN_POINTS_PER_FRAME_RATE = 18;
+const RUN_FRAME_RATE_MIN = 1.7;
+const RUN_FRAME_RATE_MAX = 3.8;
+const RUN_POINTS_PER_FRAME_RATE = 25;
 const RUN_SPEED_SMOOTHING = .35;
 const RUN_MIN_SAMPLE_SECONDS = .008;
 
@@ -58,13 +58,13 @@ const COMPANION_HEIGHT = { intro: .67, landed: .77 };
 const COMPANION_DEFAULT_HEIGHT = .69;
 
 /**
- * Where the companion's centre belongs. During play it crosses the stage over the five scene transitions.
+ * Where the companion's centre belongs. During play it crosses the stage over the scene transitions.
  * The results sheet covers the whole stage, so the companion is hidden there at every size.
  */
 export function companionSpot({ phase, width, height, score, size }) {
   const y = height * (COMPANION_HEIGHT[phase] ?? COMPANION_DEFAULT_HEIGHT);
   const shown = phase !== 'done';
-  return { shown, x: width * (.15 + .7 * Math.min(1, Math.max(0, score) / (SCENE_STEP * 5))), y };
+  return { shown, x: width * (.15 + .7 * Math.min(1, Math.max(0, score) / (SCENE_STEP * (SCENE_NAMES.length - 1)))), y };
 }
 
 /** Minimum time between canvas repaints. Zero means every display frame. */
@@ -282,18 +282,22 @@ export class Ocean {
     for (const panel of [this.card, this.landing]) {
       if (panel && !panel.hidden) this.panelHeights.set(panel, panel.offsetHeight);
     }
-    this.paint();
     this.syncDom();
+    this.paint();
   }
 
-  paintScenePlate(score) {
-    const c = this.ctx, w = this.w, h = this.h, scene = sceneForScore(score);
+  currentSceneIndex() {
+    return sceneAtScreenX(Math.max(0,this.cameraDepth/10),this.w,this.h,this.mx*this.w);
+  }
+
+  paintScenePlate() {
+    const c = this.ctx, w = this.w, h = this.h, scene = this.currentSceneIndex();
     c.fillStyle = '#07111bdc';
     c.fillRect(w / 2 - 115, Math.max(75, h * .13), 230, 27);
     c.fillStyle = '#f8e9cb';
     c.textAlign = 'center';
     c.font = '18px VT323';
-    c.fillText(`${scene + 1}/6  ${SCENE_NAMES[scene]}`, w / 2, Math.max(94, h * .13 + 19));
+    c.fillText(`${scene + 1}/${SCENE_NAMES.length}  ${SCENE_NAMES[scene]}`, w / 2, Math.max(94, h * .13 + 19));
     c.textAlign = 'left';
   }
 
@@ -304,7 +308,7 @@ export class Ocean {
     c.fillRect(0, 0, w, h);
     this.panorama.draw(c, w, h, score, this.time);
     this.paintShade();
-    if (showsScenePlate(this.phase)) this.paintScenePlate(score);
+    if (showsScenePlate(this.phase)) this.paintScenePlate();
     for (const p of this.particles) {
       c.globalAlpha = p.life;
       c.fillStyle = p.color;

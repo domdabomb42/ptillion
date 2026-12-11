@@ -1,4 +1,4 @@
-// Art audit for the current campus route: paints each of the six campus scenes and each tier's drop effect on a
+// Art audit for the current campus route: paints every campus scene and each tier's drop effect on a
 // bare stage, on desktop and mobile, and saves one screenshot per sample for review.
 // Usage: node scripts/art-audit.mjs [base URL] [output folder]
 // It replaced the ocean-era audit that sampled depth zones (surface, sunlight, twilight, abyss, hadal), which no
@@ -32,7 +32,7 @@ async function openStage(page) {
     const scene = window.scene = new Ocean(document.getElementById('ocean'), document.getElementById('mascot'));
     scene.reduced = true;
     await document.fonts.ready;
-    await Promise.all(Object.values(scene.sprites).map(image => image.decode().catch(() => {})));
+    await Promise.all([...document.querySelectorAll('#mascot img')].map(image => image.decode().catch(() => {})));
     return { scenes: SCENE_NAMES, step: SCENE_STEP, tiers: Object.keys(TIERS) };
   }, version);
 }
@@ -74,12 +74,19 @@ try {
     }
     await page.waitForTimeout(250);
     for (const [index, name] of scenes.entries()) {
-      // The middle of the scene's score range, clear of the transition at either edge.
-      const colours = await paint(page, { score: (index + .5) * step, phase: index === 0 ? 'intro' : 'answering' });
+      // Exact score boundary shows the entire new scene on desktop.
+      const colours = await paint(page, { score: index * step, phase: index === 0 ? 'intro' : 'answering' });
       assert.ok(colours >= MIN_SCENE_COLOURS, `${device} scene ${index + 1} (${name}) painted only ${colours} colours`);
       await page.waitForTimeout(100);
       await page.screenshot({ path: `${out}/${device}-scene-${index + 1}.png` });
       samples.push({ device, scene: index + 1, name, colours });
+    }
+    if(device==='mobile'){
+      // One 65-point span after entering the Commons, the phone camera reaches the lunch counter.
+      const colours=await paint(page,{score:scenes.length*step,phase:'answering'});
+      assert.ok(colours>=MIN_SCENE_COLOURS,`mobile Commons endpoint painted only ${colours} colours`);
+      await page.screenshot({path:`${out}/mobile-commons-end.png`});
+      samples.push({device,scene:scenes.length,name:'THE COMMONS END',colours});
     }
     for (const tier of tiers) {
       await paint(page, { score: 1.5 * step, phase: 'plunge', tier });
