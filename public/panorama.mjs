@@ -1,8 +1,8 @@
 // Original campus pixel art, drawn once at low resolution and scaled with nearest-neighbor sampling.
-import { drawActors } from './campus-actors.mjs?v=ptillion22';
-import { SCENE_STEP } from './rules.mjs?v=ptillion22';
+import { drawActors } from './campus-actors.mjs?v=ptillion24';
+import { SCENE_STEP, SCENE_TOTAL } from './rules.mjs?v=ptillion24';
 export { SCENE_STEP };
-export const SCENE_NAMES=['FOOTBALL FIELD','FITNESS & STUDY','SCHOOL HALLWAY','CLASSROOM','SCHOOL HALLWAY','WOOD LOUNGE'];
+export const SCENE_NAMES=['FOOTBALL FIELD','WELLNESS CENTER','SCHOOL HALLWAY','SCHOOL CLASSROOM','SCHOOL HALLWAY','WOOD ROOM','AYRES AUDITORIUM','THE COMMONS'];
 const W=384,H=216;
 const box=(c,x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
 function person(c,x,y,shirt='#bb555e',skin='#dba079',s=1,longHair=false){c.save();c.translate(x,y);c.scale(s,s);if(longHair){box(c,-5,-2,10,15,'#302b34');box(c,-5,6,2,8,'#302b34');box(c,3,6,2,8,'#302b34')}box(c,-3,0,6,6,skin);box(c,-4,-2,8,3,'#302b34');box(c,-5,6,10,10,shirt);box(c,-7,7,2,8,skin);box(c,5,7,2,8,skin);box(c,-4,16,3,8,'#293649');box(c,1,16,3,8,'#293649');box(c,-5,24,4,2,'#17202a');box(c,1,24,4,2,'#17202a');c.restore()}
@@ -185,8 +185,90 @@ function lounge(c){
   for(const x of [29,257]){box(c,x,122,99,27,'#4d5355');box(c,x+5,114,89,15,'#62696b');box(c,x+8,128,39,14,'#72797a');box(c,x+52,128,39,14,'#72797a');box(c,x+8,149,5,10,'#383c3b');box(c,x+86,149,5,10,'#383c3b')}
   box(c,140,155,105,6,'#956d48');box(c,145,161,5,23,'#554639');box(c,236,161,5,23,'#554639');
 }
-const painters=[field,gym,lockerHallway,classroom,trophyHallway,lounge];
-export const sceneForScore=score=>Math.min(5,Math.max(0,Math.floor(score/SCENE_STEP)));
+function auditorium(c){
+  // Straight-on view of the photographed blue-lit stage and stone side walls.
+  box(c,0,0,W,H,'#171922');
+  for(const x of [0,326]){
+    box(c,x,17,58,128,'#5b5651');
+    for(let y=20;y<143;y+=13)for(let j=0;j<3;j++)box(c,x+j*19+(y%2)*5,y,15,2,'#79716a');
+  }
+  box(c,56,15,272,123,'#171824');box(c,60,20,264,113,'#101823');
+  for(let x=78;x<307;x+=14){box(c,x,31,8,95,x%28?'#172b38':'#1d3544');box(c,x+7,32,2,93,'#294251')}
+  for(const x of [61,307]){
+    box(c,x,16,17,116,'#9b1f35');box(c,x+3,20,4,105,'#ce3950');box(c,x+11,20,3,105,'#611727');
+  }
+  box(c,56,10,272,10,'#15131a');box(c,75,18,232,3,'#614f50');
+  for(const x of [98,151,203,256]){
+    box(c,x,14,12,7,'#3e4650');box(c,x+3,20,6,3,'#f6e8a7');
+    for(let y=27;y<111;y+=11){const spread=Math.floor((y-20)/4);box(c,x-spread/2,y,spread+7,7,'#b4dfff1c')}
+    box(c,x-10,106,32,9,'#9ed8ff20');
+  }
+  box(c,75,119,231,14,'#324d78');box(c,75,125,231,8,'#49689a');
+  box(c,66,132,251,10,'#303a43');box(c,69,132,245,3,'#a2a4a1');
+  box(c,0,143,W,73,'#161820');box(c,0,143,W,9,'#484348');
+  // Red upholstered rows widen slightly toward the viewer, leaving a dark middle aisle.
+  for(let row=0;row<3;row++){
+    const y=158+row*19,inset=[24,14,4][row],seatWidth=[16,18,20][row],seatHeight=[14,16,18][row];
+    const count=[7,8,8][row],sideWidth=W/2-14-inset;
+    for(let side=0;side<2;side++)for(let seat=0;seat<count;seat++){
+      const left=inset+Math.round(seat*(sideWidth-seatWidth)/(count-1));
+      const x=side===0?left:W-left-seatWidth;
+      box(c,x,y,seatWidth,seatHeight,'#631c2d');box(c,x+2,y+2,seatWidth-4,seatHeight-6,'#922a3c');
+      box(c,x+4,y+4,seatWidth-8,seatHeight-10,'#b43b4b');box(c,x+1,y+seatHeight-3,seatWidth-2,3,'#3b1724');
+      if((seat+row*2+side*3)%4===0){
+        // Only the backs of the audience are visible as they watch the stage.
+        const shirt=['#64758a','#8b665b','#726b8c'][row],hairColor=(seat+side)%3===0?'#3c3030':'#292937';
+        box(c,x+3,y+5,seatWidth-6,seatHeight-8,shirt);
+        box(c,x+Math.floor(seatWidth/2)-3,y-5,6,8,'#c79372');
+        box(c,x+Math.floor(seatWidth/2)-4,y-7,8,4,hairColor);
+        if((seat+side)%3===0){box(c,x+Math.floor(seatWidth/2)-4,y-3,2,7,hairColor);box(c,x+Math.floor(seatWidth/2)+2,y-3,2,7,hairColor)}
+      }
+    }
+  }
+  box(c,182,157,24,59,'#22212a');
+}
+function commons(c){
+  // Exposed wood trusses, tall glazing and round dining tables from the photo.
+  box(c,0,0,W,H,'#d6c8ad');box(c,0,0,W,52,'#815b3b');
+  for(let x=0;x<W;x+=64){
+    box(c,x,0,7,52,'#533b2b');box(c,x+7,8,58,5,'#ab7d4c');
+    for(let j=0;j<4;j++)box(c,x+11+j*11,14+j*8,34-j*6,3,'#51372a');
+  }
+  for(let x=19;x<384;x+=70){box(c,x,34,2,17,'#303137');box(c,x-8,48,18,3,'#f0e3b6')}
+  box(c,0,52,W,64,'#b9ad95');box(c,0,83,W,10,'#50483e');
+  for(let x=3;x<270;x+=44){box(c,x,55,37,30,'#c4c3ac');box(c,x+3,58,31,23,'#657d79');box(c,x+16,58,2,25,'#e4d5b3')}
+  box(c,0,92,W,124,'#a87545');for(let y=96;y<216;y+=14)box(c,0,y,W,2,'#bc8c55');
+  for(let x=10;x<384;x+=47)box(c,x,94,2,122,'#875f3f');
+  // The right-side serving line has a lit food display and a small SAGE DINING banner.
+  box(c,208,43,104,23,'#642f30');box(c,211,46,98,17,'#f2dfb5');
+  const glyphs={S:['111','100','111','001','111'],A:['010','101','111','101','101'],G:['111','100','101','101','111'],E:['111','100','110','100','111'],D:['110','101','101','101','110'],I:['111','010','010','010','111'],N:['101','111','111','111','101'],space:['000','000','000','000','000']};
+  for(const [i,char] of [...'SAGE DINING'].entries())for(let row=0;row<5;row++)for(let col=0;col<3;col++)if(glyphs[char===' '?'space':char][row][col]==='1')box(c,215+i*8+col*2,50+row*2,2,2,'#673e30');
+  box(c,213,88,103,48,'#6c6257');box(c,215,91,101,8,'#d9c3a0');
+  box(c,215,100,101,24,'#a8c2bd88');box(c,215,123,101,11,'#754b37');
+  for(let x=222;x<309;x+=21){box(c,x,103,17,7,'#d5d5c1');box(c,x+2,104,13,4,['#ab6339','#708149','#b08c48','#8e503c'][Math.floor(x/21)%4]);box(c,x+5,113,9,3,'#e8d4ac')}
+  box(c,214,135,102,12,'#895c3e');
+  // Each pale table is circular in the low-resolution view; red chairs frame it.
+  for(const [x,y] of [[48,121],[145,114],[77,174],[184,170],[272,178]]){
+    box(c,x-22,y-7,44,15,'#eee8dc');box(c,x-28,y-3,56,8,'#f6f0e5');
+    box(c,x-17,y+8,34,3,'#a8a7a0');box(c,x-2,y+11,4,12,'#665244');
+    for(const dx of [-27,22]){box(c,x+dx,y+10,7,13,'#a73543');box(c,x+dx+1,y+12,5,9,'#c74852')}
+    box(c,x-5,y-2,8,2,'#a24d45');box(c,x+7,y+1,4,3,'#d3a357');
+  }
+}
+const painters=[field,gym,lockerHallway,classroom,trophyHallway,lounge,auditorium,commons];
+export const sceneForScore=score=>Math.min(SCENE_TOTAL-1,Math.max(0,Math.floor(score/SCENE_STEP)));
+const scenePosition=score=>Math.min(SCENE_TOTAL-1,Math.max(0,score/SCENE_STEP));
+const finalProgress=score=>Math.max(0,Math.min(1,(score-(SCENE_TOTAL-1)*SCENE_STEP)/SCENE_STEP));
+const mobileSourceX=(score,crop)=>Math.min(W*SCENE_TOTAL-crop,Math.round(scenePosition(score)*W+(scenePosition(score)===SCENE_TOTAL-1?finalProgress(score)*Math.min(W-crop,212):0)));
+export function sceneAtScreenX(score,width,height,screenX){
+  if(width<=0||height<=0)return sceneForScore(score);
+  const fraction=Math.max(0,Math.min(1,screenX/width));
+  if(width<700){
+    const crop=Math.min(W,Math.round(H*width/height));
+    return Math.min(SCENE_TOTAL-1,Math.floor((mobileSourceX(score,crop)+fraction*crop)/W));
+  }
+  return Math.min(SCENE_TOTAL-1,Math.floor(scenePosition(score)+fraction));
+}
 export class Panorama{
   constructor(){
     this.panels=painters.map(paint=>{const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;paint(canvas.getContext('2d'));return canvas});
@@ -195,14 +277,14 @@ export class Panorama{
     this.panels.forEach((panel,index)=>stripContext.drawImage(panel,index*W,0));
   }
   draw(ctx,width,height,score,time=0){
-    const position=Math.min(5,Math.max(0,score/SCENE_STEP)),base=Math.floor(position);
+    const position=scenePosition(score),base=Math.floor(position);
     const crop=Math.min(W,Math.round(H*width/height));
     ctx.save();ctx.imageSmoothingEnabled=false;
     if(width<700){
       // Keep one camera scale while the narrow phone window travels across the
       // original art. Scaling every panel to a full phone width exposed the next
       // room halfway across the screen even early in the current scene.
-      const sourceX=Math.min(this.strip.width-crop,Math.round(position*W));
+      const sourceX=mobileSourceX(score,crop);
       ctx.drawImage(this.strip,sourceX,0,crop,H,0,0,width,height);
       ctx.beginPath();ctx.rect(0,0,width,height);ctx.clip();
       for(let index=Math.floor(sourceX/W);index<=Math.min(this.panels.length-1,Math.floor((sourceX+crop)/W));index++){
@@ -210,8 +292,8 @@ export class Panorama{
         drawActors(ctx,index,time);ctx.restore();
       }
     }else{
-      const sourceX=Math.round((W-crop)*(position-base));
-      for(let i=Math.max(0,base-1);i<=Math.min(5,base+1);i++){
+      const sourceX=Math.round((W-crop)*(position===SCENE_TOTAL-1?finalProgress(score):position-base));
+      for(let i=Math.max(0,base-1);i<=Math.min(SCENE_TOTAL-1,base+1);i++){
         const x=Math.round((i-position)*width);if(x<=-width||x>=width)continue;
         ctx.drawImage(this.panels[i],crop<W?sourceX:0,0,crop,H,x,0,width,height);
         ctx.save();ctx.beginPath();ctx.rect(x,0,width,height);ctx.clip();

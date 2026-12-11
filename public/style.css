@@ -223,8 +223,7 @@ body[data-phase="done"] .mascot{z-index:15}
 .mascot[data-running="true"][data-run-frame="1"] .run-frame-1,
 .mascot[data-running="true"][data-run-frame="2"] .run-frame-2{opacity:1}
 /* Keep the running panther level while the two sprite frames alternate. */
-body[data-phase="plunge"] .mascot[data-running="true"] img{animation:panther-level-bob .34s steps(2,end) infinite}
-@keyframes panther-level-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-2px) rotate(0)}}
+body[data-phase="plunge"] .mascot[data-running="true"] img{animation:none;transform:none}
 
 /* Rendering cost. Each rule below keeps the same picture with less work per frame. */
 /* The time bar shrinks with a compositor transform; animating width forced layout on every frame. */

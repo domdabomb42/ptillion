@@ -21,12 +21,19 @@ function standing(c,x,y,shirt,skin=SKIN,{longHair=false,gesture='rest',time=0,ph
     box(c,-7,7,2,8,skin);
     const raised=gesture==='raise'||gesture==='teach'&&Math.sin(time*1.5+phase)>0;
     if(raised){box(c,5,7,3,3,skin);box(c,7,5,3,3,skin);box(c,9,2,2,4,skin)}
-    else if(gesture==='write'||gesture==='teach'||gesture==='greet'){
+    else if(gesture==='eat'&&Math.sin(time*1.7+phase)>0){
+      box(c,5,7,3,3,skin);box(c,7,5,2,3,skin);box(c,6,4,2,2,skin);
+    }else if(gesture==='write'||gesture==='teach'||gesture==='greet'||gesture==='eat'){
       const elbow=gesture==='write'?(Math.sin(time*1.6+phase)>0?9:10):9;
       box(c,5,7,3,3,skin);box(c,7,elbow,3,3,skin);box(c,9,elbow+1,3,2,skin);
     }else box(c,5,7,2,8,skin);
   }
   if(talking)box(c,2,4,Math.sin(time*1.8+phase)>0?2:1,1,'#624946');
+  c.restore();
+}
+function seated(c,x,y,shirt,options){
+  c.save();c.beginPath();c.rect(x-9,y-4,24,20);c.clip();
+  standing(c,x,y,shirt,SKIN,options);
   c.restore();
 }
 function soundWaves(c,x,y,t,phase,color='#f7dbad'){
@@ -143,5 +150,32 @@ export function drawActors(c,scene,t){
       soundWaves(c,x,y,t,i,i===2?'#f6d28c':'#d2e7db');
     }
     nameplate(c,'Mrs. Webster',241,108,'#ffe4a8');
+  }else if(scene===6){
+    for(const [i,x,shirt] of [[0,116,'#af495d'],[1,155,'#d3aa6c'],[2,194,'#436f85'],[3,233,'#a37aaf'],[4,274,'#be614d']]){
+      const px=x+Math.round(Math.sin(t*1.2+i)*2),y=93+i%2*4;
+      standing(c,px,y,shirt,SKIN,{gesture:'teach',time:t,phase:i,longHair:i%2===0,talking:i%2===0});
+      if(i%2===0)soundWaves(c,px,y,t,i,'#d8e8f2');
+    }
+    standing(c,110,131,'#3d5669','#c99573',{gesture:'greet',time:t});
+    standing(c,264,131,'#77526a','#d8a481',{longHair:true,gesture:'greet',time:t});
+    nameplate(c,'Mr. Brokamp',110,126,'#ffe9b2');
+    nameplate(c,'Mrs. Belu-Henss',264,126,'#ffe9b2');
+  }else if(scene===7){
+    for(const [i,x,y,shirt,longHair,action] of [
+      [0,34,98,'#665d89',true,'talk'],[1,63,98,'#a85555',false,'eat'],
+      [2,130,91,'#507e72',false,'talk'],[3,160,91,'#ac774f',true,'eat'],
+      [4,62,151,'#466b86',false,'eat'],[5,93,151,'#a64e61',true,'talk'],
+      [6,170,147,'#7f729e',true,'talk'],[7,201,147,'#596f49',false,'eat'],
+      [8,340,128,'#855472',true,'rest']
+    ]){
+      const px=x+Math.round(Math.sin(t*.8+i)*1);
+      const options={longHair,gesture:action==='eat'?'eat':'greet',time:t,phase:i,talking:action==='talk'};
+      if(i<8)seated(c,px,y,shirt,options);else standing(c,px,y,shirt,SKIN,options);
+      if(action==='talk')soundWaves(c,px,y,t,i,'#efe3c9');
+    }
+    c.save();c.beginPath();c.rect(264,80,25,19);c.clip();
+    standing(c,276,84,'#9d4949','#c9906e',{longHair:true,gesture:'greet',time:t});
+    c.restore();
+    nameplate(c,'Sage Dining Lady',276,79,'#ffe6aa');
   }
 }
