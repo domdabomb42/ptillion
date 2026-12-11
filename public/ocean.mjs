@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion19';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion19';
+import { easeInOut } from './presentation.mjs?v=ptillion20';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion20';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;
@@ -13,7 +13,6 @@ const MAX_STEP_SECONDS = .05;
 const DEFAULT_STEP_SECONDS = .016;
 const DEFAULT_CARD_HEIGHT = 180;
 const PANTHER_BUDDIES = ['panther', 'evil'];
-const PANTHER_FRAMES = ['panther-sit.png', 'panther-run-1.png', 'panther-run-2.png'];
 // The run cycle speeds up with the camera: frames per second at rest and at full sprint.
 const RUN_FRAME_RATE_MIN = 5;
 const RUN_FRAME_RATE_MAX = 11;
@@ -102,7 +101,6 @@ export class Ocean {
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d', { alpha: false });
     this.mascot = mascot;
-    this.mascotImage = mascot.querySelector('img');
     this.panorama = new Panorama();
     this.phase = 'intro';
     this.depth = 0;
@@ -127,7 +125,6 @@ export class Ocean {
     this.mx = .72;
     this.my = .66;
     this.panelHeights = new Map();
-    this.sprites = this.preloadSprites();
     this.hero = document.getElementById('hero');
     this.card = document.getElementById('prompt-card');
     this.landing = document.getElementById('landing');
@@ -136,17 +133,6 @@ export class Ocean {
     this.observer.observe(canvas);
     this.observePanels();
     requestAnimationFrame(t => this.tick(t));
-  }
-
-  // Decoding the running frames up front avoids a hitch on the first sprint.
-  preloadSprites() {
-    return Object.fromEntries(PANTHER_FRAMES.map(name => {
-      const image = new Image();
-      image.decoding = 'async';
-      image.src = '/assets/' + name;
-      image.decode?.().catch(() => { /* The <img> element still loads the frame on demand. */ });
-      return [name, image];
-    }));
   }
 
   // Panel heights are measured when they change, instead of forcing layout on every frame.
@@ -261,7 +247,7 @@ export class Ocean {
     this.time += this.reduced ? 0 : dt;
     // The run cycle lives on the mascot element, which syncDom updates on every frame, so
     // canvas paint skipping never stalls it.
-    if (this.phase === 'plunge' && this.target > this.cameraDepth + 1) {
+    if (this.phase === 'plunge') {
       this.runFrame += dt * clamp(RUN_FRAME_RATE_MIN + this.runSpeed / RUN_POINTS_PER_FRAME_RATE, RUN_FRAME_RATE_MIN, RUN_FRAME_RATE_MAX);
     }
     this.stepCamera(now);
@@ -385,15 +371,11 @@ export class Ocean {
     this.mx = mix(this.mx * w, pantherX, follow) / w;
     this.my = mix(this.my * h, pantherY, follow) / h;
     const isPanther = PANTHER_BUDDIES.includes(this.mascot.dataset.buddy);
-    const running = isPanther && !this.reduced && this.phase === 'plunge' && this.target > this.cameraDepth + 1;
+    const running = isPanther && !this.reduced && this.phase === 'plunge';
     writeData(this.mascot, 'running', String(running));
-    if (isPanther && this.mascotImage) {
-      const frame = running ? `panther-run-${1 + Math.floor(this.runFrame) % 2}.png` : 'panther-sit.png';
-      if (this.mascotImage.dataset.frame !== frame) {
-        this.mascotImage.dataset.frame = frame;
-        this.mascotImage.src = '/assets/' + frame;
-      }
-    }
+    // Keep both strides decoded and in the DOM. Swapping img.src every few frames
+    // can update the attribute without painting the new bitmap on mobile browsers.
+    writeData(this.mascot, 'runFrame', running ? String(1 + Math.floor(this.runFrame) % 2) : '0');
     writeStyle(this.mascot, 'width', size + 'px');
     writeStyle(this.mascot, 'height', size + 'px');
     // Moving with `translate` keeps the follow motion on the compositor, with no layout.

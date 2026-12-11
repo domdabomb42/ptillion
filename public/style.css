@@ -218,6 +218,10 @@ body[data-phase="done"] .mascot{z-index:15}
 .hero .subline{color:#e8f1ff;text-shadow:0 2px 4px #06111f,0 0 8px #06111f}
 
 .mascot img{object-fit:contain}
+.mascot .run-frame{position:absolute;inset:0;opacity:0;pointer-events:none}
+.mascot[data-running="true"] .mascot-primary{opacity:0}
+.mascot[data-running="true"][data-run-frame="1"] .run-frame-1,
+.mascot[data-running="true"][data-run-frame="2"] .run-frame-2{opacity:1}
 /* Keep the running panther level while the two sprite frames alternate. */
 body[data-phase="plunge"] .mascot[data-running="true"] img{animation:panther-level-bob .34s steps(2,end) infinite}
 @keyframes panther-level-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-2px) rotate(0)}}
