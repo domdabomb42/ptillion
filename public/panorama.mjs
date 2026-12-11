@@ -1,6 +1,6 @@
 // Original campus pixel art, drawn once at low resolution and scaled with nearest-neighbor sampling.
-import { drawActors } from './campus-actors.mjs?v=ptillion17';
-import { SCENE_STEP } from './rules.mjs?v=ptillion17';
+import { drawActors } from './campus-actors.mjs?v=ptillion18';
+import { SCENE_STEP } from './rules.mjs?v=ptillion18';
 export { SCENE_STEP };
 export const SCENE_NAMES=['FOOTBALL FIELD','FITNESS & STUDY','SCHOOL HALLWAY','CLASSROOM','SCHOOL HALLWAY','WOOD LOUNGE'];
 const W=384,H=216;
@@ -188,6 +188,37 @@ function lounge(c){
 const painters=[field,gym,lockerHallway,classroom,trophyHallway,lounge];
 export const sceneForScore=score=>Math.min(5,Math.max(0,Math.floor(score/SCENE_STEP)));
 export class Panorama{
-  constructor(){this.panels=painters.map(paint=>{const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;paint(canvas.getContext('2d'));return canvas})}
-  draw(ctx,width,height,score,time=0){const position=Math.min(5,Math.max(0,score/SCENE_STEP)),base=Math.floor(position),crop=Math.min(W,Math.round(H*width/height)),sourceX=Math.round((W-crop)*(position-base));ctx.save();ctx.imageSmoothingEnabled=false;for(let i=Math.max(0,base-1);i<=Math.min(5,base+1);i++){const x=Math.round((i-position)*width);if(x<=-width||x>=width)continue;ctx.drawImage(this.panels[i],crop<W?sourceX:0,0,crop,H,x,0,width,height);ctx.save();ctx.beginPath();ctx.rect(x,0,width,height);ctx.clip();ctx.translate(x,0);ctx.scale(width/crop,height/H);ctx.translate(-sourceX,0);drawActors(ctx,i,time);ctx.restore()}ctx.restore();return {scene:base,progress:position-base}}
+  constructor(){
+    this.panels=painters.map(paint=>{const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;paint(canvas.getContext('2d'));return canvas});
+    this.strip=document.createElement('canvas');this.strip.width=W*this.panels.length;this.strip.height=H;
+    const stripContext=this.strip.getContext('2d');
+    this.panels.forEach((panel,index)=>stripContext.drawImage(panel,index*W,0));
+  }
+  draw(ctx,width,height,score,time=0){
+    const position=Math.min(5,Math.max(0,score/SCENE_STEP)),base=Math.floor(position);
+    const crop=Math.min(W,Math.round(H*width/height));
+    ctx.save();ctx.imageSmoothingEnabled=false;
+    if(width<700){
+      // Keep one camera scale while the narrow phone window travels across the
+      // original art. Scaling every panel to a full phone width exposed the next
+      // room halfway across the screen even early in the current scene.
+      const sourceX=Math.min(this.strip.width-crop,Math.round(position*W));
+      ctx.drawImage(this.strip,sourceX,0,crop,H,0,0,width,height);
+      ctx.beginPath();ctx.rect(0,0,width,height);ctx.clip();
+      for(let index=Math.floor(sourceX/W);index<=Math.min(this.panels.length-1,Math.floor((sourceX+crop)/W));index++){
+        ctx.save();ctx.scale(width/crop,height/H);ctx.translate(index*W-sourceX,0);
+        drawActors(ctx,index,time);ctx.restore();
+      }
+    }else{
+      const sourceX=Math.round((W-crop)*(position-base));
+      for(let i=Math.max(0,base-1);i<=Math.min(5,base+1);i++){
+        const x=Math.round((i-position)*width);if(x<=-width||x>=width)continue;
+        ctx.drawImage(this.panels[i],crop<W?sourceX:0,0,crop,H,x,0,width,height);
+        ctx.save();ctx.beginPath();ctx.rect(x,0,width,height);ctx.clip();
+        ctx.translate(x,0);ctx.scale(width/crop,height/H);ctx.translate(-sourceX,0);
+        drawActors(ctx,i,time);ctx.restore();
+      }
+    }
+    ctx.restore();return {scene:base,progress:position-base};
+  }
 }

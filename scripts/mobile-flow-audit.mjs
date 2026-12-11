@@ -6,6 +6,7 @@ import { chromium } from 'playwright';
 import { mkdir, writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import { PARK_TUDOR_QUESTIONS } from '../src/ParkTudorQuestions.mjs';
+import { grade } from '../src/grading/index.mjs';
 import { TIERS, ROUNDS, PREVIEW_MS } from '../public/rules.mjs';
 import { checkInstantTyping, checkResultsChrome } from './layout-audit.mjs';
 
@@ -26,8 +27,22 @@ const MAX_CONFIRMATIONS = 2;
 // Which listed answer to give in each round, by position in the bank: a spread from common to rarest.
 const ANSWER_INDEX = [0, 3, 5, 5, 4, 2, 1];
 
-/** The answer for one round, typed through an alias when the bank has one so a "did you mean" step is exercised. */
+let plannedCorrection = false;
+/** Choose a real correctable typo once, then use listed answers and aliases. */
 function planRound(prompt, round) {
+  if (!plannedCorrection) for (const answer of prompt.answers) {
+    const word = /[A-Za-z]{5,}/.exec(answer.answer)?.[0];
+    if (!word) continue;
+    const variants = [word.slice(0, -1), word.slice(0, -2) + word.at(-1) + word.at(-2)];
+    for (const variant of variants) {
+      const typed = answer.answer.replace(word, variant);
+      const result = grade(typed, prompt);
+      if (result.outcome === 'correct' && result.answer === answer.answer) {
+        plannedCorrection = true;
+        return { prompt: prompt.text, typed, answer: answer.answer, score: TIERS[answer.tier].score };
+      }
+    }
+  }
   const listed = prompt.answers[Math.min(ANSWER_INDEX[round], prompt.answers.length - 1)];
   return { prompt: prompt.text, typed: listed.aliases?.[0] || listed.answer, answer: listed.answer, score: TIERS[listed.tier].score };
 }
@@ -127,6 +142,7 @@ try {
   const [started] = await Promise.all([page.waitForResponse(response => response.url().includes('/api/start')), page.locator('#practice-btn').click()]);
   const run = await started.json();
   const plan = run.prompts.map(({ id }, i) => planRound(bank.get(id), i));
+  assert.ok(plannedCorrection, 'the selected practice questions include a correctable typo');
   const expectedScore = plan.reduce((sum, round) => sum + round.score, 0);
   assert.equal(plan.length, ROUNDS, 'the Park Tudor practice bank covers every round');
   let confirmed = 0;

@@ -62,6 +62,16 @@ try {
     page.on('pageerror', e => errors.push(e.message));
     const { scenes, step, tiers } = await openStage(page);
     assert.ok(scenes.length > 0 && tiers.length > 0);
+    if(device==='mobile'){
+      const top = await page.evaluate(score=>{
+        const canvas=document.createElement('canvas');canvas.width=390;canvas.height=844;
+        const ctx=canvas.getContext('2d');window.scene.panorama.draw(ctx,390,844,score,0);
+        return [50,200,380].map(x=>[...ctx.getImageData(x,10,1,1).data].slice(0,3));
+      },step*.35);
+      assert.ok(top.every(([red,,blue])=>red>120&&blue>160),`the field stays across the whole phone at 30 points: ${JSON.stringify(top)}`);
+      await paint(page,{score:step*.35,phase:'answering'});
+      await page.screenshot({path:`${out}/mobile-score-30.png`});
+    }
     await page.waitForTimeout(250);
     for (const [index, name] of scenes.entries()) {
       // The middle of the scene's score range, clear of the transition at either edge.
