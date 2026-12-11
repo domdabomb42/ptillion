@@ -1,12 +1,130 @@
 {
  "_note": "Aliases only: ways of typing an answer that the final play-through and src/bank/tools/alias-gaps.mjs found missing. Hand-maintained and applied after the tier overlays; this file never sets a tier, renames or adds an answer. pt-76 holds the two hand entries (a street typed with its direction and no \"Avenue\"); the rest came from the sweep: a name with \"&\" or \"/\" typed without the symbol, and a school typed with the \"Academy\" its own name carries.",
+ "_open": "\"911 memorial\" for Indiana 9/11 Memorial is not here: the build treats it as a repeat of the alias \"9/11 memorial\", and the grading engine keeps one digit grouping per key, so it cannot accept both spellings yet. See ENGINE_OPEN in src/bank/tools/alias-gaps.mjs.",
+ "_final": "The final review merged research/final-pass/aliases.json here: school short forms, mascots and spellings, course and sport short forms, 'yy years and club, campus and place forms, each sourced from research/*.json, the same answer in another served question or a plain form of the answer. Aliases the build would not serve or that did not score were left out (research/final-pass/_merge-aliases.mjs --prune).",
  "pt-15": {
   "aliases": {
    "Traders Point Christian": [
-    "Traders Point Christian Academy"
+    "Traders Point Christian Academy",
+    "traders pt",
+    "Traders Point Christian Schools",
+    "TPCS",
+    "TP",
+    "Traders Point Knights"
    ],
    "Victory College Prep": [
-    "Victory College Prep Academy"
+    "Victory College Prep Academy",
+    "VCPA"
+   ],
+   "Anderson Preparatory Academy": [
+    "AP Academy"
+   ],
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "l central",
+    "LC Bears"
+   ],
+   "Riverside": [
+    "Riverside Argonauts"
+   ],
+   "Sheridan": [
+    "sheridan blackhawks"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Union County": [
+    "union co",
+    "UC"
+   ],
+   "Clinton Central": [
+    "Michigantown"
+   ],
+   "Indiana School for the Deaf": [
+    "Deaf Hoosiers"
+   ],
+   "Liberty Christian": [
+    "Anderson Liberty Christian",
+    "Liberty Lions"
+   ],
+   "Central Christian Academy": [
+    "Indianapolis Central Christian",
+    "Baptist Academy",
+    "Indianapolis Baptist Academy"
    ]
   }
  },
@@ -14,23 +132,380 @@
   "aliases": {
    "Genders & Sexualities Alliance": [
     "Genders Sexualities Alliance (GSA)"
+   ],
+   "Amnesty International": [
+    "amnesty intl"
+   ],
+   "Aviation Club": [
+    "flying club",
+    "plane club"
+   ],
+   "Baking Club": [
+    "bake club"
+   ],
+   "Computer Science Club": [
+    "cs",
+    "programming club"
+   ],
+   "Contemporary Legal Issues and Politics Club": [
+    "politics club",
+    "legal club",
+    "law club"
+   ],
+   "Debate Team": [
+    "s&d"
+   ],
+   "DECA": [
+    "business club"
+   ],
+   "Environmental Club": [
+    "eco club",
+    "green club"
+   ],
+   "Indian and Pakistani Student Union": [
+    "south asian student union",
+    "desi club"
+   ],
+   "Math Club": [
+    "mathletes"
+   ],
+   "Medical Association": [
+    "med association",
+    "medical club",
+    "med club"
+   ],
+   "Model UN": [
+    "un club"
+   ],
+   "Muslim Student Union": [
+    "muslim student association",
+    "msa"
+   ],
+   "Panther Post": [
+    "newspaper",
+    "school newspaper",
+    "school paper"
+   ],
+   "Peer Tutoring": [
+    "peer tutors",
+    "peer tutor"
+   ],
+   "Pickleball": [
+    "pickle"
+   ],
+   "PT Drumline": [
+    "drums"
+   ],
+   "PT Radio": [
+    "school radio"
+   ],
+   "PT REV Racing Team": [
+    "Park Tudor REV Racing Team"
+   ],
+   "PT Thespian Society": [
+    "Park Tudor Thespian Society",
+    "theatre club",
+    "theater club",
+    "drama club",
+    "international thespian society"
+   ],
+   "Quiz Bowl": [
+    "academic team"
+   ],
+   "Student Council": [
+    "sc"
+   ],
+   "Students for Riley": [
+    "sfr"
+   ],
+   "Ted Talk": [
+    "tedx"
+   ],
+   "The Artisan": [
+    "literary magazine",
+    "lit mag",
+    "lit magazine",
+    "art magazine"
+   ],
+   "Winter Sports Enthusiasts": [
+    "skiing club",
+    "snowboard club"
+   ],
+   "Young Democrats": [
+    "dems"
+   ],
+   "Young Investors": [
+    "investing club",
+    "investment club",
+    "stock club"
+   ],
+   "Young Republicans": [
+    "gop club",
+    "young repubs",
+    "young gop"
+   ],
+   "Youth for Neuro": [
+    "neuroscience club",
+    "youth 4 neuro"
+   ],
+   "Youth Medical Club": [
+    "youth med club",
+    "ymc"
+   ],
+   "Zine": [
+    "magazine"
+   ],
+   "Park Tudor Singers": [
+    "Park Tudor Singers/Advanced Applied Music",
+    "Advanced Applied Music",
+    "Vocal Music: Park Tudor Singers"
+   ],
+   "Madrigal Singers": [
+    "Vocal Music: Madrigal Singers",
+    "Mads",
+    "Madrigal Choir"
+   ],
+   "New Edition": [
+    "New Edition/Applied Music",
+    "Vocal Music: New Edition",
+    "New Edition Choir",
+    "New Ed"
+   ],
+   "Panther Pals": [
+    "MS/US Panther Pals"
+   ],
+   "Cum Laude Society": [
+    "Cum Laude Society chapter"
    ]
   }
  },
  "pt-70": {
   "aliases": {
    "Traders Point Christian": [
-    "Traders Point Christian Academy"
+    "Traders Point Christian Academy",
+    "traders pt",
+    "Traders Point Christian Schools",
+    "TPCS",
+    "TP",
+    "Traders Point Knights"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Lebanon": [
+    "lebanon tigers"
+   ],
+   "New Palestine": [
+    "New Pal Dragons"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Greenwood": [
+    "Greenwood Community",
+    "Woodmen",
+    "Greenwood Woodmen"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
    ]
   }
  },
  "pt-73": {
   "aliases": {
    "Traders Point Christian": [
-    "Traders Point Christian Academy"
+    "Traders Point Christian Academy",
+    "traders pt",
+    "Traders Point Christian Schools",
+    "TPCS",
+    "TP",
+    "Traders Point Knights"
    ],
    "Wisdom Builders": [
     "Wisdom Builders Academy"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GCA Cougars"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Indiana School for the Deaf": [
+    "Deaf Hoosiers"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Morristown": [
+    "Yellow Jackets"
+   ],
+   "Seton Catholic": [
+    "Richmond Seton",
+    "Richmond Seton Catholic",
+    "Seton Cardinals"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "LC Bears"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Purdue Polytechnic": [
+    "Purdue Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Polytech"
+   ],
+   "Tindley": [
+    "tindley tigers",
+    "charles a tindley",
+    "tindley accelerated",
+    "Charles A. Tindley Accelerated School",
+    "Tindley Accelerated School"
+   ],
+   "Triton Central": [
+    "Triton Tigers"
+   ],
+   "KIPP Indy Legacy": [
+    "Kip"
+   ],
+   "Beech Grove": [
+    "BG"
+   ],
+   "Tri-West": [
+    "TW",
+    "Tri-West Bruins"
+   ],
+   "New Castle": [
+    "New Castle Chrysler",
+    "NC Trojans"
+   ],
+   "Clinton Central": [
+    "Michigantown"
+   ],
+   "George Washington": [
+    "GW",
+    "George Washington Community",
+    "Indianapolis George Washington Community",
+    "Washington Continentals"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Crispus Attucks": [
+    "Attucks Tigers"
    ]
   }
  },
@@ -40,7 +515,178 @@
     "Aroma Indian Cuisine Bar"
    ],
    "Harry & Izzy's": [
-    "Harry Izzy's Northside"
+    "Harry Izzy's Northside",
+    "h&i"
+   ],
+   "317 Burger": [
+    "317",
+    "three one seven burger"
+   ],
+   "Arby's": [
+    "arbies",
+    "arbys roast beef"
+   ],
+   "Aristocrat Pub": [
+    "aristo"
+   ],
+   "Athens on 86th": [
+    "athens on 86th street",
+    "athens greek"
+   ],
+   "Bazbeaux": [
+    "bazbo",
+    "baz"
+   ],
+   "Benihana": [
+    "benihana hibachi",
+    "beni"
+   ],
+   "Blind Owl Brewery": [
+    "blind owl brewing"
+   ],
+   "BRICS": [
+    "brics ice cream"
+   ],
+   "Broad Ripple Brewpub": [
+    "br brewpub",
+    "brew pub"
+   ],
+   "Buffalo Wild Wings": [
+    "bw3",
+    "bw3s"
+   ],
+   "Burger King": [
+    "bk"
+   ],
+   "Cafe Patachou": [
+    "cafe pat"
+   ],
+   "Canal Bistro": [
+    "canal bistro mediterranean"
+   ],
+   "Capri Ristorante": [
+    "capri ristorante italiano"
+   ],
+   "Captain Sushi": [
+    "capt sushi"
+   ],
+   "Cornerstone": [
+    "cornerstone coffeehouse"
+   ],
+   "Delicia": [
+    "delisha"
+   ],
+   "Doc B's Restaurant": [
+    "doc bs fresh kitchen"
+   ],
+   "DQ Grill & Chill": [
+    "dairy queen grill and chill"
+   ],
+   "Dunkin'": [
+    "dunkin doughnuts",
+    "dd"
+   ],
+   "Fire by the Monon": [
+    "fire",
+    "fbtm"
+   ],
+   "Giordano's": [
+    "gios"
+   ],
+   "Half Liter BBQ": [
+    "half liter barbecue",
+    "half liter bbq and beer hall"
+   ],
+   "HotBox Pizza": [
+    "hb"
+   ],
+   "Jaggers": [
+    "jaggers burgers",
+    "jaggers chicken"
+   ],
+   "Jimmy John's": [
+    "jj"
+   ],
+   "Late Harvest Kitchen": [
+    "lhk"
+   ],
+   "Lulu's Coffee & Bakehouse": [
+    "lulus coffee + bakehouse"
+   ],
+   "Maggiano's Little Italy": [
+    "maggies"
+   ],
+   "Mama Carolla's": [
+    "mama cs"
+   ],
+   "McDonald's": [
+    "mcd",
+    "maccas",
+    "mcdicks"
+   ],
+   "Mississippi Belle": [
+    "ms belle"
+   ],
+   "Mr A Pizza and Wings": [
+    "mr as",
+    "mister a pizza"
+   ],
+   "Northside Kitchenette": [
+    "nsk"
+   ],
+   "Ocean Prime": [
+    "ocean prime seafood"
+   ],
+   "P.F. Chang's": [
+    "pf changs china bistro"
+   ],
+   "Paco's Taqueria": [
+    "pacos tacos"
+   ],
+   "Piada Italian Street Food": [
+    "piatta"
+   ],
+   "Sahara Restaurant": [
+    "sahara mediterranean"
+   ],
+   "Starbucks": [
+    "bucks"
+   ],
+   "Sullivan's Steakhouse": [
+    "sullys"
+   ],
+   "Swig": [
+    "swig soda",
+    "swig drinks",
+    "swig n sweets",
+    "swig dirty soda"
+   ],
+   "Taco Bell": [
+    "tb"
+   ],
+   "Tacos Toluca": [
+    "tacos toluca truck",
+    "taqueria toluca"
+   ],
+   "The Cheesecake Factory": [
+    "tcf"
+   ],
+   "The Northside Social": [
+    "the social",
+    "nss"
+   ],
+   "Wendy's": [
+    "wendies",
+    "wendys burgers"
+   ],
+   "Xing Fu Tang": [
+    "xing fu tang boba"
+   ],
+   "Yats": [
+    "yats cajun"
+   ],
+   "Poke Bros": [
+    "poke brothers"
    ]
   }
  },
@@ -49,13 +695,104 @@
    "Keystone Avenue": [
     "N Keystone",
     "North Keystone"
+   ],
+   "Broad Ripple Avenue": [
+    "br ave",
+    "the strip"
+   ],
+   "Keystone Crossing": [
+    "keystone crossing blvd"
+   ],
+   "Michigan Road": [
+    "us 421",
+    "421"
+   ],
+   "College Avenue": [
+    "7200 n college",
+    "7200 North College Avenue"
+   ],
+   "Meridian Street": [
+    "32nd and meridian",
+    "16th and meridian",
+    "1530 North Meridian Street",
+    "3171 North Meridian Street"
+   ],
+   "River Road": [
+    "N River Rd",
+    "N River",
+    "North River Rd",
+    "North River",
+    "N River Road",
+    "North River Road"
+   ],
+   "71st Street": [
+    "71st and College"
+   ],
+   "Kessler Boulevard": [
+    "Kessler Blv",
+    "E Kessler Blv",
+    "East Kessler Blv",
+    "W Kessler Blv",
+    "West Kessler Blv"
    ]
   }
  },
  "pt-9": {
   "aliases": {
    "Christel House": [
-    "Christel House Academy"
+    "Christel House Academy",
+    "crystal house",
+    "Christel House at Manual",
+    "Manual",
+    "Manual High School",
+    "Manual HS",
+    "Christel House Manual",
+    "Christel House Manual High School",
+    "Christel House Manual HS",
+    "Christel House Watanabe",
+    "Christel House Watanabe Manual",
+    "Emmerich Manual",
+    "Indianapolis Manual"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Eastern Hancock": [
+    "e hancock",
+    "east hancock",
+    "EH Royals"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "George Washington": [
+    "GW",
+    "George Washington Community",
+    "Indianapolis George Washington Community",
+    "Washington Continentals"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
+   ],
+   "Tindley": [
+    "tindley tigers",
+    "charles a tindley",
+    "tindley accelerated",
+    "Charles A. Tindley Accelerated School",
+    "Tindley Accelerated School"
+   ],
+   "Union City": [
+    "Union City Community"
    ]
   }
  },
@@ -91,6 +828,13 @@
   "aliases": {
    "ISSMA Solo & Ensemble": [
     "ISSMA State Solo Ensemble"
+   ],
+   "Upper School Spring Musical": [
+    "the musical",
+    "us musical"
+   ],
+   "Senior Serenade": [
+    "senior walk"
    ]
   }
  },
@@ -108,8 +852,3413 @@
   "aliases": {
    "Scholastic Art and Writing": [
     "Scholastic Art Writing Awards"
+   ],
+   "Frederic M. Ayres, Jr. Auditorium": [
+    "ayres aud",
+    "the theatre",
+    "theater",
+    "ayres theater"
+   ],
+   "Leffler Gallery": [
+    "the gallery",
+    "art gallery"
    ]
   }
  },
- "_open": "\"911 memorial\" for Indiana 9/11 Memorial is not here: the build treats it as a repeat of the alias \"9/11 memorial\", and the grading engine keeps one digit grouping per key, so it cannot accept both spellings yet. See ENGINE_OPEN in src/bank/tools/alias-gaps.mjs."
+ "pt-10": {
+  "aliases": {
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Fort Wayne Bishop Luers": [
+    "FW Luers"
+   ],
+   "Franklin Central": [
+    "FC Flashes"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GCA Cougars"
+   ],
+   "Greenwood": [
+    "Greenwood Community",
+    "Woodmen",
+    "Greenwood Woodmen"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Harrison": [
+    "Harrison West Lafayette",
+    "William Henry Harrison"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Indianapolis Metropolitan": [
+    "Met",
+    "Metro"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Perry Meridian": [
+    "PM"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Tindley": [
+    "tindley tigers",
+    "charles a tindley",
+    "tindley accelerated",
+    "Charles A. Tindley Accelerated School",
+    "Tindley Accelerated School"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ],
+   "Richmond": [
+    "Richmond Red Devils"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Beech Grove": [
+    "BG"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
+   ],
+   "Crispus Attucks": [
+    "Indianapolis Attucks",
+    "Crispus Attucks Medical Magnet",
+    "Attucks Tigers"
+   ],
+   "Riverside": [
+    "Riverside Argonauts"
+   ]
+  }
+ },
+ "pt-11": {
+  "aliases": {
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Crispus Attucks": [
+    "Indianapolis Attucks",
+    "Crispus Attucks Medical Magnet",
+    "Attucks Tigers"
+   ],
+   "George Washington": [
+    "GW",
+    "Washington Continentals"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Riverside": [
+    "Riverside Argonauts"
+   ],
+   "Indiana School for the Deaf": [
+    "Deaf Hoosiers"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Purdue Polytechnic Broad Ripple": [
+    "purdue polytechnic north",
+    "purdue poly north",
+    "pphs broad ripple",
+    "Purdue Polytech",
+    "Lynx"
+   ],
+   "Tindley": [
+    "tindley tigers",
+    "charles a tindley",
+    "tindley accelerated",
+    "Charles A. Tindley Accelerated School",
+    "Tindley Accelerated School"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Western Boone": [
+    "west boone",
+    "We Bo",
+    "WeBo Stars"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Traders Point Christian": [
+    "traders pt",
+    "Traders Point Christian Schools",
+    "TP",
+    "Traders Point Knights"
+   ],
+   "Westfield": [
+    "Westfield Shamrocks"
+   ],
+   "Hamilton Southeastern": [
+    "HSE Royals"
+   ],
+   "Harrison": [
+    "Harrison West Lafayette",
+    "William Henry Harrison"
+   ],
+   "Carroll": [
+    "FW Carroll",
+    "Flora Carroll"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "Greenfield-Central": [
+    "GC"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Plainfield": [
+    "Plainfield Quakers"
+   ],
+   "Pendleton Heights": [
+    "PH"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Lebanon": [
+    "lebanon tigers"
+   ],
+   "Delta": [
+    "Muncie Delta",
+    "Delta Eagles"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "LC Bears"
+   ]
+  }
+ },
+ "pt-12": {
+  "aliases": {
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Delta": [
+    "Muncie Delta",
+    "Delta Eagles"
+   ],
+   "Greenfield-Central": [
+    "GC"
+   ],
+   "Monroe Central": [
+    "Parker City"
+   ],
+   "Mt. Vernon": [
+    "mt vernon fortville",
+    "Mount Vernon Fortville",
+    "Fortville Mt. Vernon"
+   ],
+   "New Castle": [
+    "New Castle Chrysler",
+    "NC Trojans"
+   ],
+   "New Palestine": [
+    "New Pal Dragons"
+   ],
+   "Richmond": [
+    "Richmond Red Devils"
+   ],
+   "Union County": [
+    "union co",
+    "UC"
+   ],
+   "Yorktown": [
+    "Yorktown Tigers"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "LC Bears"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Hamilton Southeastern": [
+    "Hamilton SE",
+    "HSE Royals"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "Lapel": [
+    "Lapel Bulldogs"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Westfield": [
+    "Westfield Shamrocks"
+   ],
+   "Pendleton Heights": [
+    "PH"
+   ]
+  }
+ },
+ "pt-13": {
+  "aliases": {
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Hamilton Southeastern": [
+    "Hamilton SE",
+    "HSE Royals"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "South Bend Saint Joseph": [
+    "SB St Joe"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Westfield": [
+    "Westfield Shamrocks"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Crown Point": [
+    "CP"
+   ],
+   "Culver": [
+    "Culver Military",
+    "Culver Military Academy",
+    "CMA",
+    "Culver Girls Academy",
+    "CGA",
+    "Culver Eagles"
+   ],
+   "Evansville Memorial": [
+    "Reitz Memorial",
+    "Evansville Reitz Memorial",
+    "Reitz Memorial High School",
+    "Reitz Memorial HS"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Penn": [
+    "Mishawaka Penn",
+    "Kingsmen"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ]
+  }
+ },
+ "pt-14": {
+  "aliases": {
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Franklin Central": [
+    "FC Flashes"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Mt. Vernon": [
+    "mt vernon fortville",
+    "Mount Vernon Fortville",
+    "Fortville Mt. Vernon"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Hamilton Heights": [
+    "Arcadia"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Center Grove": [
+    "cg",
+    "Center Grove Trojans"
+   ],
+   "Lebanon": [
+    "lebanon tigers"
+   ],
+   "Mishawaka Marian": [
+    "marian knights"
+   ]
+  }
+ },
+ "pt-16": {
+  "aliases": {
+   "AP English Language and Composition": [
+    "AP Eng Lang"
+   ],
+   "AP English Literature and Composition": [
+    "AP Eng Lit"
+   ],
+   "Creative Writing: Poetry": [
+    "Poetry Workshop"
+   ],
+   "English I": [
+    "Eng 1",
+    "Eng I",
+    "Eng One",
+    "English 9",
+    "Freshman English",
+    "Regular English I"
+   ],
+   "English I Plus": [
+    "Eng 1 Plus",
+    "Eng I Plus",
+    "Eng One Plus",
+    "Freshman English Plus"
+   ],
+   "English II": [
+    "Eng 2",
+    "Eng II",
+    "Eng Two",
+    "English 10",
+    "Sophomore English",
+    "Regular English II"
+   ],
+   "English II Plus": [
+    "Eng 2 Plus",
+    "Eng II Plus",
+    "Eng Two Plus",
+    "Sophomore English Plus"
+   ],
+   "English III": [
+    "Eng 3",
+    "Eng III",
+    "Eng Three",
+    "Regular English III"
+   ],
+   "English IV": [
+    "Eng 4",
+    "Eng IV",
+    "Eng Four",
+    "Regular English IV"
+   ]
+  }
+ },
+ "pt-17": {
+  "aliases": {
+   "AP Art History": [
+    "AP Art Hx",
+    "Art Hist"
+   ],
+   "Band": [
+    "Concert Band",
+    "Upper School Band",
+    "US Band"
+   ],
+   "Ceramics": [
+    "Pottery",
+    "Clay"
+   ],
+   "Contemporary Theatre Practice": [
+    "Contemp Theatre"
+   ],
+   "Graphic Design": [
+    "Intro to Graphic Design"
+   ],
+   "Music Theory": [
+    "Regular Music Theory"
+   ],
+   "New Edition": [
+    "New Ed"
+   ],
+   "Orchestra": [
+    "Orch",
+    "Upper School Orchestra",
+    "US Orchestra",
+    "Strings"
+   ],
+   "Photography I": [
+    "Intro to Photography",
+    "Intro Photo"
+   ],
+   "Repertory Theatre": [
+    "Rep"
+   ],
+   "Speech": [
+    "Public Speaking",
+    "Speech & Communication",
+    "Speech Communication"
+   ],
+   "Technical Theatre I": [
+    "Stagecraft 1",
+    "Stagecraft I",
+    "Stagecraft One"
+   ],
+   "Technical Theatre II": [
+    "Stagecraft 2",
+    "Stagecraft II",
+    "Stagecraft Two"
+   ],
+   "Technical Theatre III": [
+    "Stagecraft 3",
+    "Stagecraft III",
+    "Stagecraft Three"
+   ],
+   "Technical Theatre IV": [
+    "Stagecraft 4",
+    "Stagecraft IV",
+    "Stagecraft Four"
+   ],
+   "Drawing & Painting": [
+    "Draw and Paint"
+   ],
+   "Madrigal Singers": [
+    "Mads"
+   ],
+   "Comics and Graphic Novels": [
+    "Comic Books"
+   ]
+  }
+ },
+ "pt-18": {
+  "aliases": {
+   "Algebra II": [
+    "Regular Algebra 2",
+    "Regular Algebra II"
+   ],
+   "Geometry": [
+    "Geom"
+   ],
+   "Mathematics Seminar": [
+    "Math Sem"
+   ],
+   "Pre-Calculus": [
+    "Precal",
+    "Regular Precalc"
+   ],
+   "Pre-Calculus/Differential Calculus": [
+    "Precalc Diff",
+    "Precalc Differential"
+   ]
+  }
+ },
+ "pt-19": {
+  "aliases": {
+   "Human Anatomy & Physiology": [
+    "Anatomy and Phys",
+    "Anat",
+    "Human Anatomy and Phys"
+   ],
+   "AP Physics": [
+    "AP Phys",
+    "AP Physics C Mechanics",
+    "AP Physics C Mech",
+    "AP Physics C E&M",
+    "AP Physics C: Electricity and Magnetism",
+    "AP Physics C EM",
+    "AP Physics Mechanics",
+    "AP Physics E&M",
+    "AP Physics C Mechanics and E&M"
+   ],
+   "Biology": [
+    "Freshman Bio",
+    "Freshman Biology",
+    "Regular Bio",
+    "Regular Biology",
+    "Biology I",
+    "Biology 1",
+    "Bio 1"
+   ],
+   "Chemistry": [
+    "Regular Chem",
+    "Regular Chemistry",
+    "Chemistry I",
+    "Chem 1"
+   ],
+   "Environmental Science": [
+    "Environmental Studies",
+    "E Sci"
+   ],
+   "Introduction to Biochemistry and Organic Chemistry": [
+    "Intro to Biochem and Orgo",
+    "Ochem",
+    "Biochem/Orgo"
+   ],
+   "Physics": [
+    "Regular Physics"
+   ],
+   "Psychology": [
+    "Psyc"
+   ],
+   "AP Computer Science Principles": [
+    "AP Comp Sci P"
+   ],
+   "AP Computer Science A": [
+    "AP Java",
+    "Java",
+    "AP Computer Science AB"
+   ],
+   "Data Structures": [
+    "Data Structs",
+    "Data Structures and Algorithms",
+    "DSA",
+    "Data Struct"
+   ],
+   "Bioinformatics and Data Science": [
+    "Bioinfo"
+   ],
+   "Computer Science Seminar": [
+    "Computer Science Sem",
+    "CS Sem",
+    "Comp Sci Sem"
+   ]
+  }
+ },
+ "pt-20": {
+  "aliases": {
+   "AP U.S. History": [
+    "AP US Hist"
+   ],
+   "AP World History": [
+    "AP World Hist",
+    "AP World Modern",
+    "AP World Civ"
+   ],
+   "International Relations": [
+    "IR",
+    "Intl Rel",
+    "International Rel"
+   ],
+   "Introduction to Business Administration": [
+    "Intro to Biz",
+    "Biz",
+    "Intro to Bus Admin"
+   ],
+   "Sociology": [
+    "Soc",
+    "Socio"
+   ],
+   "U.S. History": [
+    "Regular US History"
+   ],
+   "World Civilizations I": [
+    "WC 1",
+    "WC I",
+    "WC One",
+    "Freshman History"
+   ],
+   "World Civilizations II": [
+    "WC 2",
+    "WC II",
+    "WC Two",
+    "Sophomore History"
+   ]
+  }
+ },
+ "pt-21": {
+  "aliases": {
+   "French V AP": [
+    "French AP"
+   ],
+   "French VI Seminar": [
+    "French VI-Culture",
+    "French Sem"
+   ],
+   "Latin IV AP": [
+    "Latin AP"
+   ],
+   "Spanish I": [
+    "Span 1",
+    "Span I",
+    "Span One"
+   ],
+   "Spanish II": [
+    "Span 2",
+    "Span II",
+    "Span Two"
+   ],
+   "Spanish III": [
+    "Span 3",
+    "Span III",
+    "Span Three"
+   ],
+   "Spanish IV": [
+    "Span 4",
+    "Span IV",
+    "Span Four"
+   ],
+   "Spanish V AP": [
+    "Spanish AP",
+    "AP Span"
+   ],
+   "Spanish VI: Seminar": [
+    "Spanish Sem"
+   ]
+  }
+ },
+ "pt-23": {
+  "aliases": {
+   "Basketball": [
+    "bbb",
+    "gbb"
+   ],
+   "Boys Volleyball": [
+    "bvb"
+   ],
+   "Cheerleading": [
+    "cheer squad",
+    "spirit squad"
+   ],
+   "Cross Country": [
+    "x country"
+   ],
+   "Football": [
+    "fb",
+    "tackle football",
+    "panther football"
+   ],
+   "Girls Volleyball": [
+    "gvb"
+   ],
+   "Lacrosse": [
+    "blax",
+    "glax"
+   ],
+   "Soccer": [
+    "futbol",
+    "bsoc",
+    "gsoc"
+   ],
+   "Track & Field": [
+    "tf"
+   ]
+  }
+ },
+ "pt-25": {
+  "aliases": {
+   "Clowes Commons": [
+    "caf",
+    "the caf"
+   ],
+   "Foster Hall": [
+    "melodeon hall",
+    "stephen foster hall"
+   ],
+   "Hilbert Early Education Center": [
+    "heec",
+    "hc",
+    "hilbert early ed",
+    "kindergarten building",
+    "jk",
+    "jk sk"
+   ],
+   "Irsay Family Sports Center": [
+    "isc",
+    "ifsc",
+    "irsay gym"
+   ],
+   "Lower School": [
+    "ls",
+    "elementary"
+   ],
+   "Middle School": [
+    "ms"
+   ],
+   "Ruth Lilly Science Center": [
+    "rlsc"
+   ],
+   "Upper School": [
+    "us",
+    "holton"
+   ]
+  }
+ },
+ "pt-27": {
+  "aliases": {
+   "October Conference Day": [
+    "psat day",
+    "pt conferences"
+   ],
+   "Presidents Day": [
+    "pres day"
+   ],
+   "Spring Break": [
+    "march break",
+    "april break"
+   ],
+   "Thanksgiving Break": [
+    "turkey break",
+    "thxgiving"
+   ],
+   "Winter Break": [
+    "xmas"
+   ]
+  }
+ },
+ "pt-6": {
+  "aliases": {
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Indian Creek": [
+    "IC"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Indianapolis Metropolitan": [
+    "Met",
+    "Metro"
+   ],
+   "George Washington": [
+    "GW",
+    "George Washington Community",
+    "Indianapolis George Washington Community",
+    "Washington Continentals"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "LC Bears"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Franklin Central": [
+    "FC Flashes"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Liberty Christian": [
+    "Anderson Liberty Christian",
+    "Liberty Lions"
+   ],
+   "Terre Haute North Vigo": [
+    "TH North",
+    "THN"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
+   ]
+  }
+ },
+ "pt-67": {
+  "aliases": {
+   "Anderson Preparatory Academy": [
+    "AP Academy"
+   ],
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Liberty Christian": [
+    "Anderson Liberty Christian",
+    "Liberty Lions"
+   ],
+   "Park Tudor": [
+    "PT",
+    "PTS",
+    "PT High School",
+    "PT HS",
+    "Park Tudor Panthers",
+    "Park Tudor Upper School"
+   ],
+   "Seton Catholic": [
+    "Richmond Seton",
+    "Richmond Seton Catholic",
+    "Seton Cardinals"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ]
+  }
+ },
+ "pt-68": {
+  "aliases": {
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Crawfordsville": [
+    "Cville"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Lapel": [
+    "Lapel Bulldogs"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Tri-West": [
+    "TW",
+    "Tri-West Bruins"
+   ],
+   "Wapahani": [
+    "Selma"
+   ],
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Purdue Polytechnic": [
+    "purdue poly englewood",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown",
+    "Purdue Broad Ripple",
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Poly Broad Ripple",
+    "Purdue Poly North",
+    "Purdue Englewood",
+    "Purdue Poly Downtown",
+    "Purdue Polytech"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Triton Central": [
+    "Triton Tigers"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Lawrence North": [
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ]
+  }
+ },
+ "pt-69": {
+  "aliases": {
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Mishawaka Marian": [
+    "marian knights"
+   ],
+   "Northridge": [
+    "Northridge Raiders",
+    "Middlebury Northridge"
+   ],
+   "Argos": [
+    "Argos Dragons"
+   ],
+   "Avon": [
+    "Avon Orioles"
+   ],
+   "Carroll": [
+    "FW Carroll",
+    "Flora Carroll"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Nazareth Academy": [
+    "Naz"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "South Bend Saint Joseph": [
+    "SB St Joe"
+   ]
+  }
+ },
+ "pt-7": {
+  "aliases": {
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Crispus Attucks": [
+    "Indianapolis Attucks",
+    "Crispus Attucks Medical Magnet",
+    "Attucks Tigers"
+   ],
+   "George Washington": [
+    "GW",
+    "Washington Continentals"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Riverside": [
+    "Riverside Argonauts"
+   ],
+   "Indiana School for the Deaf": [
+    "Deaf Hoosiers"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Purdue Polytechnic Broad Ripple": [
+    "purdue polytechnic north",
+    "purdue poly north",
+    "pphs broad ripple",
+    "Purdue Polytech",
+    "Lynx"
+   ],
+   "Tindley": [
+    "tindley tigers",
+    "charles a tindley",
+    "tindley accelerated",
+    "Charles A. Tindley Accelerated School",
+    "Tindley Accelerated School"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Western Boone": [
+    "west boone",
+    "We Bo",
+    "WeBo Stars"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ]
+  }
+ },
+ "pt-71": {
+  "aliases": {
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Westfield": [
+    "Westfield Shamrocks"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Center Grove": [
+    "cg",
+    "Center Grove Trojans"
+   ],
+   "Columbus North": [
+    "CN",
+    "Columbus N"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Hamilton Southeastern": [
+    "Hamilton SE",
+    "HSE Royals"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "Penn": [
+    "Mishawaka Penn",
+    "Kingsmen",
+    "Pen"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ]
+  }
+ },
+ "pt-72": {
+  "aliases": {
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Christel House at Manual": [
+    "Emmerich Manual",
+    "Christel House Watanabe",
+    "Christel House Watanabe Manual",
+    "Indianapolis Manual",
+    "CHA",
+    "Crystal House",
+    "Christel Hause"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "l central",
+    "LC Bears"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Liberty Christian": [
+    "Anderson Liberty Christian",
+    "Liberty Lions"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ]
+  }
+ },
+ "pt-75": {
+  "aliases": {
+   "Brownsburg": [
+    "b-burg"
+   ],
+   "Indianapolis": [
+    "indpls",
+    "downtown"
+   ]
+  }
+ },
+ "pt-8": {
+  "aliases": {
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Hamilton Heights": [
+    "Arcadia"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Mt. Vernon": [
+    "mt vernon fortville",
+    "Mount Vernon Fortville",
+    "Fortville Mt. Vernon"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Tri-West": [
+    "TW",
+    "Tri-West Bruins"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ]
+  }
+ },
+ "pt-colleges-and-academics-pt-most-popular-colleges-2022-2026": {
+  "aliases": {
+   "Miami University": [
+    "miami u"
+   ],
+   "Purdue University": [
+    "purdue west lafayette"
+   ]
+  }
+ },
+ "pt-park-tudor-deep-cuts-state-championship-years": {
+  "aliases": {
+   "2007": [
+    "2006-07"
+   ],
+   "2011": [
+    "2010-11"
+   ],
+   "2012": [
+    "2011-12"
+   ],
+   "2014": [
+    "2013-14"
+   ],
+   "2015": [
+    "2014-15"
+   ],
+   "2023": [
+    "2022-23"
+   ]
+  }
+ },
+ "pt-park-tudor-deep-cuts-state-final-opponents": {
+  "aliases": {
+   "Greenwood Christian": [
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Evansville Memorial": [
+    "Evansville Reitz Memorial"
+   ],
+   "Bloomington South": [
+    "BHSS"
+   ],
+   "Center Grove": [
+    "Center Grove Trojans"
+   ]
+  }
+ },
+ "pt-pt-academics-advanced-or-seminar-classes": {
+  "aliases": {
+   "Advanced Algebra II with Trigonometry": [
+    "Advanced Algebra"
+   ],
+   "Spanish VI: Seminar": [
+    "Spanish Sem"
+   ],
+   "French VI Seminar": [
+    "French VI-Culture",
+    "French Sem"
+   ],
+   "Mathematics Seminar": [
+    "Math Sem"
+   ],
+   "Computer Science Seminar": [
+    "Computer Science Sem",
+    "CS Sem",
+    "Comp Sci Sem"
+   ]
+  }
+ },
+ "pt-pt-academics-ap-classes": {
+  "aliases": {
+   "AP U.S. History": [
+    "AP US Hist"
+   ],
+   "AP English Language and Composition": [
+    "AP Eng Lang",
+    "AP English 11"
+   ],
+   "AP English Literature and Composition": [
+    "AP Eng Lit",
+    "AP English 12"
+   ],
+   "AP Calculus I": [
+    "AP Calculus AB",
+    "Calculus AB",
+    "AB Calculus"
+   ],
+   "AP Physics": [
+    "AP Phys",
+    "AP Physics C Mechanics",
+    "AP Physics C Mech",
+    "AP Physics C E&M",
+    "AP Physics C: Electricity and Magnetism",
+    "AP Physics C EM",
+    "AP Physics Mechanics",
+    "AP Physics E&M",
+    "AP Physics C Mechanics and E&M"
+   ],
+   "AP World History": [
+    "AP World Hist",
+    "AP World Modern",
+    "AP World Civ"
+   ],
+   "AP Computer Science A": [
+    "AP Java",
+    "Java",
+    "AP Computer Science AB"
+   ],
+   "AP Computer Science Principles": [
+    "AP Comp Sci P"
+   ],
+   "Spanish V AP": [
+    "Spanish AP",
+    "AP Span"
+   ],
+   "AP Art History": [
+    "AP Art Hx",
+    "Art Hist"
+   ],
+   "French V AP": [
+    "French AP"
+   ],
+   "Latin IV AP": [
+    "Latin AP"
+   ]
+  }
+ },
+ "pt-pt-academics-one-semester-classes": {
+  "aliases": {
+   "Health": [
+    "Health Ed",
+    "Health Education",
+    "Upper School Health"
+   ],
+   "Speech": [
+    "Public Speaking",
+    "Speech & Communication",
+    "Speech Communication"
+   ],
+   "Ceramics": [
+    "Pottery",
+    "Clay"
+   ],
+   "Photography I": [
+    "Intro to Photography",
+    "Intro Photo"
+   ],
+   "Drawing & Painting": [
+    "Draw and Paint"
+   ],
+   "Creative Writing: Poetry": [
+    "Poetry Workshop"
+   ],
+   "International Relations": [
+    "IR",
+    "Intl Rel",
+    "International Rel"
+   ],
+   "Sociology": [
+    "Soc",
+    "Socio"
+   ],
+   "Music Theory": [
+    "Regular Music Theory"
+   ],
+   "Comics and Graphic Novels": [
+    "Comic Books"
+   ],
+   "Contemporary Theatre Practice": [
+    "Contemp Theatre"
+   ]
+  }
+ },
+ "pt-pt-academics-single-word-classes": {
+  "aliases": {
+   "Biology": [
+    "Freshman Bio",
+    "Freshman Biology",
+    "Regular Bio",
+    "Regular Biology",
+    "Biology I",
+    "Biology 1",
+    "Bio 1"
+   ],
+   "Chemistry": [
+    "Regular Chem",
+    "Regular Chemistry",
+    "Chemistry I",
+    "Chem 1"
+   ],
+   "Physics": [
+    "Regular Physics",
+    "Phys"
+   ],
+   "Geometry": [
+    "Geom"
+   ],
+   "Health": [
+    "Health Ed",
+    "Health Education",
+    "Upper School Health"
+   ],
+   "Speech": [
+    "Public Speaking",
+    "Speech & Communication",
+    "Speech Communication"
+   ],
+   "Band": [
+    "Concert Band",
+    "Upper School Band",
+    "US Band"
+   ],
+   "Orchestra": [
+    "Orch",
+    "Upper School Orchestra",
+    "US Orchestra",
+    "Strings"
+   ],
+   "Psychology": [
+    "Psyc"
+   ],
+   "Ceramics": [
+    "Pottery",
+    "Clay"
+   ],
+   "Sociology": [
+    "Soc",
+    "Socio"
+   ]
+  }
+ },
+ "pt-pt-academics-visual-arts-classes": {
+  "aliases": {
+   "Ceramics": [
+    "Pottery",
+    "Clay"
+   ],
+   "Photography I": [
+    "Intro to Photography",
+    "Intro Photo"
+   ],
+   "Drawing & Painting": [
+    "Draw and Paint"
+   ],
+   "AP Art History": [
+    "AP Art Hx",
+    "Art Hist"
+   ],
+   "Comics and Graphic Novels": [
+    "Comic Books"
+   ]
+  }
+ },
+ "pt-pt-history-milestone-years": {
+  "aliases": {
+   "1902": [
+    "'02"
+   ],
+   "1914": [
+    "'14"
+   ],
+   "1920": [
+    "'20"
+   ],
+   "1928": [
+    "'28"
+   ],
+   "1929": [
+    "'29"
+   ],
+   "1959": [
+    "'59"
+   ],
+   "1960": [
+    "'60"
+   ],
+   "1966": [
+    "'66"
+   ],
+   "1967": [
+    "'67"
+   ],
+   "1970": [
+    "'70"
+   ]
+  }
+ },
+ "pt-pt-history-notable-alumni": {
+  "aliases": {
+   "Ruth Lilly": [
+    "Ruth Lily",
+    "Lily"
+   ]
+  }
+ },
+ "pt-pt-local-parks-within-5-miles": {
+  "aliases": {
+   "Holliday Park": [
+    "holliday park ruins",
+    "the ruins",
+    "holliday park nature center"
+   ],
+   "Broad Ripple Park": [
+    "br park",
+    "broad ripple dog park"
+   ],
+   "Tarkington Park": [
+    "tark park"
+   ],
+   "Town Run Trail Park": [
+    "town run mountain bike park"
+   ],
+   "Virginia B. Fairbanks Art & Nature Park": [
+    "newfields 100 acres",
+    "100 acre woods"
+   ]
+  }
+ },
+ "pt-pt-opponents-boys-golf-opponents": {
+  "aliases": {
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "International School of Indy",
+    "Indianapolis International",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Lawrence North": [
+    "ln",
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "LC Bears"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Arsenal Tech": [
+    "tech",
+    "Indianapolis Tech",
+    "Tech High School",
+    "Tech HS",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Union County": [
+    "union co",
+    "UC"
+   ],
+   "Richmond": [
+    "Richmond Red Devils"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Roncalli": [
+    "roncalli royals",
+    "Bishop Roncalli",
+    "Indianapolis Bishop Roncalli"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Perry Meridian": [
+    "PM"
+   ],
+   "Franklin Central": [
+    "FC Flashes"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Beech Grove": [
+    "BG"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Avon": [
+    "Avon Orioles"
+   ],
+   "Greenwood": [
+    "Greenwood Community",
+    "Woodmen",
+    "Greenwood Woodmen"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ]
+  }
+ },
+ "pt-pt-student-life-pt-annual-events-and-traditions": {
+  "aliases": {
+   "Homecoming": [
+    "hoco week"
+   ],
+   "Commencement": [
+    "grad"
+   ],
+   "Semester Exams": [
+    "finals",
+    "midterms"
+   ],
+   "Senior Serenade": [
+    "senior walk"
+   ],
+   "All-School Spirit Night": [
+    "spirit night tailgate",
+    "tailgate"
+   ],
+   "Freshman Retreat": [
+    "frosh retreat"
+   ],
+   "Upper School Awards Day": [
+    "awards assembly"
+   ],
+   "Senior Breakfast": [
+    "senior class breakfast"
+   ],
+   "Alumni Weekend": [
+    "reunion"
+   ]
+  }
+ },
+ "pt-pt-student-life-pt-building-years": {
+  "aliases": {
+   "1927": [
+    "'27"
+   ],
+   "1967": [
+    "'67"
+   ],
+   "1970": [
+    "'70"
+   ],
+   "1976": [
+    "'76"
+   ],
+   "1988": [
+    "'88"
+   ],
+   "1989": [
+    "'89"
+   ],
+   "1997": [
+    "'97"
+   ]
+  }
+ },
+ "pt-pt2-alumni-scholars-leaders-alumni": {
+  "aliases": {
+   "Ruth Lilly": [
+    "Ruth Lily",
+    "Lily"
+   ]
+  }
+ },
+ "pt-pt2-alumni-tudor-hall-alumnae": {
+  "aliases": {
+   "Ruth Lilly": [
+    "Ruth Lily",
+    "Lily"
+   ]
+  }
+ },
+ "pt-pt2-arts-publications-school-publications": {
+  "aliases": {
+   "The Artisan": [
+    "literary magazine",
+    "lit mag",
+    "lit magazine",
+    "art magazine"
+   ],
+   "Park Tudor School: The First 100 Years": [
+    "centennial book"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-boys-basketball-sectional-years": {
+  "aliases": {
+   "2001": [
+    "'01"
+   ],
+   "2007": [
+    "'07"
+   ],
+   "2010": [
+    "'10"
+   ],
+   "2011": [
+    "'11"
+   ],
+   "2012": [
+    "'12"
+   ],
+   "2014": [
+    "'14"
+   ],
+   "2015": [
+    "'15"
+   ],
+   "2016": [
+    "'16"
+   ],
+   "2023": [
+    "'23"
+   ],
+   "2024": [
+    "'24"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-boys-golf-sectional-years": {
+  "aliases": {
+   "2006": [
+    "'06"
+   ],
+   "2012": [
+    "'12",
+    "2011-12"
+   ],
+   "2013": [
+    "'13"
+   ],
+   "2014": [
+    "'14",
+    "2013-14"
+   ],
+   "2016": [
+    "'16",
+    "2015-16"
+   ],
+   "2017": [
+    "'17"
+   ],
+   "2018": [
+    "'18"
+   ],
+   "2019": [
+    "'19"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-boys-soccer-sectional-years": {
+  "aliases": {
+   "1994": [
+    "'94"
+   ],
+   "1999": [
+    "'99"
+   ],
+   "2006": [
+    "'06"
+   ],
+   "2008": [
+    "'08"
+   ],
+   "2009": [
+    "'09"
+   ],
+   "2010": [
+    "'10",
+    "2009-10"
+   ],
+   "2019": [
+    "'19"
+   ],
+   "2021": [
+    "'21"
+   ],
+   "2022": [
+    "'22"
+   ],
+   "2023": [
+    "'23",
+    "2022-23"
+   ],
+   "2024": [
+    "'24",
+    "2023-24"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-boys-tennis-state-finals-years": {
+  "aliases": {
+   "1990": [
+    "'90"
+   ],
+   "1996": [
+    "'96"
+   ],
+   "1997": [
+    "'97"
+   ],
+   "1998": [
+    "'98"
+   ],
+   "2002": [
+    "'02"
+   ],
+   "2006": [
+    "'06"
+   ],
+   "2009": [
+    "'09"
+   ],
+   "2011": [
+    "'11",
+    "2010-11"
+   ],
+   "2012": [
+    "'12",
+    "2011-12"
+   ],
+   "2013": [
+    "'13"
+   ],
+   "2014": [
+    "'14",
+    "2013-14"
+   ],
+   "2015": [
+    "'15",
+    "2014-15"
+   ],
+   "2016": [
+    "'16",
+    "2015-16"
+   ],
+   "2017": [
+    "'17"
+   ],
+   "2018": [
+    "'18"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-girls-soccer-sectional-years": {
+  "aliases": {
+   "2012": [
+    "'12",
+    "2011-12"
+   ],
+   "2013": [
+    "'13"
+   ],
+   "2014": [
+    "'14",
+    "2013-14"
+   ],
+   "2018": [
+    "'18"
+   ],
+   "2019": [
+    "'19"
+   ],
+   "2020": [
+    "'20"
+   ],
+   "2022": [
+    "'22"
+   ],
+   "2023": [
+    "'23",
+    "2022-23"
+   ],
+   "2025": [
+    "'25"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-girls-tennis-state-finals-years": {
+  "aliases": {
+   "1980": [
+    "'80"
+   ],
+   "1981": [
+    "'81"
+   ],
+   "1998": [
+    "'98"
+   ],
+   "2000": [
+    "'00"
+   ],
+   "2005": [
+    "'05"
+   ],
+   "2006": [
+    "'06"
+   ],
+   "2007": [
+    "'07",
+    "2006-07"
+   ],
+   "2008": [
+    "'08"
+   ],
+   "2013": [
+    "'13"
+   ],
+   "2014": [
+    "'14",
+    "2013-14"
+   ],
+   "2019": [
+    "'19"
+   ],
+   "2021": [
+    "'21"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-sectional-title-teams": {
+  "aliases": {
+   "Football": [
+    "fb",
+    "tackle football",
+    "panther football"
+   ],
+   "Girls Volleyball": [
+    "vball",
+    "vb",
+    "girls vb",
+    "gvb",
+    "Girls Vball"
+   ]
+  }
+ },
+ "pt-pt2-athletics-history-tennis-state-finals-opponents": {
+  "aliases": {
+   "North Central": [
+    "nc",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Center Grove": [
+    "cg",
+    "Center Grove Trojans"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Homestead": [
+    "Fort Wayne Homestead"
+   ],
+   "Penn": [
+    "Mishawaka Penn",
+    "Kingsmen",
+    "Pen"
+   ],
+   "Greenwood": [
+    "Greenwood Community",
+    "Woodmen",
+    "Greenwood Woodmen"
+   ],
+   "Columbus North": [
+    "CN",
+    "Columbus N"
+   ],
+   "Evansville Memorial": [
+    "Evansville Reitz Memorial"
+   ],
+   "Bloomington South": [
+    "BHSS"
+   ],
+   "South Bend St. Joseph": [
+    "sb st joseph",
+    "south bend st joe"
+   ],
+   "Delta": [
+    "Muncie Delta",
+    "Delta Eagles"
+   ]
+  }
+ },
+ "pt-pt2-history-deep-former-campus-sites": {
+  "aliases": {
+   "College Avenue": [
+    "college",
+    "n college",
+    "7200 n college"
+   ],
+   "71st Street": [
+    "71st",
+    "71st St",
+    "E 71st St",
+    "W 71st St",
+    "East 71st Street",
+    "West 71st Street",
+    "71",
+    "71th",
+    "71th St",
+    "seventy-first",
+    "seventy-first st",
+    "seventy one"
+   ],
+   "Meridian Street": [
+    "n meridian",
+    "north meridian",
+    "meridian st",
+    "N Meridian St",
+    "US 31",
+    "US Highway 31"
+   ],
+   "Central Avenue": [
+    "central ave",
+    "1535 central"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-ap-exams-by-independent-study-2026": {
+  "aliases": {
+   "Environmental Science": [
+    "Env Sci",
+    "Environmental Studies",
+    "Envi Sci",
+    "E Sci"
+   ],
+   "Chinese Language": [
+    "chinese language and culture"
+   ],
+   "German": [
+    "german language and culture"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-big-ten-on-matriculation-list": {
+  "aliases": {
+   "Penn State University": [
+    "pennsylvania state"
+   ],
+   "Purdue University": [
+    "purdue west lafayette"
+   ],
+   "University of California, Los Angeles": [
+    "uc los angeles"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-colleges-in-california-on-matriculation-list": {
+  "aliases": {
+   "University of California, Los Angeles": [
+    "uc los angeles"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-colleges-in-indiana-on-matriculation-list": {
+  "aliases": {
+   "Holy Cross College": [
+    "holy cross notre dame"
+   ],
+   "Purdue University": [
+    "purdue west lafayette"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-colleges-in-massachusetts-on-matriculation-list": {
+  "aliases": {
+   "College of the Holy Cross": [
+    "holy cross worcester"
+   ]
+  }
+ },
+ "pt-pt2-programs-numbers-graduation-required-courses": {
+  "aliases": {
+   "English I": [
+    "Eng 1",
+    "Eng I",
+    "Eng One",
+    "English 9",
+    "Regular English I"
+   ],
+   "Biology": [
+    "Freshman Bio",
+    "Freshman Biology",
+    "Regular Bio",
+    "Regular Biology",
+    "Biology I",
+    "Biology 1",
+    "Bio 1"
+   ],
+   "U.S. History": [
+    "U.S. Hist",
+    "Regular US History"
+   ],
+   "English II": [
+    "Eng 2",
+    "Eng II",
+    "Eng Two",
+    "English 10",
+    "Regular English II"
+   ],
+   "English III": [
+    "Eng 3",
+    "Eng III",
+    "Eng Three",
+    "English 11",
+    "Regular English III"
+   ],
+   "English IV": [
+    "Eng 4",
+    "Eng IV",
+    "Eng Four",
+    "English 12",
+    "Regular English IV"
+   ],
+   "Chemistry": [
+    "Regular Chem",
+    "Regular Chemistry",
+    "Chemistry I",
+    "Chem 1"
+   ],
+   "World Civilizations I": [
+    "WC 1",
+    "WC I",
+    "WC One",
+    "Freshman History"
+   ],
+   "World Civilizations II": [
+    "WC 2",
+    "WC II",
+    "WC Two",
+    "Sophomore History"
+   ],
+   "Physics": [
+    "Regular Physics",
+    "Phys"
+   ]
+  }
+ },
+ "pt-pt3-athletics-fall-sports": {
+  "aliases": {
+   "Football": [
+    "fb",
+    "tackle football",
+    "panther football"
+   ],
+   "Soccer": [
+    "futbol",
+    "bsoc",
+    "gsoc"
+   ],
+   "Girls Volleyball": [
+    "gvb"
+   ],
+   "Cross Country": [
+    "x country"
+   ],
+   "Cheerleading": [
+    "cheer squad",
+    "spirit squad"
+   ]
+  }
+ },
+ "pt-pt3-athletics-teams-with-jv": {
+  "aliases": {
+   "Football": [
+    "fb",
+    "tackle football",
+    "panther football"
+   ],
+   "Girls Volleyball": [
+    "gvb"
+   ]
+  }
+ },
+ "pt-pt3-athletics-varsity-teams": {
+  "aliases": {
+   "Football": [
+    "fb",
+    "tackle football",
+    "panther football"
+   ],
+   "Girls Volleyball": [
+    "vball",
+    "vb",
+    "gvb"
+   ],
+   "Boys Volleyball": [
+    "bvb"
+   ]
+  }
+ },
+ "pt-pt3-history-distinguished-alumni-award": {
+  "aliases": {
+   "Ruth Lilly": [
+    "Ruth Lily"
+   ]
+  }
+ },
+ "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026": {
+  "aliases": {
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ],
+   "North Central": [
+    "nc",
+    "north central indianapolis",
+    "north central indy",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Mishawaka Marian": [
+    "marian knights"
+   ],
+   "South Bend Saint Joseph": [
+    "SB St Joe"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ]
+  }
+ },
+ "pt-pt3-student-life-annual-arts-performances": {
+  "aliases": {
+   "Upper School Spring Musical": [
+    "us musical"
+   ]
+  }
+ },
+ "pt-pt3-student-life-business-law-politics-clubs": {
+  "aliases": {
+   "DECA": [
+    "business club"
+   ],
+   "Young Democrats": [
+    "dems"
+   ],
+   "Young Republicans": [
+    "gop club",
+    "young repubs",
+    "young gop"
+   ],
+   "Young Investors": [
+    "investing club",
+    "investment club",
+    "stock club"
+   ],
+   "Women in Business": [
+    "wib"
+   ]
+  }
+ },
+ "pt-pt3-student-life-clubs-without-club-in-name": {
+  "aliases": {
+   "DECA": [
+    "business club"
+   ],
+   "Debate Team": [
+    "speech and debate",
+    "s&d",
+    "forensics"
+   ],
+   "Quiz Bowl": [
+    "academic team",
+    "Brain Game",
+    "Brain Game Team"
+   ],
+   "Students for Riley": [
+    "sfr"
+   ],
+   "PT Drumline": [
+    "drums",
+    "Upper School Drumline"
+   ],
+   "Gender and Sexualities Alliance": [
+    "Gender Sexuality Alliance"
+   ],
+   "Muslim Student Union": [
+    "muslim student association",
+    "msa"
+   ],
+   "Indian & Pakistani Student Union": [
+    "south asian student union",
+    "desi club"
+   ],
+   "Young Democrats": [
+    "dems"
+   ],
+   "Young Republicans": [
+    "gop club",
+    "young repubs",
+    "young gop"
+   ],
+   "Young Investors": [
+    "investing club",
+    "investment club",
+    "stock club",
+    "finance club"
+   ],
+   "Women in Business": [
+    "wib"
+   ],
+   "Medical Association": [
+    "med association",
+    "med club"
+   ]
+  }
+ },
+ "pt-pt3-student-life-service-and-health-clubs": {
+  "aliases": {
+   "Key Club": [
+    "Key Club International"
+   ],
+   "Students for Riley": [
+    "sfr"
+   ],
+   "PT American Red Cross Club": [
+    "Park Tudor American Red Cross Club"
+   ],
+   "Medical Association": [
+    "med association",
+    "med club"
+   ],
+   "PT Random Acts of Kindness Club": [
+    "Park Tudor Random Acts of Kindness Club"
+   ]
+  }
+ },
+ "pt-pt3-student-life-student-unions-and-alliances": {
+  "aliases": {
+   "Muslim Student Union": [
+    "muslim student association",
+    "msa"
+   ],
+   "Indian & Pakistani Student Union": [
+    "south asian student union",
+    "desi club"
+   ]
+  }
+ },
+ "pt-pt4-athletics-boys-basketball-tournament-exits": {
+  "aliases": {
+   "Indiana School for the Deaf": [
+    "Deaf Hoosiers"
+   ],
+   "Crispus Attucks": [
+    "Crispus Attucks Medical Magnet",
+    "Attucks Tigers"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Lawrence North": [
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "North Central": [
+    "N Central",
+    "NC Panthers"
+   ],
+   "Broad Ripple": [
+    "BR"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Indian Creek": [
+    "IC"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Danville": [
+    "Danville Community"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ]
+  }
+ },
+ "pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024": {
+  "aliases": {
+   "Guerin Catholic": [
+    "Guerin Cath",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Tri-West": [
+    "TW",
+    "Tri-West Bruins"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "University": [
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Muncie Burris": [
+    "Burris Lab",
+    "Burris Lab School",
+    "Muncie Burris Laboratory",
+    "Burris Owls"
+   ],
+   "Argos": [
+    "Argos Dragons"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Liberty Christian": [
+    "Anderson Liberty Christian",
+    "Liberty Lions"
+   ],
+   "Carroll": [
+    "Fort Wayne Carroll",
+    "FW Carroll"
+   ]
+  }
+ },
+ "pt-pt4-athletics-boys-tennis-opponents-2025-2026": {
+  "aliases": {
+   "Guerin Catholic": [
+    "st theodore guerin",
+    "Guerin Cath",
+    "GC",
+    "Saint Theodore Guerin",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Center Grove": [
+    "Center Grove Trojans"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Noblesville": [
+    "Noblesville Millers"
+   ],
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "International School of Indiana": [
+    "intl school",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "University": [
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ]
+  }
+ },
+ "pt-pt4-athletics-football-tournament-opponents-2020-2026": {
+  "aliases": {
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Clinton Central": [
+    "Michigantown"
+   ],
+   "Traders Point Christian": [
+    "traders pt",
+    "Traders Point Christian Schools",
+    "TP",
+    "Traders Point Knights"
+   ],
+   "Sheridan": [
+    "sheridan blackhawks"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-tournament-exits": {
+  "aliases": {
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Arsenal Tech": [
+    "Indianapolis Tech",
+    "Indy Tech",
+    "Tech Titans"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "North Central": [
+    "N Central",
+    "NC Panthers"
+   ],
+   "Indian Creek": [
+    "IC"
+   ],
+   "Triton Central": [
+    "Triton Tigers"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Western Boone": [
+    "west boone",
+    "WeBo Stars"
+   ],
+   "University": [
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Sheridan": [
+    "sheridan blackhawks"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-soccer-losses-2024-2026": {
+  "aliases": {
+   "Mt. Vernon": [
+    "mt vernon fortville",
+    "Mount Vernon Fortville",
+    "Fortville Mt. Vernon"
+   ],
+   "Lawrence North": [
+    "l north",
+    "Lawrence N",
+    "LN Wildcats"
+   ],
+   "Guerin Catholic": [
+    "Guerin Cath",
+    "GC",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Zionsville Community"
+   ],
+   "Cathedral": [
+    "Cathedral Irish"
+   ],
+   "Center Grove": [
+    "Center Grove Trojans"
+   ],
+   "Mishawaka Marian": [
+    "marian knights"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-soccer-title-run-wins": {
+  "aliases": {
+   "Lapel": [
+    "Lapel Bulldogs"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Muncie Burris": [
+    "Burris Lab",
+    "Burris Lab School",
+    "Muncie Burris Laboratory",
+    "Burris Owls"
+   ],
+   "Bethesda Christian": [
+    "bethesda patriots",
+    "Brownsburg Bethesda"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Greenwood Christian Academy": [
+    "Greenwood Christian Acad",
+    "GC Academy",
+    "GCA Cougars"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Indianapolis Lutheran": [
+    "LHSI",
+    "Lutheran Saints"
+   ],
+   "Triton Central": [
+    "Triton Tigers"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-swimming-sectional-2026-behind": {
+  "aliases": {
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Speedway": [
+    "Speedway Sparkplugs",
+    "Spark Plugs"
+   ],
+   "Tri-West": [
+    "TW",
+    "Tri-West Bruins"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-swimming-state-finals-2026-ahead": {
+  "aliases": {
+   "Carmel": [
+    "Carmel Greyhounds"
+   ],
+   "Carroll": [
+    "FW Carroll",
+    "Flora Carroll"
+   ],
+   "Fishers": [
+    "fishers tigers"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Penn": [
+    "Mishawaka Penn",
+    "Kingsmen",
+    "Pen"
+   ],
+   "Hamilton Southeastern": [
+    "Hamilton SE",
+    "HSE Royals"
+   ],
+   "Center Grove": [
+    "Center Grove Trojans"
+   ],
+   "North Central": [
+    "nc",
+    "N Central",
+    "Indianapolis North Central",
+    "NC Panthers"
+   ],
+   "Homestead": [
+    "Fort Wayne Homestead"
+   ]
+  }
+ },
+ "pt-pt4-athletics-girls-volleyball-losses-2025-2026": {
+  "aliases": {
+   "Sheridan": [
+    "sheridan blackhawks"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ],
+   "Union County": [
+    "union co",
+    "UC"
+   ],
+   "Scecina": [
+    "Father Scecina",
+    "Sessina",
+    "Scecina Crusaders"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Lawrence Central": [
+    "lc",
+    "l central",
+    "LC Bears"
+   ],
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Herron": [
+    "herron classical",
+    "Herron Charter"
+   ],
+   "University": [
+    "uhs",
+    "u high",
+    "University High School of Indiana",
+    "University HS Carmel",
+    "University Carmel",
+    "Carmel University",
+    "Univ"
+   ],
+   "Warren Central": [
+    "wc",
+    "WC Warriors"
+   ],
+   "Bishop Chatard": [
+    "chatard trojans",
+    "Bishop Chatard Trojans"
+   ],
+   "Southport": [
+    "Southport Cardinals"
+   ],
+   "Monrovia": [
+    "Monrovia Bulldogs"
+   ]
+  }
+ },
+ "pt-pt4-athletics-soccer-tournament-exits-2019-2026": {
+  "aliases": {
+   "Heritage Christian": [
+    "heritage eagles"
+   ],
+   "Guerin Catholic": [
+    "Guerin Cath",
+    "GC",
+    "Noblesville Guerin Catholic",
+    "Garin"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Mishawaka Marian": [
+    "marian knights"
+   ]
+  }
+ },
+ "pt-pt4-athletics-tennis-postseason-wins-2009-2026": {
+  "aliases": {
+   "International School of Indiana": [
+    "intl school",
+    "Intl School of Indiana",
+    "Intl"
+   ],
+   "Pike": [
+    "Pike Red Devils"
+   ],
+   "Brebeuf Jesuit": [
+    "Brebeuf Braves",
+    "BJP"
+   ],
+   "Arsenal Tech": [
+    "Tech Titans"
+   ],
+   "Perry Meridian": [
+    "PM"
+   ],
+   "Plainfield": [
+    "Plainfield Quakers"
+   ],
+   "Brownsburg": [
+    "brownsburg bulldogs",
+    "Burg"
+   ],
+   "Covenant Christian": [
+    "covenant warriors"
+   ],
+   "Lebanon": [
+    "lebanon tigers"
+   ],
+   "Ben Davis": [
+    "bd",
+    "BD Giants"
+   ],
+   "Zionsville": [
+    "zionsville eagles",
+    "Z-ville",
+    "Zionsville Community"
+   ],
+   "Avon": [
+    "Avon Orioles"
+   ],
+   "Terre Haute North Vigo": [
+    "THN"
+   ],
+   "Richmond": [
+    "Richmond Red Devils"
+   ],
+   "Center Grove": [
+    "Center Grove Trojans"
+   ],
+   "Cardinal Ritter": [
+    "Card Ritter",
+    "Ritter Raiders"
+   ]
+  }
+ },
+ "pt-colleges-and-academics-pt-college-matriculation-2022-2026": {
+  "aliases": {
+   "University of Arizona": [
+    "U of A"
+   ]
+  }
+ }
 }

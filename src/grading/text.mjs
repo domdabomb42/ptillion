@@ -112,10 +112,14 @@ export function isStopword(token, policy) {
 const isDescriptor = (token, policy) => policy.descriptors.has(token) || GENERATION_WORDS.has(token);
 const isOptional = (token, policy) => isStopword(token, policy) || isDescriptor(token, policy);
 
-/** Tokens that identify the answer: no stop words, no optional descriptors. */
+/**
+ * Tokens that identify the answer: no stop words, no optional descriptors. A lone
+ * letter left over names nothing ("U of A" is not "the U"), so then every word stays.
+ */
 export function coreTokens(tokens, policy) {
   const core = tokens.filter(token => !isOptional(token, policy));
-  return core.length ? core : [...tokens];
+  if (!core.length) return [...tokens];
+  return core.length === 1 && core[0].length === 1 && tokens.length > 1 ? [...tokens] : core;
 }
 
 /** Descriptor words present in a token list ("hall" in "Clowes Hall"). */

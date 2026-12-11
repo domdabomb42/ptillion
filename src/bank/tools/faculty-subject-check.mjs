@@ -28,7 +28,7 @@ export const SUBJECT_RULES = Object.freeze({
   'pt-2': { rule: 'title names History, Social Studies or Humanities', test: teaches('History and social studies') },
   'pt-3': { rule: 'title names Math: teachers, Math Fellows and the math support specialist', test: teaches('Math') },
   'pt-4': { rule: 'title names Music, band, choral, orchestra or an instrument', test: teaches('Music') },
-  'pt-5': { rule: 'title names Science or Chemistry, not Computer Science', test: teaches('Science') },
+  'pt-5': { rule: 'title names Science or Chemistry, not Computer Science', test: teaches('Science'), also: { 'Ryan Ritz': 'the Upper School computer science teacher; Park Tudor files computer science under Science (research/academics-courses.json) and pt-19 accepts its courses as science classes' } },
   'pt-pt3-faculty-world-language-teachers': { rule: 'title names French, Spanish, Chinese, Latin or World Language', test: teaches('World language') },
   'pt-pt3-faculty-art-theatre-dance-staff': { rule: 'title names art, ceramics, graphic design, theatre, drama, dance or Director of Fine Arts', test: any(role => ['Visual art', 'Theatre', 'Dance'].some(subject => role.subjects.includes(subject)), titled(/Director of Fine Arts/)) },
   'pt-pt3-faculty-upper-school-teachers': { rule: 'a teaching title that names the Upper School', test: role => role.rarityGroup === 'upper-school-teacher' },

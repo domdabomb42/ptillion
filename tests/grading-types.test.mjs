@@ -59,10 +59,10 @@ test('every bank question infers the type it declares, and only a declared gener
   for (const question of PARK_TUDOR_QUESTIONS) {
     assert.ok([...ANSWER_TYPES].includes(question.type), question.id);
     assert.equal(inferType(question), question.type, question.id);
-    // The 79 original questions are never generic; 47 pack questions declare it (award categories, years).
+    // The 79 original questions are never generic; 48 pack questions declare it (award categories, years).
     if (ORIGINAL_ID.test(question.id)) assert.notEqual(inferType(question), 'generic', question.id);
   }
-  assert.equal(PARK_TUDOR_QUESTIONS.filter(question => inferType(question) === 'generic').length, 47);
+  assert.equal(PARK_TUDOR_QUESTIONS.filter(question => inferType(question) === 'generic').length, 48);
   assert.equal(inferType(byId('pt-66')), 'firstName');
   assert.equal(inferType(byId('pt-67')), 'school');
   assert.equal(inferType(byId('pt-23')), 'sport');

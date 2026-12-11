@@ -36,6 +36,8 @@ const CONFIRM_IS_ENOUGH = ['renamed', 'symbol'];
 const IGNORED = new Map([
   ['symbol|pt-pt2-arts-publications-arts-events-2022-2026|78 Instrumental Concert', 'nobody writes 7/8 as 78; "7 8 instrumental concert" already scores'],
   ['symbol|pt-pt2-arts-publications-arts-events-2022-2026|78 Choir Concert', 'nobody writes 7/8 as 78; "7 8 choir concert" already scores'],
+  ['symbol|pt-19|AP Physics C Mechanics and E M', 'nobody splits E&M into "E M"; "AP Physics C Mechanics", "AP Physics C EM" and "Physics C" already score'],
+  ['symbol|pt-pt-academics-ap-classes|AP Physics C Mechanics and E M', 'nobody splits E&M into "E M"; "AP Physics C Mechanics", "AP Physics C EM" and "Physics C" already score'],
 ]);
 
 // Real gaps that an alias cannot close. The engine files one digit grouping per key, so next to the alias

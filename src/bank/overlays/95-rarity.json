@@ -78,7 +78,8 @@
    "Scott McDougall": "schooler",
    "Wendy Sibbitt": "deepcut",
    "Les McSparrin": "rare",
-   "Nisha Padhye": "rare"
+   "Nisha Padhye": "rare",
+   "Ryan Ritz": "schooler"
   }
  },
  "pt-6": {
@@ -88,14 +89,14 @@
    "Greenwood Christian Academy": "deepcut",
    "Heritage Christian": "schooler",
    "Herron": "schooler",
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Indian Creek": "deepcut",
    "Indianapolis Lutheran": "rare",
    "Indianapolis Metropolitan": "deepcut",
    "Shortridge": "schooler",
    "George Washington": "deepcut",
    "International School of Indiana": "schooler",
-   "Scecina": "rare",
+   "Scecina": "schooler",
    "Lawrence Central": "rare",
    "Phalen Leadership Academy": "deepcut",
    "Roncalli": "rare",
@@ -110,26 +111,28 @@
    "Liberty Christian": "deepcut",
    "Terre Haute North Vigo": "krillion",
    "Cardinal Ritter": "rare",
-   "Purdue Polytechnic": "deepcut"
+   "Purdue Polytechnic": "deepcut",
+   "Brownstown Central": "deepcut",
+   "Irvington Preparatory Academy": "deepcut"
   }
  },
  "pt-7": {
   "tiers": {
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Carmel": "schooler",
    "Crispus Attucks": "rare",
    "George Washington": "deepcut",
    "Heritage Christian": "schooler",
    "Herron": "schooler",
    "Riverside": "rare",
-   "Indiana School for the Deaf": "deepcut",
+   "Indiana School for the Deaf": "krillion",
    "International School of Indiana": "schooler",
    "North Central": "plankton",
    "Purdue Polytechnic Broad Ripple": "deepcut",
    "Shortridge": "schooler",
    "Tindley": "rare",
    "University": "plankton",
-   "Western Boone": "krillion",
+   "Western Boone": "deepcut",
    "Zionsville": "rare"
   }
  },
@@ -143,7 +146,7 @@
    "Hamilton Heights": "deepcut",
    "Heritage Christian": "schooler",
    "Herron": "schooler",
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Shortridge": "schooler",
    "International School of Indiana": "schooler",
    "Mt. Vernon": "deepcut",
@@ -155,7 +158,15 @@
    "Kokomo": "krillion",
    "Southport": "deepcut",
    "Ben Davis": "deepcut",
-   "Lawrence North": "rare"
+   "Lawrence North": "rare",
+   "Greenwood Christian Academy": "deepcut",
+   "Scecina": "schooler",
+   "Muncie Burris": "deepcut",
+   "Decatur Central": "deepcut",
+   "Jay County": "deepcut",
+   "West Lafayette": "rare",
+   "Fort Wayne Concordia Lutheran": "deepcut",
+   "Lebanon": "deepcut"
   }
  },
  "pt-9": {
@@ -170,9 +181,22 @@
    "Purdue Polytechnic": "deepcut",
    "Tindley": "schooler",
    "Union City": "deepcut",
-   "Shenandoah": "krillion",
+   "Shenandoah": "deepcut",
    "Wes-Del": "deepcut",
-   "Sullivan": "deepcut"
+   "Sullivan": "deepcut",
+   "Cardinal Ritter": "schooler",
+   "Greenwood Christian Academy": "deepcut",
+   "Edinburgh": "deepcut",
+   "South Newton": "deepcut",
+   "Fort Wayne Blackhawk Christian": "deepcut",
+   "Fountain Central": "deepcut",
+   "Clinton Central": "deepcut",
+   "North Vermillion": "deepcut",
+   "North Judson-San Pierre": "deepcut",
+   "Clinton Prairie": "deepcut",
+   "Traders Point Christian": "deepcut",
+   "Sheridan": "deepcut",
+   "Fremont": "krillion"
   }
  },
  "pt-10": {
@@ -204,54 +228,88 @@
    "Purdue Polytechnic": "deepcut",
    "Anderson Preparatory Academy": "deepcut",
    "Crispus Attucks": "deepcut",
-   "Riverside": "deepcut"
+   "Riverside": "deepcut",
+   "University": "plankton",
+   "Sheridan": "deepcut"
   }
  },
  "pt-11": {
   "tiers": {
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Carmel": "schooler",
    "Crispus Attucks": "rare",
    "George Washington": "deepcut",
    "Heritage Christian": "schooler",
    "Herron": "schooler",
-   "Riverside": "rare",
-   "Indiana School for the Deaf": "krillion",
+   "Riverside": "deepcut",
+   "Indiana School for the Deaf": "rare",
    "International School of Indiana": "schooler",
    "North Central": "plankton",
-   "Purdue Polytechnic Broad Ripple": "deepcut",
+   "Purdue Polytechnic Broad Ripple": "rare",
    "Shortridge": "schooler",
    "Tindley": "rare",
    "University": "plankton",
    "Western Boone": "deepcut",
-   "Zionsville": "rare"
+   "Zionsville": "schooler",
+   "Traders Point Christian": "deepcut",
+   "Homestead": "deepcut",
+   "Westfield": "rare",
+   "Hamilton Southeastern": "rare",
+   "Harrison": "deepcut",
+   "Carroll": "deepcut",
+   "Warsaw": "deepcut",
+   "Noblesville": "rare",
+   "Greenfield-Central": "deepcut",
+   "Brebeuf Jesuit": "plankton",
+   "Plainfield": "deepcut",
+   "Terre Haute South": "deepcut",
+   "Norwell": "deepcut",
+   "Pendleton Heights": "deepcut",
+   "Pike": "rare",
+   "McCutcheon": "deepcut",
+   "Lebanon": "deepcut",
+   "Delta": "deepcut",
+   "Lafayette Jefferson": "deepcut",
+   "Warren Central": "rare",
+   "Frankfort": "deepcut",
+   "Northeastern": "deepcut",
+   "Ben Davis": "rare",
+   "Lawrence Central": "rare",
+   "Suburban Christian": "krillion"
   }
  },
  "pt-12": {
   "tiers": {
    "Bishop Chatard": "plankton",
    "Brebeuf Jesuit": "plankton",
-   "Cathedral": "schooler",
+   "Cathedral": "plankton",
    "Delta": "deepcut",
    "Greenfield-Central": "deepcut",
    "Monroe Central": "deepcut",
    "Mt. Vernon": "deepcut",
    "New Castle": "deepcut",
-   "New Palestine": "deepcut",
+   "New Palestine": "rare",
    "Richmond": "deepcut",
-   "Union County": "krillion",
+   "Union County": "deepcut",
    "Yorktown": "deepcut",
    "North Central": "schooler",
    "Cardinal Ritter": "rare",
    "Shortridge": "rare",
    "Heritage Christian": "schooler",
    "Lawrence North": "rare",
-   "Lawrence Central": "deepcut",
-   "Warren Central": "deepcut",
+   "Lawrence Central": "rare",
+   "Warren Central": "rare",
    "Arsenal Tech": "deepcut",
    "Hamilton Southeastern": "rare",
    "Noblesville": "rare",
-   "Lapel": "deepcut"
+   "Lapel": "deepcut",
+   "Centerville": "deepcut",
+   "Scecina": "rare",
+   "Tipton": "krillion",
+   "Fishers": "rare",
+   "NorthWood": "deepcut",
+   "Westfield": "rare",
+   "Pendleton Heights": "deepcut"
   }
  },
  "pt-13": {
@@ -268,14 +326,16 @@
    "North Central": "plankton",
    "South Bend Saint Joseph": "deepcut",
    "Warren Central": "deepcut",
-   "Westfield": "rare",
+   "Westfield": "schooler",
    "Carmel": "plankton",
-   "Crown Point": "krillion",
+   "Crown Point": "deepcut",
    "Culver": "deepcut",
    "Evansville Memorial": "deepcut",
    "Guerin Catholic": "schooler",
    "Penn": "deepcut",
-   "Zionsville": "schooler"
+   "Zionsville": "schooler",
+   "Center Grove": "rare",
+   "Evansville North": "krillion"
   }
  },
  "pt-14": {
@@ -286,7 +346,7 @@
    "Franklin Central": "deepcut",
    "Heritage Christian": "schooler",
    "Herron": "schooler",
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Shortridge": "schooler",
    "Lawrence North": "rare",
    "Mt. Vernon": "deepcut",
@@ -305,7 +365,17 @@
    "Center Grove": "deepcut",
    "Lebanon": "deepcut",
    "Lawrenceburg": "krillion",
-   "Mishawaka Marian": "deepcut"
+   "Mishawaka Marian": "deepcut",
+   "Greenwood Christian Academy": "deepcut",
+   "Muncie Burris": "deepcut",
+   "Fort Wayne Canterbury": "rare",
+   "Scecina": "schooler",
+   "Covenant Christian": "rare",
+   "Lawrence Central": "rare",
+   "Evansville Mater Dei": "deepcut",
+   "Lafayette Central Catholic": "deepcut",
+   "Triton Central": "rare",
+   "Lapel": "deepcut"
   }
  },
  "pt-15": {
@@ -317,11 +387,11 @@
    "Heritage Christian": "plankton",
    "Herron": "schooler",
    "Arsenal Tech": "rare",
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Cardinal Ritter": "rare",
    "Shortridge": "schooler",
    "International School of Indiana": "schooler",
-   "Scecina": "rare",
+   "Scecina": "schooler",
    "Lawrence Central": "rare",
    "Phalen Leadership Academy": "deepcut",
    "Providence Cristo Rey": "rare",
@@ -394,7 +464,11 @@
    "Digital Art Illustration": "deepcut",
    "Digital Content Creation": "deepcut",
    "Studio 72": "deepcut",
-   "Photography II": "deepcut"
+   "Photography II": "deepcut",
+   "Choir": "plankton",
+   "Jazz Band": "schooler",
+   "Pep Band": "rare",
+   "Renaissance Ensemble": "deepcut"
   }
  },
  "pt-18": {
@@ -640,7 +714,8 @@
    "Middle School": "schooler",
    "Ruth Lilly Science Center": "plankton",
    "Upper School": "plankton",
-   "Tennis Center": "krillion"
+   "Tennis Center": "deepcut",
+   "Gymnasium": "krillion"
   }
  },
  "pt-26": {
@@ -1342,13 +1417,12 @@
    "Labor Day": "schooler",
    "Martin Luther King Jr. Day": "schooler",
    "Memorial Day": "deepcut",
-   "October Conference Day": "deepcut",
+   "October Conference Day": "krillion",
    "Parent-teacher conference day": "deepcut",
    "Presidents Day": "rare",
    "Spring Break": "plankton",
    "Thanksgiving Break": "plankton",
-   "Winter Break": "plankton",
-   "February 12 School Closure": "krillion"
+   "Winter Break": "plankton"
   }
  },
  "pt-28": {
@@ -2185,8 +2259,7 @@
    "Liberty Christian": "deepcut",
    "Park Tudor": "plankton",
    "Seton Catholic": "krillion",
-   "University": "plankton",
-   "Muncie Burris": "deepcut"
+   "University": "plankton"
   }
  },
  "pt-68": {
@@ -2202,8 +2275,8 @@
    "Bethesda Christian": "rare",
    "Greenwood Christian Academy": "deepcut",
    "Purdue Polytechnic": "deepcut",
-   "Scecina": "rare",
-   "Triton Central": "deepcut",
+   "Scecina": "schooler",
+   "Triton Central": "rare",
    "University": "plankton",
    "Monrovia": "deepcut",
    "North Central": "schooler",
@@ -2211,31 +2284,47 @@
    "Roncalli": "rare",
    "Decatur Central": "deepcut",
    "Greencastle": "deepcut",
-   "Brebeuf Jesuit": "plankton",
-   "Speedway": "deepcut",
+   "Brebeuf Jesuit": "schooler",
+   "Speedway": "rare",
    "Bishop Chatard": "schooler",
-   "Donelson Christian Academy": "krillion"
+   "Donelson Christian Academy": "krillion",
+   "Lawrence North": "rare",
+   "Jay County": "deepcut",
+   "Heritage Christian": "schooler",
+   "Indianapolis Lutheran": "deepcut",
+   "Beech Grove": "deepcut",
+   "Ben Davis": "rare",
+   "Horizon Christian": "deepcut",
+   "Sheridan": "deepcut",
+   "Traders Point Christian": "deepcut"
   }
  },
  "pt-69": {
   "tiers": {
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Brebeuf Jesuit": "plankton",
    "Brownsburg": "rare",
    "Mishawaka Marian": "deepcut",
    "Northridge": "deepcut",
-   "Argos": "deepcut",
-   "Avon": "deepcut",
-   "Carroll": "krillion",
+   "Argos": "krillion",
+   "Avon": "rare",
+   "Carroll": "deepcut",
    "Fishers": "schooler",
    "Heritage Christian": "schooler",
    "Lawrence North": "schooler",
    "Nazareth Academy": "deepcut",
-   "Noblesville": "rare",
+   "Noblesville": "schooler",
    "North Central": "plankton",
    "Oak Park-River Forest": "deepcut",
    "Roncalli": "rare",
-   "South Bend Saint Joseph": "deepcut"
+   "South Bend Saint Joseph": "deepcut",
+   "Bloomington North": "deepcut",
+   "Franklin Community": "deepcut",
+   "Valparaiso": "deepcut",
+   "Libertyville": "deepcut",
+   "Westfield": "schooler",
+   "Crown Point": "deepcut",
+   "Center Grove": "rare"
   }
  },
  "pt-70": {
@@ -2248,7 +2337,7 @@
    "Lebanon": "deepcut",
    "New Palestine": "deepcut",
    "North Central": "plankton",
-   "Scecina": "rare",
+   "Scecina": "schooler",
    "Greenwood": "deepcut",
    "Herron": "schooler",
    "International School of Indiana": "rare",
@@ -2263,15 +2352,15 @@
  "pt-71": {
   "tiers": {
    "Carmel": "plankton",
-   "Cathedral": "plankton",
-   "Westfield": "rare",
+   "Cathedral": "schooler",
+   "Westfield": "schooler",
    "Zionsville": "schooler",
-   "Bishop Chatard": "schooler",
+   "Bishop Chatard": "plankton",
    "Brebeuf Jesuit": "plankton",
    "Brownsburg": "rare",
    "Center Grove": "rare",
    "Columbus North": "deepcut",
-   "Fishers": "rare",
+   "Fishers": "schooler",
    "Guerin Catholic": "schooler",
    "Hamilton Southeastern": "rare",
    "International School of Indiana": "schooler",
@@ -2279,13 +2368,14 @@
    "Noblesville": "rare",
    "Penn": "deepcut",
    "University": "plankton",
-   "Pike": "rare"
+   "Pike": "rare",
+   "South Vermillion": "deepcut"
   }
  },
  "pt-72": {
   "tiers": {
    "Brebeuf Jesuit": "plankton",
-   "Christel House at Manual": "deepcut",
+   "Christel House at Manual": "rare",
    "Herron": "schooler",
    "Arsenal Tech": "rare",
    "Lawrence Central": "rare",
@@ -2295,8 +2385,19 @@
    "Horizon Christian": "krillion",
    "Cardinal Ritter": "rare",
    "Shortridge": "schooler",
-   "Scecina": "rare",
-   "Providence Cristo Rey": "rare"
+   "Scecina": "schooler",
+   "Providence Cristo Rey": "rare",
+   "Liberty Christian": "deepcut",
+   "Greenwood Christian Academy": "deepcut",
+   "Crispus Attucks": "rare",
+   "Traders Point Christian": "deepcut",
+   "Riverside": "deepcut",
+   "Indiana School for the Deaf": "deepcut",
+   "Irvington Preparatory Academy": "deepcut",
+   "Triton Central": "rare",
+   "Warren Central": "rare",
+   "Beech Grove": "deepcut",
+   "Elwood": "deepcut"
   }
  },
  "pt-73": {
@@ -2305,10 +2406,10 @@
    "Fortune Academy": "deepcut",
    "Greenwood Christian Academy": "deepcut",
    "Herron": "schooler",
-   "Indiana School for the Deaf": "deepcut",
+   "Indiana School for the Deaf": "rare",
    "Cardinal Ritter": "rare",
    "Indianapolis Lutheran": "rare",
-   "Scecina": "rare",
+   "Scecina": "schooler",
    "Shortridge": "schooler",
    "International School of Indiana": "schooler",
    "Morristown": "deepcut",
@@ -2316,19 +2417,31 @@
    "Seton Catholic": "deepcut",
    "Traders Point Christian": "deepcut",
    "University": "plankton",
-   "Wisdom Builders": "deepcut",
+   "Wisdom Builders": "krillion",
    "Heritage Christian": "schooler",
    "Brebeuf Jesuit": "plankton",
    "Cathedral": "plankton",
    "Bishop Chatard": "schooler",
-   "North Central": "schooler",
-   "Lawrence Central": "deepcut",
-   "Arsenal Tech": "deepcut",
+   "North Central": "plankton",
+   "Lawrence Central": "rare",
+   "Arsenal Tech": "rare",
    "Purdue Polytechnic": "deepcut",
-   "Tindley": "deepcut",
+   "Tindley": "rare",
    "Triton Central": "deepcut",
    "KIPP Indy Legacy": "deepcut",
-   "Indiana Math and Science Academy": "krillion"
+   "Indiana Math and Science Academy": "deepcut",
+   "Horizon Christian": "deepcut",
+   "Beech Grove": "rare",
+   "Tri-West": "deepcut",
+   "Danville": "deepcut",
+   "New Castle": "deepcut",
+   "Rossville": "deepcut",
+   "Clinton Central": "deepcut",
+   "George Washington": "rare",
+   "Legacy Christian": "deepcut",
+   "Speedway": "rare",
+   "Crispus Attucks": "rare",
+   "Indianapolis Christian": "deepcut"
   }
  },
  "pt-74": {
@@ -2508,12 +2621,14 @@
    "54th Street": "deepcut",
    "66th Street": "deepcut",
    "52nd Street": "deepcut",
-   "Rural Street": "krillion"
+   "Rural Street": "krillion",
+   "Evergreen Avenue": "deepcut",
+   "49th Street": "deepcut"
   }
  },
  "pt-77": {
   "tiers": {
-   "Ahrod Lloyd": "schooler",
+   "Ahrod Lloyd": "rare",
    "Barb Laughner": "rare",
    "Bill Langley-Bostick": "plankton",
    "Eva-Maria Lemon": "krillion",
@@ -2791,7 +2906,7 @@
    "Computer Science A": "rare",
    "Computer Science Principles": "deepcut",
    "Art History": "deepcut",
-   "Music Theory": "krillion",
+   "Music Theory": "deepcut",
    "Physics C-Mech": "rare",
    "Physics C-EM": "deepcut",
    "Psychology": "rare",
@@ -2832,7 +2947,7 @@
    "Middlebury College": "deepcut",
    "New York University": "rare",
    "Niagara University": "deepcut",
-   "Northeastern University": "deepcut",
+   "Northeastern University": "rare",
    "Penn State University": "rare",
    "Princeton University": "rare",
    "Rochester Institute of Technology": "deepcut",
@@ -3691,7 +3806,7 @@
    "Brebeuf Jesuit Preparatory School": "plankton",
    "Cathedral High School": "plankton",
    "Bishop Chatard High School": "schooler",
-   "Shortridge High School": "schooler",
+   "Shortridge High School": "rare",
    "Herron High School": "rare",
    "International School of Indiana": "rare",
    "Lawrence North High School": "schooler",
@@ -3706,7 +3821,7 @@
    "Cardinal Ritter High School": "rare",
    "Covenant Christian High School": "rare",
    "Scecina Memorial High School": "rare",
-   "Lutheran High School of Indianapolis": "rare",
+   "Lutheran High School of Indianapolis": "deepcut",
    "Speedway Senior High School": "rare",
    "Southport High School": "deepcut",
    "Perry Meridian High School": "deepcut",
@@ -3769,7 +3884,7 @@
    "Westfield": "rare",
    "Crispus Attucks": "schooler",
    "Arsenal Tech": "rare",
-   "Noblesville": "deepcut",
+   "Noblesville": "rare",
    "Mt. Vernon": "deepcut",
    "Greenfield-Central": "deepcut",
    "Muncie Burris": "deepcut",
@@ -3781,7 +3896,7 @@
    "Milan": "rare",
    "Kokomo": "deepcut",
    "Anderson": "deepcut",
-   "New Castle": "rare",
+   "New Castle": "deepcut",
    "Bloomington North": "deepcut",
    "Bloomington South": "deepcut",
    "Indianapolis Manual": "deepcut",
@@ -4464,7 +4579,7 @@
    "Nebraska": "deepcut",
    "Oregon": "rare",
    "USC": "rare",
-   "UCLA": "rare",
+   "UCLA": "deepcut",
    "Maryland": "deepcut",
    "Washington": "deepcut",
    "Rutgers": "deepcut"
@@ -4875,7 +4990,7 @@
    "Commencement Rehearsal": "deepcut",
    "First Day of Second Semester": "deepcut",
    "Exam Make-up Day": "deepcut",
-   "College Application Work Day": "krillion",
+   "College Application Work Day": "deepcut",
    "JK/SK Open House": "deepcut",
    "Faculty Meetings": "deepcut",
    "New Faculty Orientation": "deepcut"
@@ -4918,7 +5033,7 @@
    "Hip-Hop": "deepcut",
    "Jazz / Musical Theatre": "deepcut",
    "Tap": "deepcut",
-   "Ukulele": "krillion"
+   "Ukulele": "deepcut"
   }
  },
  "pt-park-tudor-deep-cuts-state-championship-years": {
@@ -4940,15 +5055,15 @@
    "2014": "rare",
    "2015": "rare",
    "2019": "rare",
-   "2022": "plankton",
+   "2022": "schooler",
    "2023": "plankton"
   }
  },
  "pt-park-tudor-deep-cuts-state-final-opponents": {
   "tiers": {
    "Fort Wayne Canterbury": "plankton",
-   "Greenwood Christian": "deepcut",
-   "Lafayette Central Catholic": "schooler",
+   "Greenwood Christian": "rare",
+   "Lafayette Central Catholic": "rare",
    "Frankton": "deepcut",
    "Westview": "deepcut",
    "Bowman Academy": "deepcut",
@@ -4974,7 +5089,7 @@
    "Fine Arts": "rare",
    "Visual Arts": "rare",
    "Health and Wellness": "deepcut",
-   "Global Scholars Program": "krillion",
+   "Global Scholars Program": "deepcut",
    "Theatre & Speech": "deepcut"
   }
  },
@@ -5023,7 +5138,7 @@
    "Park Tudor Singers": "schooler",
    "Music Theory": "deepcut",
    "AP Music Theory": "deepcut",
-   "New Edition": "krillion",
+   "New Edition": "deepcut",
    "Madrigal Singers": "rare",
    "Applied Music: Musical Theatre": "deepcut"
   }
@@ -5085,7 +5200,7 @@
    "French IV": "schooler",
    "French V AP": "rare",
    "Latin IV AP": "rare",
-   "Chinese IV": "krillion",
+   "Chinese IV": "deepcut",
    "Spanish VI: Seminar": "deepcut",
    "French VI Seminar": "deepcut"
   }
@@ -5103,7 +5218,13 @@
    "Digital Art Illustration": "deepcut",
    "Studio 72": "krillion",
    "Digital Content Creation": "deepcut",
-   "Comics and Graphic Novels": "deepcut"
+   "Comics and Graphic Novels": "deepcut",
+   "Graphic Design": "schooler",
+   "Advanced Graphic Design": "deepcut",
+   "Drawing I": "schooler",
+   "Drawing II": "deepcut",
+   "Painting I": "rare",
+   "Painting II": "deepcut"
   }
  },
  "pt-pt-athletics-pt-alumni-pro-teams": {
@@ -5126,14 +5247,37 @@
  "pt-pt-athletics-pt-former-head-coaches": {
   "tiers": {
    "Tim Adams": "schooler",
-   "Ed Schilling": "rare",
-   "John Simmonds": "deepcut",
-   "Kyle Cox": "plankton",
-   "Dave Heffern": "deepcut",
+   "Ed Schilling": "plankton",
+   "John Simmonds": "rare",
+   "Dave Heffern": "rare",
    "Orlando Lowry": "rare",
    "Spencer Fields": "rare",
    "Kevin Gill": "deepcut",
-   "Bill Burgman": "krillion"
+   "Bill Burgman": "deepcut",
+   "Scott Fischer": "deepcut",
+   "Tom Page": "deepcut",
+   "Peter Baah": "deepcut",
+   "Bob Stigler": "deepcut",
+   "Rana Hoffbauer": "deepcut",
+   "Matt McInrue": "deepcut",
+   "Casey LeFevre": "deepcut",
+   "Candis Parry": "krillion",
+   "Ashley Grant": "deepcut",
+   "Bob Hildebrand": "deepcut",
+   "Andrea Calvert-Sanders": "deepcut",
+   "J.R. Shelt": "rare",
+   "Azjah Bass": "deepcut",
+   "Tangi Jackson-Nibbs": "deepcut",
+   "Rob Albright": "deepcut",
+   "Barb Skinner": "deepcut",
+   "Bill Silvey": "deepcut",
+   "Marc Lickliter": "deepcut",
+   "Michael Shelton": "deepcut",
+   "Jim Melton": "deepcut",
+   "Michael Hasch": "deepcut",
+   "Brad Lennon": "deepcut",
+   "Darnell Archey": "deepcut",
+   "Ed Kelly": "deepcut"
   }
  },
  "pt-pt-faculty-director-in-job-title": {
@@ -5204,7 +5348,8 @@
    "1902": "plankton",
    "1914": "deepcut",
    "1920": "rare",
-   "1928": "krillion",
+   "1923": "krillion",
+   "1928": "deepcut",
    "1929": "deepcut",
    "1959": "deepcut",
    "1960": "deepcut",
@@ -5238,8 +5383,24 @@
    "David L. Cornwell": "deepcut",
    "Douglas A. Hicks": "deepcut",
    "Lucy Bowen McCauley": "deepcut",
-   "Bertina Foltz": "krillion",
-   "Edgar Sarratt": "deepcut"
+   "Bertina Foltz": "deepcut",
+   "Midwxst": "plankton",
+   "Margaret Hillis": "deepcut",
+   "Ruth Page": "deepcut",
+   "Margaret Hodges": "deepcut",
+   "Bruz Fletcher": "deepcut",
+   "Mia Riverton": "deepcut",
+   "Ayun Halliday": "krillion",
+   "Allen W. Clowes": "schooler",
+   "Richard M. Fairbanks": "rare",
+   "Paul H. Buchanan Jr.": "deepcut",
+   "Chuck DeVoe": "deepcut",
+   "Gertrude Sawyer": "deepcut",
+   "Katharine F. Pantzer": "deepcut",
+   "Allison Brashear": "deepcut",
+   "Bryce Moore": "rare",
+   "Brandon Tiassum": "deepcut",
+   "Isaiah Rice": "deepcut"
   }
  },
  "pt-pt-local-north-side-closed-restaurants": {
@@ -5302,7 +5463,7 @@
    "Monrovia": "deepcut",
    "Speedway": "deepcut",
    "Lapel": "deepcut",
-   "Wapahani": "krillion",
+   "Wapahani": "deepcut",
    "Donelson Christian Academy": "deepcut"
   }
  },
@@ -5319,38 +5480,62 @@
    "Franklin Central": "deepcut",
    "Purdue Polytechnic": "deepcut",
    "Monrovia": "deepcut",
-   "Indian Creek": "krillion",
+   "Indian Creek": "deepcut",
    "Liberty Christian": "deepcut",
    "Phalen Leadership Academy": "deepcut"
   }
  },
  "pt-pt-opponents-boys-golf-opponents": {
   "tiers": {
-   "University": "plankton",
+   "University": "schooler",
    "North Central": "plankton",
    "Cathedral": "plankton",
    "Bishop Chatard": "schooler",
    "Heritage Christian": "schooler",
    "International School of Indiana": "rare",
    "Pike": "rare",
-   "Lawrence North": "rare",
-   "Lawrence Central": "deepcut",
-   "Warren Central": "deepcut",
-   "Scecina": "rare",
-   "Ben Davis": "deepcut",
-   "Arsenal Tech": "krillion"
+   "Lawrence North": "schooler",
+   "Lawrence Central": "rare",
+   "Warren Central": "rare",
+   "Scecina": "schooler",
+   "Ben Davis": "rare",
+   "Arsenal Tech": "rare",
+   "Franklin County": "deepcut",
+   "Connersville": "deepcut",
+   "Hagerstown": "deepcut",
+   "Union County": "krillion",
+   "Lawrenceburg": "deepcut",
+   "Northeastern": "deepcut",
+   "Richmond": "deepcut",
+   "Rushville": "deepcut",
+   "Centerville": "deepcut",
+   "Cambridge City Lincoln": "deepcut",
+   "Brebeuf Jesuit": "plankton",
+   "Roncalli": "rare",
+   "Speedway": "rare",
+   "Perry Meridian": "deepcut",
+   "Franklin Central": "deepcut",
+   "Decatur Central": "deepcut",
+   "Southport": "deepcut",
+   "Indianapolis Lutheran": "rare",
+   "Beech Grove": "deepcut",
+   "Terre Haute South": "deepcut",
+   "Guerin Catholic": "rare",
+   "Avon": "rare",
+   "Greenwood": "deepcut",
+   "Brownsburg": "rare"
   }
  },
  "pt-pt-opponents-boys-lacrosse-wins-2026": {
   "tiers": {
    "North Central": "plankton",
-   "Noblesville": "rare",
+   "Noblesville": "schooler",
    "Fishers": "schooler",
    "Lawrence North": "rare",
    "Roncalli": "rare",
    "Avon": "rare",
    "Carroll": "deepcut",
-   "Argos": "krillion",
+   "Argos": "deepcut",
    "Mishawaka Marian": "deepcut",
    "Northridge": "deepcut",
    "Nazareth Academy": "deepcut"
@@ -5401,7 +5586,12 @@
    "Senior Breakfast": "deepcut",
    "Fall Family Festival": "krillion",
    "Alumni Weekend": "deepcut",
-   "ERB Testing": "deepcut"
+   "ERB Testing": "deepcut",
+   "Upper School Spring Musical": "plankton",
+   "Upper School Fall Play": "plankton",
+   "Holiday Concerts": "schooler",
+   "18 Red Roses": "deepcut",
+   "Upper School Arts NYC Trip": "deepcut"
   }
  },
  "pt-pt-student-life-pt-building-years": {
@@ -5412,14 +5602,16 @@
    "1976": "krillion",
    "1988": "deepcut",
    "1989": "deepcut",
+   "1992": "deepcut",
    "1997": "deepcut",
+   "2000": "deepcut",
    "2021": "plankton"
   }
  },
  "pt-pt2-alumni-alumni-books": {
   "tiers": {
    "Saint George and the Dragon": "plankton",
-   "Paris Was Yesterday": "schooler",
+   "Paris Was Yesterday": "rare",
    "An American in Paris": "deepcut",
    "No Touch Monkey!": "deepcut",
    "Paris Journal": "deepcut",
@@ -5461,7 +5653,7 @@
    "Casey Foyt": "deepcut",
    "Kalen Jackson": "deepcut",
    "Drew Elliott": "deepcut",
-   "Melanie Wood": "krillion"
+   "Melanie Wood": "deepcut"
   }
  },
  "pt-pt2-alumni-alumni-colleges": {
@@ -5570,19 +5762,20 @@
   "tiers": {
    "Midwxst": "plankton",
    "Drew Elliott": "deepcut",
-   "Micah Johnson": "schooler",
+   "Micah Johnson": "rare",
    "J. B. Rogers": "deepcut",
    "Janet Flanner": "deepcut",
    "David McLane": "deepcut",
    "Mia Riverton": "deepcut",
-   "Ayun Halliday": "krillion",
+   "Ayun Halliday": "deepcut",
    "Lucy Bowen McCauley": "deepcut",
    "Anne Hendricks Bass": "deepcut",
    "Margaret Hodges": "deepcut",
    "Margaret Hillis": "deepcut",
-   "Bertina Foltz": "deepcut",
+   "Bertina Foltz": "krillion",
    "Ruth Page": "deepcut",
-   "Bruz Fletcher": "deepcut"
+   "Bruz Fletcher": "deepcut",
+   "Chris Stack": "deepcut"
   }
  },
  "pt-pt2-alumni-division-i-athletes": {
@@ -5696,8 +5889,8 @@
    "Tom Binford": "deepcut",
    "Douglas A. Hicks": "deepcut",
    "John C. Ruckelshaus": "deepcut",
-   "David L. Cornwell": "deepcut",
-   "Allison Brashear": "krillion",
+   "David L. Cornwell": "krillion",
+   "Allison Brashear": "deepcut",
    "Anne Hendricks Bass": "deepcut",
    "Chuck DeVoe": "deepcut",
    "Gertrude Sawyer": "deepcut",
@@ -5714,7 +5907,7 @@
    "Micah Johnson": "deepcut",
    "Kalen Jackson": "deepcut",
    "Casey Foyt": "deepcut",
-   "Neil Funk": "krillion",
+   "Neil Funk": "deepcut",
    "Tom Binford": "deepcut",
    "Chuck DeVoe": "deepcut"
   }
@@ -5722,7 +5915,7 @@
  "pt-pt2-alumni-tudor-hall-alumnae": {
   "tiers": {
    "Ruth Lilly": "plankton",
-   "Janet Flanner": "schooler",
+   "Janet Flanner": "rare",
    "Anne Hendricks Bass": "deepcut",
    "Margaret Hillis": "deepcut",
    "Margaret Hodges": "deepcut",
@@ -5756,20 +5949,18 @@
    "The Artisan": "schooler",
    "The Phoenix": "rare",
    "Park Tudor Times": "deepcut",
-   "Annual Report": "deepcut",
-   "Curriculum Guide": "deepcut",
    "Words of War": "deepcut",
    "The Apple Press": "deepcut",
-   "Viewbook": "deepcut",
    "The Park Tudor Story": "deepcut",
    "PT2020": "krillion",
    "Park Tudor School: The First 100 Years": "deepcut",
-   "The Red and Black": "deepcut"
+   "The Red and Black": "deepcut",
+   "Panther Post": "schooler"
   }
  },
  "pt-pt2-arts-publications-student-stage-productions": {
   "tiers": {
-   "You Can't Take It with You": "krillion",
+   "You Can't Take It with You": "deepcut",
    "Mean Girls": "plankton",
    "Firebringer": "rare",
    "Newsies Jr.": "rare",
@@ -5825,10 +6016,10 @@
  "pt-pt2-athletics-history-boys-basketball-state-finals-coaches": {
   "tiers": {
    "Ed Schilling": "plankton",
-   "April McDivitt": "schooler",
+   "April McDivitt": "deepcut",
    "Jim Melton": "deepcut",
    "Joey Burton": "deepcut",
-   "David Dawson": "krillion",
+   "David Dawson": "deepcut",
    "Mike O'Bryan": "deepcut",
    "Nolan Bernard": "deepcut",
    "Lane Waters": "deepcut",
@@ -5895,7 +6086,7 @@
    "Indianapolis Marshall": "deepcut",
    "Providence": "deepcut",
    "Linton-Stockton": "deepcut",
-   "Clarksville": "krillion",
+   "Clarksville": "deepcut",
    "Northeastern": "deepcut",
    "Forest Park": "deepcut",
    "Winchester": "deepcut",
@@ -5944,8 +6135,8 @@
    "2013": "rare",
    "2014": "rare",
    "2015": "schooler",
-   "2016": "schooler",
-   "2017": "schooler",
+   "2016": "rare",
+   "2017": "rare",
    "2018": "plankton"
   }
  },
@@ -6021,8 +6212,8 @@
    "Andrea Calvert-Sanders": "deepcut",
    "Kevin Gill": "deepcut",
    "Spencer Fields": "deepcut",
-   "Bill Burgman": "deepcut",
-   "Bob Hildebrand": "krillion"
+   "Bill Burgman": "krillion",
+   "Bob Hildebrand": "deepcut"
   }
  },
  "pt-pt2-athletics-history-statewide-honors-through-2022": {
@@ -6143,7 +6334,7 @@
  "pt-pt2-clubs-competitions-midwest-prep-hockey-league-schools": {
   "tiers": {
    "Park Tudor": "plankton",
-   "Culver Academies": "plankton",
+   "Culver Academies": "schooler",
    "Lake Forest Academy": "rare",
    "Shady Side Academy": "deepcut",
    "Gilmour Academy": "deepcut",
@@ -6322,7 +6513,7 @@
    "Bay window": "rare",
    "Bronze plaque": "deepcut",
    "Pump house": "deepcut",
-   "Brick entrance piers": "krillion",
+   "Brick entrance piers": "deepcut",
    "Iron chandeliers": "deepcut",
    "Half-timbering": "deepcut",
    "Marble floor": "deepcut",
@@ -6364,12 +6555,12 @@
    "Eli Lilly": "plankton",
    "Ruth Lilly": "schooler",
    "Carlie Irsay-Gordon": "schooler",
-   "Allen W. Clowes": "rare",
+   "Allen W. Clowes": "schooler",
    "Josiah K. Lilly Jr.": "rare",
    "Fredonia Allen": "schooler",
    "H. Roll McLaughlin": "deepcut",
    "Edith Whitehill Clowes": "deepcut",
-   "Charles E. Golden": "krillion",
+   "Charles E. Golden": "deepcut",
    "Otto N. Frenzel II": "deepcut",
    "Henry Hallam Hornbrook": "deepcut"
   }
@@ -6383,7 +6574,7 @@
    "Clemson University": "rare",
    "Duke University": "plankton",
    "Georgia Institute of Technology": "rare",
-   "Southern Methodist University": "krillion",
+   "Southern Methodist University": "deepcut",
    "University of Miami": "schooler",
    "University of North Carolina at Chapel Hill": "schooler",
    "University of Virginia": "rare",
@@ -6413,7 +6604,7 @@
    "Purdue University": "plankton",
    "The Ohio State University": "schooler",
    "University of Illinois": "rare",
-   "University of Michigan": "plankton",
+   "University of Michigan": "schooler",
    "University of Wisconsin": "rare",
    "University of California, Los Angeles": "rare",
    "University of Oregon": "deepcut",
@@ -6438,7 +6629,7 @@
    "Butler University": "schooler",
    "Case Western Reserve University": "deepcut",
    "DePauw University": "rare",
-   "Goshen College": "krillion",
+   "Goshen College": "deepcut",
    "Indiana University Bloomington": "plankton",
    "Indiana University Indianapolis": "deepcut",
    "Indiana University Kokomo": "deepcut",
@@ -6487,7 +6678,7 @@
    "American Musical and Dramatic Academy": "deepcut",
    "American University": "deepcut",
    "Amherst College": "deepcut",
-   "Anna Maria College": "krillion",
+   "Anna Maria College": "deepcut",
    "Bates College": "deepcut",
    "Berklee College of Music": "deepcut",
    "Boston College": "rare",
@@ -6557,8 +6748,8 @@
    "Butler University": "plankton",
    "DePauw University": "schooler",
    "Franklin College": "deepcut",
-   "Goshen College": "deepcut",
-   "Holy Cross College": "krillion",
+   "Goshen College": "krillion",
+   "Holy Cross College": "deepcut",
    "Indiana State University": "deepcut",
    "Indiana University Bloomington": "plankton",
    "Indiana University Indianapolis": "rare",
@@ -6638,7 +6829,7 @@
    "Indiana State University": "deepcut",
    "Indiana University Bloomington": "plankton",
    "Indiana University Indianapolis": "deepcut",
-   "Indiana University Kokomo": "krillion",
+   "Indiana University Kokomo": "deepcut",
    "Indiana University Southeast": "deepcut",
    "Judson University": "deepcut",
    "Lake Forest College": "deepcut",
@@ -6688,7 +6879,7 @@
    "Duke University": "plankton",
    "Elon University": "deepcut",
    "Embry-Riddle Aeronautical University": "deepcut",
-   "Florida Gulf Coast University": "krillion",
+   "Florida Gulf Coast University": "deepcut",
    "Furman University": "deepcut",
    "Georgia Institute of Technology": "rare",
    "Hampton University": "deepcut",
@@ -6738,7 +6929,7 @@
    "University of Michigan": "schooler",
    "University of Notre Dame": "schooler",
    "University of Wisconsin": "deepcut",
-   "Wabash College": "krillion",
+   "Wabash College": "deepcut",
    "Washington University in St. Louis": "rare",
    "Clemson University": "deepcut",
    "Duke University": "rare",
@@ -6763,7 +6954,7 @@
    "University of California, Santa Barbara": "deepcut",
    "University of Colorado Boulder": "rare",
    "University of Denver": "deepcut",
-   "University of Hawaii, Manoa": "krillion",
+   "University of Hawaii, Manoa": "deepcut",
    "University of Oregon": "rare",
    "University of Southern California": "schooler",
    "University of Washington": "rare"
@@ -6798,7 +6989,7 @@
    "The Ohio State University": "plankton",
    "Youngstown State University": "deepcut",
    "Louisiana State University": "rare",
-   "California Polytechnic State University, San Luis Obispo": "krillion",
+   "California Polytechnic State University, San Luis Obispo": "deepcut",
    "Colorado State University": "deepcut",
    "San Diego State University": "deepcut"
   }
@@ -6809,7 +7000,7 @@
    "3.0": "schooler",
    "2.0": "rare",
    "1.0": "rare",
-   "3.667": "krillion",
+   "3.667": "deepcut",
    "3.333": "deepcut",
    "2.667": "deepcut",
    "2.333": "deepcut"
@@ -6839,7 +7030,7 @@
    "National Merit Scholar": "rare",
    "AP Scholar with Honor": "deepcut",
    "AP Scholar with Distinction": "deepcut",
-   "Presidential Scholar Candidate": "krillion",
+   "Presidential Scholar Candidate": "deepcut",
    "Presidential Scholar Semifinalist": "deepcut"
   }
  },
@@ -6852,7 +7043,7 @@
    "University of Georgia": "schooler",
    "University of South Carolina": "deepcut",
    "University of Tennessee": "schooler",
-   "University of Texas": "krillion",
+   "University of Texas": "deepcut",
    "Vanderbilt University": "schooler"
   }
  },
@@ -6899,7 +7090,7 @@
    "Speech": "plankton",
    "Technical Theatre I": "schooler",
    "Repertory Theatre": "rare",
-   "Acting: Text in Performance": "krillion",
+   "Acting: Text in Performance": "deepcut",
    "Technical Theatre II": "rare",
    "Contemporary Theatre Practice": "deepcut",
    "Technical Theatre III": "deepcut",
@@ -6912,7 +7103,7 @@
    "Toby Rogers": "schooler",
    "Dylan Brown": "rare",
    "Mitch Poetter": "rare",
-   "Ann Kizer": "krillion",
+   "Ann Kizer": "deepcut",
    "Brian Clarke": "rare",
    "Jeff Edwards": "deepcut",
    "Michael Bender": "deepcut"
@@ -6931,7 +7122,7 @@
    "Patrick McCue": "deepcut",
    "John Simmonds": "deepcut",
    "Josh Adams": "deepcut",
-   "Andrea Calvert Sanders": "krillion",
+   "Andrea Calvert Sanders": "deepcut",
    "Lisa Trimpe": "deepcut",
    "Steve Curry": "deepcut",
    "Patrick Carlson": "deepcut",
@@ -6945,7 +7136,7 @@
    "Mike Pennington": "deepcut",
    "Michael Hasch": "deepcut",
    "Steve Math": "deepcut",
-   "Candi Parry": "deepcut"
+   "Candi Parry": "krillion"
   }
  },
  "pt-pt3-athletics-fall-head-coaches": {
@@ -6986,7 +7177,7 @@
    "Track & Field": "rare",
    "Swimming & Diving": "deepcut",
    "Softball": "deepcut",
-   "Boys Volleyball": "krillion",
+   "Boys Volleyball": "deepcut",
    "Golf": "deepcut"
   }
  },
@@ -7036,7 +7227,7 @@
    "Swimming & Diving": "rare",
    "Tennis": "rare",
    "Softball": "rare",
-   "Golf": "krillion",
+   "Golf": "deepcut",
    "Boys Volleyball": "deepcut"
   }
  },
@@ -7044,7 +7235,7 @@
   "tiers": {
    "Katie Berline": "deepcut",
    "Kate Broadbent": "deepcut",
-   "Abby Ford": "schooler",
+   "Abby Ford": "deepcut",
    "Emily Groves": "deepcut",
    "Janine Huber": "plankton",
    "Morgan Johnson": "deepcut",
@@ -7082,7 +7273,7 @@
    "Spencer Summerville": "plankton",
    "Shari Sutton": "schooler",
    "April Thomas": "deepcut",
-   "Beth Whitehead": "krillion"
+   "Beth Whitehead": "deepcut"
   }
  },
  "pt-pt3-faculty-coordinators-and-managers": {
@@ -7137,7 +7328,7 @@
    "Emily Groves": "deepcut",
    "Jennifer Gulino": "schooler",
    "Emily Hoff": "plankton",
-   "Jennifer Hufford": "krillion",
+   "Jennifer Hufford": "deepcut",
    "Jennifer Mehringer": "deepcut",
    "Jennifer Nie": "deepcut",
    "Emily Schick": "deepcut",
@@ -7153,7 +7344,10 @@
    "Spencer Summerville": "plankton",
    "Tami Roth": "krillion",
    "Ryan Ritz": "schooler",
-   "Courtney Whitehead": "plankton"
+   "Courtney Whitehead": "plankton",
+   "Drew Bogan": "deepcut",
+   "Charlie Stewart": "deepcut",
+   "Maxwell Johnson": "plankton"
   }
  },
  "pt-pt3-faculty-first-name-double-letter": {
@@ -7237,7 +7431,8 @@
    "Tom McTamney": "deepcut",
    "Liz Odmark": "deepcut",
    "Eli Salatich": "krillion",
-   "Amy Schmidt": "rare"
+   "Amy Schmidt": "rare",
+   "Max Johnson": "plankton"
   }
  },
  "pt-pt3-faculty-grades-1-5-classroom-teachers": {
@@ -7283,7 +7478,7 @@
    "Allison Flook": "deepcut",
    "Katy Gentry McCord": "deepcut",
    "Heather Hohlt": "deepcut",
-   "Tami Hunt": "schooler",
+   "Tami Hunt": "rare",
    "Hope Kerber": "deepcut",
    "Emma Kirby": "deepcut",
    "Laura Murphy": "deepcut",
@@ -7492,7 +7687,7 @@
    "Jennifer Nie": "deepcut",
    "Colin Oakley": "deepcut",
    "Julie Scull": "deepcut",
-   "Jessica Spiars": "krillion",
+   "Jessica Spiars": "deepcut",
    "Nathan Uhl": "plankton"
   }
  },
@@ -7512,7 +7707,8 @@
    "Ryan Ritz": "plankton",
    "Sara South": "deepcut",
    "Spencer Summerville": "plankton",
-   "Shari Sutton": "schooler"
+   "Shari Sutton": "schooler",
+   "Cassie Nelson Craig": "schooler"
   }
  },
  "pt-pt3-faculty-school-administration-page": {
@@ -7556,7 +7752,7 @@
    "Kristy Lynch": "deepcut",
    "Marty Mehringer": "schooler",
    "Dede Moore": "plankton",
-   "Kelly Norton": "krillion"
+   "Kelly Norton": "deepcut"
   }
  },
  "pt-pt3-faculty-technology-staff": {
@@ -7767,7 +7963,7 @@
    "Middle School": "schooler",
    "Frederic M. Ayres Auditorium": "rare",
    "Fine Arts Building": "rare",
-   "Hilbert Early Education Center": "krillion",
+   "Hilbert Early Education Center": "deepcut",
    "Gymnasium": "deepcut"
   }
  },
@@ -7776,7 +7972,7 @@
    "1902": "plankton",
    "1914": "rare",
    "1920": "deepcut",
-   "1923": "krillion",
+   "1923": "deepcut",
    "1929": "deepcut",
    "1966": "deepcut",
    "1967": "deepcut",
@@ -7800,7 +7996,7 @@
    "Carl Fisher": "deepcut",
    "Josiah K. Lilly Jr.": "rare",
    "James Cumming Smith": "deepcut",
-   "Alma Whitford": "krillion",
+   "Alma Whitford": "deepcut",
    "Ann Tudor Allen": "deepcut"
   }
  },
@@ -7810,7 +8006,7 @@
    "Nell Farrar": "deepcut",
    "Florence J. Morgan": "deepcut",
    "Hazel McKee": "deepcut",
-   "I. Hilda Stewart": "schooler",
+   "I. Hilda Stewart": "deepcut",
    "Patricia J. Fulton": "deepcut",
    "Alma Whitford": "deepcut",
    "James T. Barrett": "deepcut",
@@ -7868,7 +8064,7 @@
    "Max Johnson": "plankton",
    "Charlie Stewart": "deepcut",
    "Joshua Kelly": "deepcut",
-   "Dwayne Cobb": "schooler",
+   "Dwayne Cobb": "rare",
    "TJ Whiteman": "deepcut",
    "Megan Parcell": "rare",
    "Allison Harvey": "deepcut",
@@ -7887,7 +8083,7 @@
    "Arsenal Tech": "rare",
    "Riverside": "deepcut",
    "Anderson Prep Academy": "deepcut",
-   "Greenwood": "krillion"
+   "Greenwood": "deepcut"
   }
  },
  "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026": {
@@ -7900,13 +8096,13 @@
    "Ben Davis": "deepcut",
    "Hamilton Heights": "deepcut",
    "Tri-West": "deepcut",
-   "Greenfield-Central": "krillion",
+   "Greenfield-Central": "deepcut",
    "Kokomo": "deepcut"
   }
  },
  "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026": {
   "tiers": {
-   "Shortridge": "plankton",
+   "Shortridge": "schooler",
    "University": "plankton",
    "Herron": "schooler",
    "Heritage Christian": "schooler",
@@ -7921,7 +8117,7 @@
    "Southport": "deepcut",
    "Hamilton Heights": "deepcut",
    "Oldenburg Academy": "deepcut",
-   "Lawrenceburg": "krillion"
+   "Lawrenceburg": "deepcut"
   }
  },
  "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026": {
@@ -7937,7 +8133,7 @@
    "Phalen Leadership Academy": "deepcut",
    "Victory College Prep": "deepcut",
    "Traders Point Christian": "deepcut",
-   "Central Christian Academy": "krillion"
+   "Central Christian Academy": "deepcut"
   }
  },
  "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026": {
@@ -7945,13 +8141,14 @@
    "Cardinal Ritter": "schooler",
    "University": "plankton",
    "Heritage Christian": "schooler",
-   "Guerin Catholic": "rare",
+   "Guerin Catholic": "schooler",
    "Indianapolis Lutheran": "rare",
-   "Monrovia": "krillion",
+   "Monrovia": "deepcut",
    "North Central": "schooler",
    "Carmel": "schooler",
-   "Mishawaka Marian": "deepcut",
-   "South Bend Saint Joseph": "deepcut"
+   "Mishawaka Marian": "krillion",
+   "South Bend Saint Joseph": "deepcut",
+   "Brebeuf Jesuit": "plankton"
   }
  },
  "pt-pt3-student-life-annual-arts-performances": {
@@ -7993,7 +8190,7 @@
    "7th/8th Girls": "deepcut",
    "6th Grade Boys": "deepcut",
    "6th Grade Girls": "deepcut",
-   "JV White Boys": "krillion"
+   "JV White Boys": "deepcut"
   }
  },
  "pt-pt3-student-life-business-law-politics-clubs": {
@@ -8066,7 +8263,7 @@
    "44": "plankton",
    "68": "rare",
    "80": "deepcut",
-   "5 million": "krillion"
+   "5 million": "deepcut"
   }
  },
  "pt-pt3-student-life-janet-flanner-visiting-artists": {
@@ -8076,7 +8273,7 @@
    "Ted Somerville": "deepcut",
    "Eric Esau": "deepcut",
    "Douglas Haines": "deepcut",
-   "Sarah Urist Green": "schooler",
+   "Sarah Urist Green": "deepcut",
    "Nicholas Livanos": "deepcut",
    "Julia Reich": "deepcut",
    "Marianne Williams Tobias": "deepcut",
@@ -8126,7 +8323,7 @@
    "Family style lunch": "deepcut",
    "Music program performances": "deepcut",
    "Community Meetings": "deepcut",
-   "After School Exploration classes": "krillion",
+   "After School Exploration classes": "deepcut",
    "Global Exchange Program with Uruguay": "deepcut",
    "The Learning Curve": "deepcut"
   }
@@ -8143,7 +8340,7 @@
    "Private Study in Music": "deepcut",
    "The Young Strings Program": "deepcut",
    "Music Readiness Program": "deepcut",
-   "Renaissance Ensemble": "krillion"
+   "Renaissance Ensemble": "deepcut"
   }
  },
  "pt-pt3-student-life-service-and-health-clubs": {
@@ -8170,6 +8367,505 @@
    "Muslim Student Union": "deepcut",
    "Indian & Pakistani Student Union": "krillion",
    "Christian Student Union": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-baseball-losses-2025-2026": {
+  "tiers": {
+   "University": "plankton",
+   "Guerin Catholic": "schooler",
+   "Decatur Central": "deepcut",
+   "Greencastle": "deepcut",
+   "North Central": "schooler",
+   "Covenant Christian": "rare",
+   "Triton Central": "rare",
+   "Lapel": "deepcut",
+   "Lawrence North": "rare",
+   "Wapahani": "deepcut",
+   "Heritage Christian": "schooler",
+   "Crawfordsville": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-boys-basketball-losses-2025-26": {
+  "tiers": {
+   "North Central": "plankton",
+   "Pike": "schooler",
+   "Roncalli": "rare",
+   "Lawrence Central": "rare",
+   "Lawrence North": "schooler",
+   "Brebeuf Jesuit": "plankton",
+   "Bishop Chatard": "schooler",
+   "Terre Haute North Vigo": "deepcut",
+   "Cardinal Ritter": "schooler"
+  }
+ },
+ "pt-pt4-athletics-boys-basketball-regional-and-later-wins": {
+  "tiers": {
+   "South Newton": "deepcut",
+   "South Ripley": "deepcut",
+   "Winchester": "deepcut",
+   "Forest Park": "deepcut",
+   "Centerville": "deepcut",
+   "Hammond Bishop Noll": "rare",
+   "Union County": "deepcut",
+   "Speedway": "deepcut",
+   "Providence": "deepcut",
+   "Bowman Academy": "rare",
+   "Crispus Attucks": "plankton",
+   "Clarksville": "deepcut",
+   "Westview": "deepcut",
+   "Northeastern": "deepcut",
+   "Linton-Stockton": "deepcut",
+   "Frankton": "rare",
+   "Irvington Preparatory Academy": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-boys-basketball-sectional-wins": {
+  "tiers": {
+   "Indiana School for the Deaf": "rare",
+   "North Central": "schooler",
+   "Lawrence Central": "rare",
+   "Tri": "deepcut",
+   "Clinton Central": "deepcut",
+   "Rossville": "deepcut",
+   "Cardinal Ritter": "schooler",
+   "Lafayette Central Catholic": "deepcut",
+   "Monrovia": "deepcut",
+   "Heritage Christian": "schooler",
+   "Triton Central": "rare",
+   "Speedway": "rare",
+   "Indian Creek": "deepcut",
+   "Guerin Catholic": "rare",
+   "Scecina": "schooler",
+   "George Washington": "rare",
+   "Indianapolis Marshall": "deepcut",
+   "Broad Ripple": "rare",
+   "Shortridge": "schooler",
+   "Beech Grove": "rare",
+   "Danville": "deepcut",
+   "University": "plankton",
+   "Covenant Christian": "schooler"
+  }
+ },
+ "pt-pt4-athletics-boys-basketball-tournament-exits": {
+  "tiers": {
+   "Howe": "deepcut",
+   "Indianapolis Manual": "deepcut",
+   "Indiana School for the Deaf": "deepcut",
+   "Crispus Attucks": "rare",
+   "Southport": "deepcut",
+   "Lawrence North": "schooler",
+   "North Central": "schooler",
+   "Broad Ripple": "rare",
+   "Blue River Valley": "deepcut",
+   "Lafayette Central Catholic": "deepcut",
+   "Cardinal Ritter": "schooler",
+   "Indian Creek": "deepcut",
+   "Speedway": "rare",
+   "Shenandoah": "deepcut",
+   "Wheeler": "deepcut",
+   "Brebeuf Jesuit": "plankton",
+   "Danville": "deepcut",
+   "Heritage Christian": "schooler",
+   "Covenant Christian": "schooler",
+   "Scecina": "schooler",
+   "Brownstown Central": "krillion"
+  }
+ },
+ "pt-pt4-athletics-boys-lacrosse-losses-2025-2026": {
+  "tiers": {
+   "Bishop Chatard": "schooler",
+   "Brebeuf Jesuit": "plankton",
+   "Brownsburg": "rare",
+   "Oak Park-River Forest": "deepcut",
+   "Heritage Christian": "schooler",
+   "South Bend Saint Joseph": "deepcut",
+   "Noblesville": "schooler",
+   "Libertyville": "deepcut",
+   "North Central": "schooler"
+  }
+ },
+ "pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024": {
+  "tiers": {
+   "Guerin Catholic": "schooler",
+   "Tri-West": "deepcut",
+   "Heritage Christian": "schooler",
+   "Jay County": "deepcut",
+   "West Lafayette": "rare",
+   "University": "plankton",
+   "Scecina": "schooler",
+   "Muncie Burris": "deepcut",
+   "Argos": "krillion",
+   "Faith Christian": "deepcut",
+   "Westview": "deepcut",
+   "Greenwood Christian Academy": "rare",
+   "Liberty Christian": "deepcut",
+   "Carroll": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-boys-soccer-wins-2026": {
+  "tiers": {
+   "International School of Indiana": "schooler",
+   "Covenant Christian": "schooler",
+   "Hamilton Heights": "deepcut",
+   "Heritage Christian": "schooler",
+   "Shortridge": "schooler",
+   "Bishop Chatard": "plankton",
+   "Bethesda Christian": "rare",
+   "Herron": "schooler",
+   "Greenfield-Central": "deepcut",
+   "Pike": "rare"
+  }
+ },
+ "pt-pt4-athletics-boys-tennis-opponents-2025-2026": {
+  "tiers": {
+   "Guerin Catholic": "rare",
+   "Center Grove": "rare",
+   "Fishers": "schooler",
+   "Noblesville": "schooler",
+   "Carmel": "plankton",
+   "International School of Indiana": "schooler",
+   "Brebeuf Jesuit": "plankton",
+   "University": "plankton",
+   "Herron": "schooler",
+   "Shortridge": "schooler"
+  }
+ },
+ "pt-pt4-athletics-football-tournament-opponents-2020-2026": {
+  "tiers": {
+   "Indianapolis Lutheran": "schooler",
+   "Cardinal Ritter": "schooler",
+   "Fountain Central": "deepcut",
+   "Clinton Central": "deepcut",
+   "North Vermillion": "deepcut",
+   "North Judson-San Pierre": "krillion",
+   "Clinton Prairie": "deepcut",
+   "Traders Point Christian": "deepcut",
+   "Sheridan": "rare",
+   "Covenant Christian": "plankton"
+  }
+ },
+ "pt-pt4-athletics-football-wins-2024-2026": {
+  "tiers": {
+   "Tindley": "rare",
+   "Shortridge": "plankton",
+   "Union City": "deepcut",
+   "George Washington": "rare",
+   "Christel House": "deepcut",
+   "Covenant Christian": "schooler",
+   "Purdue Polytechnic": "deepcut",
+   "Greenwood Christian Academy": "deepcut",
+   "Fort Wayne Blackhawk Christian": "deepcut",
+   "South Newton": "deepcut",
+   "Edinburgh": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-head-coaches-since-2000": {
+  "tiers": {
+   "Michael Smiley": "plankton",
+   "J.R. Shelt": "rare",
+   "Azjah Bass": "deepcut",
+   "Tangi Jackson-Nibbs": "deepcut",
+   "Rob Albright": "deepcut",
+   "Dave Heffern": "deepcut",
+   "Barb Skinner": "deepcut",
+   "Bill Silvey": "krillion",
+   "Marc Lickliter": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-losses-2025-26": {
+  "tiers": {
+   "Monrovia": "deepcut",
+   "North Central": "plankton",
+   "Heritage Christian": "schooler",
+   "Warren Central": "rare",
+   "Ben Davis": "rare",
+   "Perry Meridian": "deepcut",
+   "Purdue Polytechnic": "deepcut",
+   "Guerin Catholic": "rare",
+   "Shortridge": "schooler",
+   "Brebeuf Jesuit": "schooler",
+   "Crispus Attucks": "rare"
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-tournament-exits": {
+  "tiers": {
+   "Scecina": "schooler",
+   "Northwest": "deepcut",
+   "Arsenal Tech": "rare",
+   "Cardinal Ritter": "schooler",
+   "Broad Ripple": "deepcut",
+   "Brebeuf Jesuit": "schooler",
+   "North Central": "schooler",
+   "Tri": "deepcut",
+   "Clinton Prairie": "deepcut",
+   "Rossville": "deepcut",
+   "North Putnam": "krillion",
+   "Indian Creek": "deepcut",
+   "Triton Central": "rare",
+   "Heritage Christian": "plankton",
+   "Covenant Christian": "schooler",
+   "Speedway": "rare",
+   "Western Boone": "deepcut",
+   "University": "schooler",
+   "Sheridan": "deepcut",
+   "Monrovia": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-tournament-wins": {
+  "tiers": {
+   "Crispus Attucks": "rare",
+   "Northwest": "deepcut",
+   "Lapel": "deepcut",
+   "Blue River Valley": "deepcut",
+   "Tri": "deepcut",
+   "Wapahani": "deepcut",
+   "Indian Creek": "deepcut",
+   "Speedway": "rare",
+   "Cardinal Ritter": "rare",
+   "Scecina": "schooler",
+   "Guerin Catholic": "rare",
+   "Indianapolis Marshall": "deepcut",
+   "Shortridge": "schooler",
+   "Heritage Christian": "plankton",
+   "Howe": "deepcut",
+   "Broad Ripple": "deepcut",
+   "Arlington": "deepcut",
+   "Cascade": "deepcut",
+   "Western Boone": "deepcut",
+   "Covenant Christian": "schooler",
+   "Riverside": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-basketball-wins-2025-26": {
+  "tiers": {
+   "Covenant Christian": "plankton",
+   "Southport": "deepcut",
+   "Herron": "schooler",
+   "Tindley": "deepcut",
+   "Greenwood": "deepcut",
+   "Richmond": "deepcut",
+   "Beech Grove": "rare",
+   "Bethesda Christian": "rare",
+   "Anderson Preparatory Academy": "deepcut",
+   "Greenwood Christian Academy": "deepcut",
+   "Arsenal Tech": "rare",
+   "Riverside": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-lacrosse-losses-2026": {
+  "tiers": {
+   "Cathedral": "plankton",
+   "Zionsville": "schooler",
+   "Hamilton Southeastern": "schooler",
+   "Crown Point": "deepcut",
+   "Brownsburg": "rare",
+   "Brebeuf Jesuit": "plankton",
+   "Heritage Christian": "schooler",
+   "Culver": "deepcut",
+   "Bishop Chatard": "schooler",
+   "Westfield": "schooler",
+   "Evansville Memorial": "deepcut",
+   "Carmel": "plankton"
+  }
+ },
+ "pt-pt4-athletics-girls-soccer-losses-2024-2026": {
+  "tiers": {
+   "Mt. Vernon": "krillion",
+   "Lawrence North": "rare",
+   "Guerin Catholic": "schooler",
+   "Brownsburg": "rare",
+   "Zionsville": "schooler",
+   "Cathedral": "plankton",
+   "Center Grove": "rare",
+   "Mishawaka Marian": "deepcut",
+   "Fishers": "schooler",
+   "Bishop Chatard": "schooler",
+   "Brebeuf Jesuit": "plankton"
+  }
+ },
+ "pt-pt4-athletics-girls-soccer-title-run-wins": {
+  "tiers": {
+   "Lapel": "deepcut",
+   "Heritage Christian": "plankton",
+   "Muncie Burris": "deepcut",
+   "Bethesda Christian": "rare",
+   "Evansville Mater Dei": "deepcut",
+   "Fort Wayne Canterbury": "rare",
+   "Scecina": "schooler",
+   "Greenwood Christian Academy": "deepcut",
+   "Covenant Christian": "schooler",
+   "Indianapolis Lutheran": "rare",
+   "Triton Central": "deepcut",
+   "Southmont": "krillion",
+   "Evansville Day": "deepcut",
+   "Lafayette Central Catholic": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-swimming-sectional-2026-behind": {
+  "tiers": {
+   "Ben Davis": "rare",
+   "Speedway": "rare",
+   "Tri-West": "krillion",
+   "Herron": "schooler",
+   "Shortridge": "plankton",
+   "Covenant Christian": "schooler",
+   "Cardinal Ritter": "schooler",
+   "Decatur Central": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-swimming-state-finals-2026-ahead": {
+  "tiers": {
+   "Carmel": "plankton",
+   "Carroll": "deepcut",
+   "Fishers": "schooler",
+   "Zionsville": "schooler",
+   "Penn": "krillion",
+   "Hamilton Southeastern": "schooler",
+   "Chesterton": "deepcut",
+   "Valparaiso": "deepcut",
+   "Center Grove": "rare",
+   "Munster": "deepcut",
+   "North Central": "schooler",
+   "Homestead": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-tennis-sectional-years-2009-2026": {
+  "tiers": {
+   "2009": "deepcut",
+   "2010": "deepcut",
+   "2013": "deepcut",
+   "2014": "deepcut",
+   "2016": "deepcut",
+   "2017": "deepcut",
+   "2018": "rare",
+   "2019": "rare",
+   "2021": "rare",
+   "2022": "rare",
+   "2023": "schooler",
+   "2024": "plankton",
+   "2026": "rare"
+  }
+ },
+ "pt-pt4-athletics-girls-volleyball-losses-2025-2026": {
+  "tiers": {
+   "Sheridan": "deepcut",
+   "Cardinal Ritter": "schooler",
+   "Union County": "krillion",
+   "Scecina": "schooler",
+   "Horizon Christian": "deepcut",
+   "Covenant Christian": "schooler",
+   "Shortridge": "rare",
+   "Decatur Central": "deepcut",
+   "Lawrence Central": "rare",
+   "Heritage Christian": "schooler",
+   "Herron": "rare",
+   "University": "plankton",
+   "Warren Central": "rare",
+   "Bishop Chatard": "schooler",
+   "Southport": "deepcut",
+   "Monrovia": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-girls-volleyball-wins-2026": {
+  "tiers": {
+   "International School of Indiana": "schooler",
+   "Providence Cristo Rey": "deepcut",
+   "Speedway": "deepcut",
+   "Bethesda Christian": "rare",
+   "Herron": "schooler",
+   "Phalen Leadership Academy": "deepcut",
+   "Shortridge": "schooler",
+   "Arsenal Tech": "rare",
+   "Anderson Preparatory Academy": "deepcut",
+   "University": "plankton",
+   "Clinton Central": "deepcut",
+   "Indiana School for the Deaf": "rare",
+   "Warren Central": "rare",
+   "Victory College Prep": "deepcut",
+   "Riverside": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-golf-courses-2024-2026": {
+  "tiers": {
+   "Coffin Golf Club": "plankton",
+   "Maple Creek Golf Club": "rare",
+   "Edgewood Golf Club": "krillion",
+   "Eagle Creek Golf Club": "schooler",
+   "Smock Golf Club": "rare",
+   "South Grove Golf Course": "rare",
+   "Saddlebrook Golf Course": "deepcut",
+   "Wood Wind Golf Club": "rare",
+   "Sarah Shank Golf Course": "rare",
+   "The Players Club": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-lacrosse-out-of-state-opponents": {
+  "tiers": {
+   "Oak Park-River Forest": "deepcut",
+   "Nazareth Academy": "deepcut",
+   "Libertyville": "deepcut",
+   "Lane Tech": "plankton",
+   "Maine South": "deepcut",
+   "Ravenwood": "deepcut",
+   "Franklin": "deepcut",
+   "Harpeth Hall": "deepcut",
+   "St. Ursula Academy": "deepcut",
+   "Bloomington Central Catholic": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-soccer-tournament-exits-2019-2026": {
+  "tiers": {
+   "Lakewood Park Christian": "deepcut",
+   "Heritage Christian": "schooler",
+   "Westview": "deepcut",
+   "Bethany Christian": "krillion",
+   "Fort Wayne Concordia Lutheran": "deepcut",
+   "Guerin Catholic": "schooler",
+   "Lafayette Central Catholic": "deepcut",
+   "Brebeuf Jesuit": "plankton",
+   "Mishawaka Marian": "deepcut"
+  }
+ },
+ "pt-pt4-athletics-softball-wins-2022-2026": {
+  "tiers": {
+   "Shortridge": "plankton",
+   "Providence Cristo Rey": "rare",
+   "Horizon Christian": "deepcut",
+   "Liberty Christian": "deepcut",
+   "Arsenal Tech": "schooler",
+   "Traders Point Christian": "deepcut",
+   "Riverside": "deepcut",
+   "Greenwood Christian Academy": "deepcut",
+   "Bethesda Christian": "rare",
+   "Indiana School for the Deaf": "rare",
+   "Irvington Preparatory Academy": "deepcut",
+   "Crispus Attucks": "rare"
+  }
+ },
+ "pt-pt4-athletics-tennis-postseason-wins-2009-2026": {
+  "tiers": {
+   "International School of Indiana": "schooler",
+   "Pike": "rare",
+   "Brebeuf Jesuit": "plankton",
+   "Arsenal Tech": "deepcut",
+   "Perry Meridian": "rare",
+   "Plainfield": "deepcut",
+   "Brownsburg": "rare",
+   "Covenant Christian": "rare",
+   "Lebanon": "deepcut",
+   "Terre Haute South": "deepcut",
+   "Ben Davis": "rare",
+   "Zionsville": "schooler",
+   "Avon": "rare",
+   "Terre Haute North Vigo": "deepcut",
+   "Richmond": "deepcut",
+   "Franklin Community": "deepcut",
+   "Center Grove": "rare",
+   "Fountain Central": "krillion",
+   "Centerville": "deepcut",
+   "Cardinal Ritter": "rare",
+   "East Central": "deepcut",
+   "South Vermillion": "deepcut"
   }
  }
 }

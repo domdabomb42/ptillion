@@ -1,18 +1,18 @@
 {
- "batchCount": 27,
- "questions": 325,
- "answers": 6872,
+ "batchCount": 30,
+ "questions": 355,
+ "answers": 7344,
  "workbookAnswers": 2068,
  "workbookAnswersMatchedThroughRename": 80,
  "newAnswers": 4804,
  "donorBatches": 2,
  "skippedRosterQuestions": 0,
- "stagedQuestions": 325,
+ "stagedQuestions": 354,
  "files": [
   {
    "file": "batch-01.json",
-   "questions": 14,
-   "answers": 252,
+   "questions": 12,
+   "answers": 213,
    "donor": false
   },
   {
@@ -35,14 +35,14 @@
   },
   {
    "file": "batch-05.json",
-   "questions": 14,
-   "answers": 255,
+   "questions": 12,
+   "answers": 214,
    "donor": false
   },
   {
    "file": "batch-06.json",
-   "questions": 9,
-   "answers": 251,
+   "questions": 6,
+   "answers": 192,
    "donor": false
   },
   {
@@ -101,8 +101,8 @@
   },
   {
    "file": "batch-16.json",
-   "questions": 19,
-   "answers": 266,
+   "questions": 17,
+   "answers": 244,
    "donor": false
   },
   {
@@ -149,8 +149,8 @@
   },
   {
    "file": "batch-24.json",
-   "questions": 14,
-   "answers": 252,
+   "questions": 13,
+   "answers": 242,
    "donor": false
   },
   {
@@ -170,6 +170,45 @@
    "questions": 1,
    "answers": 344,
    "donor": true
+  },
+  {
+   "file": "batch-28.json",
+   "questions": 10,
+   "answers": 260,
+   "donor": false
+  },
+  {
+   "file": "batch-29.json",
+   "questions": 19,
+   "answers": 256,
+   "donor": false
+  },
+  {
+   "file": "batch-30.json",
+   "questions": 10,
+   "answers": 127,
+   "donor": false
   }
- ]
+ ],
+ "pt4Merge": {
+  "date": "2026-12-10",
+  "rerated": [
+   "pt-11",
+   "pt-12",
+   "pt-68",
+   "pt-69",
+   "pt-71",
+   "pt-72",
+   "pt-73",
+   "pt-pt-athletics-pt-former-head-coaches",
+   "pt-pt-opponents-boys-golf-opponents",
+   "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026"
+  ],
+  "newBatches": [
+   "batch-28.json",
+   "batch-29.json",
+   "batch-30.json"
+  ],
+  "note": "The re-rated questions were taken out of their old batches and out of all three raters' files for those batches, so each answer has exactly one set of scores. Workbook tiers of their existing answers were carried over from the old batches; answers added in overlays/94-athletics-2.json and every pt4-athletics answer have none."
+ }
 }

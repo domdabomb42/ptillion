@@ -1,0 +1,179 @@
+{
+ "pt-pt4-athletics-girls-swimming-sectional-2026-behind": {
+  "scores": {
+   "Ben Davis": 3,
+   "Speedway": 3,
+   "Tri-West": 2,
+   "Herron": 3,
+   "Shortridge": 3,
+   "Covenant Christian": 3,
+   "Cardinal Ritter": 4,
+   "Decatur Central": 2
+  },
+  "gem": "Covenant Christian"
+ },
+ "pt-pt4-athletics-girls-swimming-state-finals-2026-ahead": {
+  "scores": {
+   "Carmel": 5,
+   "Carroll": 3,
+   "Fishers": 3,
+   "Zionsville": 3,
+   "Penn": 2,
+   "Hamilton Southeastern": 3,
+   "Chesterton": 2,
+   "Valparaiso": 2,
+   "Center Grove": 3,
+   "Munster": 2,
+   "North Central": 4,
+   "Homestead": 2
+  },
+  "gem": "Penn"
+ },
+ "pt-pt4-athletics-girls-tennis-sectional-years-2009-2026": {
+  "scores": {
+   "2009": 2,
+   "2010": 2,
+   "2013": 2,
+   "2014": 2,
+   "2016": 2,
+   "2017": 2,
+   "2018": 2,
+   "2019": 2,
+   "2021": 2,
+   "2022": 2,
+   "2023": 3,
+   "2024": 3,
+   "2026": 3
+  },
+  "gem": "2014"
+ },
+ "pt-pt4-athletics-girls-volleyball-losses-2025-2026": {
+  "scores": {
+   "Sheridan": 2,
+   "Cardinal Ritter": 4,
+   "Union County": 2,
+   "Scecina": 4,
+   "Horizon Christian": 2,
+   "Covenant Christian": 3,
+   "Shortridge": 3,
+   "Decatur Central": 2,
+   "Lawrence Central": 3,
+   "Heritage Christian": 4,
+   "Herron": 3,
+   "University": 4,
+   "Warren Central": 3,
+   "Bishop Chatard": 4,
+   "Southport": 2,
+   "Monrovia": 2
+  },
+  "gem": "Cardinal Ritter"
+ },
+ "pt-pt4-athletics-girls-volleyball-wins-2026": {
+  "scores": {
+   "International School of Indiana": 4,
+   "Providence Cristo Rey": 2,
+   "Speedway": 2,
+   "Bethesda Christian": 2,
+   "Herron": 3,
+   "Phalen Leadership Academy": 1,
+   "Shortridge": 3,
+   "Arsenal Tech": 2,
+   "Anderson Preparatory Academy": 2,
+   "University": 4,
+   "Clinton Central": 2,
+   "Indiana School for the Deaf": 3,
+   "Warren Central": 2,
+   "Victory College Prep": 1,
+   "Riverside": 2
+  },
+  "gem": "Phalen Leadership Academy"
+ },
+ "pt-pt4-athletics-golf-courses-2024-2026": {
+  "scores": {
+   "Coffin Golf Club": 4,
+   "Maple Creek Golf Club": 3,
+   "Edgewood Golf Club": 2,
+   "Eagle Creek Golf Club": 3,
+   "Smock Golf Club": 3,
+   "South Grove Golf Course": 3,
+   "Saddlebrook Golf Course": 2,
+   "Wood Wind Golf Club": 3,
+   "Sarah Shank Golf Course": 3,
+   "The Players Club": 2
+  },
+  "gem": "Edgewood Golf Club"
+ },
+ "pt-pt4-athletics-lacrosse-out-of-state-opponents": {
+  "scores": {
+   "Oak Park-River Forest": 2,
+   "Nazareth Academy": 1,
+   "Libertyville": 2,
+   "Lane Tech": 2,
+   "Maine South": 2,
+   "Ravenwood": 1,
+   "Franklin": 2,
+   "Harpeth Hall": 2,
+   "St. Ursula Academy": 1,
+   "Bloomington Central Catholic": 1
+  },
+  "gem": "Harpeth Hall"
+ },
+ "pt-pt4-athletics-soccer-tournament-exits-2019-2026": {
+  "scores": {
+   "Lakewood Park Christian": 2,
+   "Heritage Christian": 4,
+   "Westview": 2,
+   "Bethany Christian": 2,
+   "Fort Wayne Concordia Lutheran": 2,
+   "Guerin Catholic": 4,
+   "Lafayette Central Catholic": 2,
+   "Brebeuf Jesuit": 4,
+   "Mishawaka Marian": 2
+  },
+  "gem": "Lafayette Central Catholic"
+ },
+ "pt-pt4-athletics-softball-wins-2022-2026": {
+  "scores": {
+   "Shortridge": 4,
+   "Providence Cristo Rey": 2,
+   "Horizon Christian": 2,
+   "Liberty Christian": 2,
+   "Arsenal Tech": 3,
+   "Traders Point Christian": 2,
+   "Riverside": 2,
+   "Greenwood Christian Academy": 2,
+   "Bethesda Christian": 2,
+   "Indiana School for the Deaf": 3,
+   "Irvington Preparatory Academy": 2,
+   "Crispus Attucks": 2
+  },
+  "gem": "Indiana School for the Deaf"
+ },
+ "pt-pt4-athletics-tennis-postseason-wins-2009-2026": {
+  "scores": {
+   "International School of Indiana": 4,
+   "Pike": 3,
+   "Brebeuf Jesuit": 5,
+   "Arsenal Tech": 2,
+   "Perry Meridian": 3,
+   "Plainfield": 2,
+   "Brownsburg": 3,
+   "Covenant Christian": 3,
+   "Lebanon": 2,
+   "Terre Haute South": 2,
+   "Ben Davis": 3,
+   "Zionsville": 3,
+   "Avon": 3,
+   "Terre Haute North Vigo": 2,
+   "Richmond": 2,
+   "Franklin Community": 2,
+   "Center Grove": 3,
+   "Fountain Central": 2,
+   "Centerville": 2,
+   "Cardinal Ritter": 3,
+   "East Central": 2,
+   "South Vermillion": 2
+  },
+  "gem": "Franklin Community"
+ }
+}

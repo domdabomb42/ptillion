@@ -2,26 +2,42 @@
  "_note": "Hand corrections to tiers, applied last (after 95-rarity.json and 96-renames.json). Tiers only: this file never adds, removes, renames or aliases anything. Each entry is a case a sceptical read of the rated bank found: a name students know that the raters scored too rare for one prompt, or a krillion that was moved. Every patch carries a \"_reasons\" map with one line per answer. Answers are keyed by the name they have in the built bank. research/rarity/scripts/self-check.mjs reads this file and expects exactly these tiers; research/rarity/report.md lists them under \"Hand corrections\". Five entries were removed when the tier script gained its division step (research/rarity/report.md, step 2), because the script now gives the same or a better-founded tier by rule: Nisha Padhye in pt-5, T.J. Gee and Laura Gellin in the last-name-starts-with-G question, Courtney Whitehead and Mary McGonagle in the Director question (the Director of Lower School is meant to be a rare answer for Upper School players).",
  "pt-5": {
   "_reasons": {
-   "Les McSparrin": "Science Department Chair in the faculty directory and schooler or plankton in the other subject and Upper School lists; the division step lifts him from deepcut to rare here (final 2.51), still one step short."
+   "Les McSparrin": "Science Department Chair in the faculty directory and schooler or plankton in the other subject and Upper School lists; the division step lifts him from deepcut to rare here (final 2.51), still one step short.",
+   "Nisha Padhye": "Final review: the Upper School chemistry teacher should not sit below the Middle School and Lower School science teachers (Lizzie Muller, Kirsten Edwards) in this question."
   },
   "tiers": {
-   "Les McSparrin": "schooler"
+   "Les McSparrin": "schooler",
+   "Nisha Padhye": "schooler"
   }
  },
  "pt-pt-faculty-director-in-job-title": {
   "_reasons": {
-   "Nicole Tremblay": "Theatre Director and Upper School drama teacher in the faculty directory; all three raters scored her 1 for this prompt, so even after the division step she is a deepcut here (final 1.98)."
+   "Nicole Tremblay": "Theatre Director and Upper School drama teacher in the faculty directory; all three raters scored her 1 for this prompt, so even after the division step she is a deepcut here (final 1.98).",
+   "Mitch Poetter": "Final review: Mitch Poetter works in the athletics or wellness office Upper Schoolers deal with; the owner's workbook has the name plankton or schooler in the letter questions, and the division step does not move this group.",
+   "Brian Clarke": "Final review: Brian Clarke works in the athletics or wellness office Upper Schoolers deal with; the owner's workbook has the name plankton or schooler in the letter questions, and the division step does not move this group.",
+   "Ann Kizer": "Final review: Ann Kizer works in the athletics or wellness office Upper Schoolers deal with; the owner's workbook has the name plankton or schooler in the letter questions, and the division step does not move this group.",
+   "Spencer Summerville": "Final review: Assistant Director of the Upper School and the football coach; plankton in the Upper School lists, rare here only on this prompt's scores (final 3.12, just under the cut-off)."
   },
   "tiers": {
-   "Nicole Tremblay": "rare"
+   "Nicole Tremblay": "rare",
+   "Mitch Poetter": "rare",
+   "Brian Clarke": "rare",
+   "Ann Kizer": "rare",
+   "Spencer Summerville": "schooler"
   }
  },
  "pt-pt3-faculty-upper-school-teachers": {
   "_reasons": {
-   "Joseph Fumusa": "Plankton or schooler in every other question he is in, plankton in the history-teacher question; rare only here. The division step does not apply in this question because every answer is an Upper School teacher."
+   "Joseph Fumusa": "Plankton or schooler in every other question he is in, plankton in the history-teacher question; rare only here. The division step does not apply in this question because every answer is an Upper School teacher.",
+   "Rebecca Belu-Henss": "Final review: every answer here is an Upper School teacher, so none should be below rare; the division step does not apply in this question.",
+   "Madilyn Wincek": "Final review: every answer here is an Upper School teacher, so none should be below rare; the division step does not apply in this question.",
+   "Emma DePrez": "Final review: every answer here is an Upper School teacher, so none should be below rare; the division step does not apply in this question."
   },
   "tiers": {
-   "Joseph Fumusa": "schooler"
+   "Joseph Fumusa": "schooler",
+   "Rebecca Belu-Henss": "rare",
+   "Madilyn Wincek": "rare",
+   "Emma DePrez": "rare"
   }
  },
  "pt-24": {
@@ -50,16 +66,6 @@
   "tiers": {
    "Hilbert Early Education Center": "rare",
    "Foster Hall": "rare"
-  }
- },
- "pt-pt3-history-history-page-buildings": {
-  "_reasons": {
-   "Hilbert Early Education Center": "Same building as in pt-25, where it is now rare; the sceptical read found it too well known to be the krillion.",
-   "Gymnasium": "Takes the krillion from the Hilbert Early Education Center: lowest-scored remaining answer (final 1.67)."
-  },
-  "tiers": {
-   "Hilbert Early Education Center": "rare",
-   "Gymnasium": "krillion"
   }
  },
  "pt-22": {
@@ -91,17 +97,123 @@
    "Ruth's Chris Steakhouse": "Sceptical read: Ruth's Chris Steakhouse is a name students know; deepcut was too rare for the restaurant list.",
    "Church's Chicken": "Sceptical read: Church's Chicken is a name students know; deepcut was too rare for the restaurant list.",
    "Puccini's Pizza Pasta": "Sceptical read: Puccini's Pizza Pasta is a name students know; deepcut was too rare for the restaurant list.",
-   "Poke Bros": "Sceptical read: Poke Bros is a name students know; deepcut was too rare for the restaurant list."
+   "Poke Bros": "Sceptical read: Poke Bros is a name students know; deepcut was too rare for the restaurant list.",
+   "Aroma": "Final review: the owner's workbook tier; its only confirmed location is downtown, about 9 miles away (research/restaurants-status-3.json), so it should not be the 100-point answer. Whether it stays at all is for the owner.",
+   "Shalimar Indian Restaurant": "Final review: takes the krillion from Aroma: open at 1043 Broad Ripple Ave, about 1.7 miles (research/restaurants-status-2.json), final 1.13."
   },
   "tiers": {
    "Ruth's Chris Steakhouse": "rare",
    "Church's Chicken": "rare",
    "Puccini's Pizza Pasta": "rare",
-   "Poke Bros": "rare"
+   "Poke Bros": "rare",
+   "Aroma": "deepcut",
+   "Shalimar Indian Restaurant": "krillion"
+  }
+ },
+ "pt-7": {
+  "_reasons": {
+   "Indiana School for the Deaf": "Final review: the owner's workbook has it schooler and it is rare in the other opponent questions; it was the krillion on one gem vote although Western Boone scored lower.",
+   "Western Boone": "Final review: takes the krillion from Indiana School for the Deaf: the lowest final score of the question (1.42)."
+  },
+  "tiers": {
+   "Indiana School for the Deaf": "rare",
+   "Western Boone": "krillion"
+  }
+ },
+ "pt-15": {
+  "_reasons": {
+   "Indiana School for the Deaf": "Final review: rare in pt-7, pt-11 and pt-73; the krillion moves to an answer nobody would think of.",
+   "Liberty Christian": "Final review: takes the krillion from Indiana School for the Deaf: among the lowest finals of the question (1.11) and not well known elsewhere."
+  },
+  "tiers": {
+   "Indiana School for the Deaf": "rare",
+   "Liberty Christian": "krillion"
+  }
+ },
+ "pt-pt2-arts-publications-school-publications": {
+  "_reasons": {
+   "The Tribune": "Final review: named only by the Wikipedia infobox and possibly a former title (research/student-life-campus.json); students know the paper as Panther Post.",
+   "Panther Post": "Final review: the student newspaper on the school's club list; the name students give first once The Tribune is rare."
+  },
+  "tiers": {
+   "The Tribune": "rare",
+   "Panther Post": "plankton"
+  }
+ },
+ "pt-pt-academics-visual-arts-classes": {
+  "_reasons": {
+   "Studio 72": "Final review: a student sports-media program students know by name, rare in pt-22 by an earlier hand correction.",
+   "Comics and Graphic Novels": "Final review: takes the krillion from Studio 72: lowest final among the real classes (1.33)."
+  },
+  "tiers": {
+   "Studio 72": "rare",
+   "Comics and Graphic Novels": "krillion"
+  }
+ },
+ "pt-pt3-student-life-clubs-without-club-in-name": {
+  "_reasons": {
+   "Studio 72": "Final review: Studio 72 is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too.",
+   "Jewish Student Union": "Final review: Jewish Student Union is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too.",
+   "Latino Student Union": "Final review: Latino Student Union is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too.",
+   "Young Democrats": "Final review: Young Democrats is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too.",
+   "Young Republicans": "Final review: Young Republicans is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too.",
+   "Women in Business": "Final review: Women in Business is a club students know by name; rare in pt-22 by an earlier hand correction, so it is rare here too."
+  },
+  "tiers": {
+   "Studio 72": "rare",
+   "Jewish Student Union": "rare",
+   "Latino Student Union": "rare",
+   "Young Democrats": "rare",
+   "Young Republicans": "rare",
+   "Women in Business": "rare"
+  }
+ },
+ "pt-pt3-student-life-business-law-politics-clubs": {
+  "_reasons": {
+   "Women in Business": "Final review: a club students know by name, rare in the other club questions."
+  },
+  "tiers": {
+   "Women in Business": "rare"
+  }
+ },
+ "pt-pt3-student-life-arts-spaces-groups-and-programs": {
+  "_reasons": {
+   "Studio 72": "Final review: a student sports-media program students know by name, rare in pt-22."
+  },
+  "tiers": {
+   "Studio 72": "rare"
+  }
+ },
+ "pt-pt-faculty-last-name-starts-with-g": {
+  "_reasons": {
+   "T.J. Gee": "Final review: a Middle School history teacher; he sat a tier above Jennifer Gulino, whom Upper Schoolers deal with for AP testing."
+  },
+  "tiers": {
+   "T.J. Gee": "rare"
+  }
+ },
+ "pt-26": {
+  "_reasons": {
+   "Ted & Debbie Lilly": "Final review: the owner's workbook tier; students naming a donor say Lilly or Irsay, and naming this couple is a lucky guess.",
+   "Sven Dubie": "Final review: the owner's workbook tier; naming a particular teacher as a donor is a lucky guess."
+  },
+  "tiers": {
+   "Ted & Debbie Lilly": "rare",
+   "Sven Dubie": "rare"
+  }
+ },
+ "pt-pt3-athletics-varsity-teams": {
+  "_reasons": {
+   "Boys Track & Field": "Final review: Track & Field is schooler in pt-23 (Name a Park Tudor sport); deepcut was too rare for one of the 21 varsity teams.",
+   "Girls Track & Field": "Final review: Track & Field is schooler in pt-23 (Name a Park Tudor sport); deepcut was too rare for one of the 21 varsity teams."
+  },
+  "tiers": {
+   "Boys Track & Field": "rare",
+   "Girls Track & Field": "rare"
   }
  },
  "_parked": {
-  "_why": "Corrections for two questions that are no longer served (not Park Tudor specific, see research/pt-specific/decisions.md). They are kept here unread; move a patch back to the top level only if its question is served again.",
+  "_why": "Corrections for two questions that are no longer served (not Park Tudor specific, see research/pt-specific/decisions.md). They are kept here unread; move a patch back to the top level only if its question is served again. The history-page-buildings patch was parked when the final review retired that question (src/bank/data/review-retired.json).",
   "pt-indy-places-indianapolis-area-malls": {
    "_reasons": {
     "Eastgate Consumer Mall": "Lowest-scored answer of the question (final 1.00); takes the krillion from Lafayette Square Mall.",
@@ -120,6 +232,16 @@
    "tiers": {
     "Dartmouth College": "deepcut",
     "University of Pennsylvania": "rare"
+   }
+  },
+  "pt-pt3-history-history-page-buildings": {
+   "_reasons": {
+    "Hilbert Early Education Center": "Same building as in pt-25, where it is now rare; the sceptical read found it too well known to be the krillion.",
+    "Gymnasium": "Takes the krillion from the Hilbert Early Education Center: lowest-scored remaining answer (final 1.67)."
+   },
+   "tiers": {
+    "Hilbert Early Education Center": "rare",
+    "Gymnasium": "krillion"
    }
   }
  }

@@ -26,6 +26,8 @@ export const ROLES_FILE = join(ROOT, 'src/bank/data/faculty-roles.json');
 // Questions taken out by a recorded decision (not Park Tudor specific, Lower or Middle School only);
 // written by research/pt-specific/decide.mjs. The tier script copies them into exclude.json.
 export const EDITORIAL_FILE = join(ROOT, 'src/bank/data/disabled-questions.json');
+// Questions retired by the final review; kept by hand, so a run of decide.mjs does not undo them.
+export const REVIEW_RETIRED_FILE = join(ROOT, 'src/bank/data/review-retired.json');
 export const GENERATED_BANK = join(ROOT, 'src/bank/generated/ParkTudorQuestions.next.mjs');
 export const REPORT_JSON = join(RARITY_DIR, 'report.json');
 export const REPORT_MD = join(RARITY_DIR, 'report.md');
@@ -50,13 +52,19 @@ export function facultyRoles() {
   return new Map(readJson(ROLES_FILE).roles.map(role => [normalizeKey(role.name), role]));
 }
 
-/** Map(questionId -> { rule, reason }) for the questions disabled by a recorded decision. */
+/**
+ * Map(questionId -> { rule, reason }) for the questions disabled by a recorded decision: the
+ * judges' decisions in disabled-questions.json, then the final review's in review-retired.json.
+ */
 export function editorialDisabled() {
-  if (!existsSync(EDITORIAL_FILE)) return new Map();
-  return new Map(readJson(EDITORIAL_FILE).questions.map(entry => {
-    if (!entry.id || !entry.rule || !entry.reason) throw new Error(`${EDITORIAL_FILE}: every entry needs id, rule and reason (${JSON.stringify(entry).slice(0, 80)})`);
+  const entries = [EDITORIAL_FILE, REVIEW_RETIRED_FILE].filter(existsSync).flatMap(file => readJson(file).questions.map(entry => {
+    if (!entry.id || !entry.rule || !entry.reason) throw new Error(`${file}: every entry needs id, rule and reason (${JSON.stringify(entry).slice(0, 80)})`);
     return [entry.id, { rule: entry.rule, reason: entry.reason }];
   }));
+  const ids = entries.map(([id]) => id);
+  const twice = ids.find((id, index) => ids.indexOf(id) !== index);
+  if (twice) throw new Error(`${twice} is retired twice, in disabled-questions.json and review-retired.json`);
+  return new Map(entries);
 }
 
 /** Map(questionId -> Map(staged name -> display name)) from the renames overlay. */

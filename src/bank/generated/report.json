@@ -1,8 +1,8 @@
 {
   "totals": {
-    "questions": 217,
-    "answers": 4523,
-    "aliases": 3332
+    "questions": 181,
+    "answers": 4130,
+    "aliases": 4614
   },
   "base": {
     "questions": 79,
@@ -10,26 +10,19 @@
     "aliases": 0
   },
   "added": {
-    "questions": 138,
-    "answers": 2455,
-    "aliases": 3332,
+    "questions": 102,
+    "answers": 2062,
+    "aliases": 4614,
     "questionIds": [
-      "pt-colleges-and-academics-pt-ap-exams-2026",
       "pt-colleges-and-academics-pt-college-matriculation-2022-2026",
       "pt-colleges-and-academics-pt-most-popular-colleges-2022-2026",
-      "pt-park-tudor-deep-cuts-calendar-events-2026-27",
       "pt-park-tudor-deep-cuts-campus-namesakes",
-      "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "pt-park-tudor-deep-cuts-private-study-areas",
       "pt-park-tudor-deep-cuts-state-championship-years",
       "pt-park-tudor-deep-cuts-state-final-opponents",
-      "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
       "pt-pt-academics-advanced-or-seminar-classes",
       "pt-pt-academics-ap-classes",
-      "pt-pt-academics-music-classes-and-ensembles",
       "pt-pt-academics-one-semester-classes",
       "pt-pt-academics-single-word-classes",
-      "pt-pt-academics-upper-level-language-classes",
       "pt-pt-academics-visual-arts-classes",
       "pt-pt-athletics-pt-former-head-coaches",
       "pt-pt-faculty-director-in-job-title",
@@ -38,25 +31,17 @@
       "pt-pt-history-milestone-years",
       "pt-pt-history-notable-alumni",
       "pt-pt-local-parks-within-5-miles",
-      "pt-pt-opponents-baseball-wins-2026",
-      "pt-pt-opponents-boys-basketball-wins-2025-26",
       "pt-pt-opponents-boys-golf-opponents",
-      "pt-pt-opponents-boys-lacrosse-wins-2026",
       "pt-pt-student-life-pt-annual-events-and-traditions",
       "pt-pt-student-life-pt-building-years",
-      "pt-pt2-alumni-alumni-born-1980-or-later",
       "pt-pt2-alumni-arts-and-entertainment-alumni",
       "pt-pt2-alumni-division-i-athletes",
       "pt-pt2-alumni-scholars-leaders-alumni",
-      "pt-pt2-alumni-sports-figures-alumni",
       "pt-pt2-alumni-tudor-hall-alumnae",
       "pt-pt2-arts-publications-arts-events-2022-2026",
       "pt-pt2-arts-publications-school-publications",
-      "pt-pt2-arts-publications-student-stage-productions",
       "pt-pt2-athletics-history-boys-basketball-sectional-years",
-      "pt-pt2-athletics-history-boys-basketball-state-finals-coaches",
       "pt-pt2-athletics-history-boys-basketball-state-finals-players",
-      "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
       "pt-pt2-athletics-history-boys-golf-sectional-years",
       "pt-pt2-athletics-history-boys-soccer-sectional-years",
       "pt-pt2-athletics-history-boys-tennis-state-finals-years",
@@ -71,46 +56,26 @@
       "pt-pt2-clubs-competitions-pt-non-ihsaa-competition-honors",
       "pt-pt2-history-deep-former-campus-sites",
       "pt-pt2-history-deep-foster-hall-and-orchard-people",
-      "pt-pt2-history-deep-foster-hall-features",
       "pt-pt2-history-deep-park-school-alumni",
-      "pt-pt2-history-deep-trustees-and-benefactors",
-      "pt-pt2-programs-numbers-acc-on-matriculation-list",
       "pt-pt2-programs-numbers-ap-exams-by-independent-study-2026",
       "pt-pt2-programs-numbers-big-ten-on-matriculation-list",
-      "pt-pt2-programs-numbers-colleges-class-of-2026",
-      "pt-pt2-programs-numbers-colleges-east-region",
       "pt-pt2-programs-numbers-colleges-in-california-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-in-illinois-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-in-indiana-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-in-massachusetts-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-in-new-york-on-matriculation-list",
       "pt-pt2-programs-numbers-colleges-in-ohio-on-matriculation-list",
-      "pt-pt2-programs-numbers-colleges-midwest-region",
-      "pt-pt2-programs-numbers-colleges-south-region",
-      "pt-pt2-programs-numbers-colleges-two-or-more-class-of-2026",
-      "pt-pt2-programs-numbers-colleges-west-region",
       "pt-pt2-programs-numbers-colleges-with-compass-direction-in-name",
-      "pt-pt2-programs-numbers-colleges-with-state-in-name",
-      "pt-pt2-programs-numbers-gpa-scale-values",
-      "pt-pt2-programs-numbers-graduation-required-courses",
-      "pt-pt2-programs-numbers-profile-honors-and-recognitions",
-      "pt-pt2-programs-numbers-sec-on-matriculation-list",
       "pt-pt2-programs-numbers-states-on-matriculation-list",
-      "pt-pt2-programs-numbers-theatre-and-speech-classes",
-      "pt-pt3-athletics-athletics-department-staff",
       "pt-pt3-athletics-coach-of-the-year",
       "pt-pt3-athletics-fall-head-coaches",
       "pt-pt3-athletics-fall-sports",
-      "pt-pt3-athletics-middle-school-sports",
       "pt-pt3-athletics-teams-with-jv",
       "pt-pt3-athletics-varsity-teams",
-      "pt-pt3-athletics-winter-spring-sports",
       "pt-pt3-faculty-art-theatre-dance-staff",
-      "pt-pt3-faculty-assistant-and-associate-directors",
       "pt-pt3-faculty-coordinators-and-managers",
       "pt-pt3-faculty-counselors-and-psychologists",
       "pt-pt3-faculty-department-chairs-and-division-directors",
-      "pt-pt3-faculty-emily-or-jennifer",
       "pt-pt3-faculty-employees-who-coach",
       "pt-pt3-faculty-first-name-double-letter",
       "pt-pt3-faculty-first-name-eight-letters-or-more",
@@ -121,63 +86,62 @@
       "pt-pt3-faculty-last-name-starts-with-h",
       "pt-pt3-faculty-last-name-starts-with-vowel",
       "pt-pt3-faculty-last-name-ten-letters-or-more",
-      "pt-pt3-faculty-private-lesson-faculty",
       "pt-pt3-faculty-same-initials",
       "pt-pt3-faculty-school-administration-page",
       "pt-pt3-faculty-shared-surnames",
-      "pt-pt3-faculty-specialists-and-officers",
       "pt-pt3-faculty-technology-staff",
-      "pt-pt3-faculty-upper-school-teachers",
       "pt-pt3-faculty-wellness-and-athletics-staff",
       "pt-pt3-faculty-world-language-teachers",
       "pt-pt3-history-board-directors-and-trustees",
       "pt-pt3-history-distinguished-alumni-award",
-      "pt-pt3-history-history-page-buildings",
-      "pt-pt3-history-history-page-milestone-years",
-      "pt-pt3-history-history-page-people",
       "pt-pt3-history-pre-merger-heads",
       "pt-pt3-history-young-alumni-and-phoenix-features",
-      "pt-pt3-maxpreps-basketball-wins-by-20-2025-26",
-      "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026",
-      "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026",
-      "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
       "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026",
       "pt-pt3-student-life-annual-arts-performances",
       "pt-pt3-student-life-arts-spaces-groups-and-programs",
-      "pt-pt3-student-life-basketball-team-levels",
       "pt-pt3-student-life-business-law-politics-clubs",
       "pt-pt3-student-life-clubs-without-club-in-name",
-      "pt-pt3-student-life-fast-facts-numbers",
-      "pt-pt3-student-life-middle-school-clubs-lower-school-activities",
-      "pt-pt3-student-life-music-page-ensembles-and-programs",
       "pt-pt3-student-life-service-and-health-clubs",
-      "pt-pt3-student-life-student-unions-and-alliances"
+      "pt-pt3-student-life-student-unions-and-alliances",
+      "pt-pt4-athletics-boys-basketball-tournament-exits",
+      "pt-pt4-athletics-boys-soccer-tournament-wins-2021-2024",
+      "pt-pt4-athletics-football-tournament-opponents-2020-2026",
+      "pt-pt4-athletics-girls-basketball-head-coaches-since-2000",
+      "pt-pt4-athletics-girls-basketball-tournament-exits",
+      "pt-pt4-athletics-girls-soccer-losses-2024-2026",
+      "pt-pt4-athletics-girls-soccer-title-run-wins",
+      "pt-pt4-athletics-girls-swimming-sectional-2026-behind",
+      "pt-pt4-athletics-girls-swimming-state-finals-2026-ahead",
+      "pt-pt4-athletics-girls-volleyball-losses-2025-2026",
+      "pt-pt4-athletics-golf-courses-2024-2026",
+      "pt-pt4-athletics-soccer-tournament-exits-2019-2026",
+      "pt-pt4-athletics-tennis-postseason-wins-2009-2026"
     ]
   },
   "perCategory": {
     "Faculty & Staff": {
-      "questions": 20,
-      "answers": 273
+      "questions": 15,
+      "answers": 189
     },
     "Athletics": {
-      "questions": 61,
-      "answers": 939
+      "questions": 57,
+      "answers": 1071
     },
     "Academics": {
-      "questions": 39,
-      "answers": 870
+      "questions": 23,
+      "answers": 545
     },
     "Campus & Student Life": {
-      "questions": 21,
-      "answers": 489
+      "questions": 16,
+      "answers": 425
     },
     "History & Legacy": {
-      "questions": 22,
-      "answers": 1051
+      "questions": 17,
+      "answers": 1009
     },
     "First Names": {
-      "questions": 24,
-      "answers": 455
+      "questions": 23,
+      "answers": 445
     },
     "Last Names": {
       "questions": 30,
@@ -198,44 +162,44 @@
       "answers": 160
     },
     "course": {
-      "questions": 17,
-      "answers": 265
+      "questions": 12,
+      "answers": 214
     },
     "donor": {
       "questions": 1,
       "answers": 689
     },
     "event": {
-      "questions": 6,
-      "answers": 73
+      "questions": 5,
+      "answers": 57
     },
     "firstName": {
       "questions": 1,
       "answers": 23
     },
     "generic": {
-      "questions": 23,
-      "answers": 268
+      "questions": 12,
+      "answers": 142
     },
     "person": {
-      "questions": 101,
-      "answers": 1639
+      "questions": 90,
+      "answers": 1534
     },
     "place": {
       "questions": 5,
-      "answers": 77
+      "answers": 78
     },
     "school": {
-      "questions": 48,
-      "answers": 1076
+      "questions": 42,
+      "answers": 1000
     },
     "sport": {
-      "questions": 7,
-      "answers": 85
+      "questions": 5,
+      "answers": 63
     },
     "street": {
       "questions": 1,
-      "answers": 33
+      "answers": 35
     }
   },
   "inputs": {
@@ -261,6 +225,9 @@
       "72-history-site.json",
       "80-sanity.json",
       "90-tiers.json",
+      "94-athletics-2.json",
+      "94-final-review.json",
+      "94-owner.json",
       "95-rarity.json",
       "96-renames.json",
       "97-hand-tiers.json",
@@ -270,7 +237,7 @@
       {
         "file": "colleges-and-academics.json",
         "questionsRead": 12,
-        "questionsServed": 3
+        "questionsServed": 2
       },
       {
         "file": "indiana-history-people.json",
@@ -295,12 +262,12 @@
       {
         "file": "park-tudor-deep-cuts.json",
         "questionsRead": 7,
-        "questionsServed": 7
+        "questionsServed": 3
       },
       {
         "file": "pt-academics.json",
         "questionsRead": 7,
-        "questionsServed": 7
+        "questionsServed": 5
       },
       {
         "file": "pt-athletics.json",
@@ -325,7 +292,7 @@
       {
         "file": "pt-opponents.json",
         "questionsRead": 6,
-        "questionsServed": 4
+        "questionsServed": 1
       },
       {
         "file": "pt-student-life.json",
@@ -335,17 +302,17 @@
       {
         "file": "pt2-alumni.json",
         "questionsRead": 17,
-        "questionsServed": 6
+        "questionsServed": 4
       },
       {
         "file": "pt2-arts-publications.json",
         "questionsRead": 4,
-        "questionsServed": 3
+        "questionsServed": 2
       },
       {
         "file": "pt2-athletics-history.json",
         "questionsRead": 15,
-        "questionsServed": 15
+        "questionsServed": 13
       },
       {
         "file": "pt2-clubs-competitions.json",
@@ -355,37 +322,42 @@
       {
         "file": "pt2-history-deep.json",
         "questionsRead": 7,
-        "questionsServed": 5
+        "questionsServed": 3
       },
       {
         "file": "pt2-programs-numbers.json",
         "questionsRead": 23,
-        "questionsServed": 23
+        "questionsServed": 10
       },
       {
         "file": "pt3-athletics.json",
         "questionsRead": 8,
-        "questionsServed": 8
+        "questionsServed": 5
       },
       {
         "file": "pt3-faculty.json",
         "questionsRead": 32,
-        "questionsServed": 25
+        "questionsServed": 20
       },
       {
         "file": "pt3-history.json",
         "questionsRead": 7,
-        "questionsServed": 7
+        "questionsServed": 4
       },
       {
         "file": "pt3-maxpreps.json",
         "questionsRead": 6,
-        "questionsServed": 5
+        "questionsServed": 1
       },
       {
         "file": "pt3-student-life.json",
         "questionsRead": 11,
-        "questionsServed": 10
+        "questionsServed": 6
+      },
+      {
+        "file": "pt4-athletics.json",
+        "questionsRead": 29,
+        "questionsServed": 13
       }
     ],
     "excludedPacks": [
@@ -400,6 +372,7 @@
       "pt-colleges-and-academics-high-school-math-courses",
       "pt-colleges-and-academics-ivy-league-schools",
       "pt-colleges-and-academics-nobel-prize-categories",
+      "pt-colleges-and-academics-pt-ap-exams-2026",
       "pt-colleges-and-academics-sat-act-sections",
       "pt-indiana-history-people-actors-and-entertainers-from-indianapolis",
       "pt-indiana-history-people-athletes-from-indianapolis",
@@ -464,12 +437,22 @@
       "pt-indy-pro-college-sports-pacers-roster-2026-27",
       "pt-indy-pro-college-sports-pacers-top-20-scorers",
       "pt-indy-pro-college-sports-pro-teams-in-indiana",
+      "pt-park-tudor-deep-cuts-calendar-events-2026-27",
+      "pt-park-tudor-deep-cuts-named-administrators-2026-27",
+      "pt-park-tudor-deep-cuts-private-study-areas",
+      "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
+      "pt-pt-academics-music-classes-and-ensembles",
+      "pt-pt-academics-upper-level-language-classes",
       "pt-pt-athletics-pt-alumni-pro-teams",
       "pt-pt-local-north-side-closed-restaurants",
       "pt-pt-local-north-side-neighborhoods",
+      "pt-pt-opponents-baseball-wins-2026",
+      "pt-pt-opponents-boys-basketball-wins-2025-26",
+      "pt-pt-opponents-boys-lacrosse-wins-2026",
       "pt-pt-opponents-football-sectional",
       "pt-pt-opponents-swimming-sectional",
       "pt-pt2-alumni-alumni-books",
+      "pt-pt2-alumni-alumni-born-1980-or-later",
       "pt-pt2-alumni-alumni-colleges",
       "pt-pt2-alumni-alumni-led-organizations",
       "pt-pt2-alumni-alumni-major-honors",
@@ -480,7 +463,11 @@
       "pt-pt2-alumni-micah-johnson-teams",
       "pt-pt2-alumni-midwxst-releases",
       "pt-pt2-alumni-ruth-lilly-colleges",
+      "pt-pt2-alumni-sports-figures-alumni",
+      "pt-pt2-arts-publications-student-stage-productions",
       "pt-pt2-arts-publications-summer-stock-stage-shows",
+      "pt-pt2-athletics-history-boys-basketball-state-finals-coaches",
+      "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
       "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
       "pt-pt2-clubs-competitions-dnd-fifth-edition-classes",
       "pt-pt2-clubs-competitions-indiana-state-speech-debate-events",
@@ -490,16 +477,66 @@
       "pt-pt2-clubs-competitions-un-specialized-agencies",
       "pt-pt2-clubs-competitions-world-chess-champions",
       "pt-pt2-history-deep-catapult-contest-media",
+      "pt-pt2-history-deep-foster-hall-features",
       "pt-pt2-history-deep-fredonia-allen-institutions",
+      "pt-pt2-history-deep-trustees-and-benefactors",
+      "pt-pt2-programs-numbers-acc-on-matriculation-list",
+      "pt-pt2-programs-numbers-colleges-class-of-2026",
+      "pt-pt2-programs-numbers-colleges-east-region",
+      "pt-pt2-programs-numbers-colleges-midwest-region",
+      "pt-pt2-programs-numbers-colleges-south-region",
+      "pt-pt2-programs-numbers-colleges-two-or-more-class-of-2026",
+      "pt-pt2-programs-numbers-colleges-west-region",
+      "pt-pt2-programs-numbers-colleges-with-state-in-name",
+      "pt-pt2-programs-numbers-gpa-scale-values",
+      "pt-pt2-programs-numbers-graduation-required-courses",
+      "pt-pt2-programs-numbers-profile-honors-and-recognitions",
+      "pt-pt2-programs-numbers-sec-on-matriculation-list",
+      "pt-pt2-programs-numbers-theatre-and-speech-classes",
+      "pt-pt3-athletics-athletics-department-staff",
+      "pt-pt3-athletics-middle-school-sports",
+      "pt-pt3-athletics-winter-spring-sports",
       "pt-pt3-faculty-admissions-and-development-staff",
+      "pt-pt3-faculty-assistant-and-associate-directors",
+      "pt-pt3-faculty-emily-or-jennifer",
       "pt-pt3-faculty-grades-1-5-classroom-teachers",
       "pt-pt3-faculty-instructional-assistants",
       "pt-pt3-faculty-kindergarten-teachers",
       "pt-pt3-faculty-lower-school-staff-not-assistants",
       "pt-pt3-faculty-middle-school-staff-not-teachers",
       "pt-pt3-faculty-middle-school-teachers",
+      "pt-pt3-faculty-private-lesson-faculty",
+      "pt-pt3-faculty-specialists-and-officers",
+      "pt-pt3-faculty-upper-school-teachers",
+      "pt-pt3-history-history-page-buildings",
+      "pt-pt3-history-history-page-milestone-years",
+      "pt-pt3-history-history-page-people",
       "pt-pt3-maxpreps-assistant-coaches",
-      "pt-pt3-student-life-janet-flanner-visiting-artists"
+      "pt-pt3-maxpreps-basketball-wins-by-20-2025-26",
+      "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026",
+      "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026",
+      "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
+      "pt-pt3-student-life-basketball-team-levels",
+      "pt-pt3-student-life-fast-facts-numbers",
+      "pt-pt3-student-life-janet-flanner-visiting-artists",
+      "pt-pt3-student-life-middle-school-clubs-lower-school-activities",
+      "pt-pt3-student-life-music-page-ensembles-and-programs",
+      "pt-pt4-athletics-baseball-losses-2025-2026",
+      "pt-pt4-athletics-boys-basketball-losses-2025-26",
+      "pt-pt4-athletics-boys-basketball-regional-and-later-wins",
+      "pt-pt4-athletics-boys-basketball-sectional-wins",
+      "pt-pt4-athletics-boys-lacrosse-losses-2025-2026",
+      "pt-pt4-athletics-boys-soccer-wins-2026",
+      "pt-pt4-athletics-boys-tennis-opponents-2025-2026",
+      "pt-pt4-athletics-football-wins-2024-2026",
+      "pt-pt4-athletics-girls-basketball-losses-2025-26",
+      "pt-pt4-athletics-girls-basketball-tournament-wins",
+      "pt-pt4-athletics-girls-basketball-wins-2025-26",
+      "pt-pt4-athletics-girls-lacrosse-losses-2026",
+      "pt-pt4-athletics-girls-tennis-sectional-years-2009-2026",
+      "pt-pt4-athletics-girls-volleyball-wins-2026",
+      "pt-pt4-athletics-lacrosse-out-of-state-opponents",
+      "pt-pt4-athletics-softball-wins-2022-2026"
     ]
   },
   "disabledQuestions": [
@@ -558,6 +595,13 @@
       "text": "Name a Nobel Prize category.",
       "answers": 6,
       "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. General knowledge, no school link and nothing in the bank to tie it to one."
+    },
+    {
+      "id": "pt-colleges-and-academics-pt-ap-exams-2026",
+      "category": "Academics",
+      "text": "Name an AP exam subject Park Tudor students took in 2026.",
+      "answers": 27,
+      "reason": "Duplicate of pt-pt-academics-ap-classes; the independent-study subjects it adds have their own question."
     },
     {
       "id": "pt-colleges-and-academics-sat-act-sections",
@@ -1008,6 +1052,48 @@
       "reason": "Not about Park Tudor: 3 of 3 judges labelled it generic. State sports trivia. The Park Tudor version is the teams its alumni have played for."
     },
     {
+      "id": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
+      "category": "Campus & Student Life",
+      "text": "Name an event printed on Park Tudor's 2026-27 overview calendar that is not a break, holiday or conference day.",
+      "answers": 20,
+      "reason": "Duplicate of pt-pt-student-life-pt-annual-events-and-traditions, and it rejects Homecoming, the plankton answer of that question. Depends on a calendar document."
+    },
+    {
+      "id": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor staff member printed with a job title in the school's 2026-27 College Profile or its Private Music Study brochure.",
+      "answers": 9,
+      "reason": "Membership depends on two PDFs students never see, and all 9 answers repeat director-in-job-title, counselors-and-psychologists and school-administration-page."
+    },
+    {
+      "id": "pt-park-tudor-deep-cuts-private-study-areas",
+      "category": "Campus & Student Life",
+      "text": "Name an area of study offered through Park Tudor's private music and dance study program.",
+      "answers": 11,
+      "reason": "Not about Park Tudor: generic instrument and dance words for an all-school after-school program Upper Schoolers do not know."
+    },
+    {
+      "id": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
+      "category": "Academics",
+      "text": "Name one of the ten subject-area headings in Park Tudor's Upper School curriculum.",
+      "answers": 10,
+      "reason": "Mostly generic department names (English, Mathematics, Science) that repeat pt-16 to pt-21."
+    },
+    {
+      "id": "pt-pt-academics-music-classes-and-ensembles",
+      "category": "Academics",
+      "text": "Name a Park Tudor music class or ensemble.",
+      "answers": 8,
+      "reason": "Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class), where the missing ensembles were added."
+    },
+    {
+      "id": "pt-pt-academics-upper-level-language-classes",
+      "category": "Academics",
+      "text": "Name a Park Tudor world language class at level IV or higher.",
+      "answers": 8,
+      "reason": "Every answer is also an answer to pt-21 (Name a Park Tudor world languages class)."
+    },
+    {
       "id": "pt-pt-athletics-pt-alumni-pro-teams",
       "category": "History & Legacy",
       "text": "Name a pro sports team that a Park Tudor alum has played for or signed with.",
@@ -1029,6 +1115,27 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt-opponents-baseball-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor baseball team beat in the 2026 season.",
+      "answers": 15,
+      "reason": "Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin."
+    },
+    {
+      "id": "pt-pt-opponents-boys-basketball-wins-2025-26",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team beat in the 2025-26 season.",
+      "answers": 14,
+      "reason": "Season results are a subset of pt-6 (boys basketball opponents); pt-6 and the tournament-exits question are kept."
+    },
+    {
+      "id": "pt-pt-opponents-boys-lacrosse-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys lacrosse team beat in the 2026 season.",
+      "answers": 11,
+      "reason": "Season results that are a subset of pt-69 (boys lacrosse opponents)."
+    },
+    {
       "id": "pt-pt-opponents-football-sectional",
       "category": "Athletics",
       "text": "Name a school in Park Tudor's football sectional in 2025 or 2026.",
@@ -1048,6 +1155,13 @@
       "text": "Name a book written by a Park Tudor or Tudor Hall alum, according to the author's Wikipedia page.",
       "answers": 28,
       "reason": "No answer is commonly known: the best one, \"Saint George and the Dragon\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "id": "pt-pt2-alumni-alumni-born-1980-or-later",
+      "category": "History & Legacy",
+      "text": "Name a Park Tudor alum born in 1980 or later who has a Wikipedia article.",
+      "answers": 12,
+      "reason": "Duplicate: every answer but Midwxst is in pt-pt-history-notable-alumni, where Midwxst was added."
     },
     {
       "id": "pt-pt2-alumni-alumni-colleges",
@@ -1120,11 +1234,39 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (11), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt2-alumni-sports-figures-alumni",
+      "category": "Athletics",
+      "text": "Name a Park Tudor alum who became a pro athlete, a pro sports broadcaster, or an owner or top executive of a pro team (Park School alumni count).",
+      "answers": 11,
+      "reason": "Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+    },
+    {
+      "id": "pt-pt2-arts-publications-student-stage-productions",
+      "category": "Campus & Student Life",
+      "text": "Name a play or musical that Park Tudor Upper School or Middle School students have staged since 2011.",
+      "answers": 9,
+      "reason": "Incomplete: its own notes say most fall plays and several spring musicals were not found, so a student in an unlisted show is marked wrong. pt-pt3-student-life-annual-arts-performances covers the shows."
+    },
+    {
       "id": "pt-pt2-arts-publications-summer-stock-stage-shows",
       "category": "Campus & Student Life",
       "text": "Name a musical that Summer Stock Stage, the teen summer theatre company co-founded by a Park Tudor alum, performed at Park Tudor.",
       "answers": 24,
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the answers come from summerstockstage.com (24), townepost.com (21), tomalvarez.studio (3), broadwayworld.com (1), not from a Park Tudor source."
+    },
+    {
+      "id": "pt-pt2-athletics-history-boys-basketball-state-finals-coaches",
+      "category": "Athletics",
+      "text": "Name an assistant coach, or the 2010 and 2012 head coach, on the Park Tudor boys basketball staff at the 2010, 2012, 2014 or 2015 state finals.",
+      "answers": 11,
+      "reason": "Obscure assistant coaches from a decade ago, and the prompt cannot be shortened without changing the answer set."
+    },
+    {
+      "id": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team played in the IHSAA state tournament in 2010, 2012, 2014 or 2015.",
+      "answers": 21,
+      "reason": "Third all-time boys basketball tournament question; the tournament-exits question is kept."
     },
     {
       "id": "pt-pt2-clubs-competitions-brain-game-champions-1988-2015",
@@ -1190,6 +1332,13 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from en.wikipedia.org (12), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt2-history-deep-foster-hall-features",
+      "category": "Campus & Student Life",
+      "text": "Name an architectural or landscape feature of Foster Hall and its original grounds that is described in the building's National Register nomination.",
+      "answers": 19,
+      "reason": "Generic building vocabulary from a federal nomination form; students guess words without knowing anything about Park Tudor."
+    },
+    {
       "id": "pt-pt2-history-deep-fredonia-allen-institutions",
       "category": "History & Legacy",
       "text": "Name a school, club or building in the life story of Fredonia Allen, the founder of Tudor Hall.",
@@ -1197,11 +1346,144 @@
       "reason": "Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from indyencyclopedia.org (11), not from a Park Tudor source."
     },
     {
+      "id": "pt-pt2-history-deep-trustees-and-benefactors",
+      "category": "History & Legacy",
+      "text": "Name a trustee, board member or major benefactor of Park Tudor, Park School or Tudor Hall who has a Wikipedia or Encyclopedia of Indianapolis biography.",
+      "answers": 11,
+      "reason": "Duplicate of campus-namesakes and the board question, and membership depends on a Wikipedia or Encyclopedia biography."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-acc-on-matriculation-list",
+      "category": "Athletics",
+      "text": "Name an Atlantic Coast Conference (ACC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "answers": 13,
+      "reason": "One of four extra college-list questions; the Big Ten question is kept as the conference question."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-class-of-2026",
+      "category": "Academics",
+      "text": "Name a college that a Park Tudor graduate from the Class of 2026 enrolled at.",
+      "answers": 57,
+      "reason": "Duplicate: a subset of pt-colleges-and-academics-pt-college-matriculation-2022-2026 with the same answers."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-east-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the East region of its 2022-2026 matriculation list.",
+      "answers": 38,
+      "reason": "Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-midwest-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the Midwest region of its 2022-2026 matriculation list.",
+      "answers": 55,
+      "reason": "Duplicates the state questions and the full matriculation list; the profile files the Kentucky colleges under Midwest, so a student who says Kentucky for the South is rejected."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-south-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the South region of its 2022-2026 matriculation list.",
+      "answers": 41,
+      "reason": "Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-two-or-more-class-of-2026",
+      "category": "Academics",
+      "text": "Name a college that two or more Park Tudor graduates from the Class of 2026 enrolled at.",
+      "answers": 21,
+      "reason": "Near-duplicate of pt-colleges-and-academics-pt-most-popular-colleges-2022-2026."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-west-region",
+      "category": "Academics",
+      "text": "Name a college that Park Tudor's 2026-27 College Profile lists in the West region of its 2022-2026 matriculation list.",
+      "answers": 16,
+      "reason": "Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-colleges-with-state-in-name",
+      "category": "Academics",
+      "text": "Name a college with the word \"State\" in its name that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "answers": 9,
+      "reason": "A word puzzle over the matriculation list; the compass-direction puzzle is kept as the one puzzle."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-gpa-scale-values",
+      "category": "Academics",
+      "text": "Name a grade-point value on the GPA scale Park Tudor prints for letter grades A through D.",
+      "answers": 8,
+      "reason": "Not about Park Tudor: the standard plus/minus 4.0 scale used at almost every US school."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-graduation-required-courses",
+      "category": "Academics",
+      "text": "Name a course that Park Tudor names in its minimum graduation requirements.",
+      "answers": 10,
+      "reason": "No answer is rare enough to be the 100-point answer, and every question needs one."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-profile-honors-and-recognitions",
+      "category": "Academics",
+      "text": "Name an academic honor or recognition level that Park Tudor counts or describes in its 2026-27 College Profile.",
+      "answers": 10,
+      "reason": "Not about Park Tudor: national programs (National Merit, AP Scholar) every school profile lists."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-sec-on-matriculation-list",
+      "category": "Athletics",
+      "text": "Name a Southeastern Conference (SEC) school that a Park Tudor graduate from the classes of 2022 through 2026 enrolled at.",
+      "answers": 9,
+      "reason": "One of four extra college-list questions; the Big Ten question is kept as the conference question."
+    },
+    {
+      "id": "pt-pt2-programs-numbers-theatre-and-speech-classes",
+      "category": "Academics",
+      "text": "Name a class under the Theatre & Speech heading of Park Tudor's Upper School curriculum.",
+      "answers": 8,
+      "reason": "Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class)."
+    },
+    {
+      "id": "pt-pt3-athletics-athletics-department-staff",
+      "category": "Athletics",
+      "text": "Name a Park Tudor athletic director or assistant athletic director, the team doctor, the athletic trainer or the strength and conditioning teacher.",
+      "answers": 8,
+      "reason": "Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy."
+    },
+    {
+      "id": "pt-pt3-athletics-middle-school-sports",
+      "category": "Athletics",
+      "text": "Name a sport with a Park Tudor Middle School team.",
+      "answers": 13,
+      "reason": "Lower or Middle School only: the players are Upper School students. Its sports are the same as pt-23 (Name a Park Tudor sport), so a student only repeats them."
+    },
+    {
+      "id": "pt-pt3-athletics-winter-spring-sports",
+      "category": "Athletics",
+      "text": "Name a sport Park Tudor plays in the winter or spring season.",
+      "answers": 9,
+      "reason": "With the fall-sports question it equals pt-23 (Name a Park Tudor sport)."
+    },
+    {
       "id": "pt-pt3-faculty-admissions-and-development-staff",
       "category": "Faculty & Staff",
       "text": "Name a member of Park Tudor's admissions or development staff.",
       "answers": 10,
       "reason": "No answer is commonly known: the best one, \"Janine Huber\", scores 1.94 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "id": "pt-pt3-faculty-assistant-and-associate-directors",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee whose job title says Assistant Director, Associate Director, Assistant Athletic Director or Assistant Head of School.",
+      "answers": 15,
+      "reason": "Duplicate: every answer but the two Assistant Heads of School is in pt-pt-faculty-director-in-job-title; the prompt lists four title patterns."
+    },
+    {
+      "id": "pt-pt3-faculty-emily-or-jennifer",
+      "category": "First Names",
+      "text": "Name a Park Tudor faculty or staff member whose first name is Emily or Jennifer.",
+      "answers": 12,
+      "reason": "Filler: both names are already answers to pt-66, and the pairing is just the two most common first names in the directory."
     },
     {
       "id": "pt-pt3-faculty-grades-1-5-classroom-teachers",
@@ -1246,11 +1528,95 @@
       "reason": "A faculty list about the Lower School or the Middle School only. The players are Upper School students, who have little chance of knowing a common answer; the same people stay in the name questions as rare answers."
     },
     {
+      "id": "pt-pt3-faculty-private-lesson-faculty",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor private-lesson or adjunct music or dance instructor.",
+      "answers": 9,
+      "reason": "Duplicate: 8 of 9 answers are in pt-4 (music teacher); adjunct people Upper Schoolers barely know."
+    },
+    {
+      "id": "pt-pt3-faculty-specialists-and-officers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor employee with \"Specialist\" or \"Officer\" in their job title.",
+      "answers": 10,
+      "reason": "Eight of its ten answers are back-office people Upper Schoolers do not know; its second common answer (the CFO) was only common by the shape rule."
+    },
+    {
+      "id": "pt-pt3-faculty-upper-school-teachers",
+      "category": "Faculty & Staff",
+      "text": "Name a Park Tudor Upper School teacher.",
+      "answers": 42,
+      "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
+    },
+    {
+      "id": "pt-pt3-history-history-page-buildings",
+      "category": "History & Legacy",
+      "text": "Name a campus building or facility whose opening, construction or renovation is dated on Park Tudor's history page.",
+      "answers": 10,
+      "reason": "Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check."
+    },
+    {
+      "id": "pt-pt3-history-history-page-milestone-years",
+      "category": "History & Legacy",
+      "text": "Name a year that Park Tudor's own history page gives for a founding, purchase, move, renaming, gift, merger or building opening.",
+      "answers": 15,
+      "reason": "Duplicate: nearly every answer is in pt-pt-history-milestone-years or pt-pt-student-life-pt-building-years, and the prompt is too long for the timer."
+    },
+    {
+      "id": "pt-pt3-history-history-page-people",
+      "category": "History & Legacy",
+      "text": "Name a person whose full name appears in the story on Park Tudor's history page as a founder, donor, visitor or building namesake. The lists of heads do not count.",
+      "answers": 10,
+      "reason": "The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+    },
+    {
       "id": "pt-pt3-maxpreps-assistant-coaches",
       "category": "Athletics",
       "text": "Name an assistant coach listed on a Park Tudor varsity team's MaxPreps staff page.",
       "answers": 11,
-      "reason": "No answer is commonly known: the best one, \"Max Johnson\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+      "reason": "Membership depends on MaxPreps staff pages students never see, and every name is also in pt-24 (Name a current Park Tudor coach). It was out on its scores; the coach answers added in the final review lifted one name over the line, and it stays out on purpose."
+    },
+    {
+      "id": "pt-pt3-maxpreps-basketball-wins-by-20-2025-26",
+      "category": "Athletics",
+      "text": "Name a school a Park Tudor varsity basketball team, boys or girls, beat by 20 or more points in the 2025-26 season.",
+      "answers": 8,
+      "reason": "Season results that repeat pt-6 and pt-10."
+    },
+    {
+      "id": "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys soccer team shut out in a win in the 2025 or 2026 season.",
+      "answers": 10,
+      "reason": "Season results that repeat pt-8; pt-8 and the tournament-wins question are kept."
+    },
+    {
+      "id": "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls soccer team shut out in a win in the 2025 or 2026 season.",
+      "answers": 16,
+      "reason": "Season results that are a subset of pt-14; pt-14 and the title-run question are kept."
+    },
+    {
+      "id": "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls volleyball team swept 3-0 in the 2025 or 2026 season.",
+      "answers": 12,
+      "reason": "Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "id": "pt-pt3-student-life-basketball-team-levels",
+      "category": "Athletics",
+      "text": "Name a basketball team Park Tudor fields, from sixth grade through varsity, by level and by boys or girls.",
+      "answers": 9,
+      "reason": "Half the answers are Middle School levels, the answer format (\"JV White Boys\") is not what a student types, and it overlaps the JV-teams question."
+    },
+    {
+      "id": "pt-pt3-student-life-fast-facts-numbers",
+      "category": "Academics",
+      "text": "Name a number printed in Park Tudor's Fast Facts, such as its count of clubs.",
+      "answers": 11,
+      "reason": "Bare numbers with no context; a student guesses integers, and most repeat other questions (21 varsity teams, 15 sports)."
     },
     {
       "id": "pt-pt3-student-life-janet-flanner-visiting-artists",
@@ -1258,6 +1624,132 @@
       "text": "Name a person who has appeared in Park Tudor's Janet Flanner Visiting Artist Series since 2011.",
       "answers": 40,
       "reason": "No answer is commonly known: the best one, \"Anila Quayyum Agha\", scores 2.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "id": "pt-pt3-student-life-middle-school-clubs-lower-school-activities",
+      "category": "Campus & Student Life",
+      "text": "Name a Middle School annual club or a Lower School activity listed on Park Tudor's Clubs & Activities page.",
+      "answers": 14,
+      "reason": "Lower or Middle School only: the players are Upper School students. Every answer comes from the Middle School and Lower School sections of the Clubs & Activities page."
+    },
+    {
+      "id": "pt-pt3-student-life-music-page-ensembles-and-programs",
+      "category": "Academics",
+      "text": "Name a grades 7-12 music class or ensemble, or a music program, listed on the Music page of Park Tudor's website.",
+      "answers": 11,
+      "reason": "Duplicate of pt-17, and it includes Lower School programs despite saying grades 7-12."
+    },
+    {
+      "id": "pt-pt4-athletics-baseball-losses-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor baseball team in the 2025 or 2026 season.",
+      "answers": 12,
+      "reason": "Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-basketball-losses-2025-26",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor boys basketball team in the 2025-26 season.",
+      "answers": 9,
+      "reason": "Season results are a subset of pt-6 (boys basketball opponents); pt-6 and the tournament-exits question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-basketball-regional-and-later-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team has beaten in an IHSAA regional, semi-state or state championship game.",
+      "answers": 17,
+      "reason": "No answer is commonly known: the best one, \"Crispus Attucks\", scores 2.65 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-basketball-sectional-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys basketball team has beaten in an IHSAA sectional game.",
+      "answers": 23,
+      "reason": "Third all-time boys basketball tournament question; the tournament-exits question is kept."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-lacrosse-losses-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor boys lacrosse team in the 2025 or 2026 season.",
+      "answers": 9,
+      "reason": "Season results that are a subset of pt-69 (boys lacrosse opponents)."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-soccer-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor boys soccer team beat in the 2026 season.",
+      "answers": 10,
+      "reason": "Season results that repeat pt-8; pt-8 and the tournament-wins question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-boys-tennis-opponents-2025-2026",
+      "category": "Athletics",
+      "text": "Name a school Park Tudor faced in boys tennis in the 2025 or 2026 season, in a dual match, the PAAC tournament or the sectional.",
+      "answers": 10,
+      "reason": "No answer is rare enough to be the 100-point answer, and every question needs one; pt-71 and the tennis questions cover these schools."
+    },
+    {
+      "id": "pt-pt4-athletics-football-wins-2024-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor football team beat in the 2024, 2025 or 2026 season.",
+      "answers": 11,
+      "reason": "Overlaps pt-9 (football opponents); pt-9 and the tournament question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-basketball-losses-2025-26",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls basketball team in the 2025-26 season.",
+      "answers": 11,
+      "reason": "Season results are a subset of pt-10 (girls basketball opponents); pt-10 and the tournament-exits question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-basketball-tournament-wins",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls basketball team has beaten in the IHSAA state tournament.",
+      "answers": 21,
+      "reason": "Second all-time girls basketball tournament question; the tournament-exits question is kept, as for the boys."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-basketball-wins-2025-26",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls basketball team beat in the 2025-26 season.",
+      "answers": 12,
+      "reason": "Season results are a subset of pt-10 (girls basketball opponents); pt-10 and the tournament-exits question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-lacrosse-losses-2026",
+      "category": "Athletics",
+      "text": "Name a school that beat the Park Tudor girls lacrosse team in the 2026 season.",
+      "answers": 12,
+      "reason": "All 12 answers are already answers to pt-13 (girls lacrosse opponents)."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-tennis-sectional-years-2009-2026",
+      "category": "Athletics",
+      "text": "Name a year from 2009 through 2026 in which the Park Tudor girls tennis team won an IHSAA sectional title.",
+      "answers": 13,
+      "reason": "One of eleven year-guessing questions; shares most years with the girls tennis state-finals years."
+    },
+    {
+      "id": "pt-pt4-athletics-girls-volleyball-wins-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor girls volleyball team beat in the 2026 season.",
+      "answers": 15,
+      "reason": "Shares almost every answer with the sweeps question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "id": "pt-pt4-athletics-lacrosse-out-of-state-opponents",
+      "category": "Athletics",
+      "text": "Name an out-of-state school a Park Tudor lacrosse team, boys or girls, has played.",
+      "answers": 10,
+      "reason": "No answer is commonly known: the best one, \"Lane Tech\", scores 2.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "id": "pt-pt4-athletics-softball-wins-2022-2026",
+      "category": "Athletics",
+      "text": "Name a school the Park Tudor softball team beat from 2022 through 2026.",
+      "answers": 12,
+      "reason": "Overlaps pt-72 (softball opponents) on 10 of 12 answers."
     }
   ],
   "dropped": [
@@ -1891,6 +2383,41 @@
       "questionId": "pt-65"
     },
     {
+      "kind": "answer",
+      "answer": "Muncie Burris",
+      "reason": "removed by overlay 94-athletics-2.json",
+      "source": "94-athletics-2.json",
+      "questionId": "pt-67"
+    },
+    {
+      "kind": "answer",
+      "answer": "Annual Report",
+      "reason": "removed by overlay 94-final-review.json",
+      "source": "94-final-review.json",
+      "questionId": "pt-pt2-arts-publications-school-publications"
+    },
+    {
+      "kind": "answer",
+      "answer": "Curriculum Guide",
+      "reason": "removed by overlay 94-final-review.json",
+      "source": "94-final-review.json",
+      "questionId": "pt-pt2-arts-publications-school-publications"
+    },
+    {
+      "kind": "answer",
+      "answer": "Viewbook",
+      "reason": "removed by overlay 94-final-review.json",
+      "source": "94-final-review.json",
+      "questionId": "pt-pt2-arts-publications-school-publications"
+    },
+    {
+      "kind": "answer",
+      "answer": "Kyle Cox",
+      "reason": "removed by overlay 94-owner.json",
+      "source": "94-owner.json",
+      "questionId": "pt-pt-athletics-pt-former-head-coaches"
+    },
+    {
       "kind": "alias",
       "answer": "Camille Wiggins",
       "alias": "Camille Wiggins",
@@ -2033,6 +2560,12 @@
       "source": "exclude.json",
       "questionId": "pt-colleges-and-academics-nobel-prize-categories",
       "reason": "disabled in src/bank/exclude.json: Not about Park Tudor: 3 of 3 judges labelled it generic. General knowledge, no school link and nothing in the bank to tie it to one."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
+      "reason": "disabled in src/bank/exclude.json: Duplicate of pt-pt-academics-ap-classes; the independent-study subjects it adds have their own question."
     },
     {
       "kind": "question",
@@ -2421,6 +2954,42 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
+      "reason": "disabled in src/bank/exclude.json: Duplicate of pt-pt-student-life-pt-annual-events-and-traditions, and it rejects Homecoming, the plankton answer of that question. Depends on a calendar document."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
+      "reason": "disabled in src/bank/exclude.json: Membership depends on two PDFs students never see, and all 9 answers repeat director-in-job-title, counselors-and-psychologists and school-administration-page."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
+      "reason": "disabled in src/bank/exclude.json: Not about Park Tudor: generic instrument and dance words for an all-school after-school program Upper Schoolers do not know."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
+      "reason": "disabled in src/bank/exclude.json: Mostly generic department names (English, Mathematics, Science) that repeat pt-16 to pt-21."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-academics-music-classes-and-ensembles",
+      "reason": "disabled in src/bank/exclude.json: Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class), where the missing ensembles were added."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-academics-upper-level-language-classes",
+      "reason": "disabled in src/bank/exclude.json: Every answer is also an answer to pt-21 (Name a Park Tudor world languages class)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt-athletics-pt-alumni-pro-teams",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from en.wikipedia.org (13), not from a Park Tudor source."
     },
@@ -2439,6 +3008,24 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt-opponents-baseball-wins-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-opponents-boys-basketball-wins-2025-26",
+      "reason": "disabled in src/bank/exclude.json: Season results are a subset of pt-6 (boys basketball opponents); pt-6 and the tournament-exits question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt-opponents-boys-lacrosse-wins-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that are a subset of pt-69 (boys lacrosse opponents)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt-opponents-football-sectional",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt-adjacent): the answers come from ihsaa.org (9), not from a Park Tudor source."
     },
@@ -2453,6 +3040,12 @@
       "source": "exclude.json",
       "questionId": "pt-pt2-alumni-alumni-books",
       "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Saint George and the Dragon\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-alumni-born-1980-or-later",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: every answer but Midwxst is in pt-pt-history-notable-alumni, where Midwxst was added."
     },
     {
       "kind": "question",
@@ -2517,8 +3110,32 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-alumni-sports-figures-alumni",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: every answer is in pt-pt-history-notable-alumni or pt-pt2-alumni-division-i-athletes."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-arts-publications-student-stage-productions",
+      "reason": "disabled in src/bank/exclude.json: Incomplete: its own notes say most fall plays and several spring musicals were not found, so a student in an unlisted show is marked wrong. pt-pt3-student-life-annual-arts-performances covers the shows."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt2-arts-publications-summer-stock-stage-shows",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the answers come from summerstockstage.com (24), townepost.com (21), tomalvarez.studio (3), broadwayworld.com (1), not from a Park Tudor source."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-athletics-history-boys-basketball-state-finals-coaches",
+      "reason": "disabled in src/bank/exclude.json: Obscure assistant coaches from a decade ago, and the prompt cannot be shortened without changing the answer set."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-athletics-history-boys-basketball-tournament-opponents-2010-2015",
+      "reason": "disabled in src/bank/exclude.json: Third all-time boys basketball tournament question; the tournament-exits question is kept."
     },
     {
       "kind": "question",
@@ -2577,14 +3194,134 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-history-deep-foster-hall-features",
+      "reason": "disabled in src/bank/exclude.json: Generic building vocabulary from a federal nomination form; students guess words without knowing anything about Park Tudor."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt2-history-deep-fredonia-allen-institutions",
       "reason": "disabled in src/bank/exclude.json: Only loosely tied to Park Tudor (judges: pt-adjacent, pt-adjacent, pt): the prompt does not name Park Tudor and the answers come from indyencyclopedia.org (11), not from a Park Tudor source."
     },
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt2-history-deep-trustees-and-benefactors",
+      "reason": "disabled in src/bank/exclude.json: Duplicate of campus-namesakes and the board question, and membership depends on a Wikipedia or Encyclopedia biography."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-acc-on-matriculation-list",
+      "reason": "disabled in src/bank/exclude.json: One of four extra college-list questions; the Big Ten question is kept as the conference question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-class-of-2026",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: a subset of pt-colleges-and-academics-pt-college-matriculation-2022-2026 with the same answers."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-east-region",
+      "reason": "disabled in src/bank/exclude.json: Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-midwest-region",
+      "reason": "disabled in src/bank/exclude.json: Duplicates the state questions and the full matriculation list; the profile files the Kentucky colleges under Midwest, so a student who says Kentucky for the South is rejected."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-south-region",
+      "reason": "disabled in src/bank/exclude.json: Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-two-or-more-class-of-2026",
+      "reason": "disabled in src/bank/exclude.json: Near-duplicate of pt-colleges-and-academics-pt-most-popular-colleges-2022-2026."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-west-region",
+      "reason": "disabled in src/bank/exclude.json: Duplicates the state questions and the full matriculation list, and the profile's regions do not match what students expect."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-colleges-with-state-in-name",
+      "reason": "disabled in src/bank/exclude.json: A word puzzle over the matriculation list; the compass-direction puzzle is kept as the one puzzle."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-gpa-scale-values",
+      "reason": "disabled in src/bank/exclude.json: Not about Park Tudor: the standard plus/minus 4.0 scale used at almost every US school."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-graduation-required-courses",
+      "reason": "disabled in src/bank/exclude.json: No answer is rare enough to be the 100-point answer, and every question needs one."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-profile-honors-and-recognitions",
+      "reason": "disabled in src/bank/exclude.json: Not about Park Tudor: national programs (National Merit, AP Scholar) every school profile lists."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-sec-on-matriculation-list",
+      "reason": "disabled in src/bank/exclude.json: One of four extra college-list questions; the Big Ten question is kept as the conference question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt2-programs-numbers-theatre-and-speech-classes",
+      "reason": "disabled in src/bank/exclude.json: Every answer is also an answer to pt-17 (Name a Park Tudor fine arts class)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-athletics-athletics-department-staff",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: 6 of its 8 answers are in pt-pt3-faculty-wellness-and-athletics-staff, and the prompt is long and listy."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-athletics-middle-school-sports",
+      "reason": "disabled in src/bank/exclude.json: Lower or Middle School only: the players are Upper School students. Its sports are the same as pt-23 (Name a Park Tudor sport), so a student only repeats them."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-athletics-winter-spring-sports",
+      "reason": "disabled in src/bank/exclude.json: With the fall-sports question it equals pt-23 (Name a Park Tudor sport)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt3-faculty-admissions-and-development-staff",
       "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Janine Huber\", scores 1.94 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-faculty-assistant-and-associate-directors",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: every answer but the two Assistant Heads of School is in pt-pt-faculty-director-in-job-title; the prompt lists four title patterns."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-faculty-emily-or-jennifer",
+      "reason": "disabled in src/bank/exclude.json: Filler: both names are already answers to pt-66, and the pairing is just the two most common first names in the directory."
     },
     {
       "kind": "question",
@@ -2625,14 +3362,194 @@
     {
       "kind": "question",
       "source": "exclude.json",
+      "questionId": "pt-pt3-faculty-private-lesson-faculty",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: 8 of 9 answers are in pt-4 (music teacher); adjunct people Upper Schoolers barely know."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-faculty-specialists-and-officers",
+      "reason": "disabled in src/bank/exclude.json: Eight of its ten answers are back-office people Upper Schoolers do not know; its second common answer (the CFO) was only common by the shape rule."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-faculty-upper-school-teachers",
+      "reason": "disabled in src/bank/exclude.json: No answer is rare enough to be the 100-point answer, and every question needs one; the subject-teacher questions cover these people."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-history-history-page-buildings",
+      "reason": "disabled in src/bank/exclude.json: Duplicate of pt-25 (Name a Park Tudor building); the condition about the history page is not something a student can check."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-history-history-page-milestone-years",
+      "reason": "disabled in src/bank/exclude.json: Duplicate: nearly every answer is in pt-pt-history-milestone-years or pt-pt-student-life-pt-building-years, and the prompt is too long for the timer."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-history-history-page-people",
+      "reason": "disabled in src/bank/exclude.json: The 163-character prompt contradicts its own krillion (a head of school), and the names repeat campus-namesakes and the heads of school."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
       "questionId": "pt-pt3-maxpreps-assistant-coaches",
-      "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Max Johnson\", scores 3.00 out of 5, below the 3.2 an answer needs to be a schooler."
+      "reason": "disabled in src/bank/exclude.json: Membership depends on MaxPreps staff pages students never see, and every name is also in pt-24 (Name a current Park Tudor coach). It was out on its scores; the coach answers added in the final review lifted one name over the line, and it stays out on purpose."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-maxpreps-basketball-wins-by-20-2025-26",
+      "reason": "disabled in src/bank/exclude.json: Season results that repeat pt-6 and pt-10."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-maxpreps-boys-soccer-shutouts-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that repeat pt-8; pt-8 and the tournament-wins question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-maxpreps-girls-soccer-shutouts-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that are a subset of pt-14; pt-14 and the title-run question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-maxpreps-girls-volleyball-sweeps-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: Shares almost every answer with the 2026 wins question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-basketball-team-levels",
+      "reason": "disabled in src/bank/exclude.json: Half the answers are Middle School levels, the answer format (\"JV White Boys\") is not what a student types, and it overlaps the JV-teams question."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-fast-facts-numbers",
+      "reason": "disabled in src/bank/exclude.json: Bare numbers with no context; a student guesses integers, and most repeat other questions (21 varsity teams, 15 sports)."
     },
     {
       "kind": "question",
       "source": "exclude.json",
       "questionId": "pt-pt3-student-life-janet-flanner-visiting-artists",
       "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Anila Quayyum Agha\", scores 2.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-middle-school-clubs-lower-school-activities",
+      "reason": "disabled in src/bank/exclude.json: Lower or Middle School only: the players are Upper School students. Every answer comes from the Middle School and Lower School sections of the Clubs & Activities page."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt3-student-life-music-page-ensembles-and-programs",
+      "reason": "disabled in src/bank/exclude.json: Duplicate of pt-17, and it includes Lower School programs despite saying grades 7-12."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-baseball-losses-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that repeat pt-68 (baseball opponents), with a time frame that differs from its twin."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-basketball-losses-2025-26",
+      "reason": "disabled in src/bank/exclude.json: Season results are a subset of pt-6 (boys basketball opponents); pt-6 and the tournament-exits question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-basketball-regional-and-later-wins",
+      "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Crispus Attucks\", scores 2.65 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-basketball-sectional-wins",
+      "reason": "disabled in src/bank/exclude.json: Third all-time boys basketball tournament question; the tournament-exits question is kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-lacrosse-losses-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that are a subset of pt-69 (boys lacrosse opponents)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-soccer-wins-2026",
+      "reason": "disabled in src/bank/exclude.json: Season results that repeat pt-8; pt-8 and the tournament-wins question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-boys-tennis-opponents-2025-2026",
+      "reason": "disabled in src/bank/exclude.json: No answer is rare enough to be the 100-point answer, and every question needs one; pt-71 and the tennis questions cover these schools."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-football-wins-2024-2026",
+      "reason": "disabled in src/bank/exclude.json: Overlaps pt-9 (football opponents); pt-9 and the tournament question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-basketball-losses-2025-26",
+      "reason": "disabled in src/bank/exclude.json: Season results are a subset of pt-10 (girls basketball opponents); pt-10 and the tournament-exits question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-basketball-tournament-wins",
+      "reason": "disabled in src/bank/exclude.json: Second all-time girls basketball tournament question; the tournament-exits question is kept, as for the boys."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-basketball-wins-2025-26",
+      "reason": "disabled in src/bank/exclude.json: Season results are a subset of pt-10 (girls basketball opponents); pt-10 and the tournament-exits question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-lacrosse-losses-2026",
+      "reason": "disabled in src/bank/exclude.json: All 12 answers are already answers to pt-13 (girls lacrosse opponents)."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-tennis-sectional-years-2009-2026",
+      "reason": "disabled in src/bank/exclude.json: One of eleven year-guessing questions; shares most years with the girls tennis state-finals years."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-girls-volleyball-wins-2026",
+      "reason": "disabled in src/bank/exclude.json: Shares almost every answer with the sweeps question and repeats pt-15; pt-15 and the losses question are kept."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-lacrosse-out-of-state-opponents",
+      "reason": "disabled in src/bank/exclude.json: No answer is commonly known: the best one, \"Lane Tech\", scores 2.00 out of 5, below the 3.2 an answer needs to be a schooler."
+    },
+    {
+      "kind": "question",
+      "source": "exclude.json",
+      "questionId": "pt-pt4-athletics-softball-wins-2022-2026",
+      "reason": "disabled in src/bank/exclude.json: Overlaps pt-72 (softball opponents) on 10 of 12 answers."
     },
     {
       "source": "base",
@@ -2659,6 +3576,13 @@
     },
     {
       "source": "base",
+      "questionId": "pt-27",
+      "kind": "answer",
+      "answer": "Presidents Day",
+      "reason": "\"Presidents Day\" (renamed from \"February 12 School Closure\"), tier rare, is the same answer as \"Presidents Day\", tier rare; merged into one answer with tier rare"
+    },
+    {
+      "source": "base",
       "questionId": "pt-69",
       "kind": "answer",
       "answer": "Brebeuf Jesuit",
@@ -2669,7 +3593,7 @@
       "questionId": "pt-69",
       "kind": "answer",
       "answer": "Bishop Chatard",
-      "reason": "\"Bishop Chatard\" (renamed from \"IBCHS\"), tier schooler, is the same answer as \"Bishop Chatard\", tier schooler; merged into one answer with tier schooler"
+      "reason": "\"Bishop Chatard\" (renamed from \"IBCHS\"), tier plankton, is the same answer as \"Bishop Chatard\", tier plankton; merged into one answer with tier plankton"
     },
     {
       "source": "base",
@@ -2716,46 +3640,6 @@
       "kind": "alias",
       "answer": "P.F. Chang's",
       "alias": "PF Chang's",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "colleges-and-academics.json",
-      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
-      "kind": "alias",
-      "answer": "U.S. History",
-      "alias": "us history",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "colleges-and-academics.json",
-      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
-      "kind": "alias",
-      "answer": "Physics C-Mech",
-      "alias": "physics c mech",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "colleges-and-academics.json",
-      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
-      "kind": "alias",
-      "answer": "Physics C-Mech",
-      "alias": "ap physics c: mechanics",
-      "reason": "repeats another alias of the same answer"
-    },
-    {
-      "source": "colleges-and-academics.json",
-      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
-      "kind": "alias",
-      "answer": "Physics C-EM",
-      "alias": "physics c em",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "colleges-and-academics.json",
-      "questionId": "pt-colleges-and-academics-pt-ap-exams-2026",
-      "kind": "alias",
-      "answer": "U.S. Government",
-      "alias": "us government",
       "reason": "same as the answer itself"
     },
     {
@@ -2976,198 +3860,6 @@
     },
     {
       "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Commencement",
-      "alias": "commencement",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Semester Exams",
-      "alias": "semester exams",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "First Day of School",
-      "alias": "first day of school",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Final Day of Classes",
-      "alias": "final day of classes",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "PSAT Testing",
-      "alias": "psat testing",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Senior Retreat",
-      "alias": "senior retreat",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Freshman Retreat",
-      "alias": "freshman retreat",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "US Awards Day",
-      "alias": "us awards day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Senior Serenade",
-      "alias": "senior serenade",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Senior Breakfast",
-      "alias": "senior breakfast",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "New Student Orientation",
-      "alias": "new student orientation",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Standardized Testing",
-      "alias": "standardized testing",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Freshman First Day",
-      "alias": "freshman first day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Commencement Rehearsal",
-      "alias": "commencement rehearsal",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "First Day of Second Semester",
-      "alias": "first day of second semester",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Exam Make-up Day",
-      "alias": "exam make up day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Exam Make-up Day",
-      "alias": "exam makeup day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Exam Make-up Day",
-      "alias": "makeup day",
-      "reason": "repeats another alias of the same answer"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Exam Make-up Day",
-      "alias": "exam make-up day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "College Application Work Day",
-      "alias": "college application work day",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "JK/SK Open House",
-      "alias": "jk/sk open house",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "JK/SK Open House",
-      "alias": "jk sk open house",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "Faculty Meetings",
-      "alias": "faculty meetings",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-calendar-events-2026-27",
-      "kind": "alias",
-      "answer": "New Faculty Orientation",
-      "alias": "new faculty orientation",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
       "questionId": "pt-park-tudor-deep-cuts-campus-namesakes",
       "kind": "alias",
       "answer": "Irsay family",
@@ -3196,150 +3888,6 @@
       "kind": "alias",
       "answer": "Marianne Williams Tobias",
       "alias": "marianne williams tobias",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "kind": "alias",
-      "answer": "Chris Front",
-      "alias": "chris front",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "kind": "alias",
-      "answer": "Chris Cowie",
-      "alias": "chris cowie",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "kind": "alias",
-      "answer": "Lamonte Kuskye",
-      "alias": "lamonte kuskye",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "kind": "alias",
-      "answer": "Heather Teets",
-      "alias": "heather teets",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-named-administrators-2026-27",
-      "kind": "alias",
-      "answer": "Jennifer Gulino",
-      "alias": "jennifer gulino",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Piano",
-      "alias": "piano",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Voice",
-      "alias": "voice",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Guitar",
-      "alias": "guitar",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Dance",
-      "alias": "dance",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Strings",
-      "alias": "strings",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Percussion",
-      "alias": "percussion",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Ballet",
-      "alias": "ballet",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Hip-Hop",
-      "alias": "hip hop",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Hip-Hop",
-      "alias": "hip-hop",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Hip-Hop",
-      "alias": "hiphop",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Jazz / Musical Theatre",
-      "alias": "jazz musical theatre",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Tap",
-      "alias": "tap",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-private-study-areas",
-      "kind": "alias",
-      "answer": "Ukulele",
-      "alias": "ukulele",
       "reason": "same as the answer itself"
     },
     {
@@ -3631,110 +4179,6 @@
       "reason": "same as the answer itself"
     },
     {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "English",
-      "alias": "english",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Mathematics",
-      "alias": "mathematics",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Science",
-      "alias": "science",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Social Studies",
-      "alias": "social studies",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "World Languages",
-      "alias": "world languages",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Fine Arts",
-      "alias": "fine arts",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Visual Arts",
-      "alias": "visual arts",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Health and Wellness",
-      "alias": "health and wellness",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Health and Wellness",
-      "alias": "p.e.",
-      "reason": "repeats another alias of the same answer"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Health and Wellness",
-      "alias": "health & wellness",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Global Scholars Program",
-      "alias": "global scholars program",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Theatre & Speech",
-      "alias": "theatre and speech",
-      "reason": "same as the answer itself"
-    },
-    {
-      "source": "park-tudor-deep-cuts.json",
-      "questionId": "pt-park-tudor-deep-cuts-upper-school-curriculum-areas",
-      "kind": "alias",
-      "answer": "Theatre & Speech",
-      "alias": "theatre & speech",
-      "reason": "same as the answer itself"
-    },
-    {
       "source": "pt-academics.json",
       "questionId": "pt-pt-academics-ap-classes",
       "kind": "alias",
@@ -3743,16 +4187,16 @@
       "reason": "repeats another alias of the same answer"
     },
     {
-      "source": "pt2-programs-numbers.json",
-      "questionId": "pt-pt2-programs-numbers-colleges-in-illinois-on-matriculation-list",
+      "source": "pt-athletics.json",
+      "questionId": "pt-pt-athletics-pt-former-head-coaches",
       "kind": "alias",
-      "answer": "Wheaton College",
-      "alias": "wheaton college",
+      "answer": "Andrea Calvert-Sanders",
+      "alias": "Andrea Calvert Sanders",
       "reason": "same as the answer itself"
     },
     {
       "source": "pt2-programs-numbers.json",
-      "questionId": "pt-pt2-programs-numbers-colleges-midwest-region",
+      "questionId": "pt-pt2-programs-numbers-colleges-in-illinois-on-matriculation-list",
       "kind": "alias",
       "answer": "Wheaton College",
       "alias": "wheaton college",
@@ -3766,7 +4210,7 @@
     "warnings": [],
     "grading": {
       "status": "ok",
-      "checked": 7855
+      "checked": 8744
     }
   }
 }

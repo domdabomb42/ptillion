@@ -247,7 +247,8 @@ const TEXT_ROWS = [
   ['pt-25', 'School', M, null],
   ['pt-25', 'Hall', M, null],
   ['pt-25', 'Commons', A, 'Clowes Commons'],
-  ['pt-25', 'Gym', R, null],
+  // The final review added Gymnasium (a campus building on the school's history page), so "Gym" now names it.
+  ['pt-25', 'Gym', A, 'Gymnasium'],
   ['pt-74', 'McDonalds', A, "McDonald's"],
   ['pt-74', 'Mc Donalds', A, "McDonald's"],
   ['pt-74', 'chick fil a', A, 'Chick-fil-A'],

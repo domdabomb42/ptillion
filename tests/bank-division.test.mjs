@@ -121,15 +121,55 @@ test('a prompt about one division leaves that division\'s own people alone', () 
 test('scoreRows carries the raw score and the adjustment, and tiers stay monotonic in the final score', () => {
   const rows = [
     row({ answer: 'Upper Teacher', display: 'Upper Teacher', divisionGroup: 'upper-school-teacher', scores: { student: 4, community: 4, timer: 3 } }),
-    row({ answer: 'Lower Teacher', display: 'Lower Teacher', divisionGroup: 'lower-school', scores: { student: 4, community: 4, timer: 3 } }),
+    row({ answer: 'Lower Teacher', display: 'Lower Teacher', divisionGroup: 'lower-school', scores: { student: 4, community: 4, timer: 4 } }),
     row({ answer: 'Outside Coach', display: 'Outside Coach', scores: { student: 2, community: 3, timer: 2 } }),
   ];
   const scored = method.scoreRows(rows);
-  assert.deepEqual(scored.map(entry => [entry.raw, entry.adjustment, entry.q]), [[3.666667, 0.6, 4.266667], [3.666667, -1, 2.666667], [2.333333, 0, 2.333333]]);
+  assert.deepEqual(scored.map(entry => [entry.raw, entry.adjustment, entry.q]), [[3.666667, 0.6, 4.266667], [4, -1, 3], [2.333333, 0, 2.333333]]);
   const { rows: tiered } = method.tierRows(scored);
+  // Lower Teacher's final of 3 is rare by the cut-offs and is promoted as the second common answer (3 >= 2.7).
   assert.deepEqual(tiered.map(entry => [entry.answer, entry.tier]), [['Upper Teacher', 'plankton'], ['Lower Teacher', 'schooler'], ['Outside Coach', 'rare']]);
   assert.deepEqual(method.inversions(tiered), []);
-  assert.deepEqual(method.scoreRows(rows, { division: false }).map(entry => entry.q), [3.666667, 3.666667, 2.333333]);
+  assert.deepEqual(method.scoreRows(rows, { division: false }).map(entry => entry.q), [3.666667, 4, 2.333333]);
+});
+
+test('a second common answer is promoted only from a final score of 2.7 up', () => {
+  const plain = (answer, scores) => row({ answer, display: answer, scores });
+  const below = method.tierRows(method.scoreRows([plain('Known', { student: 5, community: 5, timer: 5 }), plain('Obscure', { student: 3, community: 3, timer: 2 }), plain('Rarer', { student: 1, community: 1, timer: 1 })]));
+  assert.deepEqual(below.rows.map(entry => [entry.answer, entry.tier]), [['Known', 'plankton'], ['Obscure', 'rare'], ['Rarer', 'deepcut']]);
+  assert.deepEqual(below.repairs, []);
+  const above = method.tierRows(method.scoreRows([plain('Known', { student: 5, community: 5, timer: 5 }), plain('Fair', { student: 3, community: 3, timer: 3 }), plain('Rarer', { student: 1, community: 1, timer: 1 })]));
+  assert.deepEqual(above.rows.map(entry => [entry.answer, entry.tier]), [['Known', 'plankton'], ['Fair', 'schooler'], ['Rarer', 'deepcut']]);
+  assert.equal(above.repairs.length, 1);
+});
+
+test('a year or number joins only the same name in the same category, and never through an alias', () => {
+  const value = (questionId, category, display, aliases = []) => row({ questionId, category, type: 'generic', answer: display, display, aliases });
+  const rows = [
+    value('building-years', 'Campus & Student Life', '2021', ["'21"]),
+    value('tennis-years', 'Athletics', '2021'),
+    value('fast-facts', 'Academics', '21'),
+    value('other-tennis-years', 'Athletics', '2021'),
+  ];
+  const ids = method.groupEntities(rows);
+  const [building, tennis, facts, otherTennis] = rows.map(entry => ids.get(entry));
+  assert.notEqual(building, tennis);
+  assert.notEqual(facts, building);
+  assert.equal(tennis, otherTennis);
+});
+
+test('a school joins another school through an alias only within one category', () => {
+  const school = (questionId, category, display, aliases = []) => row({ questionId, category, type: 'school', answer: display, display, aliases });
+  const rows = [
+    school('opponents', 'Athletics', 'Herron'),
+    school('colleges', 'Academics', 'Herron School of Art', ['Herron']),
+    school('other-opponents', 'Athletics', 'North Central', ['NC']),
+    school('more-opponents', 'Athletics', 'NC'),
+  ];
+  const ids = method.groupEntities(rows);
+  const [herron, art, northCentral, nc] = rows.map(entry => ids.get(entry));
+  assert.notEqual(herron, art);
+  assert.equal(northCentral, nc);
 });
 
 const candidate = (name, group, final, nominations = 0) => ({ ...row({ answer: name, display: name, divisionGroup: group, nominations }), q: final, g: final, final, entity: `person:${name}` });

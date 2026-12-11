@@ -1,0 +1,678 @@
+{
+ "_source": "research/athletics2/*.json (gathered and verified 2026-12-10; every source re-loaded in each file's verification pass). Written for the pt4 athletics merge. Named 94 so that it applies before 95-rarity.json: set-tiers.mjs tiers every answer this file adds, and a 99 file would add answers after the rarity overlay had already tried to tier them. The tier on each added answer is a placeholder that 95-rarity.json replaces.",
+ "pt-11": {
+  "_why": "Traders Point Christian was in the girls Sectional 13 assignment in 2025; the rest ran in the girls field at the 2026 Flashrock Invitational in Carmel, the only regular-season meet on the 2026 MaxPreps schedule. This carries the proposed Flashrock question, which is not shipped on its own. Riverside (2023-only in the girls sectional) stays.",
+  "add": [
+   {
+    "answer": "Traders Point Christian",
+    "tier": "rare",
+    "aliases": [
+     "Traders Point",
+     "TPCA",
+     "Traders Point Christian Academy"
+    ]
+   },
+   {
+    "answer": "Homestead",
+    "tier": "rare",
+    "aliases": [
+     "Fort Wayne Homestead"
+    ]
+   },
+   {
+    "answer": "Westfield",
+    "tier": "rare"
+   },
+   {
+    "answer": "Hamilton Southeastern",
+    "tier": "rare",
+    "aliases": [
+     "HSE",
+     "Hamilton SE"
+    ]
+   },
+   {
+    "answer": "Harrison",
+    "tier": "rare",
+    "aliases": [
+     "West Lafayette Harrison"
+    ]
+   },
+   {
+    "answer": "Carroll",
+    "tier": "rare",
+    "aliases": [
+     "Fort Wayne Carroll"
+    ]
+   },
+   {
+    "answer": "Warsaw",
+    "tier": "rare"
+   },
+   {
+    "answer": "Noblesville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Greenfield-Central",
+    "tier": "rare",
+    "aliases": [
+     "Greenfield"
+    ]
+   },
+   {
+    "answer": "Brebeuf Jesuit",
+    "tier": "rare",
+    "aliases": [
+     "Brebeuf",
+     "BJPHS",
+     "Brebeuf Jesuit Preparatory",
+     "Brebeuf Prep"
+    ]
+   },
+   {
+    "answer": "Plainfield",
+    "tier": "rare"
+   },
+   {
+    "answer": "Terre Haute South",
+    "tier": "rare",
+    "aliases": [
+     "Terre Haute South Vigo",
+     "TH South"
+    ]
+   },
+   {
+    "answer": "Norwell",
+    "tier": "rare"
+   },
+   {
+    "answer": "Pendleton Heights",
+    "tier": "rare"
+   },
+   {
+    "answer": "Pike",
+    "tier": "rare",
+    "aliases": [
+     "Pike High School"
+    ]
+   },
+   {
+    "answer": "McCutcheon",
+    "tier": "rare"
+   },
+   {
+    "answer": "Lebanon",
+    "tier": "rare"
+   },
+   {
+    "answer": "Delta",
+    "tier": "rare"
+   },
+   {
+    "answer": "Lafayette Jefferson",
+    "tier": "rare",
+    "aliases": [
+     "Lafayette Jeff"
+    ]
+   },
+   {
+    "answer": "Warren Central",
+    "tier": "rare",
+    "aliases": [
+     "Warren Central High School"
+    ]
+   },
+   {
+    "answer": "Frankfort",
+    "tier": "rare"
+   },
+   {
+    "answer": "Northeastern",
+    "tier": "rare"
+   },
+   {
+    "answer": "Ben Davis",
+    "tier": "rare"
+   },
+   {
+    "answer": "Lawrence Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "Suburban Christian",
+    "tier": "rare",
+    "aliases": [
+     "Suburban Christian School"
+    ]
+   }
+  ],
+  "aliases": {
+   "George Washington": [
+    "George Washington Community"
+   ]
+  }
+ },
+ "pt-12": {
+  "_why": "Centerville (2025 Lapel regional), Scecina (girls golf sectional 2024-2026) and five schools from the 17-team field at the 2025 Lapel Invitational. Brebeuf Jesuit stays as the owner's original answer although no 2021-2026 schedule, sectional or regional shows it; see the report.",
+  "add": [
+   {
+    "answer": "Centerville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Scecina",
+    "tier": "rare",
+    "aliases": [
+     "Scecina Memorial",
+     "Indianapolis Scecina",
+     "ISMHS",
+     "Indianapolis Scecina Memorial"
+    ]
+   },
+   {
+    "answer": "Tipton",
+    "tier": "rare"
+   },
+   {
+    "answer": "Fishers",
+    "tier": "rare"
+   },
+   {
+    "answer": "NorthWood",
+    "tier": "rare"
+   },
+   {
+    "answer": "Westfield",
+    "tier": "rare"
+   },
+   {
+    "answer": "Pendleton Heights",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-13": {
+  "aliases": {
+   "South Bend Saint Joseph": [
+    "Saint Joseph",
+    "St. Joseph",
+    "St. Joe",
+    "South Bend St. Joe"
+   ]
+  }
+ },
+ "pt-14": {
+  "aliases": {
+   "Guerin Catholic": [
+    "Guerin"
+   ],
+   "Providence Cristo Rey": [
+    "Cristo Rey",
+    "PCR"
+   ]
+  }
+ },
+ "pt-24": {
+  "aliases": {
+   "Spencer Summerville": [
+    "Stuart Summerville"
+   ]
+  }
+ },
+ "pt-67": {
+  "remove": [
+   "Muncie Burris"
+  ],
+  "_remove": "The IHSAA athletic conferences page lists nine Pioneer members and puts Muncie Burris among the Independents. Wikipedia still lists Burris; the IHSAA page is the official one and the prompt is in the present tense."
+ },
+ "pt-68": {
+  "_why": "Played in 2025 (Lawrence North L 1-3; Jay County and Heritage Christian also 2022-2024). Indianapolis Lutheran (2024 only) and Cardinal Ritter (sectional field, no game) are not added: the prompt is in the present tense and its answers are 2025 or 2026 opponents.",
+  "add": [
+   {
+    "answer": "Lawrence North",
+    "tier": "rare",
+    "aliases": [
+     "LN"
+    ]
+   },
+   {
+    "answer": "Jay County",
+    "tier": "rare"
+   },
+   {
+    "answer": "Heritage Christian",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-69": {
+  "_why": "All four played Park Tudor in 2025. Westfield (2021-2024), Crown Point (2024) and Center Grove (2021-2022) are not added: present tense. Bare \"Franklin\" is not an alias because Franklin Central and Franklin County are other schools.",
+  "add": [
+   {
+    "answer": "Bloomington North",
+    "tier": "rare",
+    "aliases": [
+     "Bloomington HS North",
+     "BHSN"
+    ]
+   },
+   {
+    "answer": "Franklin Community",
+    "tier": "rare"
+   },
+   {
+    "answer": "Valparaiso",
+    "tier": "rare",
+    "aliases": [
+     "Valpo"
+    ]
+   },
+   {
+    "answer": "Libertyville",
+    "tier": "rare"
+   }
+  ],
+  "aliases": {
+   "South Bend Saint Joseph": [
+    "Saint Joseph",
+    "St. Joseph",
+    "St. Joe",
+    "South Bend St. Joe"
+   ],
+   "Oak Park-River Forest": [
+    "OPRF",
+    "Oak Park"
+   ],
+   "Nazareth Academy": [
+    "Nazareth"
+   ]
+  }
+ },
+ "pt-7": {
+  "aliases": {
+   "George Washington": [
+    "George Washington Community"
+   ]
+  }
+ },
+ "pt-71": {
+  "_why": "Beaten 5-0 in the 2026 regional semifinal at Carmel. Indianapolis Lutheran (scheduled county match, no score) is not added.",
+  "add": [
+   {
+    "answer": "South Vermillion",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-72": {
+  "_why": "Both played Park Tudor in 2025. Triton Central (2023 game, 2024 field) and Monrovia (sectional host, no game) are not added for the same present-tense reason. Brebeuf Jesuit (last played 2023) stays: an original answer is not removed for being two seasons old.",
+  "add": [
+   {
+    "answer": "Liberty Christian",
+    "tier": "rare"
+   },
+   {
+    "answer": "Greenwood Christian Academy",
+    "tier": "rare",
+    "aliases": [
+     "GCA",
+     "Greenwood Christian"
+    ]
+   }
+  ]
+ },
+ "pt-73": {
+  "_why": "All twelve came to the PT Showcase or PT Invite in 2025 or 2026 (MileSplit entry lists). This also carries every school of the proposed \"track meet hosted at Park Tudor in 2026\" question, which is not shipped on its own. Aliases are the names the IHSAA and MileSplit print.",
+  "add": [
+   {
+    "answer": "Horizon Christian",
+    "tier": "rare"
+   },
+   {
+    "answer": "Beech Grove",
+    "tier": "rare"
+   },
+   {
+    "answer": "Tri-West",
+    "tier": "rare",
+    "aliases": [
+     "Tri-West Hendricks"
+    ]
+   },
+   {
+    "answer": "Danville",
+    "tier": "rare",
+    "aliases": [
+     "Danville Community"
+    ]
+   },
+   {
+    "answer": "New Castle",
+    "tier": "rare"
+   },
+   {
+    "answer": "Rossville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Clinton Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "George Washington",
+    "tier": "rare",
+    "aliases": [
+     "Indianapolis Washington",
+     "Indianapolis George Washington"
+    ]
+   },
+   {
+    "answer": "Legacy Christian",
+    "tier": "rare",
+    "aliases": [
+     "Legacy Christian School"
+    ]
+   },
+   {
+    "answer": "Speedway",
+    "tier": "rare"
+   },
+   {
+    "answer": "Crispus Attucks",
+    "tier": "rare",
+    "aliases": [
+     "Attucks",
+     "Crispus Attucks Medical Magnet",
+     "Indianapolis Crispus Attucks"
+    ]
+   },
+   {
+    "answer": "Indianapolis Christian",
+    "tier": "rare",
+    "aliases": [
+     "Indianapolis Christian School"
+    ]
+   }
+  ],
+  "aliases": {
+   "Purdue Polytechnic": [
+    "Purdue Polytechnic Broad Ripple",
+    "Purdue Polytechnic Englewood",
+    "Purdue Polytechnic Downtown"
+   ],
+   "International School of Indiana": [
+    "ISI",
+    "International"
+   ],
+   "Indiana School for the Deaf": [
+    "ISD"
+   ],
+   "Indianapolis Lutheran": [
+    "Lutheran"
+   ]
+  }
+ },
+ "pt-8": {
+  "aliases": {
+   "Greenfield-Central": [
+    "Greenfield"
+   ],
+   "Guerin Catholic": [
+    "Guerin"
+   ]
+  }
+ },
+ "pt-9": {
+  "aliases": {
+   "Indianapolis Lutheran": [
+    "Lutheran"
+   ]
+  }
+ },
+ "pt-pt-athletics-pt-former-head-coaches": {
+  "_why": "MaxPreps history tables (football, boys and girls soccer, boys and girls lacrosse) and the IHSAA baseball records book (Bob Hildebrand, 1999 Class 1A champions; Courtney Whitehead coaches baseball now). Leslie Sherman was removed at verification and is not added.",
+  "add": [
+   {
+    "answer": "Scott Fischer",
+    "tier": "rare",
+    "aliases": [
+     "Fischer"
+    ]
+   },
+   {
+    "answer": "Tom Page",
+    "tier": "rare",
+    "aliases": [
+     "Page"
+    ]
+   },
+   {
+    "answer": "Peter Baah",
+    "tier": "rare",
+    "aliases": [
+     "Baah"
+    ]
+   },
+   {
+    "answer": "Bob Stigler",
+    "tier": "rare",
+    "aliases": [
+     "Stigler"
+    ]
+   },
+   {
+    "answer": "Rana Hoffbauer",
+    "tier": "rare",
+    "aliases": [
+     "Hoffbauer"
+    ]
+   },
+   {
+    "answer": "Matt McInrue",
+    "tier": "rare",
+    "aliases": [
+     "McInrue",
+     "Coach McInrue"
+    ]
+   },
+   {
+    "answer": "Casey LeFevre",
+    "tier": "rare",
+    "aliases": [
+     "Lefevre"
+    ]
+   },
+   {
+    "answer": "Candis Parry",
+    "tier": "rare",
+    "aliases": [
+     "Parry"
+    ]
+   },
+   {
+    "answer": "Ashley Grant",
+    "tier": "rare",
+    "aliases": [
+     "Grant"
+    ]
+   },
+   {
+    "answer": "Bob Hildebrand",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt-opponents-boys-golf-opponents": {
+  "_why": "Schools in the 2026 invitational fields (Richmond, Marion County at South Grove, North Central at Coffin) with Park Tudor. The prompt says \"faces\", which an invitational field meets. This carries the proposed Marion County invitational and 2026 invitational questions, which are not shipped on their own.",
+  "add": [
+   {
+    "answer": "Franklin County",
+    "tier": "rare",
+    "aliases": [
+     "Franklin County High School"
+    ]
+   },
+   {
+    "answer": "Connersville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Hagerstown",
+    "tier": "rare"
+   },
+   {
+    "answer": "Union County",
+    "tier": "rare",
+    "aliases": [
+     "Union County High School"
+    ]
+   },
+   {
+    "answer": "Lawrenceburg",
+    "tier": "rare"
+   },
+   {
+    "answer": "Northeastern",
+    "tier": "rare"
+   },
+   {
+    "answer": "Richmond",
+    "tier": "rare"
+   },
+   {
+    "answer": "Rushville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Centerville",
+    "tier": "rare"
+   },
+   {
+    "answer": "Cambridge City Lincoln",
+    "tier": "rare",
+    "aliases": [
+     "Cambridge City"
+    ]
+   },
+   {
+    "answer": "Brebeuf Jesuit",
+    "tier": "rare",
+    "aliases": [
+     "Brebeuf",
+     "BJPHS",
+     "Brebeuf Jesuit Preparatory",
+     "Brebeuf Prep"
+    ]
+   },
+   {
+    "answer": "Roncalli",
+    "tier": "rare",
+    "aliases": [
+     "Roncalli High School"
+    ]
+   },
+   {
+    "answer": "Speedway",
+    "tier": "rare",
+    "aliases": [
+     "Speedway High School"
+    ]
+   },
+   {
+    "answer": "Perry Meridian",
+    "tier": "rare"
+   },
+   {
+    "answer": "Franklin Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "Decatur Central",
+    "tier": "rare"
+   },
+   {
+    "answer": "Southport",
+    "tier": "rare",
+    "aliases": [
+     "Southport High School"
+    ]
+   },
+   {
+    "answer": "Indianapolis Lutheran",
+    "tier": "rare",
+    "aliases": [
+     "Lutheran"
+    ]
+   },
+   {
+    "answer": "Beech Grove",
+    "tier": "rare"
+   },
+   {
+    "answer": "Terre Haute South",
+    "tier": "rare",
+    "aliases": [
+     "Terre Haute South Vigo",
+     "TH South"
+    ]
+   },
+   {
+    "answer": "Guerin Catholic",
+    "tier": "rare",
+    "aliases": [
+     "Guerin"
+    ]
+   },
+   {
+    "answer": "Avon",
+    "tier": "rare"
+   },
+   {
+    "answer": "Greenwood",
+    "tier": "rare"
+   },
+   {
+    "answer": "Brownsburg",
+    "tier": "rare"
+   }
+  ]
+ },
+ "pt-pt2-athletics-history-boys-soccer-sectional-years": {
+  "text": "Name a year through 2026 in which the Park Tudor boys soccer team won an IHSAA sectional title.",
+  "_text": "The IHSAA 2026-27 tournament pages show no 2026 title (boys lost the sectional semifinal 0-3 and girls the sectional final on penalties, both to Guerin Catholic), so the answers stand through 2026."
+ },
+ "pt-pt2-athletics-history-girls-soccer-sectional-years": {
+  "text": "Name a year through 2026 in which the Park Tudor girls soccer team won an IHSAA sectional title.",
+  "_text": "The IHSAA 2026-27 tournament pages show no 2026 title (boys lost the sectional semifinal 0-3 and girls the sectional final on penalties, both to Guerin Catholic), so the answers stand through 2026."
+ },
+ "pt-pt3-athletics-fall-head-coaches": {
+  "aliases": {
+   "Spencer Summerville": [
+    "Stuart Summerville"
+   ]
+  }
+ },
+ "pt-pt3-faculty-employees-who-coach": {
+  "aliases": {
+   "Spencer Summerville": [
+    "Stuart Summerville"
+   ]
+  }
+ },
+ "pt-pt3-maxpreps-postseason-exits-2025-26-fall-2026": {
+  "_why": "Brebeuf Jesuit beat Park Tudor boys tennis 5-0 in the sectional final on Oct. 2, 2025 and Sept. 30, 2026.",
+  "add": [
+   {
+    "answer": "Brebeuf Jesuit",
+    "tier": "rare",
+    "aliases": [
+     "Brebeuf",
+     "Brebeuf Jesuit Preparatory",
+     "BJPHS",
+     "Brebeuf Prep"
+    ]
+   }
+  ]
+ }
+}
