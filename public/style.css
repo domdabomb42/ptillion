@@ -278,3 +278,10 @@ body[data-phase="done"] .guide-toggle{display:none}
  .result-brand{text-shadow:-1px 1px #ff5d8f,1px -1px #4de3ffd9}
  .result-header{padding-left:0}
 }
+/* Phone intro: a readable eyebrow, solid secondary buttons, and one guide entry instead of two side by side. */
+@media(max-width:699px){
+ .open-label{color:#bfe9ff;opacity:1;text-shadow:0 1px #050a14,0 0 6px #050a14}
+ .intro-meta button{background:#0b1424eb;border-color:#2e4f78;color:#d4e6ff}
+ .intro-meta>span{background:#0b1424eb;color:#d4e6ff}
+ body[data-phase="intro"] .guide-toggle{display:none}
+}

@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion15';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion15';
+import { easeInOut } from './presentation.mjs?v=ptillion16';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion16';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;

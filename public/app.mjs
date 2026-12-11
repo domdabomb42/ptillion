@@ -1,8 +1,8 @@
-import { TIERS, BANDS, ROUND_MS, ROUNDS, SCENE_STEP, bandFor, shareText, etDate } from './rules.mjs?v=ptillion15';
-import { Ocean } from './ocean.mjs?v=ptillion15';
-import { Sound } from './sound.mjs?v=ptillion15';
-import { DROP_MS, easeInOut, easeOut, iconUrl, tierImage, diveChart, distributionChart } from './presentation.mjs?v=ptillion15';
-import { answerGate, gateNotice, createPauseSync, createRectCache, keepsClock, enterAction, queuedEnter, strayKey, roundLabel } from './round-state.mjs?v=ptillion15';
+import { TIERS, BANDS, ROUND_MS, ROUNDS, SCENE_STEP, bandFor, shareText, etDate } from './rules.mjs?v=ptillion16';
+import { Ocean } from './ocean.mjs?v=ptillion16';
+import { Sound } from './sound.mjs?v=ptillion16';
+import { DROP_MS, easeInOut, easeOut, iconUrl, tierImage, diveChart, distributionChart } from './presentation.mjs?v=ptillion16';
+import { answerGate, gateNotice, createPauseSync, createRectCache, keepsClock, enterAction, queuedEnter, strayKey, roundLabel } from './round-state.mjs?v=ptillion16';
 
 const $=id=>document.getElementById(id);
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
