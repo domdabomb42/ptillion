@@ -19,7 +19,8 @@
     "test:audio": "node scripts/audio-audit.mjs",
     "test:mobile": "node scripts/mobile-flow-audit.mjs",
     "test:viewport": "node scripts/visual-viewport-audit.mjs",
-    "test:art": "node scripts/art-audit.mjs"
+    "test:art": "node scripts/art-audit.mjs",
+    "test:panther": "node scripts/panther-run-audit.mjs"
   },
   "devDependencies": {
     "@fontsource/vt323": "^5.2.7",

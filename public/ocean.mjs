@@ -1,5 +1,5 @@
-import { easeInOut } from './presentation.mjs?v=ptillion18';
-import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion18';
+import { easeInOut } from './presentation.mjs?v=ptillion19';
+import { Panorama, SCENE_NAMES, SCENE_STEP, sceneForScore } from './panorama.mjs?v=ptillion19';
 
 // The canvas backing store is half the CSS size; the pixel art is scaled up by the browser.
 const CANVAS_SCALE = .5;
@@ -15,9 +15,9 @@ const DEFAULT_CARD_HEIGHT = 180;
 const PANTHER_BUDDIES = ['panther', 'evil'];
 const PANTHER_FRAMES = ['panther-sit.png', 'panther-run-1.png', 'panther-run-2.png'];
 // The run cycle speeds up with the camera: frames per second at rest and at full sprint.
-const RUN_FRAME_RATE_MIN = 1.4;
-const RUN_FRAME_RATE_MAX = 7;
-const RUN_POINTS_PER_FRAME_RATE = 22;
+const RUN_FRAME_RATE_MIN = 5;
+const RUN_FRAME_RATE_MAX = 11;
+const RUN_POINTS_PER_FRAME_RATE = 18;
 const RUN_SPEED_SMOOTHING = .35;
 const RUN_MIN_SAMPLE_SECONDS = .008;
 
