@@ -85,7 +85,7 @@ body.timer-hot .danger-glow{animation:danger-throb .55s ease-in-out infinite}
 .preview-label{position:absolute;z-index:10;left:50%;transform:translateX(-50%);bottom:calc(var(--stage-bottom) + 26px);font-size:16px;letter-spacing:.14em;background:#0b1526eb;color:#7d93b8;padding:9px 18px 7px;white-space:nowrap;margin:0;box-shadow:0 0 0 2px #060d1a,0 0 0 4px #1b3050}
 .answer-status{bottom:84px;left:0;right:0;font-size:16px;letter-spacing:.08em;background:transparent;color:#ff9f43}
 .answer-status.correction{padding:10px 18px 8px;background:#0b1526eb;font-size:20px;border:0;box-shadow:0 0 0 2px #060d1a,0 0 0 4px #1b3050}
-.landing{left:calc(50% - 264px);right:auto;width:480px;max-width:none;background:none;border:0;padding:0;box-shadow:none;animation:landing-arrive .8s cubic-bezier(.2,1.7,.4,1) backwards}
+.landing{left:calc(50% - 240px);right:auto;width:480px;max-width:none;background:none;border:0;padding:0;box-shadow:none;animation:landing-arrive .8s cubic-bezier(.2,1.7,.4,1) backwards}
 @keyframes landing-arrive{from{opacity:0;transform:scale(.5)}}
 .land-icon{display:block;margin:0 auto 8px;width:88px;height:88px;object-fit:contain;filter:drop-shadow(0 0 20px var(--tier));animation:icon-float 2.6s ease-in-out infinite}
 @keyframes icon-float{50%{transform:translateY(-8px)}}
@@ -159,7 +159,7 @@ body:is([data-phase="plunge"],[data-phase="landed"],[data-phase="answering"],[da
  .answer-dock{left:12px;right:12px;bottom:calc(var(--stage-bottom) + 12px);max-width:600px}#answer-form{gap:10px}
  .timer{width:58px;height:58px;font-size:26px}.input-wrap input{font-size:22px;height:53px;padding:9px 10px 7px}#submit-btn{height:52px;min-width:74px;font-size:21px}
  .preview-label{font-size:14px;max-width:calc(100% - 24px);letter-spacing:.08em;padding:9px 12px 7px}
- .landing{left:10px;right:52px;width:auto}.land-icon{width:66px;height:66px}.landing .eyebrow{font-size:clamp(28px,8.5vw,44px)}.landing h2{font-size:19px}.landing #land-points{font-size:22px}.landing #land-quip{font-size:14px}
+ .landing{left:10px;right:10px;width:auto}.land-icon{width:66px;height:66px}.landing .eyebrow{font-size:clamp(28px,8.5vw,44px)}.landing h2{font-size:19px}.landing #land-points{font-size:22px}.landing #land-quip{font-size:14px}
  .next-wrap{bottom:calc(var(--stage-bottom) + 16px)}.next-btn{font-size:22px}
  .falling-answer{font-size:24px;max-width:calc(100vw - 70px)}
  .tier-line{left:8px;right:54px;width:auto;max-width:none}.tier-line>span{font-size:13px;top:-20px}.tier-line img{width:17px;height:17px}
