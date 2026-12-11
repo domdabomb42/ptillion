@@ -2,7 +2,7 @@ import { SITE } from './config.mjs';
 import { documents } from './docs.mjs';
 import { homePage, infoPage } from './html.mjs';
 import { DEMO } from './demo.mjs';
-import { parkTudorPuzzle } from './park-tudor.mjs';
+import { parkTudorPuzzle, parkTudorPracticePuzzle, PRACTICE_SET } from './park-tudor.mjs';
 import { TIERS, normalize, etDate, resetAt, ROUND_MS, PREVIEW_MS } from '../public/rules.mjs';
 import { grade } from './grading/index.mjs';
 import { inferType } from './grading/types.mjs';
@@ -48,7 +48,7 @@ async function puzzleFor(env, date) {
 /** Keeps the fallback puzzle a practice run was started on. Idempotent, so it rides in the start batch. */
 const sampleInsert = (env, puzzle) => env.DB.prepare('INSERT OR IGNORE INTO puzzles(date,day_number,source,content) VALUES(?,?,?,?)').bind(puzzle.date, puzzle.dayNumber, puzzle.source, JSON.stringify(puzzle));
 function promptDTO(puzzle) {
-  return { date: puzzle.date, dayNumber: puzzle.dayNumber, sample: !!puzzle.sample, source: puzzle.source, questionSet: puzzle.source === 'ParkTudorQuestions' ? 'park_tudor' : 'normal', resetsAt: resetAt(puzzle.date), prompts: puzzle.prompts.map(({ id, text }) => ({ id, text })) };
+  return { date: puzzle.date, dayNumber: puzzle.dayNumber, sample: !!puzzle.sample, source: puzzle.source, questionSet: puzzle.source === 'ParkTudorQuestions' ? 'park_tudor' : puzzle.source === 'ParkTudorPractice' ? PRACTICE_SET : 'normal', resetsAt: resetAt(puzzle.date), prompts: puzzle.prompts.map(({ id, text }) => ({ id, text })) };
 }
 const ANSWER_COLUMNS = 'a.round,a.raw_answer AS rawAnswer,a.answer,a.tier,a.score';
 function stateFrom(run, results, puzzle) {
@@ -58,7 +58,9 @@ async function state(env, run, loadedPuzzle) {
   const results = (await env.DB.prepare(`SELECT ${ANSWER_COLUMNS} FROM answers a WHERE a.run_id=? ORDER BY a.round`).bind(run.id).all()).results;
   return stateFrom(run, results, loadedPuzzle ?? await puzzleForRun(env, run));
 }
-const puzzleForRun = (env, run) => run.question_set === 'park_tudor' ? parkTudorPuzzle(run.date) : puzzleFor(env, run.date);
+// A 'normal' run plays the reference puzzle: practice runs from before the Park Tudor practice set, and PRACTICE_QUESTIONS=reference.
+const puzzleForRun = (env, run) => run.question_set === 'park_tudor' ? parkTudorPuzzle(run.date)
+  : run.question_set === PRACTICE_SET ? parkTudorPracticePuzzle(run.date, run.id) : puzzleFor(env, run.date);
 const RUN_ID = /^[a-f0-9-]{36}$/;
 const validRunId = id => typeof id === 'string' && RUN_ID.test(id);
 async function ownRun(env, id, player) {
@@ -210,15 +212,17 @@ async function limitedBatch(env, limiter, changes, reads) {
 
 async function startRun(env, limiter, data, player, date, url) {
   const id = player || crypto.randomUUID(), daily = data.practice !== true;
-  const mode = daily ? 'daily' : 'practice', questionSet = daily ? 'park_tudor' : 'normal';
+  // Practice plays Park Tudor questions unless the deployment opts back into the reference puzzle.
+  const reference = !daily && env.PRACTICE_QUESTIONS === 'reference';
+  const mode = daily ? 'daily' : 'practice', questionSet = daily ? 'park_tudor' : reference ? 'normal' : PRACTICE_SET;
   let counted = limiter;
-  if (!daily && !cache.has(date)) {
+  if (reference && !cache.has(date)) {
     // Finding the puzzle can reach the database or the reference service, so the limit is settled first.
     if (!await withinLimit(limiter)) return fail(TOO_MANY_REQUESTS, 429);
     counted = ALREADY_COUNTED;
   }
-  const puzzle = daily ? parkTudorPuzzle(date) : await puzzleFor(env, date);
   const rid = crypto.randomUUID(), now = Date.now();
+  const puzzle = daily ? parkTudorPuzzle(date) : reference ? await puzzleFor(env, date) : parkTudorPracticePuzzle(date, rid);
   const where = daily ? TODAYS_DAILY : OWN_RUN, whereArgs = daily ? [id, date, questionSet] : [rid, id];
   // A daily run is created only when the player has none today, so a repeat start resumes it.
   const vacant = daily ? ` AND NOT EXISTS(SELECT 1 FROM runs r WHERE ${where})` : '';

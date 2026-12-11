@@ -48,7 +48,9 @@ function countingClient() {
 
 function service() {
   const client = countingClient();
-  const env = { DB: databaseFromClient(client), BUCKET: null, LOCAL_DEVELOPMENT: 'true', REFERENCE_SYNC: 'false', ASSETS: { fetch: async () => new Response('asset', { status: 200 }) } };
+  const env = { DB: databaseFromClient(client), BUCKET: null, LOCAL_DEVELOPMENT: 'true', REFERENCE_SYNC: 'false',
+    // These checks drive the answer machinery with the fixed reference puzzle; Park Tudor practice has its own test.
+    PRACTICE_QUESTIONS: 'reference', ASSETS: { fetch: async () => new Response('asset', { status: 200 }) } };
   let cookie = '';
   async function call(path, data, headers = {}) {
     const init = data === undefined

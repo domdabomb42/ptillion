@@ -140,3 +140,23 @@ export function parkTudorPuzzle(date) {
     prompts,
   };
 }
+
+/** The question set a practice run is played on. */
+export const PRACTICE_SET = 'park_practice';
+const PRACTICE_POOLS = new Map(PARK_CATEGORIES.map(category => [category, PARK_TUDOR_QUESTIONS.filter(q => q.category === category).sort(byId)]));
+
+/**
+ * A practice dive: one Park Tudor question per category, drawn from `seed`
+ * (the run id), so a run always gets the same questions back. Today's daily
+ * questions are left out, so practice never gives away the daily answers.
+ */
+export function parkTudorPracticePuzzle(date, seed) {
+  const daily = new Set(pickDaily(date).map(q => q.id));
+  const prompts = PARK_CATEGORIES.map(category => {
+    const all = PRACTICE_POOLS.get(category);
+    const pool = all.filter(q => !daily.has(q.id));
+    const from = pool.length ? pool : all;
+    return from[hash(`${seed}:${category}`) % from.length];
+  });
+  return { ...parkTudorPuzzle(date), source: 'ParkTudorPractice', prompts };
+}

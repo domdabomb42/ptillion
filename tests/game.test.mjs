@@ -35,7 +35,7 @@ function database(){
   });
   return{prepare,async batch(statements){db.exec('BEGIN');try{const r=[];for(const s of statements)r.push(READS.test(s.sql)?{success:true,results:(await s.all()).results,meta:{changes:0}}:await s.run());db.exec('COMMIT');return r}catch(e){db.exec('ROLLBACK');throw e}},close:()=>db.close()};
 }
-function service(){const env={DB:database(),BUCKET:{put:async()=>{},get:async()=>null},LOCAL_DEVELOPMENT:'true',REFERENCE_SYNC:'false',ASSETS:{fetch:async()=>new Response('not found',{status:404})}};let cookie='';return{env,async call(path,data,extra={}){const r=await worker.fetch(new Request('http://localhost:3051'+path,{...(data===undefined?{}:{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Cookie':cookie,...extra}}),...(data===undefined?{headers:{Cookie:cookie,...extra}}:{})}),env,{});if(r.headers.get('Set-Cookie'))cookie=r.headers.get('Set-Cookie').split(';')[0];return{status:r.status,body:await r.json()}},cookie:()=>cookie};}
+function service(){const env={DB:database(),BUCKET:{put:async()=>{},get:async()=>null},LOCAL_DEVELOPMENT:'true',REFERENCE_SYNC:'false',PRACTICE_QUESTIONS:'reference',ASSETS:{fetch:async()=>new Response('not found',{status:404})}};let cookie='';return{env,async call(path,data,extra={}){const r=await worker.fetch(new Request('http://localhost:3051'+path,{...(data===undefined?{}:{method:'POST',body:JSON.stringify(data),headers:{'Content-Type':'application/json','Cookie':cookie,...extra}}),...(data===undefined?{headers:{Cookie:cookie,...extra}}:{})}),env,{});if(r.headers.get('Set-Cookie'))cookie=r.headers.get('Set-Cookie').split(';')[0];return{status:r.status,body:await r.json()}},cookie:()=>cookie};}
 
 test('New York reset follows DST rather than device midnight',()=>{
   assert.equal(etDate(Date.parse('2026-10-17T03:59:59Z')),'2026-10-16');
@@ -56,7 +56,7 @@ test('reference import validates date, question identity and tier whitelist',()=
   assert.throws(()=>validateReference(today,{...reveal,date:'2026-10-18'},date));
   reveal.prompts[0].text='Different question';assert.throws(()=>validateReference(today,reveal,date));
 });
-test('Park Tudor daily chooses one question per category and keeps normal practice separate',async()=>{
+test('Park Tudor daily chooses one question per category and keeps practice separate',async()=>{
   assert.equal(PARK_TUDOR_QUESTIONS.length,217);
   assert.equal(PARK_TUDOR_QUESTIONS.reduce((n,q)=>n+q.answers.length,0),4523);
   const s=service();const today=(await s.call('/api/today')).body;
@@ -71,9 +71,25 @@ test('Park Tudor daily chooses one question per category and keeps normal practi
   assert.equal((await s.call('/api/answer',{runId:daily.runId,round:0,answer:firstName})).body.rejected,true);
   const scored=await s.call('/api/answer',{runId:daily.runId,round:0,answer:first.answer,confirm:true});
   assert.equal(scored.body.result.answer,first.answer);
-  const practice=(await s.call('/api/start',{practice:true})).body;
-  assert.equal(practice.prompts[0].text,DEMO.prompts[0].text);
-  assert.notEqual(daily.runId,practice.runId);
+  const reference=(await s.call('/api/start',{practice:true})).body;
+  assert.equal(reference.prompts[0].text,DEMO.prompts[0].text,'PRACTICE_QUESTIONS=reference keeps the reference puzzle');
+  assert.notEqual(daily.runId,reference.runId);
+  // By default practice plays Park Tudor questions, one per category, none of them today's daily questions.
+  delete s.env.PRACTICE_QUESTIONS;
+  const bank=new Map(PARK_TUDOR_QUESTIONS.map(q=>[q.id,q])),todayIds=new Set(puzzle.prompts.map(p=>p.id));
+  const practices=[];
+  for(let i=0;i<12;i++)practices.push((await s.call('/api/start',{practice:true})).body);
+  for(const practice of practices){
+    assert.equal(practice.mode,'practice');assert.equal(practice.questionSet,'park_practice');
+    assert.deepEqual(practice.prompts.map(p=>bank.get(p.id)?.category),PARK_CATEGORIES);
+    assert.ok(practice.prompts.every(p=>!todayIds.has(p.id)),'practice leaves out the daily questions');
+    const again=(await s.call('/api/state?run='+practice.runId)).body;
+    assert.deepEqual(again.prompts.map(p=>p.id),practice.prompts.map(p=>p.id),'a run keeps its questions');
+  }
+  assert.ok(new Set(practices.map(p=>p.prompts.map(q=>q.id).join())).size>1,'different practice runs get different questions');
+  const run=practices[0],answer=bank.get(run.prompts[0].id).answers[0].answer;
+  const scoredPractice=await s.call('/api/answer',{runId:run.runId,round:0,answer,confirm:true});
+  assert.equal(scoredPractice.body.result.answer,answer);
   s.env.DB.close();
 });
 test('campus route advances at each 85-point boundary and stops at the lounge',()=>{
